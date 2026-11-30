@@ -109,6 +109,14 @@ python report_cards.py           # → reports/ward_*.md (one-page brief per war
   `no_data` for a hex is **skipped there, not counted as 0**; the other layers' weights are rescaled to sum to 1.
   Each record lists `missing_layers`. The formula is otherwise unchanged.
 
+## Road length per hex (fix)
+- Roads are now **cut at hexagon edges**: each hex gets the lane-km that lies inside it. Before, a whole OSM segment went to
+  the hex holding its midpoint, so hexes crossed by long simplified segments looked roadless or had inflated tax per
+  lane-km (e.g. a Bhandup hex: 0.45 → 6.5 lane-km, ₹703L → ₹48L per lane-km). Median score shift 2 points.
+- No-data hexes: 133. They carry one reason each: no public roads (62: park, creek, mangrove), essentially empty land (53),
+  no buildings (11), or only private/service roads on a campus or restricted site such as IIT Bombay or BARC (7). Those
+  roads aren't BMC-maintained, so they're left out of a tax-per-BMC-road measure.
+
 ## Findings (calibrated, still estimates)
 - L ward (Kurla) earns least per lane-km: median score 76 vs 48 (K/E) and 27 (H/E).
 - Kurla collects only 0.41× of what its property values imply (K/E 0.54×, H/E 0.69×).
