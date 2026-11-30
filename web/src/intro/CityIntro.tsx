@@ -11,7 +11,11 @@ import { addDays, daysBetween, fmtDateY, inr, num } from '../digonce/data'
 import type { DigWorld, LngLat } from '../digonce/data'
 
 export interface CityHex {
-  h3_id: string; ring: LngLat[]
+  h3_id: string; ring: LngLat[]; ward: string
+  /** false where the transit pipeline found no stop within walking distance (e.g. the national park) */
+  served: boolean
+  /** true where the money and digging layers have real numbers (Invisible Bill row exists) */
+  measured: boolean
   /** ₹ per year from the Invisible Bill (dig = money re-spent on repeat digging) */
   fiscal: number; dig: number; transit: number
   sites: { name: string; min0030: number | null }[]
@@ -28,13 +32,17 @@ const smooth = (x: number) => x * x * (3 - 2 * x)
 type Ref = React.RefObject<number>
 interface Scene { dig: DigWorld; hexes: CityHex[]; sites: CitySite[] }
 
-function useProjector(dig: DigWorld) {
+/** Frames every ward on the map: the scene is about 150 units across, whatever the area covered. */
+const ProjCtx = { bbox: [72.84, 19.05, 72.91, 19.14] as [number, number, number, number] }
+function useProjector(_dig: DigWorld) {
   return useMemo(() => {
-    const [x0, y0, x1, y1] = dig.summary.bbox
+    const [x0, y0, x1, y1] = ProjCtx.bbox
     const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2
-    const kx = (Math.cos((cy * Math.PI) / 180) * 111_320) / 100, ky = 110_540 / 100 // 1 unit = 100 m
-    return (p: LngLat): [number, number] => [(p[0] - cx) * kx, -(p[1] - cy) * ky]
-  }, [dig])
+    const mx = Math.cos((cy * Math.PI) / 180) * 111_320, my = 110_540
+    const span = Math.max((x1 - x0) * mx, (y1 - y0) * my)
+    const u = Math.max(100, span / 150) // metres per scene unit
+    return (p: LngLat): [number, number] => [((p[0] - cx) * mx) / u, (-(p[1] - cy) * my) / u]
+  }, [_dig])
 }
 
 // ------------------------------------------------------------------------------------ the city
@@ -222,6 +230,7 @@ function NightArcs({ s, night, p }: { s: Scene; night: Ref; p: Ref }) {
     ranked.forEach((h, rank) => {
       const pts = h.ring.slice(0, -1).map(proj)
       const cx = pts.reduce((a, q) => a + q[0], 0) / pts.length, cz = pts.reduce((a, q) => a + q[1], 0) / pts.length
+      if (!h.served) return // empty land (no stop within walking distance): not "stranded"
       const stranded = h.sites.filter((x) => x.min0030 == null && site.has(x.name))
       const ok = h.sites.filter((x) => x.min0030 != null && x.min0030 <= 60 && site.has(x.name))
       const pick = [...stranded.slice(0, rank < 30 ? 3 : 1).map((x) => [x, 1] as const), ...ok.slice(0, rank % 2 ? 1 : 2).map((x) => [x, 0] as const)]
@@ -377,7 +386,13 @@ interface Props {
 type Act = 'open' | 'money' | 'dig' | 'rain' | 'night' | 'bill'
 
 export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter, onEnterDig }: Props) {
-  const s: Scene = useMemo(() => ({ dig, hexes, sites }), [dig, hexes, sites])
+  const s: Scene = useMemo(() => {
+    const xs = hexes.flatMap((h) => h.ring.map((p) => p[0])), ys = hexes.flatMap((h) => h.ring.map((p) => p[1]))
+    if (xs.length) ProjCtx.bbox = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]
+    return { dig, hexes, sites }
+  }, [dig, hexes, sites])
+  const wardCount = useMemo(() => new Set(hexes.map((h) => h.ward)).size, [hexes])
+  const measuredWards = useMemo(() => new Set(hexes.filter((h) => h.measured).map((h) => h.ward)).size, [hexes])
   const S = dig.summary, K = S.kpis
   const cutDay = daysBetween(S.season_start, S.cutoff)
   const seasonLen = daysBetween(S.season_start, SEASON_END)
@@ -391,7 +406,7 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter,
 
   const trips = useMemo(() => {
     let all = 0, dead = 0
-    for (const h of hexes) for (const x of h.sites) { all++; if (x.min0030 == null) dead++ }
+    for (const h of hexes) if (h.served) for (const x of h.sites) { all++; if (x.min0030 == null) dead++ }
     return { pct: all ? Math.round((dead / all) * 100) : 0, dead, all }
   }, [hexes])
   const total = totals.fiscal + totals.dig + totals.transit
@@ -430,17 +445,17 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter,
   const replay = () => { start.current = null; el.current = 0; money.current = 0; stack.current = 0; day.current = 0; water.current = 0; night.current = 0; arcP.current = 0; fade.current = 1; setRun((r) => r + 1) }
 
   const COPY: Record<Act, [React.ReactNode, string]> = {
-    open: ['Every city pays a bill nobody sends.', 'Three wards of Mumbai: K-East, H-East and L. Three hidden costs, finally on one page.'],
-    money: ['Money: roads that don\'t pay for themselves.', `${inr(totals.fiscal)} a year: the gap between what these neighbourhoods pay in property tax and what their roads cost to keep up.`],
+    open: ['Every city pays a bill nobody sends.', `${wardCount} wards of Mumbai, from Govandi to Borivali. Three hidden costs, finally on one page.`],
+    money: ['Money: roads that don\'t pay for themselves.', `${inr(totals.fiscal)} a year in Andheri East, Bandra/Santacruz East and Kurla: the gap between what they pay in property tax and what their roads cost to keep up. The other ${wardCount - measuredWards} wards are still being measured.`],
     dig: ['Disruption: the same road, dug again and again.', `${K.permits_this_season} digging permits this season, ${K.trench_km} km of trench. ${K.clusters} roads get cut two to six times in a few months.`],
     rain: [<span className="hazard-text">Then the rain comes.</span>, `${Math.round(K.expected_open_on_cutoff)} digs are likely still open on ${fmtDateY(S.cutoff)}: ${num(K.expected_open_m_on_cutoff)} m of trench filling with water.`],
-    night: ['Time: at 00:30, the city stops for night workers.', `${trips.pct}% of trips to 20 night-shift workplaces can't be made by bus, train or metro. Autos and lost hours cost ${inr(totals.transit)} a year.`],
-    bill: ['The Invisible Bill.', `${inr(total)} a year in three wards, paid by people who never see it itemised.`],
+    night: ['Time: at 00:30, the city stops for night workers.', `Across all ${wardCount} wards, ${trips.pct}% of trips to ${sites.length} night-shift workplaces can't be made by bus, train or metro. In the three measured wards, autos and lost hours cost ${inr(totals.transit)} a year.`],
+    bill: ['The Invisible Bill.', `${inr(total)} a year in the three fully measured wards, paid by people who never see it itemised. ${wardCount - measuredWards} more wards are on the map, their bills still being counted.`],
   }
   const [title, sub] = COPY[hud.act]
   const ACTS: [Act[], string, string][] = [[['money'], 'Money', COL.fiscal], [['dig', 'rain'], 'Disruption', COL.dig], [['night'], 'Time', COL.transit]]
   const clock = hud.act === 'open' ? 'Mumbai' : hud.act === 'money' ? inr(totals.fiscal) : hud.act === 'night' ? '00:30' : hud.act === 'bill' ? inr(total) : fmtDateY(hud.date)
-  const clockSub = hud.act === 'open' ? 'K-East · H-East · L' : hud.act === 'money' ? 'a year · fiscal shortfall' : hud.act === 'night' ? `${num(trips.dead)} of ${num(trips.all)} trips impossible` : hud.act === 'bill' ? 'a year · money + digging + time' : `${hud.open} trenches open · ${hud.km.toFixed(1)} km of road dug up`
+  const clockSub = hud.act === 'open' ? `${wardCount} wards · ${hexes.length} hexagons` : hud.act === 'money' ? 'a year · fiscal shortfall' : hud.act === 'night' ? `${num(trips.dead)} of ${num(trips.all)} trips impossible` : hud.act === 'bill' ? 'a year · money + digging + time' : `${hud.open} trenches open · ${hud.km.toFixed(1)} km of road dug up`
 
   return (
     <div className={`intro${leaving ? ' leaving' : ''}`} role="region" aria-label="The Invisible Bill, opening sequence">

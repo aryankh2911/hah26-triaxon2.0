@@ -15,6 +15,7 @@ export function DigLegend({ checking, monsoon }: { checking: boolean; monsoon: b
         {rows.map(([c, l]) => <li key={l} className="flex items-center gap-2 text-[11px] text-ink-2"><span className="h-[5px] w-5 rounded-full" style={{ background: c }} />{l}</li>)}
         {!checking && <li className="flex items-center gap-2 text-[11px] text-ink-2"><span className="h-[5px] w-5" style={{ background: 'repeating-linear-gradient(90deg,#338CED 0 5px,transparent 5px 8px)' }} />Trunk water main (OSM)</li>}
         {!checking && <li className="flex items-center gap-2 text-[11px] text-ink-2"><span className="ml-1.5 mr-1.5 h-2.5 w-2.5 rounded-full border-2" style={{ borderColor: TRENCH.flood }} />Known waterlogging spot</li>}
+        {!checking && <li className="flex items-center gap-2 text-[11px] text-ink-2"><span className="h-2.5 w-5 rounded-[1px] bg-[#3A4556]" />New wards: no roadwork data yet</li>}
       </ul>
       {!checking && <p className="mt-2 text-[9.5px] leading-snug text-ink-3">Column height: money re-spent on repeat digging in that hexagon.</p>}
     </div>

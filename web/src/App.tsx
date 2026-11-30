@@ -53,8 +53,11 @@ export default function App() {
     const item = (h: string, k: 'fiscal' | 'transit') => dig.bill?.[h]?.items.find((i) => i.key === k)?.inr_per_year ?? 0
     const hexes: CityHex[] = data.areas.features.map((f) => {
       const h = f.properties.h3_id
-      const sites = (data.transit?.[h]?.metrics?.sites ?? {}) as Record<string, { min_0030: number | null }>
+      const tm = data.transit?.[h]?.metrics as Record<string, unknown> | undefined
+      const sites = (tm?.sites ?? {}) as Record<string, { min_0030: number | null }>
       return {
+        ward: f.properties.ward, served: tm?.stops_within_walk !== 0,
+        measured: Boolean(dig.bill?.[h]),
         h3_id: h, ring: f.geometry.coordinates[0] as [number, number][],
         fiscal: item(h, 'fiscal'), transit: item(h, 'transit'),
         dig: Number((data.dig?.[h]?.metrics as Record<string, unknown> | undefined)?.mergeable_savings_inr ?? 0),
