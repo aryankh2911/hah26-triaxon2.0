@@ -130,3 +130,7 @@ SOURCES.update({
     "exam_dates_2027": "https://www.freepressjournal.in/pune/maharashtra-board-announces-2027-timetable-hsc-exams-from-feb-8-to-march-9-ssc-from-feb-15-to-march-15",
     "flood_spots": "pipelines/digonce/ref/flood_spots.json (news reports, approximate points)",
 })
+
+# Wards with permit data (simulated, flagged). Hexes in any other ward of areas.geojson get
+# score null + metrics.no_data: true: "no data" must never read as "no hidden cost" (0).
+COVERED_WARDS = {"K/E", "H/E", "L"}

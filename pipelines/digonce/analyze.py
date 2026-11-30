@@ -471,6 +471,10 @@ def main():
             "clusters": [{k: cls_by_id[c][k] for k in ("id", "segment_ids", "agencies", "windows", "savings_inr", "closure_days_saved")}
                          | {"segment_ids": cls_by_id[c]["segment_ids"][:40]} for c in row["clusters"]],
         }
+    for h, ward in zip(hx["h3_id"], hx["ward"]):
+        if ward not in C.COVERED_WARDS:
+            layer_out[h] = {"score": None, "metrics": {"no_data": True, "simulated": False, "ward": ward},
+                            "reasons": [f"No roadwork data for ward {ward} yet"], "clusters": []}
     (C.OUT / "layer_digonce.json").write_text(json.dumps(layer_out, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # permits.geojson

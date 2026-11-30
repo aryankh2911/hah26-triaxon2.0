@@ -12,6 +12,10 @@ areas = set(gpd.read_file(AREAS_FILE)["h3_id"])
 if set(layer) != areas:
     errors.append(f"hex ids differ from areas.geojson: {len(set(layer) ^ areas)} mismatched")
 for h, v in layer.items():
+    if v.get("metrics", {}).get("no_data"):
+        if v.get("score") is not None:
+            errors.append(f"{h}: a no-data hex must have score null, not {v.get('score')}")
+        continue
     if not (isinstance(v.get("score"), int) and 0 <= v["score"] <= 100):
         errors.append(f"{h}: score {v.get('score')} not an int in 0-100")
     if v.get("metrics", {}).get("simulated") is not True:
