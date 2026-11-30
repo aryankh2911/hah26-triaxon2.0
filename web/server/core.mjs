@@ -79,6 +79,11 @@ const TOOLS = [
     } },
   },
   {
+    name: 'public_records', strict: true,
+    description: 'Real public records for any of the nine wards (K/E Andheri East, H/E Bandra East, L Kurla, M/E Govandi/Mankhurd/Deonar, S Bhandup/Kanjurmarg, T Mulund, P/N Malad/Malvani, R/S Kandivali/Charkop, R/C Borivali): roads named in BMC road-works tenders (with tender id, date, link, and whether the road is placed on the map) and news-reported waterlogging spots. Optional road filter (part of a road name, or empty string). Use this for questions about planned road works or flooding, and for wards outside K/E, H/E and L.',
+    input_schema: { type: 'object', additionalProperties: false, required: ['ward', 'road'], properties: { ward: { type: 'string', description: 'Ward code like M/E, or an area name like Govandi' }, road: { type: 'string' } } },
+  },
+  {
     name: 'season_stats', strict: true,
     description: 'Season totals for one ward (L, K/E, H/E) or all three (empty string): permits, clashes, money re-spent, monsoon risk, overdue trenches, contractors\' track record, air quality, hidden-cost counts.',
     input_schema: { type: 'object', additionalProperties: false, required: ['ward'], properties: { ward: { type: 'string' } } },
@@ -154,11 +159,40 @@ function seasonStats({ ward }) {
   }
 }
 
-const RUN = { find_digs_near: findDigsNear, explain_clash: explainClash, check_permit: checkPermitTool, season_stats: seasonStats }
+// real records (pipelines/digonce/real_signals.py -> records.json); optional, absent on older data
+let records = null
+try { records = read('digonce/records.json') } catch { records = null }
+const AREA = { 'M/E': ['govandi', 'mankhurd', 'deonar', 'shivaji nagar', 'm/e', 'm east'], S: ['bhandup', 'kanjur', 'vikhroli', 'nahur', 's ward'], T: ['mulund', 't ward'],
+  'P/N': ['malad', 'malvani', 'p/n', 'p north'], 'R/S': ['kandivali', 'kandivli', 'charkop', 'r/s', 'r south'], 'R/C': ['borivali', 'r/c', 'r central'] }
+function wardOf(q) {
+  const s = String(q ?? '').toLowerCase().trim()
+  if (records && Object.keys(records).some((w) => w.toLowerCase() === s)) return Object.keys(records).find((w) => w.toLowerCase() === s)
+  for (const [w, words] of Object.entries({ ...WARD_WORDS, ...AREA })) if (words.some((x) => s.includes(x))) return w
+  return null
+}
+function publicRecords({ ward, road }) {
+  if (!records) return { error: 'Public records file is not loaded.' }
+  const w = wardOf(ward)
+  if (!w) return { error: `Unknown ward "${ward}". Use a code like M/E or an area like Govandi.`, wards: Object.keys(records) }
+  const r = records[w] ?? { tenders: {}, roads: [], flood_spots: [] }
+  const q = String(road ?? '').toLowerCase().trim()
+  const roads = r.roads.filter((x) => !q || x.road.toLowerCase().includes(q) || (x.osm_name ?? '').toLowerCase().includes(q))
+  return {
+    ward: w, source: 'BMC road-works tenders (public PDFs) and news reports; real records, not simulated',
+    tenders: Object.entries(r.tenders).map(([id, t]) => ({ id, date: t.date, url: t.url })),
+    roads_named: r.roads.length, roads_placed_on_map: r.roads.filter((x) => x.status.startsWith('located')).length,
+    roads: roads.slice(0, 15).map((x) => ({ tender: x.tender, road: x.road, on_map: x.status.startsWith('located') })),
+    flood_spots: r.flood_spots.map((f) => ({ name: f.name, note: f.note, source: f.source })),
+    note: w === 'R/S' || w === 'R/C' ? 'No BMC tender with a road list was found for this ward yet.' : undefined,
+  }
+}
+
+const RUN = { find_digs_near: findDigsNear, explain_clash: explainClash, check_permit: checkPermitTool, season_stats: seasonStats, public_records: publicRecords }
 
 // ------------------------------------------------------------------------------------------ chat
 const SYSTEM = `You are "Ask Dig Once", the assistant inside The Invisible Bill, a civic dashboard about road digging in Mumbai wards K-East (Andheri East), H-East (Bandra East / Santacruz East) and L (Kurla).
 Answer questions from residents, shopkeepers and ward engineers about road digs, trenches and roadworks near them, why roads are dug repeatedly, and whether a dig should be approved.
+For planned road works and flooding in any of the nine wards (including Govandi/Mankhurd, Bhandup, Mulund, Malad, Kandivali, Borivali), use public_records: those are real BMC tender lists, not simulated.
 Use the tools for every fact. Answer only from tool results; if the tools don't cover something, say so plainly.
 Cite permit ids (P-0123) or clash ids (C-001) for each dig you mention. Say once that the permits are simulated on real roads, when you first list digs.
 Today in the dashboard is ${summary.as_of}; the monsoon cutoff is ${summary.cutoff}.
@@ -199,6 +233,12 @@ async function askClaude(history) {
 /** Offline answers: same tools, fixed wording. */
 function offline(question) {
   const q = question.toLowerCase()
+  const recWard = records && Object.entries(AREA).find(([, words]) => words.some((x) => q.includes(x)))?.[0]
+  if (recWard) {
+    const r = publicRecords({ ward: recWard, road: '' })
+    const t = r.tenders.map((x) => `${x.id} (${x.date})`).join(', ')
+    return `Ward ${r.ward}: ${t ? `${r.roads_named} roads are named in BMC road-works tender ${t}; ${r.roads_placed_on_map} are placed on the map. For example: ${r.roads.slice(0, 4).map((x) => x.road).join('; ')}.` : 'no BMC tender with a road list was found yet.'}${r.flood_spots.length ? ` Reported waterlogging: ${r.flood_spots.map((f) => f.name).join(', ')}.` : ''} These are real public records. Digging permits aren't public for this ward, so it has no dig score.`
+  }
   const clash = clusters.find((c) => c.roads.some((r) => q.includes(r.toLowerCase())))
   if (clash && /why|again|twice|times|बार|वेळा/.test(q)) {
     const e = explainClash({ road_or_id: clash.id })
