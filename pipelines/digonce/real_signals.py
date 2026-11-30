@@ -113,6 +113,7 @@ def main():
             }
         print(f"{ward}: {len(part)} hexes, {int(part['tender_road_m'].sum() / 1000)} km tendered roads placed, OSM {'yes' if have_osm else 'not yet'}")
     (C.DETAIL / "signals.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_records(spots)
 
     layer_path = C.OUT / "layer_digonce.json"
     layer = json.loads(layer_path.read_text(encoding="utf-8"))
@@ -122,13 +123,30 @@ def main():
             continue
         v["metrics"]["real"] = s
         real = reasons(s)
-        base = [r for r in v["reasons"] if not r.startswith(("Named in BMC tender", "No roadwork data", "Roadwork permits aren't public"))]
+        base = [r for r in v["reasons"] if not r.startswith(("Named in BMC tender", "No roadwork data", "Roadwork permits aren't public", "Near a reported waterlogging", "m of mapped trunk"))]
         if v["score"] is None:
             v["reasons"] = ["Roadwork permits aren't public for this ward, so there's no score yet"] + real
         else:
             v["reasons"] = base + real[:1]
     layer_path.write_text(json.dumps(layer, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"-> {(C.DETAIL / 'signals.json').relative_to(C.ROOT)}; layer_digonce.json metrics.real added to {len(out)} hexes")
+
+
+def write_records(spots):
+    """Ward-by-ward list of the public records behind the signals, for the web's "On record" panel."""
+    matched = C.HERE / "ref" / "bmc_tender_roads_matched.csv"
+    rows = list(csv.DictReader(matched.open(encoding="utf-8"))) if matched.exists() else []
+    wards = {}
+    for r in rows:
+        w = wards.setdefault(r["ward"], {"tenders": {}, "roads": [], "flood_spots": []})
+        w["tenders"][r["tender"]] = {"date": r["tender_date"], "url": r["source_url"]}
+        w["roads"].append({"tender": r["tender"], "road": r["road"], "status": r["status"],
+                           "osm_name": r["osm_name"] or None, "length_m": int(r["length_m"]) if r["length_m"] else None})
+    raw = json.loads(C.FLOOD_SPOTS_FILE.read_text(encoding="utf-8"))["spots"]
+    for sp in raw:
+        wards.setdefault(sp["ward"], {"tenders": {}, "roads": [], "flood_spots": []})["flood_spots"].append(
+            {k: sp.get(k) for k in ("name", "lnglat", "precision", "note", "source")})
+    (C.DETAIL / "records.json").write_text(json.dumps(wards, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def reasons(s):

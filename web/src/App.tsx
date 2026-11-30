@@ -34,12 +34,14 @@ import { MonsoonOverlay } from './digonce/Rain'
 import { MergeDesk } from './digonce/MergeDesk'
 import { StreetLab } from './digonce/StreetLab'
 import { AskPanel } from './digonce/AskPanel'
+import { RecordsPanel } from './digonce/Records'
+import type { LngLat } from './digonce/data'
 import CityIntro from './intro/CityIntro'
 import type { CityHex, CitySite } from './intro/CityIntro'
 
-type DigTab = 'clashes' | 'check' | 'people' | 'monsoon'
+type DigTab = 'clashes' | 'check' | 'people' | 'monsoon' | 'record'
 type Extra = null | 'ask' | DigTab
-const DIG_TABS: [DigTab, string][] = [['clashes', 'Clashes'], ['check', 'Before you sign'], ['people', 'Who pays'], ['monsoon', 'Monsoon']]
+const DIG_TABS: [DigTab, string][] = [['clashes', 'Clashes'], ['check', 'Permit check'], ['people', 'Who pays'], ['monsoon', 'Monsoon'], ['record', 'On record']]
 
 export default function App() {
   const [data, setData] = useState<AppData | null>(null)
@@ -115,6 +117,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
   const [selCluster, setSelCluster] = useState<string | null>(null)
   const [selPermit, setSelPermit] = useState<string | null>(null)
   const [checkRoads, setCheckRoads] = useState<Road[]>([])
+  const [focus, setFocus] = useState<LngLat[][] | null>(null)
   const [overlayTool, setOverlayTool] = useState<null | 'desk' | 'lab'>(null)
   const [digHover, setDigHover] = useState<DigHover | null>(null)
 
@@ -355,7 +358,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
           {dig && (
             <DigMapLayers
               map={map} w={dig} on={digOn} checking={digOn && extra === 'check'} date={digDate} merged={merged}
-              selCluster={selCluster} selPermit={selPermit} checkRoads={checkRoads} heights={heights}
+              selCluster={selCluster} selPermit={selPermit} checkRoads={checkRoads} heights={heights} focus={focus}
               onPickPermit={pickPermit} onPickRoad={pickRoad} onHover={setDigHover}
             />
           )}
@@ -368,7 +371,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
           {!digOn && <NetworkToggle available={Boolean(data.network)} value={ui.net} onChange={(net) => setUI({ net })} />}
           {!digOn && <ViewToggle view3d={ui.view3d} onChange={(view3d) => setUI({ view3d })} />}
           {!demo.running && !digOn && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
-          {digOn && dig && <DigTooltip w={dig} hover={digHover} />}
+          {digOn && dig && <DigTooltip w={dig} hover={digHover} layer={data.dig as Record<string, { score: number | null; reasons: string[] }> | null} />}
           {digOn && dig && <SeasonTimeline w={dig} date={digDate} setDate={setDigDate} merged={merged} />}
           <DemoCaptionBar caption={demo.caption} />
         </main>
@@ -398,7 +401,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
             <div className="flex shrink-0 border-b border-line bg-bg/40" role="tablist" aria-label="Dig once">
               {DIG_TABS.map(([t, label]) => (
                 <button key={t} role="tab" aria-selected={extra === t} onClick={() => { setExtra(t); if (t !== 'clashes') setSelCluster(null) }}
-                  className={`relative flex-1 py-2 text-[10.5px] font-semibold tracking-[0.06em] transition-colors ${extra === t ? 'text-ink' : 'text-ink-3 hover:text-ink-2'}`}>
+                  className={`relative flex-1 whitespace-nowrap px-1 py-2 text-[10px] font-semibold tracking-[0.02em] transition-colors ${extra === t ? 'text-ink' : 'text-ink-3 hover:text-ink-2'}`}>
                   {label}
                   <span className="absolute inset-x-3 bottom-0 h-[2px] bg-dig transition-opacity" style={{ opacity: extra === t ? 1 : 0 }} />
                 </button>
@@ -413,6 +416,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
                   : <ClashesPanel w={dig} merged={merged} onSelect={(id) => { setSelCluster(id); setSelPermit(null); const c = dig.clusters.find((x) => x.id === id); if (c && digDate < c.windows[0][0]) setDigDate(addDays(c.windows[0][0], 7)) }} />)
                 : extra === 'check' ? <CheckPanel w={dig} roads={checkRoads} />
                 : extra === 'people' ? <PeoplePanel w={dig} permit={selPermit ? dig.byId.get(selPermit) ?? null : null} onPick={(pm) => { setSelPermit(pm.id); setSelCluster(null) }} />
+                : extra === 'record' ? <RecordsPanel w={dig} onShow={(paths) => { setSelCluster(null); setSelPermit(null); setFocus(paths) }} />
                 : <MonsoonPanel w={dig} onPick={(pm) => { setSelPermit(pm.id); setSelCluster(null); setExtra('people') }} />
               ) : ui.panel === 'why' ? (
                 <Inspector

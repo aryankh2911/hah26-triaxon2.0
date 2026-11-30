@@ -1,0 +1,2792 @@
+{
+ "S": {
+  "tenders": {
+   "E-322": {
+    "date": "2024-01-24",
+    "url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf"
+   }
+  },
+  "roads": [
+   {
+    "tender": "E-322",
+    "road": "Panch Kutir junction ( ACP Office ) to JVLR, Powai",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Randhir Vihar Road near open gym, Near Ashok Kedare chowk",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Crystal Tower to JVLR, near Rambaug Police station, Powai",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "90 feet Road behind Fish Market and opposite fish Market, Shivram Park",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Trolly Line Road, Bhandup Post office to Culvert, Bhandup East",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "JVLR to Hirapanna Market, Powai",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Sanman Sing Road, Bhandup West",
+    "status": "located (close)",
+    "osm_name": "Sanman Singh Road",
+    "length_m": 511
+   },
+   {
+    "tender": "E-322",
+    "road": "Samual Road from GMLR to Ashford Bldg. Nahur West Tembhipada Road, Gurunanak School to 605 last bus stop, Bhandup 196",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Bhandup West 197 Road from BEST Bus stop 605 to Buddha Vihar 1st step, Bhandup West",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Samarth Nagar Road, Quarry Road to MHADA office, Bhandup (W)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Sai Nagar Road, veeer Savarkar Marg to Sai nagar, Bhandup East",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Murumkhada Road, LBS to dead end, Bhandup West",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Jaydeep Nagar Road, Nahur East",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ashok Nagar Road, Bhandup East",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Jolly Board Road Side strips",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Bhandup Village road, Bhandup West",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Milind Nagar Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Utkarsha Nagar Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Paanch Mandir Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Quarry Road, Bhandup West",
+    "status": "located (exact)",
+    "osm_name": "Quarry Road",
+    "length_m": 1618
+   },
+   {
+    "tender": "E-322",
+    "road": "Surya Nagar Road, Vikhroli West",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   }
+  ],
+  "flood_spots": [
+   {
+    "name": "LBS Marg, Bhandup West",
+    "lnglat": [
+     72.938,
+     19.14903
+    ],
+    "precision": "a point on LBS Marg in Bhandup West (Nominatim); the report doesn't pin the spot more exactly, within ~1 km",
+    "note": "Heavy rain opened a large cave-in on LBS Marg in Bhandup (Jul 2026).",
+    "source": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-mayhem-massive-road-cave-in-opens-giant-crater-on-lbs-marg-in-bhandup-amid-heavy-rain-traffic-disrupted-video"
+   }
+  ]
+ },
+ "T": {
+  "tenders": {
+   "E-322": {
+    "date": "2024-01-24",
+    "url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf"
+   }
+  },
+  "roads": [
+   {
+    "tender": "E-322",
+    "road": "Kisan Nagar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "K.V. Thakkar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Porbandar Complex Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Off SN Road (Om Sai Shraddha CHS)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Off RHB Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Maharashtra Seva Sangh",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Nahurgaonthan Road (Internal)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Nahurgaonthan Road (Internal)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ashok Nagar Police chowky Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ambika Nagr Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Off MMM Road and Goshala Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Laxman Pitkar Marg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Pachlegaonkar Maharaj Road No.1",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Vidyapith Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Shahid Mangal Pandey Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "BP Cross Road No. 3",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "BP Cross Road No. 4",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Bakeram Tiwari Marg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Old Agra Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Old Agra Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Redwood Teakwood Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Yogi Hill Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Off Veena Nagar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Model Town Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Nalpada Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "BD Shinde Marg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Panchsheel Nagar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Rahul Nagar Road (Nr Shastri Nagar)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "New Rahul Nagar (Rachana Garden)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Salpadevi Pada Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Marathoan Galaxy Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "off V.B.Phadake Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Achutrao Patwardhan Marg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ganesh Dham Gully",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Navghar Gully No. 1",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Navghar Gully No. 2",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Tata Colony Swapnil Society Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Tata Colony Magestic Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "GVS Road 3",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "GVS Road 4",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "GVS Road 5",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Sant Tukaram Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Sant Dnyaneshar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Balaram Thakur Marg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Senroof Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Nanepada Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "GGS Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Fagunmal Motwani Gully",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Dispensary Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Jay Bhavani Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Trimurti narayan society Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   }
+  ],
+  "flood_spots": [
+   {
+    "name": "LBS Marg, Mulund",
+    "lnglat": [
+     72.94292,
+     19.17618
+    ],
+    "precision": "a point on LBS Marg in Mulund (Nominatim); within ~1 km",
+    "note": "Overnight showers caused waterlogging reported in Mulund.",
+    "source": "https://www.freepressjournal.in/mumbai/mumbai-rains-heavy-overnight-showers-lash-city-waterlogging-reported-in-andheri-malad-mulund-traffic-hit-at-subways-briefly-videos"
+   }
+  ]
+ },
+ "M/E": {
+  "tenders": {
+   "E-322": {
+    "date": "2024-01-24",
+    "url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf"
+   }
+  },
+  "roads": [
+   {
+    "tender": "E-322",
+    "road": "Matang Rushi Nagar road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "30 Ft Mandala Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Janta Nagar gully No 1",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Janata Nagar Gully no. 2",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Janata Nagar gully No 3",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Janata Nagar gully No 4",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Janata Nagar gully No 5",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Indira Nagar cross road (Janta nagar cross road)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Janata Nagar Main Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ramdeo Maurya Marg (GMLR to Taxi Stand Road)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Kamal Raman Nagar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Shivam vidyalay road (Lallubhai compound)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Mhada Colony road (Natwar Parekh Compound)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road No. 14, Chikhalwadi School",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Agarwadi village Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Rafi Nagar road (From Rafi nagar school Junction to Baba Nagar road)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Nitu Mandke Road Bajiprabhu Deshpande Marg (From Ahilyabai Holkar road to Shivaji 57",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Nagar road No 10) Shivaji Nagar Road No 10",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Shivaji Nagar Road No 8",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road No.12&13 Plot no.37,Eidgah Maidan",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Mirza Galib Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Lallubhai Compound to Sathe Nagar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Mandala Village Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Gavanpada Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Rane Chawl Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Indiranagar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road between R1 & R2 Vishnu Nagar",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "V N Purav Marg to Govandi Police Station Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Deonar Colony Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Patilwadi Market Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ganeshwadi Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Sathe Nagar Road Bajiprabhu Deshpande Marg to Ramdev Mourya Marg Road between plot 73",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "74 Ekta Nagar Road No 1",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ekta Nagar Road No 2",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ekta Nagar Road No 3",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Ekta Nagar Cross Road (between 1&3)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "PMGP Internal Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Janta Nagar Road no.6",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Janta Nagar Cross Road between 5 &6 Extension Of Baji Prabhu Deshpande Marg From Road No 10 to Road 82",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Indira Nagar Road No 2 Mandala",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "G block Deonar Colony",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "H block Deonar Colony",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "V.N.Purav Marg (SS)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Premjyot Society Road (SS)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road Parreral to Govandi Bridge",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road from C.G.Road to Julianwadi, Sharadwadi",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road near Borbadevi",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road from Paylipada Entreance to Anand Nagar",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Vishnu Nagar road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "300 Tenaments Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Basera Soc. Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Maharashtra Nagar Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Savitribai Phule Marg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "60' PMGP Road (SS)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "90' D P Road Shivajinagar (SS)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Deonar Village Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road from Shivaji nagar masjid to school",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Bharat Nagar Road (Mankhurd Station) Gautam Nagar Rd from Dr. Babasaheb ambedkar udyan to Shivshakti 102",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Shivaji Nagar Rd No 1",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road Bet’n A & B Block Deonar Colony (From S.G.Patil to Nala)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Govandi Station Road a",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "MGR to Balaji",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Internal Ganesh Kirti Mandal",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "C-Sector Karbala Maidan",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   }
+  ],
+  "flood_spots": [
+   {
+    "name": "Maharashtra Nagar subway, Mankhurd",
+    "lnglat": [
+     72.93871,
+     19.04839
+    ],
+    "precision": "OSM neighbourhood 'Maharashtra Nagar' via Nominatim; the subway is nearby, within ~500 m",
+    "note": "Chronic flooding at the Maharashtra Nagar subway; BMC plans a ₹14 crore mini pumping station.",
+    "source": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-preparedness-bmc-plans-14-crore-mini-pumping-station-to-tackle-chronic-flooding-at-maharashtra-nagar-subway-in-mankhurd"
+   },
+   {
+    "name": "Baiganwadi, Govandi",
+    "lnglat": [
+     72.92915,
+     19.06271
+    ],
+    "precision": "OSM place of worship in Baiganwadi via Nominatim; within ~400 m",
+    "note": "Residents flagged delayed desilting and flood risk in Baiganwadi.",
+    "source": "https://www.freepressjournal.in/mumbai/govandi-residents-flag-delayed-desilting-ahead-of-monsoon-warn-of-flood-health-risks"
+   },
+   {
+    "name": "Rafiq Nagar, Govandi",
+    "lnglat": [
+     72.92164,
+     19.06991
+    ],
+    "precision": "OSM street 'rafiq nagar' via Nominatim; within ~300 m",
+    "note": "Same report as Baiganwadi.",
+    "source": "https://www.freepressjournal.in/mumbai/govandi-residents-flag-delayed-desilting-ahead-of-monsoon-warn-of-flood-health-risks"
+   }
+  ]
+ },
+ "H/E": {
+  "tenders": {
+   "W-421": {
+    "date": "2022-08-02",
+    "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf"
+   }
+  },
+  "roads": [
+   {
+    "tender": "W-421",
+    "road": "Side strip of Kalina Kurla Geeta Vihar Hotel",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Side strip of CST Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Side strip of Road no. 01, Santacruz Railway Station TPS V",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Vakola Pipeline Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "St Anthony Road",
+    "status": "located (exact)",
+    "osm_name": "St Anthony Road",
+    "length_m": 1744
+   },
+   {
+    "tender": "W-421",
+    "road": "Mahalaxmi Mandir Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Rajendra Kamble Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sant Mary's Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Ramkrishana Paramhans Chetana College Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Ramkrishana Paramhans New English School Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sant Dnyaneshwar Mandir Samaj Mandir Hall Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sant Dnyaneshwar Mandir J L Shirshekar Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Side strip of Road no. 07, Jawaharlal Nehru Road TPS III",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road No. 06, TPS III",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road No. 04, TPS III",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road no. 11, TPS V",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Side strip of Ram Mandir",
+    "status": "located (exact)",
+    "osm_name": "Ram Mandir Road",
+    "length_m": 572
+   },
+   {
+    "tender": "W-421",
+    "road": "Western Express Highway Khar Pipeline Road Service Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Aaram Society Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Military Camp Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Side strips of Jawaharlal Nehru Road",
+    "status": "located (exact)",
+    "osm_name": "Jawaharlal Nehru Road",
+    "length_m": 5988
+   },
+   {
+    "tender": "W-421",
+    "road": "Vijay Nagar Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Chhatrapati Shivaji Arihant Apartment Maharaj Road Extn",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Parshiwadi Road Santacruz Chembur Link",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Manipada Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Ramkrishana Paramhans Shardadevi Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road no. 08, TPS III",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Takshila Marg Road from Nanasaheb Dharmadhikari Marg to",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Abbasaheb Shinde Marg",
+    "status": "located (close)",
+    "osm_name": "M D Abasaheb Shinde Marg",
+    "length_m": 629
+   },
+   {
+    "tender": "W-421",
+    "road": "Sunder Nagar Road no. 01",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sunder Nagar Road no. 02",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sunder Nagar Road no. 03 Ramkrishana Paramhans",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Ramanath Parkar Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Khernagar Road no. 01",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Khernagar Road no. 02",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Khernagar Road no. 03",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Khernagar Road no. 04",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Khernagar Road no. 06",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Khernagar Road no. 07",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Khernagar Road no. 08 Ramkrishana Paramhans",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Bhai Tambe Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road from Ganesh Mandir Ganesh Mandir",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   }
+  ],
+  "flood_spots": []
+ },
+ "K/E": {
+  "tenders": {
+   "W-421": {
+    "date": "2022-08-02",
+    "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf"
+   }
+  },
+  "roads": [
+   {
+    "tender": "W-421",
+    "road": "Tarun Bharat Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "MIDC B X Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Off Nehru Road Nehru road near MSDP",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Dixit Road",
+    "status": "located (exact)",
+    "osm_name": "Dixit Road",
+    "length_m": 1015
+   },
+   {
+    "tender": "W-421",
+    "road": "Malviya Cross Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sant Mukta Bai Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Chimat Pada Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Parleshwar Road Prarthana Samaj Cross",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Priyotama Bldg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Dayaldas Main Road ( Part Nehru Road 1)",
+    "status": "located (exact)",
+    "osm_name": "Dayaldas Road",
+    "length_m": 532
+   },
+   {
+    "tender": "W-421",
+    "road": "Dayaldas Main Road ( Part Nehru Road 2)",
+    "status": "located (exact)",
+    "osm_name": "Dayaldas Road",
+    "length_m": 532
+   },
+   {
+    "tender": "W-421",
+    "road": "Parshiwadi Cemetry Road Lelewadi Road from",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Vitthal Mandir to SRA",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Nikolsawadi Circle Nicolaswadi Rd Side strip (Sarswati tower)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "N S Phadke Marg ( Side Western Exp Highway Strip)",
+    "status": "located (exact)",
+    "osm_name": "N S Phadke Marg",
+    "length_m": 1682
+   },
+   {
+    "tender": "W-421",
+    "road": "MIDC A Cross Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Midc Road No. 11",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "N P Thakkar Road Veer Makrand Ghanekar",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Nehru Road",
+    "status": "located (exact)",
+    "osm_name": "Nehru Road",
+    "length_m": 2344
+   },
+   {
+    "tender": "W-421",
+    "road": "Baji Prabhu Deshpande Shahaji Raje Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sahakar Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Jeevan Vikas Kendra Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "G. B. Indulakar Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Nanda Patkar Marg Rammandir Road Vile",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Chittaranjan road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Tilak Mandir Road Vile Chittaranjan road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sant janabai X Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Kanoji Angre Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sant Chokha Mela Marg",
+    "status": "located (exact)",
+    "osm_name": "Sant Chokha Mela Path",
+    "length_m": 659
+   },
+   {
+    "tender": "W-421",
+    "road": "Charatsingh Colony",
+    "status": "located (close)",
+    "osm_name": "Dr Charat Singh Colony Road",
+    "length_m": 997
+   },
+   {
+    "tender": "W-421",
+    "road": "off Military Road",
+    "status": "located (exact)",
+    "osm_name": "Military Road",
+    "length_m": 1555
+   },
+   {
+    "tender": "W-421",
+    "road": "Mongibai Road Vile Parle",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "MIDC Road no 7",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Subhash cross Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sai Nagar Road Ramabai Chemburkar",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Hanuman Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Tilak Vidyalaya Road Captain Vinayak Gore",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Tejpal Scheme Road no 2",
+    "status": "located (close)",
+    "osm_name": "Tejpal Scheme Road 2",
+    "length_m": 574
+   },
+   {
+    "tender": "W-421",
+    "road": "Captain Vinayak Gore Tejpal Scheme Road no 3",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Thanawala lane",
+    "status": "located (exact)",
+    "osm_name": "Thanawala Lane",
+    "length_m": 1304
+   },
+   {
+    "tender": "W-421",
+    "road": "Sahar Road Side Strip",
+    "status": "ambiguous (several streets share this name)",
+    "osm_name": "Sahar Road",
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Subhash Road Side Strip Play Ground Road Vile",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Nariman cross Road N S Phadke Marg ( Subah",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Wadarwada Road Galaxy Hotel)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "M.G.Road side strip Jiva Mahale Marg Side",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "N S Phadke Marg strip",
+    "status": "located (exact)",
+    "osm_name": "N S Phadke Marg",
+    "length_m": 1682
+   },
+   {
+    "tender": "W-421",
+    "road": "Shahaji Raje Marg Side strip",
+    "status": "located (exact)",
+    "osm_name": "Shahaji raje marg",
+    "length_m": 788
+   },
+   {
+    "tender": "W-421",
+    "road": "Old Nagardas Rd Side strip",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Sadbhakiti road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "RR Thakur Marg (Maharaj Jogeshwari Gumpha road",
+    "status": "located (exact)",
+    "osm_name": "RR Thakur Rd",
+    "length_m": 1291
+   },
+   {
+    "tender": "W-421",
+    "road": "Church Road (Main)",
+    "status": "located (exact)",
+    "osm_name": "Church Road",
+    "length_m": 1772
+   },
+   {
+    "tender": "W-421",
+    "road": "MIDC road no 23 (Ext. C x MIDC Central Road Road)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Rane Bunglow junction",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road from Mogaveera Mogaveera Bank Bank to Moonlight Dairy",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Manjrekar wadi Road Subhash Nagar 13.40 m",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Subhash Road D.P.Road Jogeshwari",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road from Infant School to Infant School Apna Ghar Society",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Mahakali Caves Road Pimpleshwar Mahadev",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Dattaram Waikar Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "R K Singh Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Natwar Nagar Road no 5",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Natwar nagar Road no 1 Guru Govind Singh Road (",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Takshila Beat Chowky Roof Top Society)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "New Nagardas Road",
+    "status": "located (exact)",
+    "osm_name": "New Nagardas Road",
+    "length_m": 284
+   },
+   {
+    "tender": "W-421",
+    "road": "Telly Gully Cross Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Bima Nagar Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Kondivita Road",
+    "status": "located (exact)",
+    "osm_name": "Kondivita Road",
+    "length_m": 609
+   },
+   {
+    "tender": "W-421",
+    "road": "MIDC Road no 16",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "MIDC Road no 14",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Kadamwadi Road Azad Road,Verma Nagar",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road Gundavli",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Amartaru Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Mogra Service Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Marol Maroshi Road Sarvodaya nagar",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Road,Guru Govind singh",
+    "status": "located (close)",
+    "osm_name": "Guru Gobind Singh Marg",
+    "length_m": 1691
+   },
+   {
+    "tender": "W-421",
+    "road": "Road Extension A N Tiwari Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Gaonthan Road Marol",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Lok Rounak Road Marol",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "S.R. Mahadik Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Pimpleshwar Mahadev JVLR Shyam Talao Mandir Marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Jogeshwari Gunfa Road Jogeshwari station Side strip",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-421",
+    "road": "Shivneri Vasahat cross Shineri Vasahat Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   }
+  ],
+  "flood_spots": [
+   {
+    "name": "Marol Naka, Andheri-Kurla Road",
+    "lnglat": [
+     72.87962,
+     19.10819
+    ],
+    "precision": "snapped to Andheri-Kurla Road near Marol Naka metro; within ~200 m",
+    "note": "Andheri-Kurla Road usually floods near Marol Naka and J B Nagar; BMC raised the road by about a foot.",
+    "source": "https://dnaindia.com/mumbai/report-dna-rain-check-when-it-rains-it-s-a-flood-of-woes-2612305"
+   },
+   {
+    "name": "J B Nagar, Andheri-Kurla Road",
+    "lnglat": [
+     72.86572,
+     19.11246
+    ],
+    "precision": "snapped to Andheri-Kurla Road from an OSM place named 'JB NAGAR'; within ~300 m",
+    "note": "Same report as Marol Naka.",
+    "source": "https://dnaindia.com/mumbai/report-dna-rain-check-when-it-rains-it-s-a-flood-of-woes-2612305"
+   }
+  ]
+ },
+ "P/N": {
+  "tenders": {
+   "W-414": {
+    "date": "2022-11-24",
+    "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf"
+   }
+  },
+  "roads": [
+   {
+    "tender": "W-414",
+    "road": "Jankalyan Charkop Road Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Bhoomi Park Road ( From Marina Enclave",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Marve Road from Mith Chowky to Malwani Composite cemetary",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Marve road side strips from Nazarine Appt",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "SV Road Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Himanshu Rai Road Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Mamletdarwadi Road no.1 Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Amarshi Rd Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Road from Bhindiwadi Naka to Shashikant Decorators, Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Mutumar nagar Road Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Jitendra Road, Malad (East)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Navjivan School Extension",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Pushpa Park Road Number 3 ,Malad( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Road from radha Kunj Building to Haji bapu Road,Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Khandwala Lane, Malad (East)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Manchu bhai Road, Malad (East)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Raheja complex WEH to Rizvi Oak Bldg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Parekh Nagar Road, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Sai Mandir to Ambedakar Chowk",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Triveni Nagar Road, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Shivaji Nagar road No. 1, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Shivaji Nagar road no. 2 , Malad (East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Narmada Hall Road Malad (East)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Pimpri Pada road from Bhanushali Complex",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Kurar Village road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Road opp. Jijamata School",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Road near Chitrawani Blg., Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Basuwala colony Road off G.G. Mahalkari road , Malad (E)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Santaji Dhanaji Road, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Tanaji nagar road, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Khatu Shyam Mandir Road,Malad [E]",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Pal nagar road, Malad (E)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Saraf Nagar Road, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Parekhnagar road T D Vora, Malad (East)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Bachchani Nagar Road, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Seth Laxman Nagpurkar road, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Vadaripada, near Rani sati school , Malad",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "(East) Aashirwad Hotel Road, Malad (East)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "BMC Colony Road, Dindoshi, Malad ( East )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Santoshi Mata road , Malad (E)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Meredia Compound & Sita Chawl road, Malad (East)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Raghavji Tank road & Humera park to Triveni nagar road , Malad ( East)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Dattamandir Road (Bottel neck Patche)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Appapada Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Saibaba Park Road Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "D' monte Lane Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Ambujwadi Road Malad W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Kalavidyalay Road Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "18.30M DP road from Lagoon Road to Abdul Hamid Road Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Abdul Hamid Road to Gaykwad Nalla. Mhada Colony Gate no 8",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Malvani Gaon Patharewadi to Pachkalshi Cemetary Road, Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Shweta Sheltar to Sidhivinayak & Roase Building Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Shankarrao Chavan Marg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Road From Dheeraj Ganga Society to Rejoice School and Datta mandir road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-01 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-03 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-04 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-05 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-07 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-08 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-09 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-10 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-11 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-16 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-17 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-19 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-20 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "RSC-21 Road, MHADA Malvani",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Madh market Road , Malad (West)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Pannalal Ghosh Road Somwar Bazar marg , Malad (west)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Bhadran Nagar Internal Road Malad (West)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "BMC Colony Road, Malvani, Malad ( W )",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Nadiadwalla Colony No. 2 Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Patel wadi Road , Malad (West)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Bhaskar Bhpoi Marg",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Adarsh Dugdhalay Road Malad (W)",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "W-414",
+    "road": "Dharivali Road",
+    "status": "street network not fetched yet",
+    "osm_name": null,
+    "length_m": null
+   }
+  ],
+  "flood_spots": [
+   {
+    "name": "Malad subway",
+    "lnglat": [
+     72.84859,
+     19.18672
+    ],
+    "precision": "Malad station (Nominatim); the subway runs beside it, within ~300 m",
+    "note": "Traffic was hit at subways in Malad during overnight rain.",
+    "source": "https://www.freepressjournal.in/mumbai/mumbai-rains-heavy-overnight-showers-lash-city-waterlogging-reported-in-andheri-malad-mulund-traffic-hit-at-subways-briefly-videos"
+   }
+  ]
+ },
+ "L": {
+  "tenders": {
+   "E-322": {
+    "date": "2024-01-24",
+    "url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf"
+   }
+  },
+  "roads": [
+   {
+    "tender": "E-322",
+    "road": "Road from Nahar sales office to Vijay Fire Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road behind Batra petrol pupm, sakinaka",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Mohan Compound internal Road No. 1",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Mohan Compound internal Road No. 2",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Mohan Compound internal Road No. 3",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "A. B. compound road No. 1",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "A. B. compound road No. 2",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Marwadi Chawl Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Loyalka Compound Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Subhash udyog road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Jwala mukhi mandir marg Road from Tanaji Nagar (Samaj kalian Kendra) to Andheri kurla link 12",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "road (Nagori T-stall) MTNL Road (Except CC Portion near Bhullar Star Premises CHS)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Road near Shivaji Ground (Maidan), Kaju Pada",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Shamshuddin Nagar Road (AKLR to Sun Sagar Darshan)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Om welfare society",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "premier road (amar nagar municipal clinic to kohinoor mall)",
+    "status": "located (exact)",
+    "osm_name": "Premier Road",
+    "length_m": 1786
+   },
+   {
+    "tender": "E-322",
+    "road": "90 feet road to sarvovar hotel khadi no 3",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "raju badekar marg jai durga seva mandal to municipal utkal school",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Raju badekar marg",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Milind nagar kurla carshade road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Church road (Dwarka hotel LBS to Holly cross church gate)",
+    "status": "located (exact)",
+    "osm_name": "Church Road",
+    "length_m": 283
+   },
+   {
+    "tender": "E-322",
+    "road": "A.H. Wadia Road (From Hotel Rolex to LBS Marg)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Sonapur Lane ( LBS marg to MN road)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Prajapati Road ( LBS to Kale Marg)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "A Block to B Block road( Sandesh nagar road to MN road)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Malik Liyakay Road (from LBS to NM road)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "New mill road (Mehtab lane to Ramdas Chowk) Thakur Raghunath Singh road( from khan Abdul Majid marg to Kazi 29",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "nagar road) 32 New Mill Road (From new Ajinkyatara Pathpedi to LBS Road)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "B.K.C Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Pumping Station Road , Off L.B.S Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Shivshrushti L shape internal road, Kurla (East)",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Swadeshi Mill road from Jesang society to Bholenath krida mandal",
+    "status": "ambiguous (several streets share this name)",
+    "osm_name": "Swadeshi Mill Road",
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Swadeshi Mill road from Police station to Pumping station",
+    "status": "ambiguous (several streets share this name)",
+    "osm_name": "Swadeshi Mill Road",
+    "length_m": null
+   },
+   {
+    "tender": "E-322",
+    "road": "Solaris Road",
+    "status": "not located",
+    "osm_name": null,
+    "length_m": null
+   }
+  ],
+  "flood_spots": [
+   {
+    "name": "Saki Naka junction",
+    "lnglat": [
+     72.88755,
+     19.10516
+    ],
+    "precision": "OSM bus stop 'Saki Naka'; within ~100 m",
+    "note": "Pre-monsoon showers in May 2025 flooded Saki Naka; locals blamed blocked drains. Saki Naka Metro station listed as awaiting a permanent fix.",
+    "source": "https://www.freepressjournal.in/amp/mumbai/mumbai-bmcs-monsoon-remedial-measures-fail-to-hold-water"
+   },
+   {
+    "name": "LBS Road, Kurla (West)",
+    "lnglat": [
+     72.87459,
+     19.06505
+    ],
+    "precision": "point on LBS Marg nearest Kurla station; the low-lying stretch could be anywhere within ~500 m",
+    "note": "Listed among low-lying spots for BMC's proposed dewatering pumps.",
+    "source": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-preparedness-bmc-proposes-110-crore-dewatering-pump-plan-to-tackle-flooding-at-key-waterlogging-hotspots"
+   },
+   {
+    "name": "Bail Bazar, Kurla",
+    "lnglat": [
+     72.88106,
+     19.08529
+    ],
+    "precision": "OSM 'Bail Bazar Police Station'; within ~200 m",
+    "note": "Listed by BMC among Kurla spots it says it has already addressed; kept because spoil in drains undoes that work.",
+    "source": "https://www.freepressjournal.in/mumbai/mumbai-bmc-identifies-new-flooding-spots-promises-relief-by-2025"
+   }
+  ]
+ }
+}
