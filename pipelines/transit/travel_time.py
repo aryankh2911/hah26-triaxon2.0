@@ -213,13 +213,18 @@ def write_layer(od, hexes, stops_near=None):
         if m.get("stops_within_walk") == 0:
             reasons = [f"No transit stop within {C.MAX_ACCESS_WALK_M / 1000:.1f} km in the timetable data, at any time "
                        "(uninhabited land, or a gap in the bus feed)"]
+            # Team rule (docs/expansion/FEASIBILITY.md): no real data → score null + no_data, never a number,
+            # and kept out of the percentile ranking so it doesn't push other hexes around.
+            m["no_data"] = True
         out[hid] = {"score": None, "metrics": m, "reasons": reasons}
-        per_hex.append({"h3_id": hid, "raw": 0.4 * m["early_ratio"] + 0.3 * m["late_ratio"]
-                        + 0.3 * (m["early_auto_only_sites"] + m["late_auto_only_sites"]) / 10})
+        if not m.get("no_data"):
+            per_hex.append({"h3_id": hid, "raw": 0.4 * m["early_ratio"] + 0.3 * m["late_ratio"]
+                            + 0.3 * (m["early_auto_only_sites"] + m["late_auto_only_sites"]) / 10})
     raw = pd.DataFrame(per_hex).set_index("h3_id").raw
     pct = raw.rank(pct=True) * 100
     for hid in out:
-        out[hid]["score"] = int(round(pct[hid]))
+        if hid in pct.index:
+            out[hid]["score"] = int(round(pct[hid]))
     C.OUT.mkdir(parents=True, exist_ok=True)
     (C.OUT / "layer_transit.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, allow_nan=False),
                                               encoding="utf-8")
@@ -233,8 +238,11 @@ def preview(out, hexes):
         return
     fmap = folium.Map(location=[hexes.lat.mean(), hexes.lon.mean()], zoom_start=13, tiles="OpenStreetMap")
     for hid, v in out.items():
-        r = v["score"] / 100
-        color = f"#{int(255 * r):02x}{int(180 * (1 - r)):02x}40"
+        if v["score"] is None:  # no data: grey
+            color = "#9e9e9e"
+        else:
+            r = v["score"] / 100
+            color = f"#{int(255 * r):02x}{int(180 * (1 - r)):02x}40"
         poly = [list(p) for p in h3.cell_to_boundary(hid)]
         tip = f"score {v['score']}<br>" + "<br>".join(v["reasons"])
         folium.Polygon(poly, color=color, fill=True, fill_opacity=0.6, weight=1, tooltip=tip).add_to(fmap)
