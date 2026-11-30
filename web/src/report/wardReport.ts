@@ -37,13 +37,17 @@ export function buildWardReport(data: AppData, ward: string): string {
 
   // money: Aryan's bill, summed over the ward's hexagons that have one
   const bills = hexes.map((h) => data.bill?.[h.h3_id]).filter(Boolean) as NonNullable<AppData['bill']>[string][]
-  const billTotal = bills.reduce((s, b) => s + (b.total_inr_per_year ?? 0), 0)
-  const itemTotals = new Map<string, { label: string; v: number; simulated: boolean }>()
+  // Sum the line items that exist. A hexagon whose bill is incomplete (a layer hasn't covered it yet) adds its
+  // known items, never a 0 total; the report then says the figure is "so far" and how many items are missing.
+  const itemTotals = new Map<string, { label: string; v: number; simulated: boolean; missing: number }>()
   for (const b of bills) for (const it of b.items) {
-    const cur = itemTotals.get(it.key) ?? { label: it.label.replace(/^\S+\s/, ''), v: 0, simulated: false }
-    cur.v += it.inr_per_year ?? 0; cur.simulated ||= it.simulated
+    const cur = itemTotals.get(it.key) ?? { label: it.label.replace(/^\S+\s/, ''), v: 0, simulated: false, missing: 0 }
+    if (it.inr_per_year == null) cur.missing += 1
+    else { cur.v += it.inr_per_year; cur.simulated ||= it.simulated }
     itemTotals.set(it.key, cur)
   }
+  const billTotal = [...itemTotals.values()].reduce((s, it) => s + it.v, 0)
+  const incomplete = bills.filter((b) => !b.complete).length
   const population = hexes.reduce((s, h) => s + (h.population ?? 0), 0)
 
   // fix-list: hypothetical night bus every 30 min
@@ -51,13 +55,17 @@ export function buildWardReport(data: AppData, ward: string): string {
   const fix = wardFixList(data, ward, iv, 30, 5)
   const briefing = data.briefings?.wards[ward]
   const digStub = hexes.some((h) => (data.dig?.[h.h3_id]?.metrics as Record<string, unknown> | undefined)?.stub)
+  const digHexes = hexes.filter((h) => data.dig?.[h.h3_id]).length
   const today = new Date().toISOString().slice(0, 10)
 
   const row = (k: string, v: string, note = '') => `<tr><th>${esc(k)}</th><td>${v}</td><td class="note">${esc(note)}</td></tr>`
   const gaps: string[] = []
   if (!bills.length) gaps.push('Money: no fiscal estimate for this ward yet (tax collections, land rates and population needed).')
   if (!population) gaps.push('Population: not yet estimated for this ward.')
-  gaps.push(digStub ? 'Disruption: placeholder numbers only; real roadworks data not yet collected.' : 'Disruption: no roadworks data for this ward.')
+  if (digStub) gaps.push('Disruption: placeholder numbers only; real roadworks data not yet collected.')
+  else if (!digHexes) gaps.push('Disruption: no roadworks data for this ward yet.')
+  else if (digHexes < hexes.length) gaps.push(`Disruption: roadworks data covers ${digHexes} of ${hexes.length} hexagons so far.`)
+  if (incomplete) gaps.push(`Money: ${incomplete} of ${bills.length} hexagons have an incomplete bill (a layer hasn't covered them yet), so the bill total is a minimum.`)
   if (noStop) gaps.push(`${noStop} hexagons have no transit stop within 1.2 km in the timetable data (often uninhabited land; some may be gaps in the bus feed) and are left out of the figures.`)
 
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -98,7 +106,7 @@ export function buildWardReport(data: AppData, ward: string): string {
   <div><b class="bad">${nightPct ?? '—'}%</b><span>night trips (00:30) with no transit within 3 h</span></div>
   <div><b>${stranded}</b><span>areas where no job site is reachable after midnight</span></div>
   <div><b>${early}</b><span>trips impossible at 05:00</span></div>
-  <div><b>${bills.length ? crore(billTotal) : '—'}</b><span>invisible bill per year${bills.length ? ` (${bills.length} areas)` : ' (not yet estimated)'}</span></div>
+  <div><b>${bills.length ? crore(billTotal) : '—'}</b><span>invisible bill per year${bills.length ? (incomplete ? ` so far (${incomplete} of ${bills.length} areas incomplete)` : ` (${bills.length} areas)`) : ' (not yet estimated)'}</span></div>
 </div>
 
 ${briefing ? `<h2>Briefing <span class="tag" style="color:#8b6fd6">AI-GENERATED</span></h2>
@@ -119,8 +127,11 @@ ${typeCounts.size ? `<h2>Neighbourhood types <span class="tag" style="color:#8b6
 
 <h2>Money · the invisible bill</h2>
 ${bills.length ? `<table>
-${[...itemTotals.values()].map((it) => row(it.label, crore(it.v), it.simulated ? 'SAMPLE: simulated, not yet real data' : '')).join('')}
-${row('Total per year', `<b>${crore(billTotal)}</b>`, population ? `≈ ₹${Math.round(billTotal / population).toLocaleString('en-IN')} per resident (${population.toLocaleString('en-IN')} residents)` : '')}
+${[...itemTotals.values()].map((it) => row(it.label, crore(it.v), [
+  it.simulated ? (digStub && it.label.includes('dig') ? 'SAMPLE: placeholder data' : 'simulated permits on real roads') : '',
+  it.missing ? `not yet available for ${it.missing} of ${bills.length} areas` : '',
+].filter(Boolean).join('; '))).join('')}
+${row(incomplete ? 'Total so far (minimum)' : 'Total per year', `<b>${crore(billTotal)}</b>`, population ? `≈ ₹${Math.round(billTotal / population).toLocaleString('en-IN')} per resident (${population.toLocaleString('en-IN')} residents)` : '')}
 </table>` : '<p>No fiscal estimate for this ward yet.</p>'}
 
 <h2>Where one fix helps most <span class="tag" style="color:var(--ink3)">HYPOTHETICAL</span></h2>
