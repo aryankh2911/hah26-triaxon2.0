@@ -25,14 +25,14 @@
   "deemed_approvals": 43,
   "settlement_watch": 80,
   "shop_days": 11796,
-  "residents_near_digs": 1517428,
+  "residents_near_digs": 1538773,
   "schools_near_digs": 70,
   "ambulance_routes": 82,
   "drain_risk_digs": 9,
   "exam_clash_digs": 16,
   "spare_duct_digs": 40,
   "spare_duct_future_digs": 33,
-  "spare_duct_savings_inr": 221736851,
+  "spare_duct_savings_inr": 174975767,
   "known_lines_digs": 22
  },
  "aqi": {
@@ -62,8 +62,14 @@
   }
  },
  "wards": {
+  "R/C": "R-Central (Borivali)",
+  "S": "S (Bhandup / Kanjurmarg)",
+  "T": "T (Mulund)",
+  "M/E": "M-East (Govandi / Mankhurd)",
   "H/E": "H-East (Bandra E / Santacruz E)",
   "K/E": "K-East (Andheri E)",
+  "P/N": "P-North (Malad / Malvani)",
+  "R/S": "R-South (Kandivali / Charkop)",
   "L": "L (Kurla)"
  },
  "agencies": {
@@ -296,9 +302,9 @@
   "future_seasons": 2
  },
  "bbox": [
-  72.84089,
-  19.04782,
-  72.90801,
-  19.14356
+  72.77633,
+  18.99399,
+  72.97973,
+  19.26479
  ]
 }
