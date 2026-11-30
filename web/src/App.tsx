@@ -19,9 +19,9 @@ import { FindingBanner, HoverTooltip, LayerBadge, Legend, NetworkToggle, ResetBu
 import { Inspector } from './components/Inspector'
 import { WhatIfPanel, type WhatIfSettings } from './components/WhatIfPanel'
 import { DemoCaptionBar, DemoOverlay } from './components/DemoOverlays'
-import { useLiveDemo, type DemoUI, type Overlay, type Panel } from './demo/useLiveDemo'
+import { useLiveDemo, type DemoUI, type DigCmd, type Overlay, type Panel } from './demo/useLiveDemo'
 import { areaName, siteShort } from './format'
-import { addDays, loadDigWorld } from './digonce/data'
+import { addDays, inr, loadDigWorld } from './digonce/data'
 import type { DigWorld, Permit, Road } from './digonce/data'
 import { sameRoadStretch } from './digonce/logic'
 import { DigMapLayers } from './digonce/DigMapLayers'
@@ -222,6 +222,25 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
   // ---- demo -----------------------------------------------------------------
   const wardCodes = useMemo(() => (data.wards?.features ?? []).map((f) => f.properties.ward), [data])
   const wardAreas = useMemo(() => (data.wards?.features ?? []).map((f) => areaName(f.properties.label ?? f.properties.ward)), [data])
+  const digFacts = useMemo(() => {
+    if (!dig || !dig.clusters.length) return null
+    const top = [...dig.clusters].sort((x, y) => y.savings_inr - x.savings_inr)[0]
+    const roads = dig.records ? Object.values(dig.records).flatMap((r) => r.roads) : []
+    return {
+      reSpent: inr(dig.summary.kpis.savings_inr), clashes: dig.clusters.length,
+      top: { id: top.id, road: top.roads[0], times: top.members.length, days: top.span_days, saves: inr(top.savings_inr), closureDays: top.closure_days_saved },
+      tenderRoads: roads.length, tenders: new Set(roads.map((r) => r.tender)).size,
+    }
+  }, [dig])
+  const digCmd = useCallback((c: DigCmd) => {
+    if (!dig) return
+    if (c.kind === 'reset') { setSelCluster(null); setSelPermit(null); setMerged(new Set()); setFocus(null); setExtra(null); setOverlayTool(null); return }
+    if (c.kind === 'tab') { setSelCluster(null); setExtra(c.tab); return }
+    const cl = dig.clusters.find((x) => x.id === c.id)
+    if (!cl) return
+    if (c.kind === 'clash') { setExtra('clashes'); setSelPermit(null); setSelCluster(cl.id); if (digDate < cl.windows[0][0]) setDigDate(addDays(cl.windows[0][0], 7)) }
+    if (c.kind === 'merge') setMerged((m) => new Set(m).add(cl.id))
+  }, [dig, digDate])
   const facts = useMemo(() => {
     const w = stats['0030']?.worst
     const info = w ? data.hexIndex[w.h3] : undefined
@@ -243,8 +262,9 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
       siteCount: stats['1100']?.sites ?? data.jobSites.length,
       areaList: wardAreas.join(', '),
       hasNetwork: Boolean(data.network),
+      dig: digFacts,
     }
-  }, [data, stats, wardAreas])
+  }, [data, stats, wardAreas, digFacts])
 
   const demo = useLiveDemo({
     getUI: () => ui,
@@ -254,6 +274,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
     dim: setDimmed,
     emphasis: setEmphasis,
     overlay: setOverlay,
+    dig: digCmd,
   }, facts)
 
   const layerFile = ui.layer === 'combined' ? data.combined : ui.layer === 'types' ? data.typologies?.hexes ?? null : data[ui.layer]
