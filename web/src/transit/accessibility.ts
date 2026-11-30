@@ -61,7 +61,8 @@ const median = (xs: number[]): number | null => {
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2
 }
 
-export function accessFromSites(sites: Record<string, SiteTimes> | undefined, t: TimeKey): HexAccess | null {
+/** stopsWithinWalk: the pipeline's metrics.stops_within_walk when present (0 = no transit stop nearby). */
+export function accessFromSites(sites: Record<string, SiteTimes> | undefined, t: TimeKey, stopsWithinWalk?: unknown): HexAccess | null {
   if (!sites || !Object.keys(sites).length) return null
   const list: SiteAccess[] = Object.entries(sites).map(([name, s]) => ({
     name,
@@ -71,7 +72,7 @@ export function accessFromSites(sites: Record<string, SiteTimes> | undefined, t:
   }))
   const reached = list.filter((s) => s.min != null).map((s) => s.min as number)
   const within60 = reached.filter((m) => m <= GOOD_TRIP_MIN).length
-  const unserved = list.every((s) => s.midday == null)
+  const unserved = typeof stopsWithinWalk === 'number' ? stopsWithinWalk === 0 : list.every((s) => s.midday == null)
   return {
     total: list.length,
     reachable: reached.length,
@@ -86,7 +87,8 @@ export function accessFromSites(sites: Record<string, SiteTimes> | undefined, t:
 }
 
 export function hexAccess(transit: LayerFile<TransitMetrics> | null, h3: string, t: TimeKey): HexAccess | null {
-  return accessFromSites(transit?.[h3]?.metrics?.sites, t)
+  const m = transit?.[h3]?.metrics
+  return accessFromSites(m?.sites, t, m?.stops_within_walk)
 }
 
 export interface NetworkStats {
@@ -120,7 +122,7 @@ export function networkStats(
   const siteNames = new Set<string>()
   const perHex: { h3: string; a: HexAccess; score: number | null }[] = []
   for (const [h3, rec] of Object.entries(transit)) {
-    const a = accessFromSites(overrides?.[h3] ?? rec.metrics?.sites, t)
+    const a = accessFromSites(overrides?.[h3] ?? rec.metrics?.sites, t, rec.metrics?.stops_within_walk)
     if (!a) { counts.nodata++; continue }
     if (a.unserved) { counts.unserved++; unservedHexes++; continue }
     Object.keys(rec.metrics?.sites ?? {}).forEach((n) => siteNames.add(n))

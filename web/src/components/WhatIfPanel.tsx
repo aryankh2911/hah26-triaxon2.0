@@ -29,7 +29,7 @@ export function WhatIfPanel({ data, selected, settings, result, emphasis, onSele
   const options = useMemo(() => {
     if (!data.transit) return []
     return Object.keys(data.transit)
-      .map((h) => ({ h, a: accessFromSites(data.transit![h].metrics.sites, '0030'), info: data.hexIndex[h] }))
+      .map((h) => ({ h, a: accessFromSites(data.transit![h].metrics.sites, '0030', data.transit![h].metrics.stops_within_walk), info: data.hexIndex[h] }))
       .filter((x) => x.info && x.a && !x.a.unserved)
       .sort((x, y) => (y.a!.unreachable - x.a!.unreachable) || (x.a!.within60 - y.a!.within60))
   }, [data])
@@ -185,7 +185,7 @@ function Improvement({ result }: { result: SimulationResult }) {
       )}
       <p className="text-[11px] text-ink-2 num">
         Unreachable trips in {scopeLabel}: <span className="font-mono text-transit">{result.scopeTripsBefore.unreachable}</span> → <span className="font-mono text-good">{result.scopeTripsAfter.unreachable}</span>
-        <span className="text-ink-3"> · all 3 wards {pct(result.networkUnreachablePctBefore, 1)} → {pct(result.networkUnreachablePctAfter, 1)}</span>
+        <span className="text-ink-3"> · all wards {pct(result.networkUnreachablePctBefore, 1)} → {pct(result.networkUnreachablePctAfter, 1)}</span>
       </p>
     </div>
   )

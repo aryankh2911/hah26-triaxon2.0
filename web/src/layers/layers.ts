@@ -71,7 +71,8 @@ export function hexStyle(
   overrides?: Record<string, Record<string, SiteTimes>> | null,
 ): HexStyle {
   if (layer === 'transit') {
-    const a = accessFromSites(overrides?.[h3] ?? data.transit?.[h3]?.metrics?.sites, time)
+    const m = data.transit?.[h3]?.metrics
+    const a = accessFromSites(overrides?.[h3] ?? m?.sites, time, m?.stops_within_walk)
     const category: AccessCategory = a ? a.category : 'nodata'
     return { color: CATEGORY_META[category].color, value: a ? a.within60 : null, category }
   }

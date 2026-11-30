@@ -93,7 +93,8 @@ function Workspace({ data }: { data: AppData }) {
   const links = useMemo(() => {
     if (ui.layer !== 'transit' || !ui.selected) return null
     const info = data.hexIndex[ui.selected]
-    const a = accessFromSites(overrides?.[ui.selected] ?? data.transit?.[ui.selected]?.metrics?.sites, ui.time)
+    const m = data.transit?.[ui.selected]?.metrics
+    const a = accessFromSites(overrides?.[ui.selected] ?? m?.sites, ui.time, m?.stops_within_walk)
     if (!info || !a) return null
     const coords = Object.fromEntries(data.jobSites.map((s) => [s.name, s]))
     const sites: SiteLink[] = a.sites.filter((s) => coords[s.name]).map((s) => ({
