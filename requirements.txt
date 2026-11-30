@@ -9,3 +9,6 @@ requests==2.34.2
 folium==1.0.0
 truststore==0.10.5
 s2sphere==0.2.5
+scikit-learn==1.7.2
+# optional, only for pipelines/insights/ward_briefings.py generate:
+# anthropic
