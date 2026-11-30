@@ -1,8 +1,8 @@
 {
  "88608b0945fffff": {
-  "total": 38,
+  "total": 36,
   "breakdown": {
-   "fiscal": 48,
+   "fiscal": 42,
    "dig": 46,
    "transit": 20
   },
@@ -15,15 +15,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹115L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "🚧 STUB: 3 digs on the same road within 60 days",
+   "💰 Earns ≈ ₹91L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Sion Hospital (LTMGH): ₹231 auto instead"
   ]
  },
  "88608b0949fffff": {
-  "total": 49,
+  "total": 48,
   "breakdown": {
-   "fiscal": 65,
+   "fiscal": 62,
    "dig": 31,
    "transit": 51
   },
@@ -36,15 +36,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹89L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "💰 Earns ≈ ₹71L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹208 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban"
   ]
  },
  "88608b094dfffff": {
-  "total": 48,
+  "total": 46,
   "breakdown": {
-   "fiscal": 44,
+   "fiscal": 38,
    "dig": 52,
    "transit": 47
   },
@@ -59,13 +59,13 @@
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Gardens (Powai): ₹192 auto instead",
-   "💰 Earns ≈ ₹118L property tax per lane-km of road it needs, 1.1× the demo-area median"
+   "💰 Earns ≈ ₹93L property tax per lane-km of road it needs, 1.2× the demo-area median"
   ]
  },
  "88608b0965fffff": {
-  "total": 49,
+  "total": 48,
   "breakdown": {
-   "fiscal": 49,
+   "fiscal": 46,
    "dig": 59,
    "transit": 39
   },
@@ -79,14 +79,14 @@
   ],
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
-   "💰 Earns ≈ ₹111L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "💰 Earns ≈ ₹88L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Sion Hospital (LTMGH): ₹298 auto instead"
   ]
  },
  "88608b0969fffff": {
   "total": 32,
   "breakdown": {
-   "fiscal": 59,
+   "fiscal": 57,
    "dig": 9,
    "transit": 29
   },
@@ -99,15 +99,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹93L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "💰 Earns ≈ ₹74L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "⏱️ No transit at 00:30 to 2 of 20 job sites, e.g. JJ Hospital (Byculla): ₹489 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban"
   ]
  },
  "88608b096dfffff": {
-  "total": 51,
+  "total": 49,
   "breakdown": {
-   "fiscal": 41,
+   "fiscal": 34,
    "dig": 85,
    "transit": 28
   },
@@ -121,14 +121,14 @@
   ],
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
-   "💰 Earns ≈ ₹121L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "💰 Earns ≈ ₹96L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Sion Hospital (LTMGH): ₹276 auto instead"
   ]
  },
  "88608b0b01fffff": {
-  "total": 55,
+  "total": 50,
   "breakdown": {
-   "fiscal": 33,
+   "fiscal": 19,
    "dig": 74,
    "transit": 57
   },
@@ -143,13 +143,13 @@
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹238 auto instead",
-   "💰 Earns ≈ ₹138L property tax per lane-km of road it needs, 1.3× the demo-area median"
+   "💰 Earns ≈ ₹126L property tax per lane-km of road it needs, 1.6× the demo-area median"
   ]
  },
  "88608b0b03fffff": {
-  "total": 49,
+  "total": 44,
   "breakdown": {
-   "fiscal": 82,
+   "fiscal": 67,
    "dig": 31,
    "transit": 34
   },
@@ -162,15 +162,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹66L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "💰 Earns ≈ ₹60L property tax per lane-km of road it needs, 0.8× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹257 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days"
   ]
  },
  "88608b0b05fffff": {
-  "total": 40,
+  "total": 35,
   "breakdown": {
-   "fiscal": 70,
+   "fiscal": 56,
    "dig": 6,
    "transit": 43
   },
@@ -183,15 +183,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "💰 Earns ≈ ₹79L property tax per lane-km of road it needs, 1.0× the demo-area median",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹213 auto instead",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b0b07fffff": {
-  "total": 73,
+  "total": 69,
   "breakdown": {
-   "fiscal": 66,
+   "fiscal": 54,
    "dig": 91,
    "transit": 61
   },
@@ -205,8 +205,8 @@
   ],
   "reasons": [
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹233 auto instead"
+   "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹233 auto instead",
+   "💰 Earns ≈ ₹79L property tax per lane-km of road it needs, 1.0× the demo-area median"
   ]
  },
  "88608b0b09fffff": {
@@ -227,13 +227,13 @@
   "reasons": [
    "🚧 STUB: road concreted then re-dug",
    "⏱️ No transit at 00:30 to 3 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹246 auto instead",
-   "💰 Earns ≈ ₹288L property tax per lane-km of road it needs, 2.7× the demo-area median"
+   "💰 Earns ≈ ₹262L property tax per lane-km of road it needs, 3.3× the demo-area median"
   ]
  },
  "88608b0b0bfffff": {
-  "total": 42,
+  "total": 37,
   "breakdown": {
-   "fiscal": 37,
+   "fiscal": 23,
    "dig": 52,
    "transit": 37
   },
@@ -248,13 +248,13 @@
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ No transit at 00:30 to 3 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹264 auto instead",
-   "💰 Earns ≈ ₹135L property tax per lane-km of road it needs, 1.3× the demo-area median"
+   "💰 Earns ≈ ₹123L property tax per lane-km of road it needs, 1.5× the demo-area median"
   ]
  },
  "88608b0b0dfffff": {
-  "total": 32,
+  "total": 31,
   "breakdown": {
-   "fiscal": 5,
+   "fiscal": 4,
    "dig": 68,
    "transit": 22
   },
@@ -269,13 +269,13 @@
   "reasons": [
    "🚧 STUB: road concreted then re-dug",
    "⏱️ No transit at 00:30 to 3 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹220 auto instead",
-   "💰 Earns ≈ ₹439L property tax per lane-km of road it needs, 4.1× the demo-area median"
+   "💰 Earns ≈ ₹400L property tax per lane-km of road it needs, 5.0× the demo-area median"
   ]
  },
  "88608b0b1dfffff": {
-  "total": 38,
+  "total": 35,
   "breakdown": {
-   "fiscal": 58,
+   "fiscal": 48,
    "dig": 24,
    "transit": 32
   },
@@ -288,15 +288,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹95L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "💰 Earns ≈ ₹86L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹282 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days"
   ]
  },
  "88608b0b21fffff": {
-  "total": 25,
+  "total": 26,
   "breakdown": {
-   "fiscal": 11,
+   "fiscal": 14,
    "dig": 16,
    "transit": 48
   },
@@ -311,13 +311,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹185 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban",
-   "💰 Earns ≈ ₹227L property tax per lane-km of road it needs, 2.1× the demo-area median"
+   "💰 Earns ≈ ₹179L property tax per lane-km of road it needs, 2.2× the demo-area median"
   ]
  },
  "88608b0b23fffff": {
-  "total": 52,
+  "total": 51,
   "breakdown": {
-   "fiscal": 16,
+   "fiscal": 13,
    "dig": 84,
    "transit": 56
   },
@@ -332,13 +332,13 @@
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹207 auto instead",
-   "💰 Earns ≈ ₹197L property tax per lane-km of road it needs, 1.8× the demo-area median"
+   "💰 Earns ≈ ₹179L property tax per lane-km of road it needs, 2.2× the demo-area median"
   ]
  },
  "88608b0b25fffff": {
   "total": 54,
   "breakdown": {
-   "fiscal": 4,
+   "fiscal": 5,
    "dig": 66,
    "transit": 91
   },
@@ -353,13 +353,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 11 of 20 job sites, e.g. Sion Hospital (LTMGH): ₹186 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days",
-   "💰 Earns ≈ ₹470L property tax per lane-km of road it needs, 4.4× the demo-area median"
+   "💰 Earns ≈ ₹372L property tax per lane-km of road it needs, 4.6× the demo-area median"
   ]
  },
  "88608b0b27fffff": {
   "total": 35,
   "breakdown": {
-   "fiscal": 10,
+   "fiscal": 11,
    "dig": 44,
    "transit": 49
   },
@@ -374,13 +374,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Hiranandani Gardens (Powai): ₹188 auto instead",
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹234L property tax per lane-km of road it needs, 2.2× the demo-area median"
+   "💰 Earns ≈ ₹185L property tax per lane-km of road it needs, 2.3× the demo-area median"
   ]
  },
  "88608b0b29fffff": {
-  "total": 48,
+  "total": 47,
   "breakdown": {
-   "fiscal": 13,
+   "fiscal": 10,
    "dig": 89,
    "transit": 42
   },
@@ -395,13 +395,13 @@
   "reasons": [
    "🚧 STUB: road concreted then re-dug",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹188 auto instead",
-   "💰 Earns ≈ ₹225L property tax per lane-km of road it needs, 2.1× the demo-area median"
+   "💰 Earns ≈ ₹206L property tax per lane-km of road it needs, 2.6× the demo-area median"
   ]
  },
  "88608b0b2bfffff": {
-  "total": 55,
+  "total": 51,
   "breakdown": {
-   "fiscal": 42,
+   "fiscal": 30,
    "dig": 64,
    "transit": 58
   },
@@ -416,7 +416,7 @@
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹208 auto instead",
-   "💰 Earns ≈ ₹120L property tax per lane-km of road it needs, 1.1× the demo-area median"
+   "💰 Earns ≈ ₹109L property tax per lane-km of road it needs, 1.4× the demo-area median"
   ]
  },
  "88608b0b2dfffff": {
@@ -441,9 +441,9 @@
   ]
  },
  "88608b0b35fffff": {
-  "total": 49,
+  "total": 45,
   "breakdown": {
-   "fiscal": 56,
+   "fiscal": 43,
    "dig": 66,
    "transit": 25
   },
@@ -457,14 +457,14 @@
   ],
   "reasons": [
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹99L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "💰 Earns ≈ ₹90L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹229 auto instead"
   ]
  },
  "88608b0b39fffff": {
-  "total": 44,
+  "total": 41,
   "breakdown": {
-   "fiscal": 85,
+   "fiscal": 75,
    "dig": 18,
    "transit": 30
   },
@@ -477,15 +477,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹57L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "💰 Earns ≈ ₹52L property tax per lane-km of road it needs, 0.7× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹253 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days"
   ]
  },
  "88608b0b3dfffff": {
-  "total": 49,
+  "total": 47,
   "breakdown": {
-   "fiscal": 92,
+   "fiscal": 87,
    "dig": 16,
    "transit": 38
   },
@@ -498,15 +498,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹41L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "💰 Earns ≈ ₹37L property tax per lane-km of road it needs, 0.5× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹230 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban"
   ]
  },
  "88608b0b41fffff": {
-  "total": 60,
+  "total": 63,
   "breakdown": {
-   "fiscal": 71,
+   "fiscal": 80,
    "dig": 97,
    "transit": 13
   },
@@ -520,14 +520,14 @@
   ],
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
-   "💰 Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "💰 Earns ≈ ₹49L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "⏱️ 5am trip to Sion Hospital (LTMGH) takes 23 min vs 10 min at 11am (2.4×)"
   ]
  },
  "88608b0b43fffff": {
-  "total": 23,
+  "total": 19,
   "breakdown": {
-   "fiscal": 54,
+   "fiscal": 41,
    "dig": 4,
    "transit": 11
   },
@@ -540,15 +540,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹99L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "💰 Earns ≈ ₹91L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "⏱️ 5am trip to Lilavati Hospital (Bandra) takes 50 min vs 24 min at 11am (2.0×)",
    "🚧 STUB: 3 digs on the same road within 60 days"
   ]
  },
  "88608b0b45fffff": {
-  "total": 51,
+  "total": 53,
   "breakdown": {
-   "fiscal": 80,
+   "fiscal": 85,
    "dig": 64,
    "transit": 9
   },
@@ -561,7 +561,7 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹70L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "💰 Earns ≈ ₹40L property tax per lane-km of road it needs, 0.5× the demo-area median",
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ 00:30 trip to Seven Hills Hospital (Marol) takes 71 min vs 38 min at 11am (1.9×)"
   ]
@@ -584,13 +584,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹230 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban",
-   "💰 Earns ≈ ₹500L property tax per lane-km of road it needs, 4.7× the demo-area median"
+   "💰 Earns ≈ ₹455L property tax per lane-km of road it needs, 5.7× the demo-area median"
   ]
  },
  "88608b0b4dfffff": {
   "total": 62,
   "breakdown": {
-   "fiscal": 95,
+   "fiscal": 96,
    "dig": 77,
    "transit": 14
   },
@@ -603,15 +603,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹40L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "💰 Earns ≈ ₹23L property tax per lane-km of road it needs, 0.3× the demo-area median",
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ 5am trip to Sion Hospital (LTMGH) takes 29 min vs 13 min at 11am (2.3×)"
   ]
  },
  "88608b0b55fffff": {
-  "total": 38,
+  "total": 33,
   "breakdown": {
-   "fiscal": 35,
+   "fiscal": 22,
    "dig": 56,
    "transit": 23
   },
@@ -625,14 +625,14 @@
   ],
   "reasons": [
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹137L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "⏱️ No transit at 00:30 to 3 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹272 auto instead"
+   "⏱️ No transit at 00:30 to 3 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹272 auto instead",
+   "💰 Earns ≈ ₹125L property tax per lane-km of road it needs, 1.6× the demo-area median"
   ]
  },
  "88608b0b57fffff": {
-  "total": 61,
+  "total": 59,
   "breakdown": {
-   "fiscal": 86,
+   "fiscal": 81,
    "dig": 57,
    "transit": 41
   },
@@ -645,15 +645,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹53L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "💰 Earns ≈ ₹48L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ No transit at 00:30 to 3 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹289 auto instead"
   ]
  },
  "88608b0b61fffff": {
-  "total": 42,
+  "total": 44,
   "breakdown": {
-   "fiscal": 84,
+   "fiscal": 91,
    "dig": 37,
    "transit": 5
   },
@@ -666,15 +666,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹58L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "💰 Earns ≈ ₹33L property tax per lane-km of road it needs, 0.4× the demo-area median",
    "🚧 STUB: road concreted then re-dug",
    "⏱️ 00:30 trip to SEEPZ (Andheri E) takes 66 min vs 38 min at 11am (1.7×)"
   ]
  },
  "88608b0b63fffff": {
-  "total": 17,
+  "total": 13,
   "breakdown": {
-   "fiscal": 27,
+   "fiscal": 15,
    "dig": 9,
    "transit": 15
   },
@@ -687,15 +687,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹149L property tax per lane-km of road it needs, 1.4× the demo-area median",
    "⏱️ No transit at 00:30 to 3 of 20 job sites, e.g. Hiranandani Hospital (Powai): ₹195 auto instead",
+   "💰 Earns ≈ ₹136L property tax per lane-km of road it needs, 1.7× the demo-area median",
    "🚧 STUB: dig scheduled into monsoon ban"
   ]
  },
  "88608b0b65fffff": {
-  "total": 78,
+  "total": 81,
   "breakdown": {
-   "fiscal": 75,
+   "fiscal": 82,
    "dig": 76,
    "transit": 84
   },
@@ -709,14 +709,14 @@
   ],
   "reasons": [
    "⏱️ No transit at 00:30 to 9 of 20 job sites, e.g. Hinduja Hospital (Mahim): ₹199 auto instead",
-   "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹74L property tax per lane-km of road it needs, 0.7× the demo-area median"
+   "💰 Earns ≈ ₹42L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b0b67fffff": {
-  "total": 40,
+  "total": 46,
   "breakdown": {
-   "fiscal": 24,
+   "fiscal": 44,
    "dig": 13,
    "transit": 82
   },
@@ -730,14 +730,14 @@
   ],
   "reasons": [
    "⏱️ No transit at 00:30 to 9 of 20 job sites, e.g. Hinduja Hospital (Mahim): ₹183 auto instead",
-   "💰 Earns ≈ ₹157L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "💰 Earns ≈ ₹89L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b0b69fffff": {
-  "total": 37,
+  "total": 44,
   "breakdown": {
-   "fiscal": 39,
+   "fiscal": 61,
    "dig": 61,
    "transit": 10
   },
@@ -751,14 +751,14 @@
   ],
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
-   "💰 Earns ≈ ₹125L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "💰 Earns ≈ ₹71L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "⏱️ 00:30 trip to Tata Memorial Hospital (Parel) takes 46 min vs 25 min at 11am (1.8×)"
   ]
  },
  "88608b0b6bfffff": {
-  "total": 21,
+  "total": 16,
   "breakdown": {
-   "fiscal": 34,
+   "fiscal": 20,
    "dig": 25,
    "transit": 4
   },
@@ -771,15 +771,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹137L property tax per lane-km of road it needs, 1.3× the demo-area median",
    "🚧 STUB: dig scheduled into monsoon ban",
+   "💰 Earns ≈ ₹125L property tax per lane-km of road it needs, 1.6× the demo-area median",
    "⏱️ 00:30 trip to Holy Spirit Hospital (Andheri E) takes 74 min vs 44 min at 11am (1.7×)"
   ]
  },
  "88608b0b6dfffff": {
-  "total": 35,
+  "total": 40,
   "breakdown": {
-   "fiscal": 62,
+   "fiscal": 76,
    "dig": 35,
    "transit": 8
   },
@@ -792,7 +792,7 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹92L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "💰 Earns ≈ ₹52L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "🚧 STUB: road concreted then re-dug",
    "⏱️ 5am trip to Bandra Kurla Complex takes 29 min vs 16 min at 11am (1.8×)"
   ]
@@ -800,7 +800,7 @@
  "88608b4659fffff": {
   "total": 53,
   "breakdown": {
-   "fiscal": 87,
+   "fiscal": 86,
    "dig": 27,
    "transit": 46
   },
@@ -813,15 +813,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹49L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "💰 Earns ≈ ₹39L property tax per lane-km of road it needs, 0.5× the demo-area median",
    "⏱️ No transit at 00:30 to 4 of 20 job sites, e.g. Sion Hospital (LTMGH): ₹321 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days"
   ]
  },
  "88608b5481fffff": {
-  "total": 54,
+  "total": 53,
   "breakdown": {
-   "fiscal": 30,
+   "fiscal": 28,
    "dig": 54,
    "transit": 77
   },
@@ -836,13 +836,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 6 of 20 job sites, e.g. KEM Hospital (Parel): ₹390 auto instead",
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹140L property tax per lane-km of road it needs, 1.3× the demo-area median"
+   "💰 Earns ≈ ₹111L property tax per lane-km of road it needs, 1.4× the demo-area median"
   ]
  },
  "88608b5483fffff": {
-  "total": 50,
+  "total": 48,
   "breakdown": {
-   "fiscal": 23,
+   "fiscal": 18,
    "dig": 39,
    "transit": 87
   },
@@ -857,13 +857,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹372 auto instead",
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹164L property tax per lane-km of road it needs, 1.5× the demo-area median"
+   "💰 Earns ≈ ₹130L property tax per lane-km of road it needs, 1.6× the demo-area median"
   ]
  },
  "88608b5485fffff": {
-  "total": 64,
+  "total": 69,
   "breakdown": {
-   "fiscal": 20,
+   "fiscal": 35,
    "dig": 99,
    "transit": 73
   },
@@ -878,13 +878,13 @@
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹407 auto instead",
-   "💰 Earns ≈ ₹166L property tax per lane-km of road it needs, 1.6× the demo-area median"
+   "💰 Earns ≈ ₹95L property tax per lane-km of road it needs, 1.2× the demo-area median"
   ]
  },
  "88608b5487fffff": {
-  "total": 51,
+  "total": 50,
   "breakdown": {
-   "fiscal": 32,
+   "fiscal": 29,
    "dig": 39,
    "transit": 81
   },
@@ -899,13 +899,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹398 auto instead",
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹140L property tax per lane-km of road it needs, 1.3× the demo-area median"
+   "💰 Earns ≈ ₹110L property tax per lane-km of road it needs, 1.4× the demo-area median"
   ]
  },
  "88608b5489fffff": {
-  "total": 37,
+  "total": 41,
   "breakdown": {
-   "fiscal": 15,
+   "fiscal": 27,
    "dig": 29,
    "transit": 66
   },
@@ -920,7 +920,7 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 6 of 20 job sites, e.g. KEM Hospital (Parel): ₹374 auto instead",
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹202L property tax per lane-km of road it needs, 1.9× the demo-area median"
+   "💰 Earns ≈ ₹115L property tax per lane-km of road it needs, 1.4× the demo-area median"
   ]
  },
  "88608b548bfffff": {
@@ -941,13 +941,13 @@
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ No transit at 00:30 to 7 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹355 auto instead",
-   "💰 Earns ≈ ₹101L property tax per lane-km of road it needs, 0.9× the demo-area median"
+   "💰 Earns ≈ ₹80L property tax per lane-km of road it needs, 1.0× the demo-area median"
   ]
  },
  "88608b548dfffff": {
-  "total": 32,
+  "total": 40,
   "breakdown": {
-   "fiscal": 29,
+   "fiscal": 52,
    "dig": 9,
    "transit": 59
   },
@@ -961,14 +961,14 @@
   ],
   "reasons": [
    "⏱️ No transit at 00:30 to 6 of 20 job sites, e.g. KEM Hospital (Parel): ₹400 auto instead",
-   "💰 Earns ≈ ₹141L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "💰 Earns ≈ ₹80L property tax per lane-km of road it needs, 1.0× the demo-area median",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b5491fffff": {
-  "total": 53,
+  "total": 50,
   "breakdown": {
-   "fiscal": 47,
+   "fiscal": 39,
    "dig": 95,
    "transit": 16
   },
@@ -982,14 +982,14 @@
   ],
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
-   "💰 Earns ≈ ₹116L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "💰 Earns ≈ ₹92L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "⏱️ No transit at 00:30 to 2 of 20 job sites, e.g. JJ Hospital (Byculla): ₹474 auto instead"
   ]
  },
  "88608b5493fffff": {
-  "total": 39,
+  "total": 37,
   "breakdown": {
-   "fiscal": 73,
+   "fiscal": 68,
    "dig": 19,
    "transit": 25
   },
@@ -1002,7 +1002,7 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹74L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "💰 Earns ≈ ₹59L property tax per lane-km of road it needs, 0.7× the demo-area median",
    "⏱️ No transit at 00:30 to 2 of 20 job sites, e.g. JJ Hospital (Byculla): ₹468 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days"
   ]
@@ -1025,7 +1025,7 @@
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ No transit at 00:30 to 7 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹365 auto instead",
-   "💰 Earns ≈ ₹273L property tax per lane-km of road it needs, 2.6× the demo-area median"
+   "💰 Earns ≈ ₹216L property tax per lane-km of road it needs, 2.7× the demo-area median"
   ]
  },
  "88608b5497fffff": {
@@ -1046,13 +1046,13 @@
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
    "⏱️ No transit at 00:30 to 2 of 20 job sites, e.g. JJ Hospital (Byculla): ₹493 auto instead",
-   "💰 Earns ≈ ₹340L property tax per lane-km of road it needs, 3.2× the demo-area median"
+   "💰 Earns ≈ ₹268L property tax per lane-km of road it needs, 3.3× the demo-area median"
   ]
  },
  "88608b5499fffff": {
-  "total": 54,
+  "total": 53,
   "breakdown": {
-   "fiscal": 52,
+   "fiscal": 49,
    "dig": 13,
    "transit": 96
   },
@@ -1066,14 +1066,14 @@
   ],
   "reasons": [
    "⏱️ No transit at 00:30 to 10 of 20 job sites, e.g. Hinduja Hospital (Mahim): ₹238 auto instead",
-   "💰 Earns ≈ ₹102L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "💰 Earns ≈ ₹81L property tax per lane-km of road it needs, 1.0× the demo-area median",
    "🚧 STUB: dig scheduled into monsoon ban"
   ]
  },
  "88608b549bfffff": {
   "total": 85,
   "breakdown": {
-   "fiscal": 90,
+   "fiscal": 89,
    "dig": 80,
    "transit": 86
   },
@@ -1086,15 +1086,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹45L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "💰 Earns ≈ ₹35L property tax per lane-km of road it needs, 0.4× the demo-area median",
    "⏱️ No transit at 00:30 to 10 of 20 job sites, e.g. Hinduja Hospital (Mahim): ₹229 auto instead",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b549dfffff": {
-  "total": 50,
+  "total": 48,
   "breakdown": {
-   "fiscal": 38,
+   "fiscal": 33,
    "dig": 93,
    "transit": 18
   },
@@ -1108,14 +1108,14 @@
   ],
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
-   "💰 Earns ≈ ₹127L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "💰 Earns ≈ ₹100L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "⏱️ No transit at 00:30 to 2 of 20 job sites, e.g. JJ Hospital (Byculla): ₹480 auto instead"
   ]
  },
  "88608b54abfffff": {
-  "total": 60,
+  "total": 59,
   "breakdown": {
-   "fiscal": 99,
+   "fiscal": 94,
    "dig": 3,
    "transit": 80
   },
@@ -1128,15 +1128,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹34L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "💰 Earns ≈ ₹27L property tax per lane-km of road it needs, 0.3× the demo-area median",
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹424 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban"
   ]
  },
  "88608b54b1fffff": {
-  "total": 86,
+  "total": 85,
   "breakdown": {
-   "fiscal": 63,
+   "fiscal": 59,
    "dig": 97,
    "transit": 97
   },
@@ -1151,13 +1151,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 16 of 20 job sites, e.g. Bandra Kurla Complex: ₹205 auto instead",
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹91L property tax per lane-km of road it needs, 0.8× the demo-area median"
+   "💰 Earns ≈ ₹72L property tax per lane-km of road it needs, 0.9× the demo-area median"
   ]
  },
  "88608b54b3fffff": {
   "total": 80,
   "breakdown": {
-   "fiscal": 61,
+   "fiscal": 58,
    "dig": 82,
    "transit": 99
   },
@@ -1172,13 +1172,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 16 of 20 job sites, e.g. Bandra Kurla Complex: ₹204 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban",
-   "💰 Earns ≈ ₹92L property tax per lane-km of road it needs, 0.9× the demo-area median"
+   "💰 Earns ≈ ₹73L property tax per lane-km of road it needs, 0.9× the demo-area median"
   ]
  },
  "88608b54b5fffff": {
-  "total": 75,
+  "total": 73,
   "breakdown": {
-   "fiscal": 76,
+   "fiscal": 70,
    "dig": 74,
    "transit": 75
   },
@@ -1191,15 +1191,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹72L property tax per lane-km of road it needs, 0.7× the demo-area median",
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹435 auto instead",
-   "🚧 STUB: road concreted then re-dug"
+   "🚧 STUB: road concreted then re-dug",
+   "💰 Earns ≈ ₹57L property tax per lane-km of road it needs, 0.7× the demo-area median"
   ]
  },
  "88608b54b7fffff": {
-  "total": 81,
+  "total": 78,
   "breakdown": {
-   "fiscal": 72,
+   "fiscal": 63,
    "dig": 70,
    "transit": 100
   },
@@ -1213,14 +1213,14 @@
   ],
   "reasons": [
    "⏱️ No transit at 00:30 to 16 of 20 job sites, e.g. Bandra Kurla Complex: ₹227 auto instead",
-   "💰 Earns ≈ ₹86L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "🚧 STUB: 3 digs on the same road within 60 days"
+   "🚧 STUB: 3 digs on the same road within 60 days",
+   "💰 Earns ≈ ₹68L property tax per lane-km of road it needs, 0.8× the demo-area median"
   ]
  },
  "88608b54b9fffff": {
   "total": 64,
   "breakdown": {
-   "fiscal": 19,
+   "fiscal": 16,
    "dig": 85,
    "transit": 89
   },
@@ -1235,13 +1235,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹391 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days",
-   "💰 Earns ≈ ₹170L property tax per lane-km of road it needs, 1.6× the demo-area median"
+   "💰 Earns ≈ ₹135L property tax per lane-km of road it needs, 1.7× the demo-area median"
   ]
  },
  "88608b54bbfffff": {
-  "total": 57,
+  "total": 56,
   "breakdown": {
-   "fiscal": 28,
+   "fiscal": 24,
    "dig": 52,
    "transit": 92
   },
@@ -1256,13 +1256,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 10 of 20 job sites, e.g. Hinduja Hospital (Mahim): ₹298 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban",
-   "💰 Earns ≈ ₹149L property tax per lane-km of road it needs, 1.4× the demo-area median"
+   "💰 Earns ≈ ₹117L property tax per lane-km of road it needs, 1.5× the demo-area median"
   ]
  },
  "88608b54bdfffff": {
-  "total": 66,
+  "total": 65,
   "breakdown": {
-   "fiscal": 91,
+   "fiscal": 90,
    "dig": 22,
    "transit": 85
   },
@@ -1275,15 +1275,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹44L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "💰 Earns ≈ ₹35L property tax per lane-km of road it needs, 0.4× the demo-area median",
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹416 auto instead",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b54c1fffff": {
-  "total": 54,
+  "total": 57,
   "breakdown": {
-   "fiscal": 68,
+   "fiscal": 78,
    "dig": 22,
    "transit": 72
   },
@@ -1296,15 +1296,15 @@
    "dig"
   ],
   "reasons": [
+   "💰 Earns ≈ ₹49L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹362 auto instead",
-   "💰 Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b54c3fffff": {
   "total": 69,
   "breakdown": {
-   "fiscal": 96,
+   "fiscal": 97,
    "dig": 48,
    "transit": 62
   },
@@ -1317,15 +1317,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹39L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "💰 Earns ≈ ₹22L property tax per lane-km of road it needs, 0.3× the demo-area median",
    "⏱️ No transit at 00:30 to 6 of 20 job sites, e.g. KEM Hospital (Parel): ₹358 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban"
   ]
  },
  "88608b54c5fffff": {
-  "total": 69,
+  "total": 77,
   "breakdown": {
-   "fiscal": 43,
+   "fiscal": 65,
    "dig": 70,
    "transit": 95
   },
@@ -1340,13 +1340,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 14 of 20 job sites, e.g. Sion Hospital (LTMGH): ₹273 auto instead",
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹119L property tax per lane-km of road it needs, 1.1× the demo-area median"
+   "💰 Earns ≈ ₹68L property tax per lane-km of road it needs, 0.8× the demo-area median"
   ]
  },
  "88608b54c7fffff": {
-  "total": 37,
+  "total": 42,
   "breakdown": {
-   "fiscal": 22,
+   "fiscal": 37,
    "dig": 13,
    "transit": 76
   },
@@ -1360,7 +1360,7 @@
   ],
   "reasons": [
    "⏱️ No transit at 00:30 to 8 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹376 auto instead",
-   "💰 Earns ≈ ₹166L property tax per lane-km of road it needs, 1.6× the demo-area median",
+   "💰 Earns ≈ ₹95L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
@@ -1380,15 +1380,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹28L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "💰 Earns ≈ ₹16L property tax per lane-km of road it needs, 0.2× the demo-area median",
    "⏱️ No transit at 00:30 to 6 of 20 job sites, e.g. KEM Hospital (Parel): ₹344 auto instead",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b54d1fffff": {
-  "total": 62,
+  "total": 59,
   "breakdown": {
-   "fiscal": 78,
+   "fiscal": 71,
    "dig": 72,
    "transit": 35
   },
@@ -1401,8 +1401,8 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹71L property tax per lane-km of road it needs, 0.7× the demo-area median",
    "🚧 STUB: 3 digs on the same road within 60 days",
+   "💰 Earns ≈ ₹56L property tax per lane-km of road it needs, 0.7× the demo-area median",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. KEM Hospital (Parel): ₹321 auto instead"
   ]
  },
@@ -1424,13 +1424,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 11 of 20 job sites, e.g. Lilavati Hospital (Bandra): ₹192 auto instead",
    "🚧 STUB: road concreted then re-dug",
-   "💰 Earns ≈ ₹606L property tax per lane-km of road it needs, 5.7× the demo-area median"
+   "💰 Earns ≈ ₹479L property tax per lane-km of road it needs, 6.0× the demo-area median"
   ]
  },
  "88608b54d5fffff": {
-  "total": 57,
+  "total": 64,
   "breakdown": {
-   "fiscal": 25,
+   "fiscal": 47,
    "dig": 93,
    "transit": 52
   },
@@ -1445,13 +1445,13 @@
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. KEM Hospital (Parel): ₹347 auto instead",
-   "💰 Earns ≈ ₹151L property tax per lane-km of road it needs, 1.4× the demo-area median"
+   "💰 Earns ≈ ₹86L property tax per lane-km of road it needs, 1.1× the demo-area median"
   ]
  },
  "88608b54d7fffff": {
-  "total": 64,
+  "total": 61,
   "breakdown": {
-   "fiscal": 81,
+   "fiscal": 73,
    "dig": 39,
    "transit": 71
   },
@@ -1464,15 +1464,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹68L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "💰 Earns ≈ ₹53L property tax per lane-km of road it needs, 0.7× the demo-area median",
    "⏱️ No transit at 00:30 to 7 of 20 job sites, e.g. Tata Memorial Hospital (Parel): ₹329 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days"
   ]
  },
  "88608b54d9fffff": {
-  "total": 63,
+  "total": 65,
   "breakdown": {
-   "fiscal": 77,
+   "fiscal": 84,
    "dig": 43,
    "transit": 68
   },
@@ -1485,7 +1485,7 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹72L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "💰 Earns ≈ ₹41L property tax per lane-km of road it needs, 0.5× the demo-area median",
    "⏱️ No transit at 00:30 to 9 of 20 job sites, e.g. Hinduja Hospital (Mahim): ₹225 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban"
   ]
@@ -1493,7 +1493,7 @@
  "88608b54dbfffff": {
   "total": 74,
   "breakdown": {
-   "fiscal": 94,
+   "fiscal": 92,
    "dig": 61,
    "transit": 67
   },
@@ -1506,15 +1506,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹40L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "💰 Earns ≈ ₹31L property tax per lane-km of road it needs, 0.4× the demo-area median",
    "⏱️ No transit at 00:30 to 9 of 20 job sites, e.g. Hinduja Hospital (Mahim): ₹209 auto instead",
    "🚧 STUB: 3 digs on the same road within 60 days"
   ]
  },
  "88608b54ddfffff": {
-  "total": 34,
+  "total": 37,
   "breakdown": {
-   "fiscal": 67,
+   "fiscal": 77,
    "dig": 1,
    "transit": 33
   },
@@ -1527,15 +1527,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "💰 Earns ≈ ₹49L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. KEM Hospital (Parel): ₹332 auto instead",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b54ebfffff": {
-  "total": 70,
+  "total": 75,
   "breakdown": {
-   "fiscal": 57,
+   "fiscal": 72,
    "dig": 89,
    "transit": 63
   },
@@ -1549,14 +1549,14 @@
   ],
   "reasons": [
    "🚧 STUB: 3 digs on the same road within 60 days",
-   "⏱️ No transit at 00:30 to 6 of 20 job sites, e.g. KEM Hospital (Parel): ₹411 auto instead",
-   "💰 Earns ≈ ₹96L property tax per lane-km of road it needs, 0.9× the demo-area median"
+   "💰 Earns ≈ ₹55L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "⏱️ No transit at 00:30 to 6 of 20 job sites, e.g. KEM Hospital (Parel): ₹411 auto instead"
   ]
  },
  "88608b5693fffff": {
-  "total": 57,
+  "total": 59,
   "breakdown": {
-   "fiscal": 89,
+   "fiscal": 95,
    "dig": 78,
    "transit": 3
   },
@@ -1569,7 +1569,7 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹48L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "💰 Earns ≈ ₹27L property tax per lane-km of road it needs, 0.3× the demo-area median",
    "🚧 STUB: 3 digs on the same road within 60 days",
    "⏱️ 00:30 trip to Holy Spirit Hospital (Andheri E) takes 74 min vs 50 min at 11am (1.5×)"
   ]
@@ -1577,7 +1577,7 @@
  "88608b5697fffff": {
   "total": 51,
   "breakdown": {
-   "fiscal": 97,
+   "fiscal": 99,
    "dig": 49,
    "transit": 6
   },
@@ -1590,15 +1590,15 @@
    "dig"
   ],
   "reasons": [
-   "💰 Earns ≈ ₹37L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "💰 Earns ≈ ₹21L property tax per lane-km of road it needs, 0.3× the demo-area median",
    "🚧 STUB: dig scheduled into monsoon ban",
    "⏱️ 5am trip to Bandra Kurla Complex takes 29 min vs 16 min at 11am (1.8×)"
   ]
  },
  "88608b56b3fffff": {
-  "total": 40,
+  "total": 47,
   "breakdown": {
-   "fiscal": 46,
+   "fiscal": 66,
    "dig": 22,
    "transit": 53
   },
@@ -1611,15 +1611,15 @@
    "dig"
   ],
   "reasons": [
+   "💰 Earns ≈ ₹67L property tax per lane-km of road it needs, 0.8× the demo-area median",
    "⏱️ No transit at 00:30 to 5 of 20 job sites, e.g. KEM Hospital (Parel): ₹291 auto instead",
-   "💰 Earns ≈ ₹117L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "🚧 STUB: road concreted then re-dug"
   ]
  },
  "88608b56b7fffff": {
-  "total": 37,
+  "total": 41,
   "breakdown": {
-   "fiscal": 14,
+   "fiscal": 25,
    "dig": 42,
    "transit": 54
   },
@@ -1634,13 +1634,13 @@
   "reasons": [
    "⏱️ No transit at 00:30 to 6 of 20 job sites, e.g. KEM Hospital (Parel): ₹318 auto instead",
    "🚧 STUB: dig scheduled into monsoon ban",
-   "💰 Earns ≈ ₹206L property tax per lane-km of road it needs, 1.9× the demo-area median"
+   "💰 Earns ≈ ₹117L property tax per lane-km of road it needs, 1.5× the demo-area median"
   ]
  },
  "88608b56bbfffff": {
-  "total": 26,
+  "total": 31,
   "breakdown": {
-   "fiscal": 18,
+   "fiscal": 32,
    "dig": 59,
    "transit": 1
   },
@@ -1654,7 +1654,7 @@
   ],
   "reasons": [
    "🚧 STUB: dig scheduled into monsoon ban",
-   "💰 Earns ≈ ₹178L property tax per lane-km of road it needs, 1.7× the demo-area median",
+   "💰 Earns ≈ ₹101L property tax per lane-km of road it needs, 1.3× the demo-area median",
    "⏱️ 00:30 trip to Seven Hills Hospital (Marol) takes 71 min vs 46 min at 11am (1.5×)"
   ]
  }
