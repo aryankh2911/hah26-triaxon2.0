@@ -15,7 +15,7 @@ import geopandas as gpd
 import h3
 import numpy as np
 import pandas as pd
-from shapely.geometry import mapping
+from shapely.geometry import Polygon, mapping
 
 import config as C
 
@@ -50,10 +50,16 @@ def roads_by_hex(hexes):
     r["cls"] = r.highway.astype(str).str.replace("_link", "", regex=False)
     r.loc[~r.cls.isin(C.DEFAULT_LANES), "cls"] = "road"
     r["lanes_n"] = [min(first_number(l, C.DEFAULT_LANES[c]), 10) for l, c in zip(r.get("lanes"), r.cls)]
+    # Cut every road at the hexagon edges and give each hex the length that actually lies inside it.
+    # (Assigning a whole segment to the hex holding its midpoint left hexes crossed by long simplified
+    # OSM segments with 0 lane-km, so populated hexes were wrongly marked "no data".)
+    cells = gpd.GeoDataFrame(
+        {"h3_id": list(hexes.index)},
+        geometry=[Polygon([(lng, lat) for lat, lng in h3.cell_to_boundary(c)]) for c in hexes.index],
+        crs=4326).to_crs(METRIC_CRS)
+    r = gpd.overlay(r[["cls", "lanes_n", "geometry"]], cells, how="intersection", keep_geom_type=True)
     r["lane_km"] = r.geometry.length / 1000 * r.lanes_n
     r["upkeep_lakh"] = r.lane_km * r.cls.map(C.UPKEEP_LAKH_PER_LANE_KM)
-    r["h3_id"] = to_hex(r.geometry.interpolate(0.5, normalized=True))
-    r = r[r.h3_id.isin(hexes.index)]
     agg = r.groupby("h3_id").agg(lane_km=("lane_km", "sum"), upkeep_lakh=("upkeep_lakh", "sum"))
     top = r.groupby(["h3_id", "cls"]).lane_km.sum().reset_index().sort_values("lane_km").groupby("h3_id").tail(1)
     agg["main_road_class"] = top.set_index("h3_id").cls
@@ -227,7 +233,19 @@ def main():
     out = {}
     for hid, r in df.iterrows():
         reasons = []
-        if r.lane_km > 0 and r.calibrated:
+        if r.no_data:
+            # One plain explanation instead of tax figures that would read like findings.
+            if r.lane_km <= 0 and r.population >= EMPTY_POP:
+                why = ("no public roads in OpenStreetMap, only private or service roads, as on a campus or restricted "
+                       "site (e.g. IIT Bombay, BARC). Those roads aren't BMC's to maintain")
+            elif r.lane_km <= 0:
+                why = "no public roads here (park, creek, mangrove or open land)"
+            elif r.carpet_m2 <= 0:
+                why = "no buildings here"
+            else:
+                why = f"essentially empty land ({r.coverage:.0%} built up, about {int(r.population):,} residents)"
+            reasons.append(f"No Money score: {why}")
+        elif r.lane_km > 0 and r.calibrated:
             reasons.append(f"Earns ≈ ₹{r.yield_per_lane_km:.0f}L property tax per lane-km of road it needs, "
                            f"{r.rel_to_median:.1f}× the demo-area median")
             reasons.append(f"Roads alone cost ≈ {r.ratio:.0%} of its property tax ({r.lane_km:.0f} lane-km, mostly "
@@ -238,10 +256,14 @@ def main():
         else:
             reasons.append("No mapped roads in this hex")
         informal_share = r.informal_m2 / r.carpet_m2 if r.carpet_m2 else 0
-        if not np.isnan(r.tax_per_resident) and r.calibrated and r.tax_per_resident < 0.5 * pr_med:
+        if r.no_data:
+            pass
+        elif not np.isnan(r.tax_per_resident) and r.calibrated and r.tax_per_resident < 0.5 * pr_med:
             reasons.append(f"≈₹{r.tax_per_resident:,.0f} property tax per resident a year for {int(r.population):,} people, "
                            f"{r.tax_per_resident / pr_med:.1f}× the area median")
-        if r.coverage < LOW_COVERAGE:
+        if r.no_data:
+            pass
+        elif r.coverage < LOW_COVERAGE:
             reasons.append(f"Only {r.coverage:.0%} of this area is built up, so the estimate is uncertain")
         elif informal_share >= 0.25:
             reasons.append(f"≈{informal_share:.0%} of floor space is informal housing that pays little or no property tax")
