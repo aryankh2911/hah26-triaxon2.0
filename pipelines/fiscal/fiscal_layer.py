@@ -111,8 +111,25 @@ def buildings_by_hex(hexes):
     rates = pd.read_csv(C.HERE / "property_rates.csv")
     rg = gpd.GeoDataFrame(rates, geometry=gpd.points_from_xy(rates.lon, rates.lat), crs=4326).to_crs(METRIC_CRS)
     cent = gpd.GeoDataFrame(geometry=b.geometry.centroid, crs=METRIC_CRS)
-    near = gpd.sjoin_nearest(cent, rg[["rr_inr_per_sqm", "locality", "geometry"]], how="left").groupby(level=0).first()
-    b["rr"] = near.rr_inr_per_sqm
+    # Rates never leak across into an added ward: buildings in an added ward use that ward's localities only.
+    # The original wards keep their earlier lookup (nearest of the original localities) so existing outputs
+    # don't move; making that strictly per-ward belongs in the separate correction PR.
+    # A building's ward is its hexagon's ward (the same rule every other figure uses), so hexes that
+    # straddle a ward line stay consistent.
+    bw = to_hex(cent.geometry).map(hexes.ward)
+    original = set(getattr(C, "ORIGINAL_WARDS", ["K/E", "H/E", "L"]))
+    near = pd.DataFrame(index=b.index, columns=["rr_inr_per_sqm", "locality"])
+    groups = [(sorted(original), ~bw.isin(original - {None}) & bw.notna(), False)]
+    for ward in sorted(set(bw.dropna()) - original):
+        groups.append(([ward], bw == ward, True))
+    for allowed, _, _ in groups:
+        mask = bw.isin(allowed) if allowed != sorted(original) else (bw.isin(original) | bw.isna())
+        if not mask.any():
+            continue
+        cand = rg[rg.ward.isin(allowed)][["rr_inr_per_sqm", "locality", "geometry"]]
+        hit = gpd.sjoin_nearest(cent[mask], cand, how="left").groupby(level=0).first()
+        near.loc[hit.index, ["rr_inr_per_sqm", "locality"]] = hit[["rr_inr_per_sqm", "locality"]].to_numpy()
+    b["rr"] = pd.to_numeric(near.rr_inr_per_sqm)
     b["locality"] = near.locality
     mult = b.use.map({"residential": 1.0, "commercial": C.COMMERCIAL_RATE_MULT, "industrial": C.INDUSTRIAL_RATE_MULT})
     b["cv_inr"] = b.carpet_m2 * b.rr * mult
@@ -168,8 +185,20 @@ def main():
             df.loc[m, "tax_inr"] *= factors[ward]
             df.loc[m, ["calibrated", "calibration"]] = [True, "ward collection"]
         elif factors:
-            df.loc[m, "tax_inr"] *= float(np.mean(list(factors.values())))
-            df.loc[m, ["calibrated", "calibration"]] = [True, "inferred from other wards"]
+            zone = getattr(C, "WARD_ZONE", {}).get(ward)
+            same = [f for w, f in factors.items() if zone and C.WARD_ZONE.get(w) == zone]
+            factor = float(np.mean(same or list(factors.values())))
+            df.loc[m, "tax_inr"] *= factor
+            df.loc[m, ["calibrated", "calibration"]] = [True, f"inferred from {zone or 'other'} wards"]
+    if factors and getattr(C, "ZONE_TOTAL_CR", None):
+        ward_cr = df.groupby("ward").tax_inr.sum() / 1e7
+        for zone, total in C.ZONE_TOTAL_CR.items():
+            members = [w for w, z in C.WARD_ZONE.items() if z == zone]
+            published = sum(C.WARD_TAX_COLLECTION_CR.get(w) or 0 for w in members)
+            inferred = sum(ward_cr.get(w, 0) for w in members if not C.WARD_TAX_COLLECTION_CR.get(w))
+            if inferred:
+                print(f"check {zone}: inferred ₹{inferred:,.0f} cr vs zone remainder ₹{total - published:,.0f} cr "
+                      f"(shared by every unpublished ward in the zone, not only ours)")
     if factors:
         print("ward tax after calibration, ₹ cr:", (df.groupby("ward").tax_inr.sum() / 1e7).round(0).to_dict())
     df["tax_lakh"] = df.tax_inr / 1e5
@@ -223,6 +252,9 @@ def main():
                 "tax_per_lane_km_vs_median": None if np.isnan(r.rel_to_median) else round(float(r.rel_to_median), 2),
                 "building_floor_area_m2": int(r.carpet_m2),
                 "building_coverage": round(float(r.coverage), 3),
+                # Mostly open land, water or forest: the score is still computed by the usual formula but rests on
+                # very little, so the map should show it as "too little data" rather than as a colour.
+                "low_data": bool(r.coverage < LOW_COVERAGE or r.lane_km < 1),
                 "informal_floor_share": round(float(informal_share), 3),
                 "buildings_source": source,
                 "nearest_rate_locality": r.locality if isinstance(r.locality, str) else "",

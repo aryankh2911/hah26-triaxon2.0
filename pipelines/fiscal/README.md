@@ -54,6 +54,27 @@ python report_cards.py           # → reports/ward_*.md (one-page brief per war
 - **Ward report cards** (`report_cards.py` → `reports/`): one-page brief per ward with the bill, five worst hexes,
   robustness, the redevelopment what-if and a suggested first action.
 
+## Expansion to six wards (S, M/E, P/N added)
+- Grid: 239 hexes (S 46, M/E 47, P/N 67 + the original 79, unchanged IDs). The ward list is the same as PR #16.
+- **S (Bhandup / Kanjurmarg):** calibrated to its own published FY25 collection, ₹330.80 cr (model × 0.80).
+- **M/E (Govandi / Mankhurd)** and **P/N (Malad / Malvani):** no ward figure is published, so they use the mean calibration
+  factor of the published wards in the same zone (eastern: L, S; western: K/E, H/E). Check against BMC's FY25 zone
+  totals: M/E ≈₹194 cr of the ₹627 cr eastern remainder; P/N ≈₹373 cr of the ₹1,951 cr western remainder. Both remainders
+  are shared by other unpublished wards too.
+- **Population:** Census 2011 totals and slum shares for the new wards (S 55%, M/E 85%, P/N 75%).
+- **Ready Reckoner:** Ghar.tv zone midpoints (Bhandup, Govandi) and mumbaipropertyexchange.com (Malad W/E). Other
+  localities are marked `estimate`. Buildings take the rates of localities in their own hexagon's ward.
+- **`low_data` flag:** 72 hexes are mostly creek, mangrove, forest or dumping ground (<5% built up or <1 lane-km of road).
+  Their score uses the usual formula but rests on very little, so the map should show them as "too little data".
+- **Original 79 hexes:** ward totals, informal shares and populations are unchanged (one hex differs by a fresher OSM tag).
+  Four border hexes gained or lost up to 8% of road length because the road network now continues into the new wards.
+  Percentile scores shift because the comparison set grew; the formula is unchanged.
+- **`bill.py`** now reports "not yet available" for a hexagon that another layer hasn't covered yet, instead of failing.
+- **Not done here, on purpose:** the combined score, bill, what-if and report cards are regenerated only after all three
+  layers cover the 239 hexes. The bill's fiscal shortfall is measured against the area median, so the original hexes'
+  shortfalls will move then (six-ward total ≈₹370 cr/yr). Kurla's Census slum share (84%, the model still uses the old
+  inferred value) and strictly per-ward rate lookups for the original wards belong in a separate correction PR.
+
 ## Findings (calibrated, still estimates)
 - L ward (Kurla) earns least per lane-km: median score 76 vs 48 (K/E) and 27 (H/E).
 - Kurla collects only 0.41× of what its property values imply (K/E 0.54×, H/E 0.69×).

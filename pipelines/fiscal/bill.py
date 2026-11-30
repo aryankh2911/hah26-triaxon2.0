@@ -61,7 +61,10 @@ def main():
 
     out = {}
     for hid in fiscal:
-        fm, dm, tm = fiscal[hid]["metrics"], dig[hid]["metrics"], transit[hid]["metrics"]
+        fm = fiscal[hid]["metrics"]
+        # A hex can be missing from another layer while that layer is being extended: report it, don't invent it.
+        dm = dig[hid]["metrics"] if hid in dig else None
+        tm = transit[hid]["metrics"] if hid in transit else None
         lane_km = fm.get("lane_km") or 0
         actual = (fm.get("tax_inr_per_lane_km") or 0) * lane_km
         shortfall = max(median_per_km * lane_km - actual, 0)
@@ -71,17 +74,23 @@ def main():
                      f"₹{median_per_km / 1e5:,.0f}L per lane-km ({lane_km:.0f} lane-km)",
             "simulated": False,
         }, {
-            "key": "dig", "label": "🚧 Repeat digging", "inr_per_year": round(dm.get("mergeable_savings_inr", 0)),
-            "basis": f"{dm.get('overlapping_clusters', 0)} overlapping roadwork clusters could be merged",
-            "simulated": bool(dm.get("simulated") or dm.get("stub")),
+            "key": "dig", "label": "🚧 Repeat digging",
+            "inr_per_year": round(dm.get("mergeable_savings_inr", 0)) if dm is not None else None,
+            "basis": (f"{dm.get('overlapping_clusters', 0)} overlapping roadwork clusters could be merged" if dm is not None
+                      else "not yet available: the dig-once layer has no entry for this hexagon"),
+            "simulated": bool(dm.get("simulated") or dm.get("stub")) if dm is not None else False,
         }]
-        per_worker, basis = night_cost_per_worker(tm.get("sites", {}))
+        if tm is None:
+            per_worker, basis = None, "not yet available: the transit layer has no entry for this hexagon"
+        else:
+            per_worker, basis = night_cost_per_worker(tm.get("sites", {}))
         pop = props.get(hid, {}).get("population") if real_pop else None
         workers = round(pop * NIGHT_SHIFT_SHARE) if pop else None
         items.append({
             "key": "transit", "label": "⏱️ Night commute",
-            "inr_per_year": round(per_worker * workers) if workers else None,
-            "basis": (f"~{workers:,} night-shift workers × ₹{per_worker:,.0f}/yr each; " if workers
+            "inr_per_year": round(per_worker * workers) if (workers and per_worker is not None) else None,
+            "basis": basis if per_worker is None else
+                     (f"~{workers:,} night-shift workers × ₹{per_worker:,.0f}/yr each; " if workers
                       else f"₹{per_worker:,.0f}/yr per night-shift worker (needs real population for a total); ") + basis,
             "simulated": False,
         })
@@ -91,8 +100,9 @@ def main():
             "total_inr_per_year": total,
             "per_resident_inr": round(total / pop) if (total is not None and pop) else None,
             "items": items,
-            "per_night_worker_inr_per_year": round(per_worker),
-            "night_commute_range_inr_per_year": [round(per_worker * pop * f) for f in NIGHT_SHIFT_RANGE] if pop else None,
+            "per_night_worker_inr_per_year": round(per_worker) if per_worker is not None else None,
+            "night_commute_range_inr_per_year": ([round(per_worker * pop * f) for f in NIGHT_SHIFT_RANGE]
+                                                 if (pop and per_worker is not None) else None),
             "complete": complete,
             "simulated_items": [i["key"] for i in items if i["simulated"]],
         }
@@ -102,12 +112,13 @@ def main():
     print(f"{len(out)} hexes billed; complete totals: {len(known)} (real population: {real_pop})")
     fs = sorted(out.items(), key=lambda kv: -kv[1]["items"][0]["inr_per_year"])[:3]
     for hid, v in fs:
+        pw_ = v['per_night_worker_inr_per_year']
         print(f"  {hid}: fiscal shortfall ₹{v['items'][0]['inr_per_year'] / 1e7:.1f} cr | "
-              f"night commute ₹{v['per_night_worker_inr_per_year']:,}/worker/yr")
-    pw = [v["per_night_worker_inr_per_year"] for v in out.values()]
+              f"night commute {'n/a' if pw_ is None else f'₹{pw_:,}'}/worker/yr")
+    pw = [v["per_night_worker_inr_per_year"] for v in out.values() if v["per_night_worker_inr_per_year"] is not None]
     print(f"night commute per worker: median ₹{statistics.median(pw):,.0f}/yr, max ₹{max(pw):,}/yr")
     if real_pop:
-        lo, hi = (sum(v["night_commute_range_inr_per_year"][i] for v in out.values()) / 1e7 for i in (0, 1))
+        lo, hi = (sum(v["night_commute_range_inr_per_year"][i] for v in out.values() if v["night_commute_range_inr_per_year"]) / 1e7 for i in (0, 1))
         print(f"night commute total at {NIGHT_SHIFT_RANGE[0]:.0%}-{NIGHT_SHIFT_RANGE[1]:.0%} night-shift share: ₹{lo:,.0f}-{hi:,.0f} cr/yr")
     print(f"total fiscal shortfall across the area: ₹{sum(v['items'][0]['inr_per_year'] for v in out.values()) / 1e7:,.0f} cr/yr")
 

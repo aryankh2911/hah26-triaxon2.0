@@ -77,11 +77,26 @@ SMALL_FOOTPRINT_INFORMAL_M2 = 40
 # so it uses the mean of the other two (inferred).
 # Slum residents are spread over informal floor area, everyone else over formal residential floor area.
 # Kontur Population was tried first and rejected: it saturates at ~31,000 people per hex in dense Mumbai.
-WARD_POPULATION = {"K/E": 861_762, "H/E": 582_857, "L": 943_703}
-WARD_SLUM_SHARE = {"K/E": 572_818 / 823_885, "H/E": 388_923 / 557_239, "L": None}
+WARD_POPULATION = {"K/E": 861_762, "H/E": 582_857, "L": 943_703,
+                   # Expansion wards: Census 2011 totals (MCGM Census FAQ PDF). The MCGM civic-demographics
+                   # table used above was not available for these wards; unify the source in a later PR.
+                   "S": 743_783, "M/E": 807_720, "P/N": 941_366}
+WARD_SLUM_SHARE = {"K/E": 572_818 / 823_885, "H/E": 388_923 / 557_239,
+                   # L keeps its earlier inferred value (mean of K/E and H/E) so existing outputs don't move.
+                   # Census 2011 says 758,108 / 902,225 (84%): correct it in a separate, reviewed PR.
+                   "L": (572_818 / 823_885 + 388_923 / 557_239) / 2,
+                   "S": 408_442 / 743_783, "M/E": 685_994 / 807_720, "P/N": 708_247 / 941_366}
 POPULATION_SOURCE = ("MCGM civic demographics (ward totals) + Census 2011 slum shares, spread by "
                      "informal vs formal residential floor area")
 
-WARD_TAX_COLLECTION_CR ={"K/E": 568.56, "H/E": 526.64, "L": 260.62}
-WARD_TAX_SOURCE = "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
+WARD_TAX_COLLECTION_CR = {"K/E": 568.56, "H/E": 526.64, "L": 260.62,
+                          "S": 330.80,    # published FY2024-25
+                          "M/E": None,    # not published: inferred from the eastern-zone wards (L, S)
+                          "P/N": None}    # not published: inferred from the western-zone wards (K/E, H/E)
+# Calibration zones. A ward without its own figure uses the mean factor of the published wards in its zone,
+# then is checked against BMC's FY2024-25 zone total less the published wards ("remainder").
+WARD_ZONE = {"K/E": "western", "H/E": "western", "P/N": "western", "L": "eastern", "S": "eastern", "M/E": "eastern"}
+ZONE_TOTAL_CR = {"western": 6198.05 - 1933.26 - 1218.79, "eastern": 1218.79}  # city − island − eastern
+WARD_TAX_SOURCE = ("BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, "
+                   "L ₹260.62 cr, S ₹330.80 cr; M/E and P/N inferred from their zone (taxtmi.com zone totals)")
 TAX_SOURCE ="Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
