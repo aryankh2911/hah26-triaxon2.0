@@ -10,3 +10,5 @@ data/raw/
 cache/
 *.log
 data/interim/
+.vercel
+.env*
