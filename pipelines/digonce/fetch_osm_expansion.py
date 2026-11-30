@@ -1,6 +1,6 @@
 """Fetch real OSM inputs for the expansion wards, one ward at a time (no permits are generated).
 
-Wards come from ref/expansion_wards.geojson (Datameet boundaries). Per ward it saves the drive network,
+Wards come from the shared data/ref/demo_wards.geojson (Datameet boundaries, nine wards); the three original wards are skipped. Per ward it saves the drive network,
 POIs (schools, clinics, shops, bus stops), mapped pipelines and rail/metro lines under
 data/raw/digonce/expansion/<ward>/. The walk network is skipped: it needs more memory than a laptop has
 for these larger wards, so walking detours stay unavailable here until it is fetched on a bigger machine.
@@ -14,7 +14,8 @@ import osmnx as ox
 
 from config import HERE, METRIC_CRS, RAW
 
-EXP_WARDS = HERE / "ref" / "expansion_wards.geojson"
+EXP_WARDS = HERE.parents[1] / "data" / "ref" / "demo_wards.geojson"
+ORIGINAL = {"K/E", "H/E", "L"}
 OUT = RAW / "expansion"
 ox.settings.use_cache = True
 ox.settings.cache_folder = str(RAW / "osmnx_cache")
@@ -39,7 +40,7 @@ def safe(code):
 
 def main():
     wards = gpd.read_file(EXP_WARDS)
-    want = sys.argv[1:] or list(wards["ward"])
+    want = sys.argv[1:] or [w for w in wards["ward"] if w not in ORIGINAL]
     for code in want:
         row = wards[wards["ward"] == code]
         if row.empty:
