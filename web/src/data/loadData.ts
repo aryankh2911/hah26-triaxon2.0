@@ -2,7 +2,7 @@
 // is reported in `status` and the app keeps working with whatever is available.
 import type {
   AppData, AreaCollection, CombinedFile, DataKey, DataStatus, HexInfo, JobSite,
-  LayerFile, TransitMetrics, WardCollection,
+  LayerFile, NetworkCollection, TransitMetrics, WardCollection,
 } from '../types'
 import { parseJobSites } from './jobSites'
 import { haversineKm, pointInGeometry, polygonCentroid } from './geo'
@@ -11,7 +11,7 @@ import type { AreaFeature } from '../types'
 
 const BASE = `${import.meta.env.BASE_URL}data/`
 
-const FILES: { key: DataKey; label: string; file: string }[] = [
+const FILES: { key: DataKey; label: string; file: string; optional?: boolean }[] = [
   { key: 'areas', label: 'Hexagon grid', file: 'areas.geojson' },
   { key: 'wards', label: 'Ward boundaries', file: 'demo_wards.geojson' },
   { key: 'combined', label: 'Hidden Cost Score', file: 'hidden_cost_score.json' },
@@ -19,6 +19,7 @@ const FILES: { key: DataKey; label: string; file: string }[] = [
   { key: 'dig', label: 'Disruption (dig once)', file: 'layer_digonce.json' },
   { key: 'transit', label: "People's time (transit)", file: 'layer_transit.json' },
   { key: 'jobSites', label: 'Job sites', file: 'job_sites.csv' },
+  { key: 'network', label: 'Rail, metro & bus map', file: 'transit_network.geojson', optional: true },
 ]
 
 async function fetchFile(file: string): Promise<string> {
@@ -61,6 +62,7 @@ export async function loadData(): Promise<AppData> {
   const fiscal = parse<LayerFile>('fiscal')
   const dig = parse<LayerFile>('dig')
   const transit = parse<LayerFile<TransitMetrics>>('transit')
+  const network = parse<NetworkCollection>('network')
   let jobSites: JobSite[] = []
   if (raw.jobSites) {
     try {
@@ -71,7 +73,7 @@ export async function loadData(): Promise<AppData> {
   }
 
   const combinedStub = combined ? Object.values(combined).some((r) => (r.stub_layers ?? []).length > 0) : false
-  const loaded: Record<DataKey, unknown> = { areas, wards, combined, fiscal, dig, transit, jobSites: jobSites.length ? jobSites : null }
+  const loaded: Record<DataKey, unknown> = { areas, wards, combined, fiscal, dig, transit, jobSites: jobSites.length ? jobSites : null, network }
   const status: DataStatus[] = FILES.map((f) => {
     const file = loaded[f.key] as LayerFile | null
     const isLayer = f.key === 'fiscal' || f.key === 'dig' || f.key === 'transit'
@@ -82,6 +84,7 @@ export async function loadData(): Promise<AppData> {
       ok: loaded[f.key] != null,
       stub: (isLayer && anyMetricFlag(file, 'stub')) || (f.key === 'combined' && combinedStub),
       simulated: isLayer && anyMetricFlag(file, 'simulated'),
+      optional: f.optional,
       error: errors[f.key],
     }
   })
@@ -137,5 +140,5 @@ export async function loadData(): Promise<AppData> {
     }
   })
 
-  return { areas, wards, combined, fiscal, dig, transit, jobSites, status, hexIndex }
+  return { areas, wards, combined, fiscal, dig, transit, jobSites, network, status, hexIndex }
 }

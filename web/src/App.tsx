@@ -11,7 +11,7 @@ import { runDemoSimulation } from './simulation/simulate'
 import { MapView, type CameraCommand, type SiteLink } from './map/MapView'
 import { TopBar, Logo } from './components/TopBar'
 import { Sidebar } from './components/Sidebar'
-import { FindingBanner, HoverTooltip, LayerBadge, Legend, ResetButton } from './components/MapOverlays'
+import { FindingBanner, HoverTooltip, LayerBadge, Legend, NetworkToggle, ResetButton } from './components/MapOverlays'
 import { Inspector } from './components/Inspector'
 import { WhatIfPanel, type WhatIfSettings } from './components/WhatIfPanel'
 import { DemoCaptionBar, DemoOverlay } from './components/DemoOverlays'
@@ -38,6 +38,7 @@ function Workspace({ data }: { data: AppData }) {
     selected: null,
     panel: 'why',
     whatIf: { interventionId: 'night-bus', param: 30, scope: 'hex', preview: true },
+    net: { rail: true, bus: false },
   })
   const [camera, setCamera] = useState<CameraCommand>({ kind: 'fit', nonce: 0 })
   const [highlightWard, setHighlightWard] = useState<WardCode | null>(null)
@@ -127,6 +128,7 @@ function Workspace({ data }: { data: AppData }) {
       hexCount: Object.keys(data.hexIndex).length,
       siteCount: stats['1100']?.sites ?? data.jobSites.length,
       areaList: wardAreas.join(', '),
+      hasNetwork: Boolean(data.network),
     }
   }, [data, stats, wardAreas])
 
@@ -167,14 +169,15 @@ function Workspace({ data }: { data: AppData }) {
         <main className="relative min-w-0 flex-1 overflow-hidden bg-bg">
           <MapView
             data={data} colors={colors} selected={ui.selected} highlightWard={highlightWard}
-            camera={camera} links={links} dimmed={dimmed}
+            camera={camera} links={links} dimmed={dimmed} network={ui.net} time={ui.time}
             onHover={setHover} onSelect={onSelect} onBasemap={setBasemapOnline}
           />
           {ui.layer === 'transit'
             ? <FindingBanner data={data} time={ui.time} stats={stats[ui.time]} emphasis={emphasis} />
             : <LayerBadge layer={ui.layer} data={data} />}
-          <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} hexCount={layerHexCount} siteCount={stats['1100']?.sites ?? data.jobSites.length} />
+          <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} hexCount={layerHexCount} siteCount={stats['1100']?.sites ?? data.jobSites.length} network={data.network ? ui.net : null} />
           <ResetButton onClick={() => { setHighlightWard(null); moveCamera('fit') }} />
+          <NetworkToggle available={Boolean(data.network)} value={ui.net} onChange={(net) => setUI({ net })} />
           {!demo.running && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
           <DemoCaptionBar caption={demo.caption} />
         </main>

@@ -87,3 +87,11 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* station hover card */
+.net-popup .maplibregl-popup-content { background: #101722; border: 1px solid #263244; border-radius: 3px; padding: 7px 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.45); font-family: var(--font-sans); }
+.net-popup .maplibregl-popup-tip { display: none; }
+.net-popup .np-name { font-size: 12px; font-weight: 600; color: #E6EDF6; }
+.net-popup .np-sub { font-size: 10px; color: #6B7A8F; margin-top: 1px; }
+.net-popup .np-val { font: 500 11px/1.4 var(--font-mono); color: #43C98B; margin-top: 4px; }
+.net-popup .np-none { font: 500 11px/1.4 var(--font-mono); color: #EF5350; margin-top: 4px; }

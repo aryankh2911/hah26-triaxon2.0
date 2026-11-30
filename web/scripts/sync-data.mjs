@@ -17,6 +17,7 @@ const files = [
   ['data/out/layer_transit.json', 'layer_transit.json'],
   ['data/ref/demo_wards.geojson', 'demo_wards.geojson'],
   ['pipelines/transit/job_sites.csv', 'job_sites.csv'],
+  ['data/out/transit_network.geojson', 'transit_network.geojson'],
 ]
 
 let missing = 0

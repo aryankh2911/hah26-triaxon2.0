@@ -1,11 +1,11 @@
-import { FlaskConical, Maximize2 } from 'lucide-react'
+import { Bus, FlaskConical, Maximize2, TrainFront } from 'lucide-react'
 import type { AppData, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
 import { layerDef, legendFor, scoreFor } from '../layers/layers'
 import { CATEGORY_META, hexAccess, nearLabel, type NetworkStats } from '../transit/accessibility'
 import { areaName, pct, siteShort } from '../format'
 
-export function Legend({ layer, time, simulated, hexCount, siteCount }: { layer: LayerId; time: TimeKey; simulated: boolean; hexCount: number; siteCount: number }) {
+export function Legend({ layer, time, simulated, hexCount, siteCount, network }: { layer: LayerId; time: TimeKey; simulated: boolean; hexCount: number; siteCount: number; network: { rail: boolean; bus: boolean } | null }) {
   const lg = legendFor(layer, hexCount, siteCount)
   return (
     <div key={layer} className="anim-fade-up absolute left-4 bottom-4 z-10 w-[218px] rounded-[3px] border border-line bg-panel/92 backdrop-blur px-3 py-2.5">
@@ -23,6 +23,25 @@ export function Legend({ layer, time, simulated, hexCount, siteCount }: { layer:
         ))}
       </ul>
       <p className="mt-2 text-[9.5px] leading-snug text-ink-3">{lg.note}</p>
+      {network && (network.rail || network.bus) && (
+        <div className="mt-2.5 border-t border-line-soft pt-2">
+          <div className="flex items-baseline justify-between">
+            <span className="eyebrow !text-[9px]">Network</span>
+            <span className="font-mono text-[10px] text-ink-2">{TIME_LABEL[time]} ± 30 min</span>
+          </div>
+          <ul className="mt-1.5 flex flex-col gap-1 text-[10.5px] text-ink-2">
+            {network.rail && (
+              <>
+                <li className="flex items-center gap-2"><span className="flex gap-0.5"><i className="h-[3px] w-2 bg-[#EF4A27]" /><i className="h-[3px] w-2 bg-[#34B556]" /><i className="h-[3px] w-2 bg-[#00AEEF]" /></span>Rail &amp; metro, official colours</li>
+                <li className="flex items-center gap-2"><span className="flex w-[26px] gap-1"><i className="h-2 w-2 rounded-full border border-bg bg-white" /><i className="h-2 w-2 rounded-full border border-[#8592A6] bg-bg" /></span>Station: trains / none</li>
+              </>
+            )}
+            {network.bus && (
+              <li className="flex items-center gap-2"><span className="flex w-[26px] flex-col gap-[2px]"><i className="h-[3px] w-full bg-[#D5DEEA]" /><i className="h-px w-full bg-[#4A5568]" /></span>Bus: thicker = more buses/hr</li>
+            )}
+          </ul>
+        </div>
+      )}
       {simulated && (
         <p className="mt-1.5 flex items-center gap-1 text-[9.5px] font-semibold tracking-wider text-accent">
           <FlaskConical size={10} /> SHOWING WHAT-IF SIMULATION
@@ -149,6 +168,29 @@ function Badge({ tone, children }: { tone: 'warn' | 'muted'; children: React.Rea
         tone === 'warn' ? 'border-warn/40 bg-warn/10 text-warn' : 'border-line bg-panel text-ink-3'}`}>
         <FlaskConical size={12} /> {children}
       </div>
+    </div>
+  )
+}
+
+export function NetworkToggle({ available, value, onChange }: {
+  available: boolean
+  value: { rail: boolean; bus: boolean }
+  onChange: (v: { rail: boolean; bus: boolean }) => void
+}) {
+  const btn = (on: boolean) =>
+    `flex items-center gap-1.5 px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.08em] transition-colors disabled:opacity-40 ${
+      on ? 'bg-panel-2 text-ink' : 'text-ink-3 hover:text-ink-2'}`
+  return (
+    <div
+      className="absolute right-4 top-14 z-10 flex overflow-hidden rounded-[3px] border border-line bg-panel/92 backdrop-blur divide-x divide-line"
+      title={available ? 'Show the transit network' : 'Network map file not available (run export_network_map.py)'}
+    >
+      <button disabled={!available} aria-pressed={value.rail} onClick={() => onChange({ ...value, rail: !value.rail })} className={btn(value.rail && available)}>
+        <TrainFront size={11} /> RAIL &amp; METRO
+      </button>
+      <button disabled={!available} aria-pressed={value.bus} onClick={() => onChange({ ...value, bus: !value.bus })} className={btn(value.bus && available)}>
+        <Bus size={11} /> BUSES
+      </button>
     </div>
   )
 }

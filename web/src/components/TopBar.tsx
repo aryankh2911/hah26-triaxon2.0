@@ -16,9 +16,10 @@ interface Props {
 
 export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo }: Props) {
   const def = layerDef(layer)
-  const loaded = status.filter((s) => s.ok).length
+  const required = status.filter((s) => !s.optional)
+  const loaded = required.filter((s) => s.ok).length
   const stubs = status.filter((s) => s.ok && s.stub).length
-  const healthy = loaded === status.length
+  const healthy = loaded === required.length
   return (
     <header className="h-12 shrink-0 flex items-center border-b border-line bg-panel/95 px-4 gap-5 relative z-20">
       <div className="flex items-center gap-3 min-w-0">
@@ -51,7 +52,7 @@ export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning,
       <Field label="System" align="right">
         <span className="flex items-center gap-1.5 text-[11px] text-ink-2">
           <span className={`h-1.5 w-1.5 rounded-full ${healthy ? 'bg-good' : 'bg-warn'}`} />
-          <span className="num">{loaded}/{status.length} feeds</span>
+          <span className="num">{loaded}/{required.length} feeds</span>
           {stubs > 0 && <span className="text-warn">· {stubs} placeholder</span>}
           {basemapOnline === false && <span className="text-ink-3">· offline basemap</span>}
         </span>

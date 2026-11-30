@@ -21,6 +21,8 @@ export interface DemoUI {
   selected: string | null
   panel: Panel
   whatIf: WhatIfSettings
+  /** transit network overlay on the map */
+  net: { rail: boolean; bus: boolean }
 }
 
 export interface DemoActions {
@@ -48,6 +50,7 @@ export interface DemoFacts {
   siteCount: number
   /** short area names, e.g. "Andheri East, Kurla, Govandi / Mankhurd" */
   areaList: string
+  hasNetwork: boolean
 }
 
 class Aborted extends Error {}
@@ -99,10 +102,10 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
         },
         {
           title: "People's time · 11:00", body: F.middayMedian != null ? `At midday every job site is reachable. A typical trip takes ${Math.round(F.middayMedian)} minutes.` : 'At midday, the network works.', ms: 3200,
-          run: () => a.setUI({ layer: 'transit', time: '1100' }),
+          run: () => a.setUI({ layer: 'transit', time: '1100', net: { rail: true, bus: F.hasNetwork } }),
         },
         {
-          title: 'Now the night shift: 00:30', body: `Same city, same ${F.siteCount} job sites — hospitals, the airport, IT parks, BKC.`, ms: 2600,
+          title: 'Now the night shift: 00:30', body: F.hasNetwork ? `Same ${F.siteCount} job sites. Watch the buses thin out and the stations go dark.` : `Same city, same ${F.siteCount} job sites — hospitals, the airport, IT parks, BKC.`, ms: 2600,
           run: () => a.setUI({ layer: 'transit', time: '0030' }),
         },
         {

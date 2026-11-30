@@ -1,5 +1,5 @@
 // Shared types. Mirrors the team data contract in CLAUDE.md.
-import type { Feature, FeatureCollection, MultiPolygon, Polygon } from 'geojson'
+import type { Feature, FeatureCollection, Geometry, MultiPolygon, Polygon } from 'geojson'
 
 export type LayerId = 'combined' | 'fiscal' | 'dig' | 'transit'
 export type TimeKey = '0500' | '1100' | '0030'
@@ -63,7 +63,7 @@ export interface JobSite {
   coordSource: string
 }
 
-export type DataKey = 'areas' | 'wards' | 'combined' | 'fiscal' | 'dig' | 'transit' | 'jobSites'
+export type DataKey = 'areas' | 'wards' | 'combined' | 'fiscal' | 'dig' | 'transit' | 'jobSites' | 'network'
 
 export interface DataStatus {
   key: DataKey
@@ -72,6 +72,8 @@ export interface DataStatus {
   ok: boolean
   stub: boolean
   simulated: boolean
+  /** nice to have: the app works fully without it */
+  optional?: boolean
   error?: string
 }
 
@@ -83,6 +85,8 @@ export interface AppData {
   dig: LayerFile | null
   transit: LayerFile<TransitMetrics> | null
   jobSites: JobSite[]
+  /** optional map file from the transit pipeline: rail/metro lines, stations, bus segments */
+  network: NetworkCollection | null
   status: DataStatus[]
   /** h3_id → ward / label / population / centroid, built from areas.geojson */
   hexIndex: Record<string, HexInfo>
@@ -98,3 +102,16 @@ export interface HexInfo {
   /** true when the hex comes from a layer file but is not yet in areas.geojson (geometry from its H3 id) */
   derived: boolean
 }
+
+export type NetworkKind = 'rail' | 'metro' | 'station' | 'bus'
+export interface NetworkProps {
+  kind: NetworkKind
+  name?: string
+  short?: string
+  color?: string
+  mode?: 'rail' | 'metro'
+  dep_0500?: number
+  dep_1100?: number
+  dep_0030?: number
+}
+export type NetworkCollection = FeatureCollection<Geometry, NetworkProps>

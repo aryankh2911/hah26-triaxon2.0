@@ -1,4 +1,4 @@
-import { AlertTriangle, Banknote, Clock3, Construction, Database, Layers } from 'lucide-react'
+import { AlertTriangle, Banknote, Bus, Clock3, Construction, Database, Footprints, Layers, TrainFront, TramFront } from 'lucide-react'
 import type { AppData, DataStatus, LayerId, TimeKey } from '../types'
 import { TIMES, TIME_LABEL } from '../types'
 import { LAYERS } from '../layers/layers'
@@ -79,14 +79,24 @@ export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }:
                 <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${!s.ok ? 'bg-ink-3' : s.stub ? 'bg-warn' : 'bg-good'}`} />
                 <span className={s.ok ? 'text-ink-2' : 'text-ink-3 line-through'}>{s.label}</span>
                 <span className="ml-auto font-mono text-[9.5px] text-ink-3">
-                  {!s.ok ? 'missing' : s.stub ? 'stub' : s.simulated ? 'simulated' : 'live'}
+                  {!s.ok ? (s.optional ? 'not loaded' : 'missing') : s.stub ? 'stub' : s.simulated ? 'simulated' : 'live'}
                 </span>
               </li>
             ))}
           </ul>
+          <div className="mt-3">
+            <div className="eyebrow !text-[9px] mb-1.5">Modelled transit network</div>
+            <ul className="flex flex-col gap-1 text-[11px] text-ink-2">
+              <li className="flex items-center gap-2"><TrainFront size={11} className="text-ink-3" />Suburban rail: Western, Central, Harbour</li>
+              <li className="flex items-center gap-2"><TramFront size={11} className="text-ink-3" />Metro 1, 2A, 2B, 3, 7, 9</li>
+              <li className="flex items-center gap-2"><Bus size={11} className="text-ink-3" />BEST · NMMT · TMT · KDMT buses</li>
+              <li className="flex items-center gap-2"><Footprints size={11} className="text-ink-3" />Walk up to 1.2 km to and from stops</li>
+            </ul>
+            <p className="mt-1.5 text-[10px] leading-snug text-ink-3">Same network for every hexagon. Metro 2A/2B/7/9 frequencies between first and last train are estimates.</p>
+          </div>
           <p className="mt-2 flex gap-1.5 text-[10px] leading-snug text-ink-3">
             <Database size={11} className="mt-px shrink-0" />
-            Read-only from data/out. Transit: community GTFS (rail, metro, BEST bus), CSA routing.
+            Read-only from data/out. Community GTFS timetables, connection-scan routing.
           </p>
         </Section>
       </div>

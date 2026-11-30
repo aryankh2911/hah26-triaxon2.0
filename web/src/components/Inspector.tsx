@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ArrowRight, Bus, CircleSlash, MapPin, MousePointerClick, TrainFront, TramFront, Footprints } from 'lucide-react'
+import { ArrowRight, CircleSlash, MapPin, MousePointerClick } from 'lucide-react'
 import type { AppData, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
 import { LAYERS, layerDef, scoreFor } from '../layers/layers'
@@ -171,16 +171,6 @@ function TransitBlock({ data, selected, time }: { data: AppData; selected: strin
           })}
         </ul>
       </div>
-      <div className="mt-3">
-        <div className="mb-1.5 text-[10px] font-semibold tracking-[0.12em] text-ink-3">MODELLED NETWORK (ALL HEXES)</div>
-        <div className="flex flex-wrap gap-1.5">
-          <Mode icon={<TrainFront size={11} />} label="Suburban rail" />
-          <Mode icon={<TramFront size={11} />} label="Metro" />
-          <Mode icon={<Bus size={11} />} label="BEST · NMMT · TMT · KDMT bus" />
-          <Mode icon={<Footprints size={11} />} label="Walk ≤ 1.2 km" />
-        </div>
-        <p className="mt-1.5 text-[9.5px] leading-snug text-ink-3">Per-hex mode split isn't in the transit output yet. Metro 2A/2B/7/9 headways are draft values.</p>
-      </div>
     </Block>
   )
 }
@@ -318,10 +308,6 @@ function Metric({ k, v, sub, color }: { k: string; v: string; sub?: string; colo
     </div>
   )
 }
-
-const Mode = ({ icon, label }: { icon: ReactNode; label: string }) => (
-  <span className="flex items-center gap-1 rounded-[2px] border border-line bg-panel-2 px-1.5 py-0.5 text-[10px] text-ink-2">{icon}{label}</span>
-)
 
 function EmptyState() {
   return (
