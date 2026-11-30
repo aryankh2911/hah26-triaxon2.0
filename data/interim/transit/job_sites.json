@@ -1,0 +1,155 @@
+[
+ {
+  "name": "CSMIA Terminal 2 (Sahar)",
+  "category": "airport",
+  "lat": 19.0969906,
+  "lon": 72.8739312,
+  "osm": "way/315613914",
+  "osm_name": "Terminal 2",
+  "workers_hint": "large"
+ },
+ {
+  "name": "CSMIA Terminal 1 (Santacruz)",
+  "category": "airport",
+  "lat": 19.0928059,
+  "lon": 72.8546494,
+  "osm": "way/61569813",
+  "osm_name": "Terminal 1",
+  "workers_hint": "medium"
+ },
+ {
+  "name": "Tata Memorial Hospital (Parel)",
+  "category": "hospital",
+  "lat": 19.004984,
+  "lon": 72.8432125,
+  "osm": "node/7052388277",
+  "osm_name": "Tata Memorial Hospital",
+  "workers_hint": "large"
+ },
+ {
+  "name": "Sion Hospital (LTMGH)",
+  "category": "hospital",
+  "lat": 19.0750197,
+  "lon": 72.8356392,
+  "osm": "node/4352387478",
+  "osm_name": "Ramakrishna Mission Hospital, Mumbai",
+  "workers_hint": "large"
+ },
+ {
+  "name": "Nair Hospital",
+  "category": "hospital",
+  "lat": 18.971194,
+  "lon": 72.820968,
+  "osm": "node/7225067213",
+  "osm_name": "Nair Hospital Dental College",
+  "workers_hint": "large"
+ },
+ {
+  "name": "Cooper Hospital (Juhu)",
+  "category": "hospital",
+  "lat": 19.1078504,
+  "lon": 72.8359866,
+  "osm": "node/6881057808",
+  "osm_name": "Dr. R. N. Cooper General Hospital Blood Bank",
+  "workers_hint": "large"
+ },
+ {
+  "name": "JJ Hospital (Byculla)",
+  "category": "hospital",
+  "lat": 18.9638574,
+  "lon": 72.8347891,
+  "osm": "way/803325198",
+  "osm_name": "J. J. Hospital",
+  "workers_hint": "large"
+ },
+ {
+  "name": "Holy Spirit Hospital (Andheri E)",
+  "category": "hospital",
+  "lat": 19.1283301,
+  "lon": 72.8662054,
+  "osm": "way/152357350",
+  "osm_name": "Holy Spirit Hospital",
+  "workers_hint": "medium"
+ },
+ {
+  "name": "Hiranandani Hospital (Powai)",
+  "category": "hospital",
+  "lat": 19.252597,
+  "lon": 72.980106,
+  "osm": "way/352774599",
+  "osm_name": "Hiranandani Hospital",
+  "workers_hint": "medium"
+ },
+ {
+  "name": "Kurla Bhabha Hospital",
+  "category": "hospital",
+  "lat": 19.0708455,
+  "lon": 72.878112,
+  "osm": "node/9215480148",
+  "osm_name": "Bhabha Hospital",
+  "workers_hint": "medium"
+ },
+ {
+  "name": "Lilavati Hospital (Bandra)",
+  "category": "hospital",
+  "lat": 19.0509752,
+  "lon": 72.8291666,
+  "osm": "way/31144296",
+  "osm_name": "Lilavati Hospital and Research Centre",
+  "workers_hint": "medium"
+ },
+ {
+  "name": "Hinduja Hospital (Mahim)",
+  "category": "hospital",
+  "lat": 19.0679055,
+  "lon": 72.8353534,
+  "osm": "node/7072837154",
+  "osm_name": "Hinduja Healthcare",
+  "workers_hint": "medium"
+ },
+ {
+  "name": "SEEPZ (Andheri E)",
+  "category": "industrial",
+  "lat": 19.130575,
+  "lon": 72.8749683,
+  "osm": "way/668257449",
+  "osm_name": "SEEPZ Village Bus Stn(Temporary)",
+  "workers_hint": "large"
+ },
+ {
+  "name": "Marol MIDC (Andheri E)",
+  "category": "industrial",
+  "lat": 19.0614859,
+  "lon": 73.1161392,
+  "osm": "node/968909519",
+  "osm_name": "MIDC Taloja",
+  "workers_hint": "large"
+ },
+ {
+  "name": "Bandra Kurla Complex",
+  "category": "office",
+  "lat": 19.067115,
+  "lon": 72.8657245,
+  "osm": "node/1640262758",
+  "osm_name": "Bandra Kurla Complex",
+  "workers_hint": "large"
+ },
+ {
+  "name": "Hiranandani Gardens (Powai)",
+  "category": "office",
+  "lat": 19.1183882,
+  "lon": 72.911464,
+  "osm": "node/10263176449",
+  "osm_name": "Hiranandani Gardens",
+  "workers_hint": "large"
+ },
+ {
+  "name": "The Leela (Sahar)",
+  "category": "hotel",
+  "lat": 19.1065748,
+  "lon": 72.8761199,
+  "osm": "node/245671372",
+  "osm_name": "Leela Kempinski",
+  "workers_hint": "medium"
+ }
+]
