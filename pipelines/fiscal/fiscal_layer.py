@@ -97,10 +97,16 @@ def buildings_by_hex(hexes):
     b["use"] = b.btype.map(C.USE_CLASS).fillna("residential")
     b["carpet_m2"] = b.footprint_m2 * b.levels * C.CARPET_TO_GROSS
 
-    inf = gpd.read_file(C.RAW / "informal.gpkg")
-    if len(inf):
-        hit = gpd.sjoin(b[["geometry"]], inf.to_crs(METRIC_CRS), predicate="intersects").index.unique()
+    # Informal housing: OSM-tagged areas + SRA slum clusters (if fetched). Centroid inside → informal.
+    polys = [gpd.read_file(p).to_crs(METRIC_CRS)[["geometry"]]
+             for p in (C.RAW / "informal.gpkg", C.RAW / "slum_clusters.gpkg") if p.exists()]
+    polys = [p for p in polys if len(p)]
+    if polys:
+        inf = pd.concat(polys, ignore_index=True)
+        pts = gpd.GeoDataFrame(geometry=b.geometry.representative_point(), crs=METRIC_CRS)
+        hit = gpd.sjoin(pts, inf, predicate="within").index.unique()
         b.loc[hit, "informal"] = True
+        b.loc[hit, "use"] = "residential"
 
     rates = pd.read_csv(C.HERE / "property_rates.csv")
     rg = gpd.GeoDataFrame(rates, geometry=gpd.points_from_xy(rates.lon, rates.lat), crs=4326).to_crs(METRIC_CRS)
@@ -110,7 +116,9 @@ def buildings_by_hex(hexes):
     b["locality"] = near.locality
     mult = b.use.map({"residential": 1.0, "commercial": C.COMMERCIAL_RATE_MULT, "industrial": C.INDUSTRIAL_RATE_MULT})
     b["cv_inr"] = b.carpet_m2 * b.rr * mult
-    b["tax_inr"] = b.cv_inr * b.use.map(C.EFFECTIVE_TAX_RATE) * np.where(b.informal, C.INFORMAL_TAXED_SHARE, 1.0)
+    exempt = np.where(b.use == "residential", 1 - C.RESIDENTIAL_EXEMPT_TAX_SHARE, 1.0)
+    b["tax_inr"] = (b.cv_inr * b.use.map(C.EFFECTIVE_TAX_RATE) * exempt
+                    * np.where(b.informal, C.INFORMAL_TAXED_SHARE, 1.0))
     b["h3_id"] = to_hex(cent.geometry)
     b = b[b.h3_id.isin(hexes.index)]
     agg = b.groupby("h3_id").agg(n_buildings=("tax_inr", "size"), footprint_m2=("footprint_m2", "sum"),
@@ -131,12 +139,23 @@ def main():
     df[num] = df[num].fillna(0)
     df["ha"] = df.area_m2 / 10_000
     # Calibrate: scale each ward's modelled tax so it sums to BMC's actual collection (if entered).
+    # Wards without a figure get the mean scale factor of the wards that have one ("inferred").
     df["calibrated"] = False
-    for ward, crore in C.WARD_TAX_COLLECTION_CR.items():
+    df["calibration"] = "none"
+    modelled = df.groupby("ward").tax_inr.sum()
+    factors = {w: cr * 1e7 / modelled[w] for w, cr in C.WARD_TAX_COLLECTION_CR.items()
+               if cr and modelled.get(w, 0) > 0}
+    print("calibration (actual ÷ modelled):", {w: round(f, 2) for w, f in factors.items()})
+    for ward in df.ward.unique():
         m = df.ward == ward
-        if crore and df.loc[m, "tax_inr"].sum() > 0:
-            df.loc[m, "tax_inr"] *= crore * 1e7 / df.loc[m, "tax_inr"].sum()
-            df.loc[m, "calibrated"] = True
+        if ward in factors:
+            df.loc[m, "tax_inr"] *= factors[ward]
+            df.loc[m, ["calibrated", "calibration"]] = [True, "ward collection"]
+        elif factors:
+            df.loc[m, "tax_inr"] *= float(np.mean(list(factors.values())))
+            df.loc[m, ["calibrated", "calibration"]] = [True, "inferred from other wards"]
+    if factors:
+        print("ward tax after calibration, ₹ cr:", (df.groupby("ward").tax_inr.sum() / 1e7).round(0).to_dict())
     df["tax_lakh"] = df.tax_inr / 1e5
     df["coverage"] = df.footprint_m2 / df.area_m2
     df["ratio"] = np.where(df.tax_lakh > 0, df.upkeep_lakh / df.tax_lakh.clip(lower=1e-6), RATIO_CAP).clip(max=RATIO_CAP)
@@ -171,7 +190,7 @@ def main():
         out[hid] = {
             "score": int(r.score),
             "metrics": {
-                "simulated": False, "estimate": True, "tax_calibrated": bool(r.calibrated),
+                "simulated": False, "estimate": True, "tax_calibrated": bool(r.calibrated), "calibration": r.calibration,
                 "lane_km": round(r.lane_km, 2),
                 "road_upkeep_inr_per_ha": int(r.upkeep_lakh * 1e5 / r.ha),
                 "tax_yield_inr_per_ha": int(r.tax_inr / r.ha),
@@ -183,8 +202,8 @@ def main():
                 "informal_floor_share": round(float(informal_share), 3),
                 "buildings_source": source,
                 "nearest_rate_locality": r.locality if isinstance(r.locality, str) else "",
-                "rates_status": "placeholder",
-                "sources": {"upkeep": C.UPKEEP_SOURCE, "tax": C.TAX_SOURCE},
+                "rates_status": "secondary-source ranges, verify on IGR",
+                "sources": {"upkeep": C.UPKEEP_SOURCE, "tax": C.TAX_SOURCE, "calibration": C.WARD_TAX_SOURCE},
             },
             "reasons": reasons,
         }

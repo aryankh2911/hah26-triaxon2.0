@@ -1,18 +1,18 @@
 locality,ward,lat,lon,rr_inr_per_sqm,status,source_note
-Bandra Kurla Complex,H/E,19.0660,72.8650,350000,placeholder,replace with IGR Ready Reckoner 2025-26 (residential flat rate for the zone)
-Bandra East (Kherwadi),H/E,19.0590,72.8460,220000,placeholder,
-Kalina / Santacruz East,H/E,19.0780,72.8600,200000,placeholder,
-Vakola,H/E,19.0800,72.8520,160000,placeholder,
-Vile Parle East,K/E,19.1000,72.8500,210000,placeholder,
-Andheri East (station),K/E,19.1170,72.8530,170000,placeholder,
-Chakala,K/E,19.1110,72.8650,175000,placeholder,
-Sahar,K/E,19.1000,72.8700,150000,placeholder,
-Marol,K/E,19.1150,72.8810,150000,placeholder,
-SEEPZ / MIDC,K/E,19.1250,72.8720,130000,placeholder,
-Jogeshwari East,K/E,19.1380,72.8580,140000,placeholder,
-Kurla West,L,19.0720,72.8790,120000,placeholder,
-Kurla station area,L,19.0650,72.8800,125000,placeholder,
-Jarimari,L,19.0900,72.8800,95000,placeholder,
-Saki Naka,L,19.1030,72.8880,110000,placeholder,
-Asalpha,L,19.0950,72.8950,100000,placeholder,
-Chandivali,L,19.1100,72.9000,140000,placeholder,
+Bandra Kurla Complex,H/E,19.0660,72.8650,290000,secondary range,Bandra East flats ₹1.11-2.90 L/m² (Bajaj Finserv / StockLens); BKC at top of range. Verify on IGR
+Bandra East (Kherwadi),H/E,19.0590,72.8460,200000,secondary range,Bandra East ₹1.11-2.90 L/m²
+Kalina / Santacruz East,H/E,19.0780,72.8600,180000,estimate,no published figure found; between Bandra E and Vile Parle E
+Vakola,H/E,19.0800,72.8520,150000,estimate,no published figure found
+Vile Parle East,K/E,19.1000,72.8500,200000,estimate,no published figure found; near upper Andheri E range
+Andheri East (station),K/E,19.1170,72.8530,190000,secondary range,Andheri East flats ₹1.14-2.44 L/m² (Bajaj Finserv)
+Chakala,K/E,19.1110,72.8650,180000,secondary range,Andheri East ₹1.14-2.44 L/m²
+Sahar,K/E,19.1000,72.8700,160000,secondary range,Andheri East ₹1.14-2.44 L/m²
+Marol,K/E,19.1150,72.8810,150000,secondary range,Andheri East ₹1.14-2.44 L/m²
+SEEPZ / MIDC,K/E,19.1250,72.8720,130000,secondary range,Andheri East ₹1.14-2.44 L/m² (lower end)
+Jogeshwari East,K/E,19.1380,72.8580,140000,estimate,no published figure found
+Kurla West,L,19.0720,72.8790,110000,secondary range,Kurla ₹0.90-1.20 L/m² (Ghar.tv 2025-26)
+Kurla station area,L,19.0650,72.8800,115000,secondary range,Kurla ₹0.90-1.20 L/m²
+Jarimari,L,19.0900,72.8800,90000,secondary range,Kurla ₹0.90-1.20 L/m² (lower end)
+Saki Naka,L,19.1030,72.8880,120000,secondary range,Andheri-Kurla Road ₹1.08-1.58 L/m² (Bajaj Finserv)
+Asalpha,L,19.0950,72.8950,95000,estimate,no published figure found; near Kurla lower range
+Chandivali,L,19.1100,72.9000,130000,estimate,"no published figure found; newer towers, above Kurla range"

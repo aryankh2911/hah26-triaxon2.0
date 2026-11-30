@@ -23,14 +23,16 @@ DEFAULT_LANES = {
     "unclassified": 2, "residential": 2, "living_street": 1, "service": 1, "road": 2,
 }
 # Annualised upkeep, INR lakh per lane-km per year.
-# Derivation (VERIFY): BMC's 2023 concretisation contracts were reported at roughly ₹6,000 crore
-# for ~400 km (≈ ₹15 crore per road-km). ÷ ~4 lanes ≈ ₹3.8 crore per lane-km, over a ~25-year
-# life ≈ ₹15 lakh per lane-km per year for a major road. Minor roads are scaled down.
+# Derivation: BMC's 2023 concretisation contract was ₹6,080 crore (incl. 18% GST) for 397 km
+# (Free Press Journal) ≈ ₹15.3 crore per road-km. ÷ ~4 lanes ≈ ₹3.8 crore per lane-km, over a
+# ~25-year concrete-road life ≈ ₹15 lakh per lane-km per year for a major road. Minor roads are
+# scaled down (assumption).
 UPKEEP_LAKH_PER_LANE_KM = {
     "motorway": 18, "trunk": 18, "primary": 15, "secondary": 12, "tertiary": 10,
     "unclassified": 6, "residential": 6, "living_street": 4, "service": 3, "road": 6,
 }
-UPKEEP_SOURCE = "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY."
+UPKEEP_SOURCE = ("BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) "
+                 "≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed")
 
 # ---------------------------------------------------------------- buildings / property tax
 # Default floors when OSM has no `building:levels` tag.
@@ -52,6 +54,10 @@ EFFECTIVE_TAX_RATE = {"residential": 0.005, "commercial": 0.012, "industrial": 0
 # Commercial capital value relative to the residential Ready Reckoner rate (placeholder).
 COMMERCIAL_RATE_MULT = 1.4
 INDUSTRIAL_RATE_MULT = 0.8
+# Flats ≤ 500 sq ft are exempt from property tax (since 2022). ~14.98 lakh units; BMC estimates the
+# loss at ~₹400 cr/yr against ₹7,611 cr collected (FY26) → ≈ 5% of potential city-wide tax, and
+# roughly 10% of the residential part. Applied as a cut to residential tax (assumption).
+RESIDENTIAL_EXEMPT_TAX_SHARE = 0.10
 # Floor area inside OSM-tagged informal settlements is treated as untaxed.
 INFORMAL_TAXED_SHARE = 0.0
 
@@ -61,9 +67,10 @@ BUILDINGS_SOURCE = "open_buildings"  # or "osm"
 FOOTPRINT_LEVELS = [(40, 1), (120, 2), (400, 4), (1500, 6), (float("inf"), 4)]
 # Tiny footprints in Mumbai are overwhelmingly slum structures → treated as informal (untaxed).
 SMALL_FOOTPRINT_INFORMAL_M2 = 40
-# BMC's actual annual property-tax collection per ward, ₹ crore (fill from BMC budget / ward data).
-# When set, modelled tax in that ward is scaled to match, and reasons quote absolute ₹.
-# Uncalibrated, the model overstates tax (≈₹40 cr/hex vs a city average near ₹1 cr/hex),
-# mainly because the ≤500 sq ft exemption and low effective rates aren't modelled.
-WARD_TAX_COLLECTION_CR = {"K/E": None, "H/E": None, "L": None}
+# BMC's actual property-tax collection per ward, ₹ crore, FY 2025-26 (TechStory, citing BMC).
+# Modelled tax in each ward is scaled to match. A ward set to None gets the average scale factor
+# of the wards that have figures (marked "inferred").
+# L ward: no published figure found yet — fill it in when you find one.
+WARD_TAX_COLLECTION_CR = {"K/E": 719.23, "H/E": 577.78, "L": None}
+WARD_TAX_SOURCE = "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
 TAX_SOURCE ="Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
