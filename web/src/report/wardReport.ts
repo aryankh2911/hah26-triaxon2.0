@@ -55,7 +55,11 @@ export function buildWardReport(data: AppData, ward: string): string {
   const fix = wardFixList(data, ward, iv, 30, 5)
   const briefing = data.briefings?.wards[ward]
   const digStub = hexes.some((h) => (data.dig?.[h.h3_id]?.metrics as Record<string, unknown> | undefined)?.stub)
-  const digHexes = hexes.filter((h) => data.dig?.[h.h3_id]).length
+  // only entries with real (or simulated) roadworks data; a no_data entry means "unknown", not covered
+  const digHexes = hexes.filter((h) => {
+    const r = data.dig?.[h.h3_id]
+    return r && !(r.metrics as Record<string, unknown> | undefined)?.no_data
+  }).length
   const today = new Date().toISOString().slice(0, 10)
 
   const row = (k: string, v: string, note = '') => `<tr><th>${esc(k)}</th><td>${v}</td><td class="note">${esc(note)}</td></tr>`
@@ -63,7 +67,7 @@ export function buildWardReport(data: AppData, ward: string): string {
   if (!bills.length) gaps.push('Money: no fiscal estimate for this ward yet (tax collections, land rates and population needed).')
   if (!population) gaps.push('Population: not yet estimated for this ward.')
   if (digStub) gaps.push('Disruption: placeholder numbers only; real roadworks data not yet collected.')
-  else if (!digHexes) gaps.push('Disruption: no roadworks data for this ward yet.')
+  else if (!digHexes) gaps.push("Disruption: no roadworks data for this ward. Real permit data is not public, and the team simulates permits only for the first three wards, so this layer is left blank here instead of invented.")
   else if (digHexes < hexes.length) gaps.push(`Disruption: roadworks data covers ${digHexes} of ${hexes.length} hexagons so far.`)
   if (incomplete) gaps.push(`Money: ${incomplete} of ${bills.length} hexagons have an incomplete bill (a layer hasn't covered them yet), so the bill total is a minimum.`)
   if (noStop) gaps.push(`${noStop} hexagons have no transit stop within 1.2 km in the timetable data (often uninhabited land; some may be gaps in the bus feed) and are left out of the figures.`)
