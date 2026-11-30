@@ -5,6 +5,7 @@ interface Msg { role: 'user' | 'assistant'; content: string; tools?: string[]; n
 
 const SAMPLES = [
   'What is being dug near Kurla in January?',
+  'Which roads in Mankhurd are in BMC tenders, and does it flood there?',
   'Why is LBS Marg dug so many times?',
   'Can MGL dig 90 Feet Road from 2 April for 30 days?',
   'माझ्या भागात, अंधेरी पूर्वमध्ये खोदकाम कुठे आहे?',

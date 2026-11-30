@@ -99,7 +99,7 @@ The app is a static site (`web/dist`). Build settings live in `web/vercel.json`.
    `prebuild` step copies `../data/out` into `public/data`, so the build fails or ships without data if it's off.
 3. Node.js: the newest version offered (20+). Deploy. Pushes to `main` redeploy production; PRs get preview URLs.
 - CLI: run `vercel` / `vercel --prod` from the **repo root** (not `web/`), so `data/out` is uploaded too.
-- The **Ask Dig Once** chat (`/api/chat`, `server/chat.mjs`) isn't part of the static build; on Vercel the panel shows
-  as offline. Running it there means porting it to a Vercel Function and setting `ANTHROPIC_API_KEY` as a server-side
-  environment variable (never `VITE_…`, which would expose it in the browser).
+- The **Ask Dig Once** chat runs on Vercel as a function (`web/api/chat.mjs`, same core as the local
+  `server/chat.mjs`). Without a key it answers offline from the same tools. For AI answers, set `ANTHROPIC_API_KEY` as a
+  server-side environment variable in the Vercel project (never `VITE_…`, which would expose it in the browser).
 - A production URL is public; use Deployment Protection if only the team and judges should see it.
