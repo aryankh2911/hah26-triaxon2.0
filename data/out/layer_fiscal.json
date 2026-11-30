@@ -1,1108 +1,2055 @@
 {
  "88608b0b39fffff": {
-  "score": 34,
+  "score": 71,
   "metrics": {
-   "tax_yield_inr_per_ha": 1671241,
-   "road_upkeep_inr_per_ha": 403445,
-   "lane_km": 29.6,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 20.53,
+   "road_upkeep_inr_per_ha": 296539,
+   "tax_yield_inr_per_ha": 1793481,
+   "upkeep_to_tax_ratio": 0.17,
+   "tax_inr_per_lane_km": 5880821,
+   "tax_per_lane_km_vs_median": 0.71,
+   "building_floor_area_m2": 144720,
+   "osm_building_coverage": 0.093,
+   "nearest_rate_locality": "Vakola",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹59L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 17% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b43fffff": {
-  "score": 53,
+  "score": 78,
   "metrics": {
-   "tax_yield_inr_per_ha": 632952,
-   "road_upkeep_inr_per_ha": 575435,
-   "lane_km": 19.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 15.57,
+   "road_upkeep_inr_per_ha": 272818,
+   "tax_yield_inr_per_ha": 1241175,
+   "upkeep_to_tax_ratio": 0.22,
+   "tax_inr_per_lane_km": 5370088,
+   "tax_per_lane_km_vs_median": 0.65,
+   "building_floor_area_m2": 49101,
+   "osm_building_coverage": 0.032,
+   "nearest_rate_locality": "Bandra Kurla Complex",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹54L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 22% of its property tax (16 lane-km, mostly primary); water, sewers and drains come on top",
+   "Only 3% of this area has buildings mapped in OSM, so the estimate is uncertain"
   ]
  },
  "88608b0b57fffff": {
-  "score": 52,
+  "score": 84,
   "metrics": {
-   "tax_yield_inr_per_ha": 795056,
-   "road_upkeep_inr_per_ha": 319684,
-   "lane_km": 20.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 22.0,
+   "road_upkeep_inr_per_ha": 515514,
+   "tax_yield_inr_per_ha": 1502645,
+   "upkeep_to_tax_ratio": 0.34,
+   "tax_inr_per_lane_km": 4598925,
+   "tax_per_lane_km_vs_median": 0.56,
+   "building_floor_area_m2": 91973,
+   "osm_building_coverage": 0.061,
+   "nearest_rate_locality": "Bandra East (Kherwadi)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹46L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 34% of its property tax (22 lane-km, mostly motorway); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b6bfffff": {
-  "score": 82,
+  "score": 46,
   "metrics": {
-   "tax_yield_inr_per_ha": 1381645,
-   "road_upkeep_inr_per_ha": 279451,
-   "lane_km": 17.0,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 23.12,
+   "road_upkeep_inr_per_ha": 386710,
+   "tax_yield_inr_per_ha": 2977309,
+   "upkeep_to_tax_ratio": 0.13,
+   "tax_inr_per_lane_km": 8671924,
+   "tax_per_lane_km_vs_median": 1.05,
+   "building_floor_area_m2": 151580,
+   "osm_building_coverage": 0.1,
+   "nearest_rate_locality": "Kurla station area",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹87L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 13% of its property tax (23 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b03fffff": {
-  "score": 64,
+  "score": 66,
   "metrics": {
-   "tax_yield_inr_per_ha": 845775,
-   "road_upkeep_inr_per_ha": 383060,
-   "lane_km": 29.7,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 35.63,
+   "road_upkeep_inr_per_ha": 599875,
+   "tax_yield_inr_per_ha": 3250606,
+   "upkeep_to_tax_ratio": 0.18,
+   "tax_inr_per_lane_km": 6141882,
+   "tax_per_lane_km_vs_median": 0.74,
+   "building_floor_area_m2": 199684,
+   "osm_building_coverage": 0.127,
+   "nearest_rate_locality": "Bandra East (Kherwadi)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹61L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 18% of its property tax (36 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b0dfffff": {
-  "score": 92,
+  "score": 4,
   "metrics": {
-   "tax_yield_inr_per_ha": 730070,
-   "road_upkeep_inr_per_ha": 158655,
-   "lane_km": 8.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 22.15,
+   "road_upkeep_inr_per_ha": 376649,
+   "tax_yield_inr_per_ha": 11127438,
+   "upkeep_to_tax_ratio": 0.03,
+   "tax_inr_per_lane_km": 33827466,
+   "tax_per_lane_km_vs_median": 4.09,
+   "building_floor_area_m2": 428207,
+   "osm_building_coverage": 0.187,
+   "nearest_rate_locality": "Bandra Kurla Complex",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹338L property tax per lane-km of road it needs, 4.1× the demo-area median",
+   "Roads alone cost ≈ 3% of its property tax (22 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b2bfffff": {
-  "score": 56,
+  "score": 37,
   "metrics": {
-   "tax_yield_inr_per_ha": 611493,
-   "road_upkeep_inr_per_ha": 169403,
-   "lane_km": 7.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 20.89,
+   "road_upkeep_inr_per_ha": 257608,
+   "tax_yield_inr_per_ha": 3056094,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 9850679,
+   "tax_per_lane_km_vs_median": 1.19,
+   "building_floor_area_m2": 243350,
+   "osm_building_coverage": 0.158,
+   "nearest_rate_locality": "Vakola",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹99L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b35fffff": {
-  "score": 32,
+  "score": 41,
   "metrics": {
-   "tax_yield_inr_per_ha": 1424554,
-   "road_upkeep_inr_per_ha": 623481,
-   "lane_km": 13.1,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 18.58,
+   "road_upkeep_inr_per_ha": 279524,
+   "tax_yield_inr_per_ha": 2529241,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 9159733,
+   "tax_per_lane_km_vs_median": 1.11,
+   "building_floor_area_m2": 205285,
+   "osm_building_coverage": 0.135,
+   "nearest_rate_locality": "Vakola",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹92L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (19 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b07fffff": {
-  "score": 23,
+  "score": 91,
   "metrics": {
-   "tax_yield_inr_per_ha": 605493,
-   "road_upkeep_inr_per_ha": 246413,
-   "lane_km": 8.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 24.45,
+   "road_upkeep_inr_per_ha": 464291,
+   "tax_yield_inr_per_ha": 1296544,
+   "upkeep_to_tax_ratio": 0.36,
+   "tax_inr_per_lane_km": 3570395,
+   "tax_per_lane_km_vs_median": 0.43,
+   "building_floor_area_m2": 109109,
+   "osm_building_coverage": 0.072,
+   "nearest_rate_locality": "Vakola",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹36L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 36% of its property tax (24 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b09fffff": {
-  "score": 79,
+  "score": 18,
   "metrics": {
-   "tax_yield_inr_per_ha": 948490,
-   "road_upkeep_inr_per_ha": 711878,
-   "lane_km": 13.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 14.76,
+   "road_upkeep_inr_per_ha": 259690,
+   "tax_yield_inr_per_ha": 2801871,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 12787241,
+   "tax_per_lane_km_vs_median": 1.55,
+   "building_floor_area_m2": 108985,
+   "osm_building_coverage": 0.063,
+   "nearest_rate_locality": "Bandra Kurla Complex",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹128L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (15 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b1dfffff": {
-  "score": 70,
+  "score": 76,
   "metrics": {
-   "tax_yield_inr_per_ha": 1084977,
-   "road_upkeep_inr_per_ha": 195325,
-   "lane_km": 23.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 33.44,
+   "road_upkeep_inr_per_ha": 532844,
+   "tax_yield_inr_per_ha": 2820516,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 5678283,
+   "tax_per_lane_km_vs_median": 0.69,
+   "building_floor_area_m2": 172613,
+   "osm_building_coverage": 0.108,
+   "nearest_rate_locality": "Bandra East (Kherwadi)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹57L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (33 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b63fffff": {
-  "score": 85,
+  "score": 30,
   "metrics": {
-   "tax_yield_inr_per_ha": 385506,
-   "road_upkeep_inr_per_ha": 813536,
-   "lane_km": 13.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 27.3,
+   "road_upkeep_inr_per_ha": 527854,
+   "tax_yield_inr_per_ha": 4222093,
+   "upkeep_to_tax_ratio": 0.13,
+   "tax_inr_per_lane_km": 10415861,
+   "tax_per_lane_km_vs_median": 1.26,
+   "building_floor_area_m2": 217425,
+   "osm_building_coverage": 0.139,
+   "nearest_rate_locality": "Kalina / Santacruz East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹104L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 13% of its property tax (27 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b05fffff": {
   "score": 53,
   "metrics": {
-   "tax_yield_inr_per_ha": 1299668,
-   "road_upkeep_inr_per_ha": 590785,
-   "lane_km": 16.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 28.02,
+   "road_upkeep_inr_per_ha": 636510,
+   "tax_yield_inr_per_ha": 3269986,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 7856880,
+   "tax_per_lane_km_vs_median": 0.95,
+   "building_floor_area_m2": 201153,
+   "osm_building_coverage": 0.132,
+   "nearest_rate_locality": "Kalina / Santacruz East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹79L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (28 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b23fffff": {
-  "score": 92,
+  "score": 29,
   "metrics": {
-   "tax_yield_inr_per_ha": 1561463,
-   "road_upkeep_inr_per_ha": 220116,
-   "lane_km": 21.1,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 2.06,
+   "road_upkeep_inr_per_ha": 16331,
+   "tax_yield_inr_per_ha": 319765,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 10448682,
+   "tax_per_lane_km_vs_median": 1.26,
+   "building_floor_area_m2": 24677,
+   "osm_building_coverage": 0.016,
+   "nearest_rate_locality": "Vakola",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹104L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
+   "Only 2% of this area has buildings mapped in OSM, so the estimate is uncertain"
   ]
  },
  "88608b0b55fffff": {
-  "score": 87,
+  "score": 80,
   "metrics": {
-   "tax_yield_inr_per_ha": 763399,
-   "road_upkeep_inr_per_ha": 216970,
-   "lane_km": 10.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 5.52,
+   "road_upkeep_inr_per_ha": 101580,
+   "tax_yield_inr_per_ha": 405441,
+   "upkeep_to_tax_ratio": 0.25,
+   "tax_inr_per_lane_km": 4943005,
+   "tax_per_lane_km_vs_median": 0.6,
+   "building_floor_area_m2": 24820,
+   "osm_building_coverage": 0.017,
+   "nearest_rate_locality": "Bandra East (Kherwadi)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 25% of its property tax (6 lane-km, mostly primary); water, sewers and drains come on top",
+   "Only 2% of this area has buildings mapped in OSM, so the estimate is uncertain"
   ]
  },
  "88608b0b01fffff": {
-  "score": 5,
+  "score": 14,
   "metrics": {
-   "tax_yield_inr_per_ha": 1564336,
-   "road_upkeep_inr_per_ha": 854639,
-   "lane_km": 9.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 13.6,
+   "road_upkeep_inr_per_ha": 162862,
+   "tax_yield_inr_per_ha": 3074202,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 15221794,
+   "tax_per_lane_km_vs_median": 1.84,
+   "building_floor_area_m2": 137161,
+   "osm_building_coverage": 0.069,
+   "nearest_rate_locality": "Bandra Kurla Complex",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹152L property tax per lane-km of road it needs, 1.8× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (14 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b0bfffff": {
-  "score": 69,
+  "score": 25,
   "metrics": {
-   "tax_yield_inr_per_ha": 1963919,
-   "road_upkeep_inr_per_ha": 211579,
-   "lane_km": 26.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 26.17,
+   "road_upkeep_inr_per_ha": 386091,
+   "tax_yield_inr_per_ha": 4183211,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 10763532,
+   "tax_per_lane_km_vs_median": 1.3,
+   "building_floor_area_m2": 256052,
+   "osm_building_coverage": 0.165,
+   "nearest_rate_locality": "Bandra East (Kherwadi)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹108L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (26 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b29fffff": {
-  "score": 24,
+  "score": 9,
   "metrics": {
-   "tax_yield_inr_per_ha": 834154,
-   "road_upkeep_inr_per_ha": 899550,
-   "lane_km": 6.5,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 12.32,
+   "road_upkeep_inr_per_ha": 171596,
+   "tax_yield_inr_per_ha": 3522820,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 19253546,
+   "tax_per_lane_km_vs_median": 2.33,
+   "building_floor_area_m2": 237214,
+   "osm_building_coverage": 0.155,
+   "nearest_rate_locality": "Kalina / Santacruz East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹193L property tax per lane-km of road it needs, 2.3× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (12 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b3dfffff": {
-  "score": 81,
+  "score": 94,
   "metrics": {
-   "tax_yield_inr_per_ha": 729804,
-   "road_upkeep_inr_per_ha": 612340,
-   "lane_km": 2.5,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 52.83,
+   "road_upkeep_inr_per_ha": 1058629,
+   "tax_yield_inr_per_ha": 2554503,
+   "upkeep_to_tax_ratio": 0.41,
+   "tax_inr_per_lane_km": 3254625,
+   "tax_per_lane_km_vs_median": 0.39,
+   "building_floor_area_m2": 214941,
+   "osm_building_coverage": 0.12,
+   "nearest_rate_locality": "Vakola",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹33L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 41% of its property tax (53 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b47fffff": {
-  "score": 35,
+  "score": 6,
   "metrics": {
-   "tax_yield_inr_per_ha": 171477,
-   "road_upkeep_inr_per_ha": 352572,
-   "lane_km": 26.6,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 13.53,
+   "road_upkeep_inr_per_ha": 215692,
+   "tax_yield_inr_per_ha": 4529002,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 22552276,
+   "tax_per_lane_km_vs_median": 2.73,
+   "building_floor_area_m2": 174309,
+   "osm_building_coverage": 0.111,
+   "nearest_rate_locality": "Bandra Kurla Complex",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹226L property tax per lane-km of road it needs, 2.7× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (14 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b094dfffff": {
-  "score": 67,
+  "score": 27,
   "metrics": {
-   "tax_yield_inr_per_ha": 1761324,
-   "road_upkeep_inr_per_ha": 172574,
-   "lane_km": 29.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 35.4,
+   "road_upkeep_inr_per_ha": 568625,
+   "tax_yield_inr_per_ha": 5642134,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 10728662,
+   "tax_per_lane_km_vs_median": 1.3,
+   "building_floor_area_m2": 361679,
+   "osm_building_coverage": 0.239,
+   "nearest_rate_locality": "Vile Parle East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹107L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (35 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b21fffff": {
-  "score": 21,
+  "score": 5,
   "metrics": {
-   "tax_yield_inr_per_ha": 1433597,
-   "road_upkeep_inr_per_ha": 598369,
-   "lane_km": 28.5,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 2.98,
+   "road_upkeep_inr_per_ha": 43377,
+   "tax_yield_inr_per_ha": 1142951,
+   "upkeep_to_tax_ratio": 0.04,
+   "tax_inr_per_lane_km": 25821185,
+   "tax_per_lane_km_vs_median": 3.13,
+   "building_floor_area_m2": 80648,
+   "osm_building_coverage": 0.053,
+   "nearest_rate_locality": "Kalina / Santacruz East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹258L property tax per lane-km of road it needs, 3.1× the demo-area median",
+   "Roads alone cost ≈ 4% of its property tax (3 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5491fffff": {
-  "score": 72,
+  "score": 24,
   "metrics": {
-   "tax_yield_inr_per_ha": 1879624,
-   "road_upkeep_inr_per_ha": 736059,
-   "lane_km": 13.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 24.44,
+   "road_upkeep_inr_per_ha": 387277,
+   "tax_yield_inr_per_ha": 3944999,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 10866304,
+   "tax_per_lane_km_vs_median": 1.32,
+   "building_floor_area_m2": 303525,
+   "osm_building_coverage": 0.193,
+   "nearest_rate_locality": "Chakala",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹109L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (24 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54abfffff": {
-  "score": 44,
+  "score": 65,
   "metrics": {
-   "tax_yield_inr_per_ha": 886747,
-   "road_upkeep_inr_per_ha": 804314,
-   "lane_km": 20.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 13.86,
+   "road_upkeep_inr_per_ha": 256259,
+   "tax_yield_inr_per_ha": 1328477,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 6452578,
+   "tax_per_lane_km_vs_median": 0.78,
+   "building_floor_area_m2": 137628,
+   "osm_building_coverage": 0.091,
+   "nearest_rate_locality": "SEEPZ / MIDC",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹65L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (14 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b548bfffff": {
-  "score": 20,
+  "score": 58,
   "metrics": {
-   "tax_yield_inr_per_ha": 569895,
-   "road_upkeep_inr_per_ha": 335612,
-   "lane_km": 3.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 23.98,
+   "road_upkeep_inr_per_ha": 376911,
+   "tax_yield_inr_per_ha": 2666859,
+   "upkeep_to_tax_ratio": 0.14,
+   "tax_inr_per_lane_km": 7490988,
+   "tax_per_lane_km_vs_median": 0.91,
+   "building_floor_area_m2": 241635,
+   "osm_building_coverage": 0.154,
+   "nearest_rate_locality": "Marol",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹75L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 14% of its property tax (24 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54b9fffff": {
-  "score": 80,
+  "score": 16,
   "metrics": {
-   "tax_yield_inr_per_ha": 511829,
-   "road_upkeep_inr_per_ha": 107540,
-   "lane_km": 4.0,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 14.15,
+   "road_upkeep_inr_per_ha": 212129,
+   "tax_yield_inr_per_ha": 2867836,
+   "upkeep_to_tax_ratio": 0.07,
+   "tax_inr_per_lane_km": 13641724,
+   "tax_per_lane_km_vs_median": 1.65,
+   "building_floor_area_m2": 297044,
+   "osm_building_coverage": 0.196,
+   "nearest_rate_locality": "SEEPZ / MIDC",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹136L property tax per lane-km of road it needs, 1.7× the demo-area median",
+   "Roads alone cost ≈ 7% of its property tax (14 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54d3fffff": {
-  "score": 34,
+  "score": 1,
   "metrics": {
-   "tax_yield_inr_per_ha": 191348,
-   "road_upkeep_inr_per_ha": 132938,
-   "lane_km": 26.1,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 1.54,
+   "road_upkeep_inr_per_ha": 22646,
+   "tax_yield_inr_per_ha": 4952462,
+   "upkeep_to_tax_ratio": 0.0,
+   "tax_inr_per_lane_km": 217164841,
+   "tax_per_lane_km_vs_median": 26.28,
+   "building_floor_area_m2": 444667,
+   "osm_building_coverage": 0.293,
+   "nearest_rate_locality": "Sahar",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹2172L property tax per lane-km of road it needs, 26.3× the demo-area median",
+   "Roads alone cost ≈ 0% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5499fffff": {
-  "score": 40,
+  "score": 81,
   "metrics": {
-   "tax_yield_inr_per_ha": 1452948,
-   "road_upkeep_inr_per_ha": 608993,
-   "lane_km": 8.0,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 24.96,
+   "road_upkeep_inr_per_ha": 424249,
+   "tax_yield_inr_per_ha": 1770077,
+   "upkeep_to_tax_ratio": 0.24,
+   "tax_inr_per_lane_km": 4774642,
+   "tax_per_lane_km_vs_median": 0.58,
+   "building_floor_area_m2": 153929,
+   "osm_building_coverage": 0.101,
+   "nearest_rate_locality": "Sahar",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹48L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 24% of its property tax (25 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54b3fffff": {
-  "score": 36,
+  "score": 48,
   "metrics": {
-   "tax_yield_inr_per_ha": 1695466,
-   "road_upkeep_inr_per_ha": 595948,
-   "lane_km": 24.6,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 17.37,
+   "road_upkeep_inr_per_ha": 206770,
+   "tax_yield_inr_per_ha": 2156147,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 8355351,
+   "tax_per_lane_km_vs_median": 1.01,
+   "building_floor_area_m2": 207196,
+   "osm_building_coverage": 0.131,
+   "nearest_rate_locality": "Jogeshwari East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹84L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0969fffff": {
-  "score": 17,
+  "score": 73,
   "metrics": {
-   "tax_yield_inr_per_ha": 1431986,
-   "road_upkeep_inr_per_ha": 551989,
-   "lane_km": 11.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 34.62,
+   "road_upkeep_inr_per_ha": 503712,
+   "tax_yield_inr_per_ha": 2962206,
+   "upkeep_to_tax_ratio": 0.17,
+   "tax_inr_per_lane_km": 5758855,
+   "tax_per_lane_km_vs_median": 0.7,
+   "building_floor_area_m2": 234541,
+   "osm_building_coverage": 0.155,
+   "nearest_rate_locality": "Andheri East (station)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹58L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 17% of its property tax (35 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5493fffff": {
-  "score": 11,
+  "score": 72,
   "metrics": {
-   "tax_yield_inr_per_ha": 1462147,
-   "road_upkeep_inr_per_ha": 785197,
-   "lane_km": 29.6,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 39.22,
+   "road_upkeep_inr_per_ha": 785756,
+   "tax_yield_inr_per_ha": 3374135,
+   "upkeep_to_tax_ratio": 0.23,
+   "tax_inr_per_lane_km": 5790577,
+   "tax_per_lane_km_vs_median": 0.7,
+   "building_floor_area_m2": 248372,
+   "osm_building_coverage": 0.149,
+   "nearest_rate_locality": "Andheri East (station)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹58L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 23% of its property tax (39 lane-km, mostly motorway); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0949fffff": {
-  "score": 56,
+  "score": 52,
   "metrics": {
-   "tax_yield_inr_per_ha": 1577174,
-   "road_upkeep_inr_per_ha": 455784,
-   "lane_km": 24.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 33.97,
+   "road_upkeep_inr_per_ha": 609271,
+   "tax_yield_inr_per_ha": 4164089,
+   "upkeep_to_tax_ratio": 0.15,
+   "tax_inr_per_lane_km": 8250884,
+   "tax_per_lane_km_vs_median": 1.0,
+   "building_floor_area_m2": 266924,
+   "osm_building_coverage": 0.175,
+   "nearest_rate_locality": "Vile Parle East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹83L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 15% of its property tax (34 lane-km, mostly motorway); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54dbfffff": {
-  "score": 29,
+  "score": 100,
   "metrics": {
-   "tax_yield_inr_per_ha": 448896,
-   "road_upkeep_inr_per_ha": 662336,
-   "lane_km": 14.6,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 2.43,
+   "road_upkeep_inr_per_ha": 21616,
+   "tax_yield_inr_per_ha": 0,
+   "upkeep_to_tax_ratio": 20.0,
+   "tax_inr_per_lane_km": 0,
+   "tax_per_lane_km_vs_median": 0.0,
+   "building_floor_area_m2": 0,
+   "osm_building_coverage": 0.0,
+   "nearest_rate_locality": "",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹0L property tax per lane-km of road it needs, 0.0× the demo-area median",
+   "Roads alone cost ≈ 2000% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
+   "Only 0% of this area has buildings mapped in OSM, so the estimate is uncertain"
   ]
  },
  "88608b5487fffff": {
-  "score": 40,
+  "score": 28,
   "metrics": {
-   "tax_yield_inr_per_ha": 1020201,
-   "road_upkeep_inr_per_ha": 361941,
-   "lane_km": 26.5,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 11.25,
+   "road_upkeep_inr_per_ha": 167225,
+   "tax_yield_inr_per_ha": 1791791,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 10723184,
+   "tax_per_lane_km_vs_median": 1.3,
+   "building_floor_area_m2": 175010,
+   "osm_building_coverage": 0.116,
+   "nearest_rate_locality": "Marol",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹107L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (11 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54bbfffff": {
-  "score": 75,
+  "score": 34,
   "metrics": {
-   "tax_yield_inr_per_ha": 255329,
-   "road_upkeep_inr_per_ha": 153045,
-   "lane_km": 20.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 17.06,
+   "road_upkeep_inr_per_ha": 223657,
+   "tax_yield_inr_per_ha": 2548438,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 10056214,
+   "tax_per_lane_km_vs_median": 1.22,
+   "building_floor_area_m2": 239885,
+   "osm_building_coverage": 0.156,
+   "nearest_rate_locality": "SEEPZ / MIDC",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹101L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5481fffff": {
-  "score": 16,
+  "score": 23,
   "metrics": {
-   "tax_yield_inr_per_ha": 1992732,
-   "road_upkeep_inr_per_ha": 890170,
-   "lane_km": 25.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 17.84,
+   "road_upkeep_inr_per_ha": 241563,
+   "tax_yield_inr_per_ha": 3129678,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 11816146,
+   "tax_per_lane_km_vs_median": 1.43,
+   "building_floor_area_m2": 281029,
+   "osm_building_coverage": 0.152,
+   "nearest_rate_locality": "Marol",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹118L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (18 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b549bfffff": {
-  "score": 67,
+  "score": 68,
   "metrics": {
-   "tax_yield_inr_per_ha": 1059481,
-   "road_upkeep_inr_per_ha": 324130,
-   "lane_km": 26.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 23.68,
+   "road_upkeep_inr_per_ha": 378145,
+   "tax_yield_inr_per_ha": 2132604,
+   "upkeep_to_tax_ratio": 0.18,
+   "tax_inr_per_lane_km": 6062068,
+   "tax_per_lane_km_vs_median": 0.73,
+   "building_floor_area_m2": 166008,
+   "osm_building_coverage": 0.088,
+   "nearest_rate_locality": "Vile Parle East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹61L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 18% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54b5fffff": {
-  "score": 53,
+  "score": 61,
   "metrics": {
-   "tax_yield_inr_per_ha": 54520,
-   "road_upkeep_inr_per_ha": 509386,
-   "lane_km": 9.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 13.28,
+   "road_upkeep_inr_per_ha": 239776,
+   "tax_yield_inr_per_ha": 1420977,
+   "upkeep_to_tax_ratio": 0.17,
+   "tax_inr_per_lane_km": 7202299,
+   "tax_per_lane_km_vs_median": 0.87,
+   "building_floor_area_m2": 138315,
+   "osm_building_coverage": 0.075,
+   "nearest_rate_locality": "Jogeshwari East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹72L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 17% of its property tax (13 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b25fffff": {
-  "score": 59,
+  "score": 3,
   "metrics": {
-   "tax_yield_inr_per_ha": 1510858,
-   "road_upkeep_inr_per_ha": 865990,
-   "lane_km": 29.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 1.59,
+   "road_upkeep_inr_per_ha": 20767,
+   "tax_yield_inr_per_ha": 2556679,
+   "upkeep_to_tax_ratio": 0.01,
+   "tax_inr_per_lane_km": 107949454,
+   "tax_per_lane_km_vs_median": 13.07,
+   "building_floor_area_m2": 229518,
+   "osm_building_coverage": 0.152,
+   "nearest_rate_locality": "Sahar",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹1079L property tax per lane-km of road it needs, 13.1× the demo-area median",
+   "Roads alone cost ≈ 1% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5495fffff": {
-  "score": 24,
+  "score": 10,
   "metrics": {
-   "tax_yield_inr_per_ha": 448244,
-   "road_upkeep_inr_per_ha": 411120,
-   "lane_km": 8.1,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 16.28,
+   "road_upkeep_inr_per_ha": 243340,
+   "tax_yield_inr_per_ha": 4019508,
+   "upkeep_to_tax_ratio": 0.06,
+   "tax_inr_per_lane_km": 16626848,
+   "tax_per_lane_km_vs_median": 2.01,
+   "building_floor_area_m2": 340953,
+   "osm_building_coverage": 0.206,
+   "nearest_rate_locality": "Chakala",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹166L property tax per lane-km of road it needs, 2.0× the demo-area median",
+   "Roads alone cost ≈ 6% of its property tax (16 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0965fffff": {
-  "score": 45,
+  "score": 47,
   "metrics": {
-   "tax_yield_inr_per_ha": 169884,
-   "road_upkeep_inr_per_ha": 152578,
-   "lane_km": 18.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 16.95,
+   "road_upkeep_inr_per_ha": 224344,
+   "tax_yield_inr_per_ha": 2115178,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 8397057,
+   "tax_per_lane_km_vs_median": 1.02,
+   "building_floor_area_m2": 190873,
+   "osm_building_coverage": 0.123,
+   "nearest_rate_locality": "Jogeshwari East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹84L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0945fffff": {
-  "score": 12,
+  "score": 38,
   "metrics": {
-   "tax_yield_inr_per_ha": 1114993,
-   "road_upkeep_inr_per_ha": 184002,
-   "lane_km": 25.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 26.7,
+   "road_upkeep_inr_per_ha": 334463,
+   "tax_yield_inr_per_ha": 3758963,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 9473970,
+   "tax_per_lane_km_vs_median": 1.15,
+   "building_floor_area_m2": 253808,
+   "osm_building_coverage": 0.166,
+   "nearest_rate_locality": "Vile Parle East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹95L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (27 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54bdfffff": {
-  "score": 91,
+  "score": 67,
   "metrics": {
-   "tax_yield_inr_per_ha": 1857365,
-   "road_upkeep_inr_per_ha": 346629,
-   "lane_km": 13.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 17.05,
+   "road_upkeep_inr_per_ha": 311409,
+   "tax_yield_inr_per_ha": 1546394,
+   "upkeep_to_tax_ratio": 0.2,
+   "tax_inr_per_lane_km": 6107681,
+   "tax_per_lane_km_vs_median": 0.74,
+   "building_floor_area_m2": 160177,
+   "osm_building_coverage": 0.099,
+   "nearest_rate_locality": "SEEPZ / MIDC",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹61L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 20% of its property tax (17 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54d7fffff": {
-  "score": 79,
+  "score": 49,
   "metrics": {
-   "tax_yield_inr_per_ha": 1296797,
-   "road_upkeep_inr_per_ha": 141672,
-   "lane_km": 19.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 21.55,
+   "road_upkeep_inr_per_ha": 382326,
+   "tax_yield_inr_per_ha": 2647269,
+   "upkeep_to_tax_ratio": 0.14,
+   "tax_inr_per_lane_km": 8273240,
+   "tax_per_lane_km_vs_median": 1.0,
+   "building_floor_area_m2": 239107,
+   "osm_building_coverage": 0.158,
+   "nearest_rate_locality": "Sahar",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹83L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 14% of its property tax (22 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b2dfffff": {
-  "score": 38,
+  "score": 51,
   "metrics": {
-   "tax_yield_inr_per_ha": 478362,
-   "road_upkeep_inr_per_ha": 802258,
-   "lane_km": 22.1,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 0.0,
+   "road_upkeep_inr_per_ha": 0,
+   "tax_yield_inr_per_ha": 1039538,
+   "upkeep_to_tax_ratio": 0.0,
+   "tax_inr_per_lane_km": null,
+   "tax_per_lane_km_vs_median": null,
+   "building_floor_area_m2": 70128,
+   "osm_building_coverage": 0.046,
+   "nearest_rate_locality": "Kalina / Santacruz East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "No mapped roads in this hex",
+   "Only 5% of this area has buildings mapped in OSM, so the estimate is uncertain"
   ]
  },
  "88608b5483fffff": {
-  "score": 55,
+  "score": 13,
   "metrics": {
-   "tax_yield_inr_per_ha": 324471,
-   "road_upkeep_inr_per_ha": 804318,
-   "lane_km": 20.1,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 13.52,
+   "road_upkeep_inr_per_ha": 142722,
+   "tax_yield_inr_per_ha": 3250623,
+   "upkeep_to_tax_ratio": 0.04,
+   "tax_inr_per_lane_km": 16193564,
+   "tax_per_lane_km_vs_median": 1.96,
+   "building_floor_area_m2": 303909,
+   "osm_building_coverage": 0.192,
+   "nearest_rate_locality": "Marol",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹162L property tax per lane-km of road it needs, 2.0× the demo-area median",
+   "Roads alone cost ≈ 4% of its property tax (14 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b549dfffff": {
-  "score": 14,
+  "score": 32,
   "metrics": {
-   "tax_yield_inr_per_ha": 69535,
-   "road_upkeep_inr_per_ha": 580547,
-   "lane_km": 19.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 19.66,
+   "road_upkeep_inr_per_ha": 288230,
+   "tax_yield_inr_per_ha": 3023643,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 10354884,
+   "tax_per_lane_km_vs_median": 1.25,
+   "building_floor_area_m2": 238024,
+   "osm_building_coverage": 0.157,
+   "nearest_rate_locality": "Chakala",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹104L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (20 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54b7fffff": {
-  "score": 14,
+  "score": 70,
   "metrics": {
-   "tax_yield_inr_per_ha": 1177501,
-   "road_upkeep_inr_per_ha": 323508,
-   "lane_km": 16.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 15.94,
+   "road_upkeep_inr_per_ha": 231487,
+   "tax_yield_inr_per_ha": 1401899,
+   "upkeep_to_tax_ratio": 0.17,
+   "tax_inr_per_lane_km": 5917935,
+   "tax_per_lane_km_vs_median": 0.72,
+   "building_floor_area_m2": 134796,
+   "osm_building_coverage": 0.089,
+   "nearest_rate_locality": "Jogeshwari East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹59L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 17% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54d1fffff": {
-  "score": 13,
+  "score": 77,
   "metrics": {
-   "tax_yield_inr_per_ha": 1893963,
-   "road_upkeep_inr_per_ha": 356150,
-   "lane_km": 12.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 8.16,
+   "road_upkeep_inr_per_ha": 119437,
+   "tax_yield_inr_per_ha": 672436,
+   "upkeep_to_tax_ratio": 0.18,
+   "tax_inr_per_lane_km": 5547500,
+   "tax_per_lane_km_vs_median": 0.67,
+   "building_floor_area_m2": 84375,
+   "osm_building_coverage": 0.056,
+   "nearest_rate_locality": "Saki Naka",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹55L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 18% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b4659fffff": {
-  "score": 74,
+  "score": 95,
   "metrics": {
-   "tax_yield_inr_per_ha": 1525430,
-   "road_upkeep_inr_per_ha": 417212,
-   "lane_km": 19.1,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 25.55,
+   "road_upkeep_inr_per_ha": 436166,
+   "tax_yield_inr_per_ha": 1077540,
+   "upkeep_to_tax_ratio": 0.4,
+   "tax_inr_per_lane_km": 2838500,
+   "tax_per_lane_km_vs_median": 0.34,
+   "building_floor_area_m2": 103591,
+   "osm_building_coverage": 0.065,
+   "nearest_rate_locality": "Jogeshwari East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹28L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 40% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b096dfffff": {
-  "score": 90,
+  "score": 75,
   "metrics": {
-   "tax_yield_inr_per_ha": 1763591,
-   "road_upkeep_inr_per_ha": 681542,
-   "lane_km": 10.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 28.88,
+   "road_upkeep_inr_per_ha": 507885,
+   "tax_yield_inr_per_ha": 2442124,
+   "upkeep_to_tax_ratio": 0.21,
+   "tax_inr_per_lane_km": 5690869,
+   "tax_per_lane_km_vs_median": 0.69,
+   "building_floor_area_m2": 193367,
+   "osm_building_coverage": 0.123,
+   "nearest_rate_locality": "Andheri East (station)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹57L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 21% of its property tax (29 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b27fffff": {
-  "score": 22,
+  "score": 11,
   "metrics": {
-   "tax_yield_inr_per_ha": 604625,
-   "road_upkeep_inr_per_ha": 221035,
-   "lane_km": 26.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 18.1,
+   "road_upkeep_inr_per_ha": 397938,
+   "tax_yield_inr_per_ha": 4434407,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 16491550,
+   "tax_per_lane_km_vs_median": 2.0,
+   "building_floor_area_m2": 284299,
+   "osm_building_coverage": 0.187,
+   "nearest_rate_locality": "Vile Parle East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹165L property tax per lane-km of road it needs, 2.0× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (18 lane-km, mostly motorway); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5497fffff": {
-  "score": 39,
+  "score": 8,
   "metrics": {
-   "tax_yield_inr_per_ha": 640885,
-   "road_upkeep_inr_per_ha": 734210,
-   "lane_km": 7.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 16.02,
+   "road_upkeep_inr_per_ha": 224499,
+   "tax_yield_inr_per_ha": 4619808,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 19409073,
+   "tax_per_lane_km_vs_median": 2.35,
+   "building_floor_area_m2": 360861,
+   "osm_building_coverage": 0.196,
+   "nearest_rate_locality": "Andheri East (station)",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹194L property tax per lane-km of road it needs, 2.3× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (16 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54b1fffff": {
-  "score": 92,
+  "score": 59,
   "metrics": {
-   "tax_yield_inr_per_ha": 1380093,
-   "road_upkeep_inr_per_ha": 376807,
-   "lane_km": 16.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 20.84,
+   "road_upkeep_inr_per_ha": 274022,
+   "tax_yield_inr_per_ha": 2307163,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 7452740,
+   "tax_per_lane_km_vs_median": 0.9,
+   "building_floor_area_m2": 235855,
+   "osm_building_coverage": 0.149,
+   "nearest_rate_locality": "SEEPZ / MIDC",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹75L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5489fffff": {
-  "score": 16,
+  "score": 44,
   "metrics": {
-   "tax_yield_inr_per_ha": 1380190,
-   "road_upkeep_inr_per_ha": 544151,
-   "lane_km": 25.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 17.72,
+   "road_upkeep_inr_per_ha": 293951,
+   "tax_yield_inr_per_ha": 2319449,
+   "upkeep_to_tax_ratio": 0.13,
+   "tax_inr_per_lane_km": 8815336,
+   "tax_per_lane_km_vs_median": 1.07,
+   "building_floor_area_m2": 243243,
+   "osm_building_coverage": 0.159,
+   "nearest_rate_locality": "Marol",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹88L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 13% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54d9fffff": {
-  "score": 47,
+  "score": 92,
   "metrics": {
-   "tax_yield_inr_per_ha": 1667154,
-   "road_upkeep_inr_per_ha": 237174,
-   "lane_km": 19.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 18.26,
+   "road_upkeep_inr_per_ha": 245818,
+   "tax_yield_inr_per_ha": 913113,
+   "upkeep_to_tax_ratio": 0.27,
+   "tax_inr_per_lane_km": 3367714,
+   "tax_per_lane_km_vs_median": 0.41,
+   "building_floor_area_m2": 129491,
+   "osm_building_coverage": 0.085,
+   "nearest_rate_locality": "Jarimari",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹34L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 27% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b67fffff": {
-  "score": 61,
+  "score": 19,
   "metrics": {
-   "tax_yield_inr_per_ha": 1206957,
-   "road_upkeep_inr_per_ha": 839945,
-   "lane_km": 14.0,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 8.96,
+   "road_upkeep_inr_per_ha": 121169,
+   "tax_yield_inr_per_ha": 1668745,
+   "upkeep_to_tax_ratio": 0.07,
+   "tax_inr_per_lane_km": 12541108,
+   "tax_per_lane_km_vs_median": 1.52,
+   "building_floor_area_m2": 123744,
+   "osm_building_coverage": 0.081,
+   "nearest_rate_locality": "Kalina / Santacruz East",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹125L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 7% of its property tax (9 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b56bbfffff": {
-  "score": 14,
+  "score": 15,
   "metrics": {
-   "tax_yield_inr_per_ha": 1902008,
-   "road_upkeep_inr_per_ha": 824586,
-   "lane_km": 27.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 6.25,
+   "road_upkeep_inr_per_ha": 72831,
+   "tax_yield_inr_per_ha": 1285456,
+   "upkeep_to_tax_ratio": 0.06,
+   "tax_inr_per_lane_km": 13848761,
+   "tax_per_lane_km_vs_median": 1.68,
+   "building_floor_area_m2": 144355,
+   "osm_building_coverage": 0.095,
+   "nearest_rate_locality": "Kurla West",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹138L property tax per lane-km of road it needs, 1.7× the demo-area median",
+   "Roads alone cost ≈ 6% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54c7fffff": {
-  "score": 52,
+  "score": 62,
   "metrics": {
-   "tax_yield_inr_per_ha": 1271611,
-   "road_upkeep_inr_per_ha": 679364,
-   "lane_km": 6.1,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 21.04,
+   "road_upkeep_inr_per_ha": 222736,
+   "tax_yield_inr_per_ha": 2182464,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 6987671,
+   "tax_per_lane_km_vs_median": 0.85,
+   "building_floor_area_m2": 210037,
+   "osm_building_coverage": 0.122,
+   "nearest_rate_locality": "Chandivali",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹70L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b45fffff": {
-  "score": 44,
+  "score": 86,
   "metrics": {
-   "tax_yield_inr_per_ha": 814729,
-   "road_upkeep_inr_per_ha": 141832,
-   "lane_km": 27.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 15.92,
+   "road_upkeep_inr_per_ha": 221254,
+   "tax_yield_inr_per_ha": 986371,
+   "upkeep_to_tax_ratio": 0.22,
+   "tax_inr_per_lane_km": 4174749,
+   "tax_per_lane_km_vs_median": 0.51,
+   "building_floor_area_m2": 104651,
+   "osm_building_coverage": 0.07,
+   "nearest_rate_locality": "Kurla station area",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹42L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 22% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b65fffff": {
-  "score": 90,
+  "score": 87,
   "metrics": {
-   "tax_yield_inr_per_ha": 265573,
-   "road_upkeep_inr_per_ha": 470858,
-   "lane_km": 23.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 19.91,
+   "road_upkeep_inr_per_ha": 323382,
+   "tax_yield_inr_per_ha": 1221504,
+   "upkeep_to_tax_ratio": 0.26,
+   "tax_inr_per_lane_km": 4131850,
+   "tax_per_lane_km_vs_median": 0.5,
+   "building_floor_area_m2": 157996,
+   "osm_building_coverage": 0.101,
+   "nearest_rate_locality": "Jarimari",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹41L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 26% of its property tax (20 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b69fffff": {
-  "score": 35,
+  "score": 57,
   "metrics": {
-   "tax_yield_inr_per_ha": 1863209,
-   "road_upkeep_inr_per_ha": 270395,
-   "lane_km": 29.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 15.07,
+   "road_upkeep_inr_per_ha": 165828,
+   "tax_yield_inr_per_ha": 1706035,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 7627457,
+   "tax_per_lane_km_vs_median": 0.92,
+   "building_floor_area_m2": 186644,
+   "osm_building_coverage": 0.12,
+   "nearest_rate_locality": "Kurla station area",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹76L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (15 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5485fffff": {
-  "score": 8,
+  "score": 35,
   "metrics": {
-   "tax_yield_inr_per_ha": 426146,
-   "road_upkeep_inr_per_ha": 872343,
-   "lane_km": 27.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 9.51,
+   "road_upkeep_inr_per_ha": 130394,
+   "tax_yield_inr_per_ha": 1409315,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 9978660,
+   "tax_per_lane_km_vs_median": 1.21,
+   "building_floor_area_m2": 127376,
+   "osm_building_coverage": 0.083,
+   "nearest_rate_locality": "Marol",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹100L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54c5fffff": {
-  "score": 39,
+  "score": 22,
   "metrics": {
-   "tax_yield_inr_per_ha": 383862,
-   "road_upkeep_inr_per_ha": 835343,
-   "lane_km": 5.0,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 10.07,
+   "road_upkeep_inr_per_ha": 117181,
+   "tax_yield_inr_per_ha": 1854119,
+   "upkeep_to_tax_ratio": 0.06,
+   "tax_inr_per_lane_km": 12402448,
+   "tax_per_lane_km_vs_median": 1.5,
+   "building_floor_area_m2": 178467,
+   "osm_building_coverage": 0.105,
+   "nearest_rate_locality": "Chandivali",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹124L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 6% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54d5fffff": {
-  "score": 33,
+  "score": 20,
   "metrics": {
-   "tax_yield_inr_per_ha": 468534,
-   "road_upkeep_inr_per_ha": 582662,
-   "lane_km": 11.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 17.99,
+   "road_upkeep_inr_per_ha": 342830,
+   "tax_yield_inr_per_ha": 3329296,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 12465164,
+   "tax_per_lane_km_vs_median": 1.51,
+   "building_floor_area_m2": 407709,
+   "osm_building_coverage": 0.268,
+   "nearest_rate_locality": "Saki Naka",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹125L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5697fffff": {
-  "score": 8,
+  "score": 90,
   "metrics": {
-   "tax_yield_inr_per_ha": 1434189,
-   "road_upkeep_inr_per_ha": 302511,
-   "lane_km": 13.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 26.26,
+   "road_upkeep_inr_per_ha": 428459,
+   "tax_yield_inr_per_ha": 1399583,
+   "upkeep_to_tax_ratio": 0.31,
+   "tax_inr_per_lane_km": 3591389,
+   "tax_per_lane_km_vs_median": 0.43,
+   "building_floor_area_m2": 152798,
+   "osm_building_coverage": 0.093,
+   "nearest_rate_locality": "Kurla station area",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹36L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 31% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b56b7fffff": {
-  "score": 40,
+  "score": 39,
   "metrics": {
-   "tax_yield_inr_per_ha": 786406,
-   "road_upkeep_inr_per_ha": 772642,
-   "lane_km": 16.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 11.94,
+   "road_upkeep_inr_per_ha": 102834,
+   "tax_yield_inr_per_ha": 1658480,
+   "upkeep_to_tax_ratio": 0.06,
+   "tax_inr_per_lane_km": 9356162,
+   "tax_per_lane_km_vs_median": 1.13,
+   "building_floor_area_m2": 231801,
+   "osm_building_coverage": 0.099,
+   "nearest_rate_locality": "Asalpha",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹94L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 6% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54c3fffff": {
-  "score": 8,
+  "score": 97,
   "metrics": {
-   "tax_yield_inr_per_ha": 291889,
-   "road_upkeep_inr_per_ha": 373903,
-   "lane_km": 7.0,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 27.7,
+   "road_upkeep_inr_per_ha": 386368,
+   "tax_yield_inr_per_ha": 584770,
+   "upkeep_to_tax_ratio": 0.66,
+   "tax_inr_per_lane_km": 1422373,
+   "tax_per_lane_km_vs_median": 0.17,
+   "building_floor_area_m2": 71634,
+   "osm_building_coverage": 0.048,
+   "nearest_rate_locality": "Saki Naka",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹14L property tax per lane-km of road it needs, 0.2× the demo-area median",
+   "Roads alone cost ≈ 66% of its property tax (28 lane-km, mostly residential); water, sewers and drains come on top",
+   "Only 5% of this area has buildings mapped in OSM, so the estimate is uncertain"
   ]
  },
  "88608b0b41fffff": {
-  "score": 18,
+  "score": 63,
   "metrics": {
-   "tax_yield_inr_per_ha": 1301100,
-   "road_upkeep_inr_per_ha": 555673,
-   "lane_km": 11.7,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 28.84,
+   "road_upkeep_inr_per_ha": 517779,
+   "tax_yield_inr_per_ha": 2921032,
+   "upkeep_to_tax_ratio": 0.18,
+   "tax_inr_per_lane_km": 6823262,
+   "tax_per_lane_km_vs_median": 0.83,
+   "building_floor_area_m2": 199433,
+   "osm_building_coverage": 0.091,
+   "nearest_rate_locality": "Kurla station area",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹68L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 18% of its property tax (29 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54ebfffff": {
-  "score": 82,
+  "score": 43,
   "metrics": {
-   "tax_yield_inr_per_ha": 1122531,
-   "road_upkeep_inr_per_ha": 221263,
-   "lane_km": 12.8,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 12.12,
+   "road_upkeep_inr_per_ha": 175908,
+   "tax_yield_inr_per_ha": 1592541,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 8849716,
+   "tax_per_lane_km_vs_median": 1.07,
+   "building_floor_area_m2": 153268,
+   "osm_building_coverage": 0.086,
+   "nearest_rate_locality": "Chandivali",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹88L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b61fffff": {
-  "score": 37,
+  "score": 96,
   "metrics": {
-   "tax_yield_inr_per_ha": 143085,
-   "road_upkeep_inr_per_ha": 843215,
-   "lane_km": 14.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 37.67,
+   "road_upkeep_inr_per_ha": 674650,
+   "tax_yield_inr_per_ha": 1271299,
+   "upkeep_to_tax_ratio": 0.53,
+   "tax_inr_per_lane_km": 2273420,
+   "tax_per_lane_km_vs_median": 0.28,
+   "building_floor_area_m2": 142718,
+   "osm_building_coverage": 0.093,
+   "nearest_rate_locality": "Kurla West",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹23L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 53% of its property tax (38 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54c1fffff": {
-  "score": 51,
+  "score": 54,
   "metrics": {
-   "tax_yield_inr_per_ha": 954496,
-   "road_upkeep_inr_per_ha": 173372,
-   "lane_km": 28.6,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 22.63,
+   "road_upkeep_inr_per_ha": 269043,
+   "tax_yield_inr_per_ha": 2583878,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 7693562,
+   "tax_per_lane_km_vs_median": 0.93,
+   "building_floor_area_m2": 249241,
+   "osm_building_coverage": 0.141,
+   "nearest_rate_locality": "Chandivali",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹77L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (23 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5693fffff": {
-  "score": 89,
+  "score": 85,
   "metrics": {
-   "tax_yield_inr_per_ha": 1828416,
-   "road_upkeep_inr_per_ha": 230679,
-   "lane_km": 22.2,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 33.82,
+   "road_upkeep_inr_per_ha": 428973,
+   "tax_yield_inr_per_ha": 2218278,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 4418942,
+   "tax_per_lane_km_vs_median": 0.53,
+   "building_floor_area_m2": 239132,
+   "osm_building_coverage": 0.147,
+   "nearest_rate_locality": "Kurla station area",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: dense road network, low-value land"
+   "Earns ≈ ₹44L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (34 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b56b3fffff": {
-  "score": 90,
+  "score": 42,
   "metrics": {
-   "tax_yield_inr_per_ha": 906462,
-   "road_upkeep_inr_per_ha": 442027,
-   "lane_km": 13.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 20.94,
+   "road_upkeep_inr_per_ha": 324950,
+   "tax_yield_inr_per_ha": 2757981,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 8872280,
+   "tax_per_lane_km_vs_median": 1.07,
+   "building_floor_area_m2": 352742,
+   "osm_building_coverage": 0.203,
+   "nearest_rate_locality": "Jarimari",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: high road upkeep vs revenue",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹89L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (21 lane-km, mostly primary); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b4dfffff": {
-  "score": 29,
+  "score": 82,
   "metrics": {
-   "tax_yield_inr_per_ha": 931739,
-   "road_upkeep_inr_per_ha": 797229,
-   "lane_km": 28.3,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 23.48,
+   "road_upkeep_inr_per_ha": 463342,
+   "tax_yield_inr_per_ha": 1635319,
+   "upkeep_to_tax_ratio": 0.28,
+   "tax_inr_per_lane_km": 4692132,
+   "tax_per_lane_km_vs_median": 0.57,
+   "building_floor_area_m2": 176283,
+   "osm_building_coverage": 0.084,
+   "nearest_rate_locality": "Kurla station area",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: low property-tax yield per hectare"
+   "Earns ≈ ₹47L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 28% of its property tax (23 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b6dfffff": {
-  "score": 83,
+  "score": 56,
   "metrics": {
-   "tax_yield_inr_per_ha": 1243500,
-   "road_upkeep_inr_per_ha": 415568,
-   "lane_km": 13.4,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 25.56,
+   "road_upkeep_inr_per_ha": 374785,
+   "tax_yield_inr_per_ha": 2917174,
+   "upkeep_to_tax_ratio": 0.13,
+   "tax_inr_per_lane_km": 7687746,
+   "tax_per_lane_km_vs_median": 0.93,
+   "building_floor_area_m2": 327542,
+   "osm_building_coverage": 0.196,
+   "nearest_rate_locality": "Kurla West",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: low property-tax yield per hectare",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹77L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 13% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b548dfffff": {
-  "score": 41,
+  "score": 33,
   "metrics": {
-   "tax_yield_inr_per_ha": 490785,
-   "road_upkeep_inr_per_ha": 550770,
-   "lane_km": 24.0,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 21.14,
+   "road_upkeep_inr_per_ha": 287803,
+   "tax_yield_inr_per_ha": 3198001,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 10187551,
+   "tax_per_lane_km_vs_median": 1.23,
+   "building_floor_area_m2": 299573,
+   "osm_building_coverage": 0.166,
+   "nearest_rate_locality": "Chandivali",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹102L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54ddfffff": {
-  "score": 64,
+  "score": 89,
   "metrics": {
-   "tax_yield_inr_per_ha": 976492,
-   "road_upkeep_inr_per_ha": 563638,
-   "lane_km": 20.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 17.82,
+   "road_upkeep_inr_per_ha": 199921,
+   "tax_yield_inr_per_ha": 1031780,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 3900665,
+   "tax_per_lane_km_vs_median": 0.47,
+   "building_floor_area_m2": 132989,
+   "osm_building_coverage": 0.086,
+   "nearest_rate_locality": "Saki Naka",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹39L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
+   "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54cbfffff": {
-  "score": 26,
+  "score": 99,
   "metrics": {
-   "tax_yield_inr_per_ha": 1431710,
-   "road_upkeep_inr_per_ha": 188914,
-   "lane_km": 9.9,
-   "simulated": true,
-   "stub": true
+   "simulated": false,
+   "estimate": true,
+   "lane_km": 24.27,
+   "road_upkeep_inr_per_ha": 344096,
+   "tax_yield_inr_per_ha": 378105,
+   "upkeep_to_tax_ratio": 0.91,
+   "tax_inr_per_lane_km": 1049636,
+   "tax_per_lane_km_vs_median": 0.13,
+   "building_floor_area_m2": 50949,
+   "osm_building_coverage": 0.034,
+   "nearest_rate_locality": "Asalpha",
+   "rates_status": "placeholder",
+   "sources": {
+    "upkeep": "Derived from reported BMC concretisation contract values (~₹15 cr/road-km, 25-yr life). VERIFY.",
+    "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+   }
   },
   "reasons": [
-   "STUB: dense road network, low-value land",
-   "STUB: high road upkeep vs revenue"
+   "Earns ≈ ₹10L property tax per lane-km of road it needs, 0.1× the demo-area median",
+   "Roads alone cost ≈ 91% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
+   "Only 3% of this area has buildings mapped in OSM, so the estimate is uncertain"
   ]
  }
 }
