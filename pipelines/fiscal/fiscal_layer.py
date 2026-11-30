@@ -21,7 +21,9 @@ import config as C
 
 METRIC_CRS = 32643  # UTM 43N (Mumbai)
 RATIO_CAP = 20.0
-LOW_COVERAGE = 0.05  # mapped building footprint below 5% of hex area → flag as uncertain
+LOW_COVERAGE = 0.05
+EMPTY_COVERAGE = 0.02  # with EMPTY_POP: treat as no data (see main)
+EMPTY_POP = 1000  # mapped building footprint below 5% of hex area → flag as uncertain
 
 
 def hex_grid():
@@ -213,7 +215,12 @@ def main():
     # Per resident (only with real population). Small populations (<500) make the ratio meaningless.
     df["tax_per_resident"] = np.where(df.population >= 500, df.tax_inr / df.population.clip(lower=1), np.nan)
     pr_med = float(np.nanmedian(df.tax_per_resident)) if df.tax_per_resident.notna().any() else np.nan
-    df["score"] = ((-df.yield_per_lane_km.fillna(med)).rank(pct=True) * 100).round().astype(int)
+    # Team rule: a hex with no real data gets score null + metrics.no_data, never a filled-in value.
+    # No roads or no buildings means tax per lane-km is undefined here.
+    # Also: essentially empty land (under 2% built up and under 1,000 residents: park, creek, mangrove, dumping
+    # ground), where a tax-per-road figure would rank uninhabited land as the "worst" place in the city.
+    df["no_data"] = (df.lane_km <= 0) | (df.carpet_m2 <= 0) | ((df.coverage < EMPTY_COVERAGE) & (df.population < EMPTY_POP))
+    df["score"] = (-df.yield_per_lane_km.where(~df.no_data)).rank(pct=True) * 100
     C.INTERIM.mkdir(parents=True, exist_ok=True)
     df.to_csv(C.INTERIM / "fiscal_by_hex.csv")
 
@@ -241,7 +248,7 @@ def main():
         elif r.carpet_m2 and r.commercial_m2 / r.carpet_m2 < 0.05:
             reasons.append("Almost no commercial floor space to broaden the tax base")
         out[hid] = {
-            "score": int(r.score),
+            "score": None if r.no_data else int(round(r.score)),
             "metrics": {
                 "simulated": False, "estimate": True, "tax_calibrated": bool(r.calibrated), "calibration": r.calibration,
                 "lane_km": round(r.lane_km, 2),
@@ -257,6 +264,7 @@ def main():
                 # Mostly open land, water or forest: the score is still computed by the usual formula but rests on
                 # very little, so the map should show it as "too little data" rather than as a colour.
                 "low_data": bool(r.coverage < LOW_COVERAGE or r.lane_km < 1),
+                "no_data": bool(r.no_data),
                 "informal_floor_share": round(float(informal_share), 3),
                 "buildings_source": source,
                 "nearest_rate_locality": r.locality if isinstance(r.locality, str) else "",

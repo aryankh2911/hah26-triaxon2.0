@@ -1,6 +1,6 @@
 {
  "88608b4559fffff": {
-  "score": 31,
+  "score": 46,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -17,6 +17,7 @@
    "building_floor_area_m2": 497756,
    "building_coverage": 0.218,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.074,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -34,7 +35,7 @@
   ]
  },
  "88608b44adfffff": {
-  "score": 79,
+  "score": 83,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -51,6 +52,7 @@
    "building_floor_area_m2": 60165,
    "building_coverage": 0.04,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.02,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -68,7 +70,7 @@
   ]
  },
  "88608b4725fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -85,6 +87,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -101,7 +104,7 @@
   ]
  },
  "88608b472bfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -118,6 +121,7 @@
    "building_floor_area_m2": 1047,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.008,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -134,7 +138,7 @@
   ]
  },
  "88608b4731fffff": {
-  "score": 36,
+  "score": 55,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -151,6 +155,7 @@
    "building_floor_area_m2": 263606,
    "building_coverage": 0.134,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.11,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -168,7 +173,7 @@
   ]
  },
  "88608b4407fffff": {
-  "score": 65,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -185,6 +190,7 @@
    "building_floor_area_m2": 131202,
    "building_coverage": 0.085,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.022,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -202,7 +208,7 @@
   ]
  },
  "88608b4463fffff": {
-  "score": 22,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -219,6 +225,7 @@
    "building_floor_area_m2": 455000,
    "building_coverage": 0.181,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.009,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -236,7 +243,7 @@
   ]
  },
  "88608b4469fffff": {
-  "score": 19,
+  "score": 28,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -253,6 +260,7 @@
    "building_floor_area_m2": 506377,
    "building_coverage": 0.221,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.113,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -270,7 +278,7 @@
   ]
  },
  "88608b45d3fffff": {
-  "score": 79,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -287,6 +295,7 @@
    "building_floor_area_m2": 52510,
    "building_coverage": 0.035,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.022,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -304,7 +313,7 @@
   ]
  },
  "88608b473dfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -321,6 +330,7 @@
    "building_floor_area_m2": 14298,
    "building_coverage": 0.01,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.04,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -338,7 +348,7 @@
   ]
  },
  "88608b45d9fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -355,6 +365,7 @@
    "building_floor_area_m2": 1864,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.053,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -371,7 +382,7 @@
   ]
  },
  "88608b4589fffff": {
-  "score": 91,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -388,6 +399,7 @@
    "building_floor_area_m2": 5169,
    "building_coverage": 0.005,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.036,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -405,7 +417,7 @@
   ]
  },
  "88608b4425fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -422,6 +434,7 @@
    "building_floor_area_m2": 5212,
    "building_coverage": 0.003,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.026,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -438,7 +451,7 @@
   ]
  },
  "88608b442bfffff": {
-  "score": 33,
+  "score": 49,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -455,6 +468,7 @@
    "building_floor_area_m2": 563499,
    "building_coverage": 0.368,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.027,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -472,7 +486,7 @@
   ]
  },
  "88608b4431fffff": {
-  "score": 87,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -489,6 +503,7 @@
    "building_floor_area_m2": 3339,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.045,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -506,7 +521,7 @@
   ]
  },
  "88608b4705fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -523,6 +538,7 @@
    "building_floor_area_m2": 3254,
    "building_coverage": 0.003,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.086,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -539,7 +555,7 @@
   ]
  },
  "88608b4761fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -556,6 +572,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -572,7 +589,7 @@
   ]
  },
  "88608b4437fffff": {
-  "score": 67,
+  "score": 66,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -589,6 +606,7 @@
    "building_floor_area_m2": 64476,
    "building_coverage": 0.028,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.008,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -606,7 +624,7 @@
   ]
  },
  "88608b4767fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -623,6 +641,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -639,7 +658,7 @@
   ]
  },
  "88608b443dfffff": {
-  "score": 72,
+  "score": 73,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -656,6 +675,7 @@
    "building_floor_area_m2": 100286,
    "building_coverage": 0.07,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.024,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -673,7 +693,7 @@
   ]
  },
  "88608b4717fffff": {
-  "score": 3,
+  "score": 5,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -690,6 +710,7 @@
    "building_floor_area_m2": 544398,
    "building_coverage": 0.358,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.212,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -706,7 +727,7 @@
   ]
  },
  "88608b4723fffff": {
-  "score": 88,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -723,6 +744,7 @@
    "building_floor_area_m2": 4696,
    "building_coverage": 0.003,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.027,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -740,7 +762,7 @@
   ]
  },
  "88608b4729fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -757,6 +779,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -773,7 +796,7 @@
   ]
  },
  "88608b4405fffff": {
-  "score": 25,
+  "score": 37,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -790,6 +813,7 @@
    "building_floor_area_m2": 568525,
    "building_coverage": 0.372,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.112,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -807,7 +831,7 @@
   ]
  },
  "88608b4461fffff": {
-  "score": 37,
+  "score": 55,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -824,6 +848,7 @@
    "building_floor_area_m2": 531128,
    "building_coverage": 0.216,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.037,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -841,7 +866,7 @@
   ]
  },
  "88608b45cbfffff": {
-  "score": 100,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -858,6 +883,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -875,7 +901,7 @@
   ]
  },
  "88608b4735fffff": {
-  "score": 34,
+  "score": 50,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -892,6 +918,7 @@
    "building_floor_area_m2": 404487,
    "building_coverage": 0.247,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.552,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -910,7 +937,7 @@
   ]
  },
  "88608b4467fffff": {
-  "score": 16,
+  "score": 24,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -927,6 +954,7 @@
    "building_floor_area_m2": 622462,
    "building_coverage": 0.258,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.015,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -944,7 +972,7 @@
   ]
  },
  "88608b45d1fffff": {
-  "score": 86,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -961,6 +989,7 @@
    "building_floor_area_m2": 35762,
    "building_coverage": 0.023,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.014,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -978,7 +1007,7 @@
   ]
  },
  "88608b4769fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -995,6 +1024,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1011,7 +1041,7 @@
   ]
  },
  "88608b473bfffff": {
-  "score": 26,
+  "score": 39,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1028,6 +1058,7 @@
    "building_floor_area_m2": 701287,
    "building_coverage": 0.266,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.226,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -1044,7 +1075,7 @@
   ]
  },
  "88608b446dfffff": {
-  "score": 20,
+  "score": 30,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1061,6 +1092,7 @@
    "building_floor_area_m2": 492969,
    "building_coverage": 0.238,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.055,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -1077,7 +1109,7 @@
   ]
  },
  "88608b45d7fffff": {
-  "score": 88,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1094,6 +1126,7 @@
    "building_floor_area_m2": 23619,
    "building_coverage": 0.017,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.019,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1111,7 +1144,7 @@
   ]
  },
  "88608b4741fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1128,6 +1161,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1144,7 +1178,7 @@
   ]
  },
  "88608b4581fffff": {
-  "score": 29,
+  "score": 44,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1161,6 +1195,7 @@
    "building_floor_area_m2": 88539,
    "building_coverage": 0.04,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.005,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1178,7 +1213,7 @@
   ]
  },
  "88608b45ddfffff": {
-  "score": 92,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1195,6 +1230,7 @@
    "building_floor_area_m2": 6644,
    "building_coverage": 0.005,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.077,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1212,7 +1248,7 @@
   ]
  },
  "88608b470dfffff": {
-  "score": 100,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1229,6 +1265,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1246,7 +1283,7 @@
   ]
  },
  "88608b4747fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1263,6 +1300,7 @@
    "building_floor_area_m2": 1571,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.1,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -1279,7 +1317,7 @@
   ]
  },
  "88608b474dfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1296,6 +1334,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1312,7 +1351,7 @@
   ]
  },
  "88608b4423fffff": {
-  "score": 82,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1329,6 +1368,7 @@
    "building_floor_area_m2": 46912,
    "building_coverage": 0.028,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.087,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1346,7 +1386,7 @@
   ]
  },
  "88608b4429fffff": {
-  "score": 30,
+  "score": 45,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1363,6 +1403,7 @@
    "building_floor_area_m2": 212887,
    "building_coverage": 0.103,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.017,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -1380,7 +1421,7 @@
   ]
  },
  "88608b4599fffff": {
-  "score": 85,
+  "score": 90,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1397,6 +1438,7 @@
    "building_floor_area_m2": 36635,
    "building_coverage": 0.023,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.017,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1414,7 +1456,7 @@
   ]
  },
  "88608b4703fffff": {
-  "score": 9,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1431,6 +1473,7 @@
    "building_floor_area_m2": 212511,
    "building_coverage": 0.082,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.011,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -1448,7 +1491,7 @@
   ]
  },
  "88608b44e7fffff": {
-  "score": 88,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1465,6 +1508,7 @@
    "building_floor_area_m2": 1709,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.043,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1482,7 +1526,7 @@
   ]
  },
  "88608b4435fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1499,6 +1543,7 @@
    "building_floor_area_m2": 1198,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.012,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1515,7 +1560,7 @@
   ]
  },
  "88608b4765fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1532,6 +1577,7 @@
    "building_floor_area_m2": 19,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 1.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -1548,7 +1594,7 @@
   ]
  },
  "88608b4439fffff": {
-  "score": 64,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1565,6 +1611,7 @@
    "building_floor_area_m2": 56379,
    "building_coverage": 0.038,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.015,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1582,7 +1629,7 @@
   ]
  },
  "88608b476bfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1599,6 +1646,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1615,7 +1663,7 @@
   ]
  },
  "88608b4715fffff": {
-  "score": 28,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1632,6 +1680,7 @@
    "building_floor_area_m2": 672148,
    "building_coverage": 0.238,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.047,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -1649,7 +1698,7 @@
   ]
  },
  "88608b455bfffff": {
-  "score": 21,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1666,6 +1715,7 @@
    "building_floor_area_m2": 474568,
    "building_coverage": 0.22,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.156,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -1683,7 +1733,7 @@
   ]
  },
  "88608b44a9fffff": {
-  "score": 87,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1700,6 +1750,7 @@
    "building_floor_area_m2": 16178,
    "building_coverage": 0.012,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.04,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -1717,7 +1768,7 @@
   ]
  },
  "88608b4721fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1734,6 +1785,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1750,7 +1802,7 @@
   ]
  },
  "88608b4763fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1767,6 +1819,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1783,7 +1836,7 @@
   ]
  },
  "88608b45c3fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1800,6 +1853,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1816,7 +1870,7 @@
   ]
  },
  "88608b472dfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1833,6 +1887,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1849,7 +1904,7 @@
   ]
  },
  "88608b45c9fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1866,6 +1921,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -1882,7 +1938,7 @@
   ]
  },
  "88608b4733fffff": {
-  "score": 37,
+  "score": 55,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1899,6 +1955,7 @@
    "building_floor_area_m2": 699085,
    "building_coverage": 0.319,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.209,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -1916,7 +1973,7 @@
   ]
  },
  "88608b4465fffff": {
-  "score": 13,
+  "score": 20,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1933,6 +1990,7 @@
    "building_floor_area_m2": 626444,
    "building_coverage": 0.256,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.009,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -1950,7 +2008,7 @@
   ]
  },
  "88608b4739fffff": {
-  "score": 27,
+  "score": 41,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1967,6 +2025,7 @@
    "building_floor_area_m2": 215875,
    "building_coverage": 0.112,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.23,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -1984,7 +2043,7 @@
   ]
  },
  "88608b4707fffff": {
-  "score": 96,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2001,6 +2060,7 @@
    "building_floor_area_m2": 2980,
    "building_coverage": 0.003,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.101,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -2018,7 +2078,7 @@
   ]
  },
  "88608b446bfffff": {
-  "score": 12,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2035,6 +2095,7 @@
    "building_floor_area_m2": 611783,
    "building_coverage": 0.221,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.03,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -2052,7 +2113,7 @@
   ]
  },
  "88608b45d5fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2069,6 +2130,7 @@
    "building_floor_area_m2": 7631,
    "building_coverage": 0.005,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.038,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -2085,7 +2147,7 @@
   ]
  },
  "88608b45dbfffff": {
-  "score": 91,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2102,6 +2164,7 @@
    "building_floor_area_m2": 1949,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.143,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -2119,7 +2182,7 @@
   ]
  },
  "88608b4745fffff": {
-  "score": 98,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2136,6 +2199,7 @@
    "building_floor_area_m2": 824,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.039,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -2153,7 +2217,7 @@
   ]
  },
  "88608b459dfffff": {
-  "score": 89,
+  "score": 94,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2170,6 +2234,7 @@
    "building_floor_area_m2": 32836,
    "building_coverage": 0.02,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.013,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -2187,7 +2252,7 @@
   ]
  },
  "88608b4421fffff": {
-  "score": 78,
+  "score": 81,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2204,6 +2269,7 @@
    "building_floor_area_m2": 94952,
    "building_coverage": 0.042,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.058,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -2221,7 +2287,7 @@
   ]
  },
  "88608b458bfffff": {
-  "score": 93,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2238,6 +2304,7 @@
    "building_floor_area_m2": 20578,
    "building_coverage": 0.013,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.016,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -2255,7 +2322,7 @@
   ]
  },
  "88608b4427fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2272,6 +2339,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -2288,7 +2356,7 @@
   ]
  },
  "88608b442dfffff": {
-  "score": 12,
+  "score": 17,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2305,6 +2373,7 @@
    "building_floor_area_m2": 443357,
    "building_coverage": 0.169,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.003,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali West",
@@ -2322,7 +2391,7 @@
   ]
  },
  "88608b4433fffff": {
-  "score": 6,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2339,6 +2408,7 @@
    "building_floor_area_m2": 23742,
    "building_coverage": 0.012,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.007,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -2356,7 +2426,7 @@
   ]
  },
  "88608b4701fffff": {
-  "score": 0,
+  "score": 1,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2373,6 +2443,7 @@
    "building_floor_area_m2": 58706,
    "building_coverage": 0.029,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.002,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Borivali East",
@@ -2390,7 +2461,7 @@
   ]
  },
  "88608b44e5fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2407,6 +2478,7 @@
    "building_floor_area_m2": 219,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Gorai",
@@ -2423,7 +2495,7 @@
   ]
  },
  "88608b5401fffff": {
-  "score": 68,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2440,6 +2512,7 @@
    "building_floor_area_m2": 283544,
    "building_coverage": 0.128,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.12,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -2457,7 +2530,7 @@
   ]
  },
  "88608b5405fffff": {
-  "score": 1,
+  "score": 2,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2474,6 +2547,7 @@
    "building_floor_area_m2": 84734,
    "building_coverage": 0.075,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.034,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -2490,7 +2564,7 @@
   ]
  },
  "88608b540dfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2507,6 +2581,7 @@
    "building_floor_area_m2": 14620,
    "building_coverage": 0.008,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.032,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -2523,7 +2598,7 @@
   ]
  },
  "88608b5411fffff": {
-  "score": 27,
+  "score": 40,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2540,6 +2615,7 @@
    "building_floor_area_m2": 272856,
    "building_coverage": 0.131,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.42,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vikhroli",
@@ -2557,7 +2633,7 @@
   ]
  },
  "88608b5415fffff": {
-  "score": 17,
+  "score": 26,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2574,6 +2650,7 @@
    "building_floor_area_m2": 579134,
    "building_coverage": 0.272,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.424,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vikhroli",
@@ -2591,7 +2668,7 @@
   ]
  },
  "88608b541dfffff": {
-  "score": 22,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2608,6 +2685,7 @@
    "building_floor_area_m2": 552531,
    "building_coverage": 0.278,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.245,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vikhroli",
@@ -2625,7 +2703,7 @@
   ]
  },
  "88608b5421fffff": {
-  "score": 86,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2642,6 +2720,7 @@
    "building_floor_area_m2": 22894,
    "building_coverage": 0.02,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.294,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -2659,7 +2738,7 @@
   ]
  },
  "88608b5425fffff": {
-  "score": 37,
+  "score": 56,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2676,6 +2755,7 @@
    "building_floor_area_m2": 305826,
    "building_coverage": 0.17,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.025,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -2693,7 +2773,7 @@
   ]
  },
  "88608b5429fffff": {
-  "score": 99,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2710,6 +2790,7 @@
    "building_floor_area_m2": 975,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.055,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -2727,7 +2808,7 @@
   ]
  },
  "88608b542dfffff": {
-  "score": 89,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2744,6 +2825,7 @@
    "building_floor_area_m2": 11626,
    "building_coverage": 0.009,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.455,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -2762,7 +2844,7 @@
   ]
  },
  "88608b5431fffff": {
-  "score": 14,
+  "score": 21,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2779,6 +2861,7 @@
    "building_floor_area_m2": 123685,
    "building_coverage": 0.061,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.036,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -2796,7 +2879,7 @@
   ]
  },
  "88608b5435fffff": {
-  "score": 73,
+  "score": 74,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2813,6 +2896,7 @@
    "building_floor_area_m2": 741735,
    "building_coverage": 0.433,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.73,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -2831,7 +2915,7 @@
   ]
  },
  "88608b5439fffff": {
-  "score": 67,
+  "score": 65,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2848,6 +2932,7 @@
    "building_floor_area_m2": 404278,
    "building_coverage": 0.191,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.173,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -2865,7 +2950,7 @@
   ]
  },
  "88608b543dfffff": {
-  "score": 13,
+  "score": 20,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2882,6 +2967,7 @@
    "building_floor_area_m2": 443316,
    "building_coverage": 0.217,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.091,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -2898,7 +2984,7 @@
   ]
  },
  "88608b55cbfffff": {
-  "score": 78,
+  "score": 81,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2915,6 +3001,7 @@
    "building_floor_area_m2": 555017,
    "building_coverage": 0.283,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.83,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -2933,7 +3020,7 @@
   ]
  },
  "88608b55dbfffff": {
-  "score": 4,
+  "score": 6,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2950,6 +3037,7 @@
    "building_floor_area_m2": 71420,
    "building_coverage": 0.04,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.224,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -2967,7 +3055,7 @@
   ]
  },
  "88608b54e3fffff": {
-  "score": 15,
+  "score": 22,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2984,6 +3072,7 @@
    "building_floor_area_m2": 262960,
    "building_coverage": 0.099,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.008,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3001,7 +3090,7 @@
   ]
  },
  "88608b5461fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3018,6 +3107,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -3034,7 +3124,7 @@
   ]
  },
  "88608b54e7fffff": {
-  "score": 11,
+  "score": 17,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3051,6 +3141,7 @@
    "building_floor_area_m2": 134543,
    "building_coverage": 0.076,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.228,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3068,7 +3159,7 @@
   ]
  },
  "88608b5403fffff": {
-  "score": 68,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3085,6 +3176,7 @@
    "building_floor_area_m2": 630502,
    "building_coverage": 0.363,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.523,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -3120,6 +3212,7 @@
    "building_floor_area_m2": 313903,
    "building_coverage": 0.162,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.52,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -3138,7 +3231,7 @@
   ]
  },
  "88608b540bfffff": {
-  "score": 69,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3155,6 +3248,7 @@
    "building_floor_area_m2": 435523,
    "building_coverage": 0.165,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.113,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vikhroli",
@@ -3172,7 +3266,7 @@
   ]
  },
  "88608b5413fffff": {
-  "score": 1,
+  "score": 2,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3189,6 +3283,7 @@
    "building_floor_area_m2": 434519,
    "building_coverage": 0.195,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.346,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3206,7 +3301,7 @@
   ]
  },
  "88608b5417fffff": {
-  "score": 15,
+  "score": 22,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3223,6 +3318,7 @@
    "building_floor_area_m2": 386767,
    "building_coverage": 0.191,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.172,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3240,7 +3336,7 @@
   ]
  },
  "88608b551bfffff": {
-  "score": 15,
+  "score": 23,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3257,6 +3353,7 @@
    "building_floor_area_m2": 664558,
    "building_coverage": 0.289,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.088,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -3274,7 +3371,7 @@
   ]
  },
  "88608b541bfffff": {
-  "score": 73,
+  "score": 75,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3291,6 +3388,7 @@
    "building_floor_area_m2": 499439,
    "building_coverage": 0.302,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.626,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vikhroli",
@@ -3309,7 +3407,7 @@
   ]
  },
  "88608b5423fffff": {
-  "score": 24,
+  "score": 35,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3326,6 +3424,7 @@
    "building_floor_area_m2": 408725,
    "building_coverage": 0.198,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.024,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -3343,7 +3442,7 @@
   ]
  },
  "88608b54a9fffff": {
-  "score": 4,
+  "score": 6,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3360,6 +3459,7 @@
    "building_floor_area_m2": 167633,
    "building_coverage": 0.097,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.149,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3377,7 +3477,7 @@
   ]
  },
  "88608b5427fffff": {
-  "score": 64,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3394,6 +3494,7 @@
    "building_floor_area_m2": 441082,
    "building_coverage": 0.223,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.312,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -3411,7 +3512,7 @@
   ]
  },
  "88608b542bfffff": {
-  "score": 80,
+  "score": 83,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3428,6 +3529,7 @@
    "building_floor_area_m2": 508702,
    "building_coverage": 0.331,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.841,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -3446,7 +3548,7 @@
   ]
  },
  "88608b54adfffff": {
-  "score": 65,
+  "score": 63,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3463,6 +3565,7 @@
    "building_floor_area_m2": 153554,
    "building_coverage": 0.097,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.535,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3480,7 +3583,7 @@
   ]
  },
  "88608b5433fffff": {
-  "score": 2,
+  "score": 3,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3497,6 +3600,7 @@
    "building_floor_area_m2": 292520,
    "building_coverage": 0.163,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.042,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -3514,7 +3618,7 @@
   ]
  },
  "88608b5437fffff": {
-  "score": 86,
+  "score": 91,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3531,6 +3635,7 @@
    "building_floor_area_m2": 273141,
    "building_coverage": 0.173,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.91,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -3549,7 +3654,7 @@
   ]
  },
  "88608b543bfffff": {
-  "score": 63,
+  "score": 60,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3566,6 +3671,7 @@
    "building_floor_area_m2": 385778,
    "building_coverage": 0.211,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.363,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -3583,7 +3689,7 @@
   ]
  },
  "88608b55c1fffff": {
-  "score": 83,
+  "score": 88,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3600,6 +3706,7 @@
    "building_floor_area_m2": 742655,
    "building_coverage": 0.422,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.855,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -3635,6 +3742,7 @@
    "building_floor_area_m2": 658427,
    "building_coverage": 0.386,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.666,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -3653,7 +3761,7 @@
   ]
  },
  "88608b55c9fffff": {
-  "score": 38,
+  "score": 57,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3670,6 +3778,7 @@
    "building_floor_area_m2": 723439,
    "building_coverage": 0.392,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.49,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -3688,7 +3797,7 @@
   ]
  },
  "88608b5447fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3705,6 +3814,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -3721,7 +3831,7 @@
   ]
  },
  "88608b55cdfffff": {
-  "score": 16,
+  "score": 23,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3738,6 +3848,7 @@
    "building_floor_area_m2": 667009,
    "building_coverage": 0.295,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.164,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -3755,7 +3866,7 @@
   ]
  },
  "88608b54e1fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3772,6 +3883,7 @@
    "building_floor_area_m2": 204,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3788,7 +3900,7 @@
   ]
  },
  "88608b54e5fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3805,6 +3917,7 @@
    "building_floor_area_m2": 125153,
    "building_coverage": 0.064,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.004,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3821,7 +3934,7 @@
   ]
  },
  "88608b5463fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3838,6 +3951,7 @@
    "building_floor_area_m2": 1363,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.045,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -3854,7 +3968,7 @@
   ]
  },
  "88608b54e9fffff": {
-  "score": 13,
+  "score": 19,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3871,6 +3985,7 @@
    "building_floor_area_m2": 396302,
    "building_coverage": 0.175,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.061,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3888,7 +4003,7 @@
   ]
  },
  "88608b5467fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3905,6 +4020,7 @@
    "building_floor_area_m2": 70,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 1.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bhandup West",
@@ -3921,7 +4037,7 @@
   ]
  },
  "88608b54edfffff": {
-  "score": 6,
+  "score": 9,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3938,6 +4054,7 @@
    "building_floor_area_m2": 133905,
    "building_coverage": 0.056,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.139,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Powai (S ward part)",
@@ -3954,7 +4071,7 @@
   ]
  },
  "88608b546bfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3971,6 +4088,7 @@
    "building_floor_area_m2": 126,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 1.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kanjurmarg",
@@ -3987,7 +4105,7 @@
   ]
  },
  "88608b55a1fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4004,6 +4122,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4020,7 +4139,7 @@
   ]
  },
  "88608b429bfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4037,6 +4156,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4053,7 +4173,7 @@
   ]
  },
  "88608b558bfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4070,6 +4190,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4086,7 +4207,7 @@
   ]
  },
  "88608b5533fffff": {
-  "score": 31,
+  "score": 47,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4103,6 +4224,7 @@
    "building_floor_area_m2": 429286,
    "building_coverage": 0.209,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.094,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -4120,7 +4242,7 @@
   ]
  },
  "88608b551dfffff": {
-  "score": 34,
+  "score": 51,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4137,6 +4259,7 @@
    "building_floor_area_m2": 405410,
    "building_coverage": 0.186,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.031,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -4154,7 +4277,7 @@
   ]
  },
  "88608b55e7fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4171,6 +4294,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4187,7 +4311,7 @@
   ]
  },
  "88608b55d1fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4204,6 +4328,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4220,7 +4345,7 @@
   ]
  },
  "88608b55a5fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4237,6 +4362,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4253,7 +4379,7 @@
   ]
  },
  "88608b550bfffff": {
-  "score": 75,
+  "score": 77,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4270,6 +4396,7 @@
    "building_floor_area_m2": 262174,
    "building_coverage": 0.145,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.011,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund East",
@@ -4287,7 +4414,7 @@
   ]
  },
  "88608b55ebfffff": {
-  "score": 63,
+  "score": 60,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4304,6 +4431,7 @@
    "building_floor_area_m2": 114779,
    "building_coverage": 0.06,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.577,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4322,7 +4450,7 @@
   ]
  },
  "88608b55d5fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4339,6 +4467,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4355,7 +4484,7 @@
   ]
  },
  "88608b55a9fffff": {
-  "score": 98,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4372,6 +4501,7 @@
    "building_floor_area_m2": 440,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.103,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -4389,7 +4519,7 @@
   ]
  },
  "88608b5551fffff": {
-  "score": 96,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4406,6 +4536,7 @@
    "building_floor_area_m2": 4829,
    "building_coverage": 0.003,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.049,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4423,7 +4554,7 @@
   ]
  },
  "88608b553bfffff": {
-  "score": 36,
+  "score": 54,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4440,6 +4571,7 @@
    "building_floor_area_m2": 597337,
    "building_coverage": 0.246,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.015,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -4457,7 +4589,7 @@
   ]
  },
  "88608b55d9fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4474,6 +4606,7 @@
    "building_floor_area_m2": 63467,
    "building_coverage": 0.032,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.004,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4490,7 +4623,7 @@
   ]
  },
  "88608b42d3fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4507,6 +4640,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4523,7 +4657,7 @@
   ]
  },
  "88608b55e3fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4540,6 +4674,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4556,7 +4691,7 @@
   ]
  },
  "88608b55c3fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4573,6 +4708,7 @@
    "building_floor_area_m2": 97,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.179,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4589,7 +4725,7 @@
   ]
  },
  "88608b55adfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4606,6 +4742,7 @@
    "building_floor_area_m2": 374,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -4622,7 +4759,7 @@
   ]
  },
  "88608b4291fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4639,6 +4776,7 @@
    "building_floor_area_m2": 5219,
    "building_coverage": 0.003,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.022,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -4655,7 +4793,7 @@
   ]
  },
  "88608b5581fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4672,6 +4810,7 @@
    "building_floor_area_m2": 68,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4688,7 +4827,7 @@
   ]
  },
  "88608b5555fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4705,6 +4844,7 @@
    "building_floor_area_m2": 15,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 1.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund East",
@@ -4721,7 +4861,7 @@
   ]
  },
  "88608b5513fffff": {
-  "score": 32,
+  "score": 47,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4738,6 +4878,7 @@
    "building_floor_area_m2": 494284,
    "building_coverage": 0.239,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.146,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4754,7 +4895,7 @@
   ]
  },
  "88608b55ddfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4771,6 +4912,7 @@
    "building_floor_area_m2": 167,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.177,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4787,7 +4929,7 @@
   ]
  },
  "88608b42d7fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4804,6 +4946,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -4820,7 +4963,7 @@
   ]
  },
  "88608b55c7fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4837,6 +4980,7 @@
    "building_floor_area_m2": 88042,
    "building_coverage": 0.04,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.004,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4853,7 +4997,7 @@
   ]
  },
  "88608b5585fffff": {
-  "score": 100,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4870,6 +5014,7 @@
    "building_floor_area_m2": 11,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 1.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4887,7 +5032,7 @@
   ]
  },
  "88608b5559fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4904,6 +5049,7 @@
    "building_floor_area_m2": 2074,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -4920,7 +5066,7 @@
   ]
  },
  "88608b5517fffff": {
-  "score": 19,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4937,6 +5083,7 @@
    "building_floor_area_m2": 424836,
    "building_coverage": 0.196,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.069,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -4953,7 +5100,7 @@
   ]
  },
  "88608b5501fffff": {
-  "score": 76,
+  "score": 79,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4970,6 +5117,7 @@
    "building_floor_area_m2": 311913,
    "building_coverage": 0.139,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.038,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund East",
@@ -4987,7 +5135,7 @@
   ]
  },
  "88608b4749fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5004,6 +5152,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5020,7 +5169,7 @@
   ]
  },
  "88608b55e1fffff": {
-  "score": 76,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5037,6 +5186,7 @@
    "building_floor_area_m2": 61101,
    "building_coverage": 0.044,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.709,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5055,7 +5205,7 @@
   ]
  },
  "88608b42dbfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5072,6 +5222,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5088,7 +5239,7 @@
   ]
  },
  "88608b4299fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5105,6 +5256,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5121,7 +5273,7 @@
   ]
  },
  "88608b5589fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5138,6 +5290,7 @@
    "building_floor_area_m2": 8652,
    "building_coverage": 0.004,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.006,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -5154,7 +5307,7 @@
   ]
  },
  "88608b555dfffff": {
-  "score": 100,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5171,6 +5324,7 @@
    "building_floor_area_m2": 29,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 1.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund East",
@@ -5188,7 +5342,7 @@
   ]
  },
  "88608b55e5fffff": {
-  "score": 8,
+  "score": 12,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5205,6 +5359,7 @@
    "building_floor_area_m2": 100536,
    "building_coverage": 0.043,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.033,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5222,7 +5377,7 @@
   ]
  },
  "88608b55b9fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5239,6 +5394,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5255,7 +5411,7 @@
   ]
  },
  "88608b55a3fffff": {
-  "score": 98,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5272,6 +5428,7 @@
    "building_floor_area_m2": 1435,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.021,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5289,7 +5446,7 @@
   ]
  },
  "88608b558dfffff": {
-  "score": 3,
+  "score": 4,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5306,6 +5463,7 @@
    "building_floor_area_m2": 103153,
    "building_coverage": 0.045,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.004,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -5323,7 +5481,7 @@
   ]
  },
  "88608b5509fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5340,6 +5498,7 @@
    "building_floor_area_m2": 31555,
    "building_coverage": 0.017,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.066,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund East",
@@ -5356,7 +5515,7 @@
   ]
  },
  "88608b55e9fffff": {
-  "score": 20,
+  "score": 30,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5373,6 +5532,7 @@
    "building_floor_area_m2": 501205,
    "building_coverage": 0.192,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.046,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5389,7 +5549,7 @@
   ]
  },
  "88608b55d3fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5406,6 +5566,7 @@
    "building_floor_area_m2": 15225,
    "building_coverage": 0.012,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.58,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -5423,7 +5584,7 @@
   ]
  },
  "88608b55bdfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5440,6 +5601,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5456,7 +5618,7 @@
   ]
  },
  "88608b55a7fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5473,6 +5635,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5489,7 +5652,7 @@
   ]
  },
  "88608b5591fffff": {
-  "score": 7,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5506,6 +5669,7 @@
    "building_floor_area_m2": 117338,
    "building_coverage": 0.077,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.006,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -5522,7 +5686,7 @@
   ]
  },
  "88608b5539fffff": {
-  "score": 10,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5539,6 +5703,7 @@
    "building_floor_area_m2": 664730,
    "building_coverage": 0.265,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.109,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5555,7 +5720,7 @@
   ]
  },
  "88608b55edfffff": {
-  "score": 33,
+  "score": 49,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5572,6 +5737,7 @@
    "building_floor_area_m2": 499813,
    "building_coverage": 0.233,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.084,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5589,7 +5755,7 @@
   ]
  },
  "88608b55d7fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5606,6 +5772,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5622,7 +5789,7 @@
   ]
  },
  "88608b55abfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5639,6 +5806,7 @@
    "building_floor_area_m2": 1065,
    "building_coverage": 0.001,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.022,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5655,7 +5823,7 @@
   ]
  },
  "88608b5595fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5672,6 +5840,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5688,7 +5857,7 @@
   ]
  },
  "88608b5553fffff": {
-  "score": 97,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5705,6 +5874,7 @@
    "building_floor_area_m2": 6319,
    "building_coverage": 0.004,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.056,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -5722,7 +5892,7 @@
   ]
  },
  "88608b5511fffff": {
-  "score": 27,
+  "score": 40,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5739,6 +5909,7 @@
    "building_floor_area_m2": 543496,
    "building_coverage": 0.252,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.166,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5756,7 +5927,7 @@
   ]
  },
  "88608b5599fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5773,6 +5944,7 @@
    "building_floor_area_m2": 13424,
    "building_coverage": 0.006,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.015,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -5789,7 +5961,7 @@
   ]
  },
  "88608b5583fffff": {
-  "score": 100,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5806,6 +5978,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5823,7 +5996,7 @@
   ]
  },
  "88608b5557fffff": {
-  "score": 97,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5840,6 +6013,7 @@
    "building_floor_area_m2": 11542,
    "building_coverage": 0.006,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.019,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -5857,7 +6031,7 @@
   ]
  },
  "88608b5515fffff": {
-  "score": 35,
+  "score": 53,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5874,6 +6048,7 @@
    "building_floor_area_m2": 550254,
    "building_coverage": 0.264,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.043,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund West",
@@ -5891,7 +6066,7 @@
   ]
  },
  "88608b5503fffff": {
-  "score": 68,
+  "score": 66,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5908,6 +6083,7 @@
    "building_floor_area_m2": 570940,
    "building_coverage": 0.261,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.014,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mulund East",
@@ -5925,7 +6101,7 @@
   ]
  },
  "88608b559dfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5942,6 +6118,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5958,7 +6135,7 @@
   ]
  },
  "88608b5587fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5975,6 +6152,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -5991,7 +6169,7 @@
   ]
  },
  "88608b555bfffff": {
-  "score": 96,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6008,6 +6186,7 @@
    "building_floor_area_m2": 7363,
    "building_coverage": 0.004,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.016,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -6025,7 +6204,7 @@
   ]
  },
  "88608b5519fffff": {
-  "score": 86,
+  "score": 91,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6042,6 +6221,7 @@
    "building_floor_area_m2": 48568,
    "building_coverage": 0.046,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.027,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Nahur",
@@ -6059,7 +6239,7 @@
   ]
  },
  "88608b56c7fffff": {
-  "score": 97,
+  "score": 100,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6076,6 +6256,7 @@
    "building_floor_area_m2": 393097,
    "building_coverage": 0.383,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.804,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Shivaji Nagar / Baiganwadi",
@@ -6094,7 +6275,7 @@
   ]
  },
  "88608b5619fffff": {
-  "score": 99,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6111,6 +6292,7 @@
    "building_floor_area_m2": 3623,
    "building_coverage": 0.003,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.076,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -6128,7 +6310,7 @@
   ]
  },
  "88608b191bfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6145,6 +6327,7 @@
    "building_floor_area_m2": 60323,
    "building_coverage": 0.029,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.004,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6161,7 +6344,7 @@
   ]
  },
  "88608b56c5fffff": {
-  "score": 96,
+  "score": 100,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6178,6 +6361,7 @@
    "building_floor_area_m2": 167651,
    "building_coverage": 0.156,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.775,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Shivaji Nagar / Baiganwadi",
@@ -6196,7 +6380,7 @@
   ]
  },
  "88608b56c3fffff": {
-  "score": 76,
+  "score": 79,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6213,6 +6397,7 @@
    "building_floor_area_m2": 412566,
    "building_coverage": 0.238,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.135,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Govandi",
@@ -6247,6 +6432,7 @@
    "building_floor_area_m2": 274905,
    "building_coverage": 0.135,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.008,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6264,7 +6450,7 @@
   ]
  },
  "88608b1917fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6281,6 +6467,7 @@
    "building_floor_area_m2": 454,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.109,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6297,7 +6484,7 @@
   ]
  },
  "88608b56c1fffff": {
-  "score": 95,
+  "score": 98,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6314,6 +6501,7 @@
    "building_floor_area_m2": 424785,
    "building_coverage": 0.276,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.401,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -6332,7 +6520,7 @@
   ]
  },
  "88608b1915fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6349,6 +6537,7 @@
    "building_floor_area_m2": 168262,
    "building_coverage": 0.075,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.003,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6365,7 +6554,7 @@
   ]
  },
  "88608b56ebfffff": {
-  "score": 95,
+  "score": 99,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6382,6 +6571,7 @@
    "building_floor_area_m2": 56372,
    "building_coverage": 0.046,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.655,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Shivaji Nagar / Baiganwadi",
@@ -6400,7 +6590,7 @@
   ]
  },
  "88608b19edfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6417,6 +6607,7 @@
    "building_floor_area_m2": 28246,
    "building_coverage": 0.01,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.001,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6433,7 +6624,7 @@
   ]
  },
  "88608b1913fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6450,6 +6641,7 @@
    "building_floor_area_m2": 5741,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.021,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6466,7 +6658,7 @@
   ]
  },
  "88608b19ebfffff": {
-  "score": 23,
+  "score": 35,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6483,6 +6675,7 @@
    "building_floor_area_m2": 324964,
    "building_coverage": 0.149,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.006,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6500,7 +6693,7 @@
   ]
  },
  "88608b193dfffff": {
-  "score": 81,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6517,6 +6710,7 @@
    "building_floor_area_m2": 188634,
    "building_coverage": 0.075,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.001,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -6534,7 +6728,7 @@
   ]
  },
  "88608b1911fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6551,6 +6745,7 @@
    "building_floor_area_m2": 281098,
    "building_coverage": 0.123,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.001,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6567,7 +6762,7 @@
   ]
  },
  "88608b19e9fffff": {
-  "score": 21,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6584,6 +6779,7 @@
    "building_floor_area_m2": 294770,
    "building_coverage": 0.136,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.036,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6601,7 +6797,7 @@
   ]
  },
  "88608b193bfffff": {
-  "score": 84,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6618,6 +6814,7 @@
    "building_floor_area_m2": 8840,
    "building_coverage": 0.005,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.014,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6635,7 +6832,7 @@
   ]
  },
  "88608b19e7fffff": {
-  "score": 83,
+  "score": 88,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6652,6 +6849,7 @@
    "building_floor_area_m2": 452991,
    "building_coverage": 0.223,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.295,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Deonar",
@@ -6687,6 +6885,7 @@
    "building_floor_area_m2": 83533,
    "building_coverage": 0.036,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.006,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6704,7 +6903,7 @@
   ]
  },
  "88608b19e5fffff": {
-  "score": 87,
+  "score": 93,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6721,6 +6920,7 @@
    "building_floor_area_m2": 212799,
    "building_coverage": 0.126,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.421,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Deonar",
@@ -6756,6 +6956,7 @@
    "building_floor_area_m2": 330312,
    "building_coverage": 0.132,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.019,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -6773,7 +6974,7 @@
   ]
  },
  "88608b1935fffff": {
-  "score": 66,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6790,6 +6991,7 @@
    "building_floor_area_m2": 307714,
    "building_coverage": 0.136,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.011,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -6807,7 +7009,7 @@
   ]
  },
  "88608b5689fffff": {
-  "score": 92,
+  "score": 96,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6824,6 +7026,7 @@
    "building_floor_area_m2": 518052,
    "building_coverage": 0.268,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.301,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Govandi",
@@ -6842,7 +7045,7 @@
   ]
  },
  "88608b19e1fffff": {
-  "score": 35,
+  "score": 52,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6859,6 +7062,7 @@
    "building_floor_area_m2": 420474,
    "building_coverage": 0.233,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.289,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Deonar",
@@ -6877,7 +7081,7 @@
   ]
  },
  "88608b1933fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6894,6 +7098,7 @@
    "building_floor_area_m2": 38108,
    "building_coverage": 0.016,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.004,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6910,7 +7115,7 @@
   ]
  },
  "88608b1907fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6927,6 +7132,7 @@
    "building_floor_area_m2": 46742,
    "building_coverage": 0.02,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.003,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -6943,7 +7149,7 @@
   ]
  },
  "88608b56ddfffff": {
-  "score": 82,
+  "score": 87,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6960,6 +7166,7 @@
    "building_floor_area_m2": 455150,
    "building_coverage": 0.209,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.005,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Govandi",
@@ -6993,6 +7200,7 @@
    "building_floor_area_m2": 363841,
    "building_coverage": 0.114,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.002,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7009,7 +7217,7 @@
   ]
  },
  "88608b56c9fffff": {
-  "score": 93,
+  "score": 97,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7026,6 +7234,7 @@
    "building_floor_area_m2": 434842,
    "building_coverage": 0.259,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.417,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7044,7 +7253,7 @@
   ]
  },
  "88608b1905fffff": {
-  "score": 94,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7061,6 +7270,7 @@
    "building_floor_area_m2": 7408,
    "building_coverage": 0.004,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.017,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -7078,7 +7288,7 @@
   ]
  },
  "88608b56dbfffff": {
-  "score": 74,
+  "score": 76,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7095,6 +7305,7 @@
    "building_floor_area_m2": 218684,
    "building_coverage": 0.123,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.243,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Deonar",
@@ -7113,7 +7324,7 @@
   ]
  },
  "88608b5657fffff": {
-  "score": 97,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7130,6 +7341,7 @@
    "building_floor_area_m2": 15032,
    "building_coverage": 0.009,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.062,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7147,7 +7359,7 @@
   ]
  },
  "88608b56d9fffff": {
-  "score": 84,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7164,6 +7376,7 @@
    "building_floor_area_m2": 272701,
    "building_coverage": 0.149,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.121,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Deonar",
@@ -7182,7 +7395,7 @@
   ]
  },
  "88608b192dfffff": {
-  "score": 91,
+  "score": 95,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7199,6 +7412,7 @@
    "building_floor_area_m2": 27463,
    "building_coverage": 0.021,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.709,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7217,7 +7431,7 @@
   ]
  },
  "88608b1827fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7234,6 +7448,7 @@
    "building_floor_area_m2": 17975,
    "building_coverage": 0.007,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.011,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -7250,7 +7465,7 @@
   ]
  },
  "88608b192bfffff": {
-  "score": 85,
+  "score": 90,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7267,6 +7482,7 @@
    "building_floor_area_m2": 68209,
    "building_coverage": 0.03,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.058,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7284,7 +7500,7 @@
   ]
  },
  "88608b19adfffff": {
-  "score": 82,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7301,6 +7517,7 @@
    "building_floor_area_m2": 343128,
    "building_coverage": 0.163,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.076,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Deonar",
@@ -7318,7 +7535,7 @@
   ]
  },
  "88608b5653fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7335,6 +7552,7 @@
    "building_floor_area_m2": 223,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.723,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7351,7 +7569,7 @@
   ]
  },
  "88608b56d5fffff": {
-  "score": 90,
+  "score": 94,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7368,6 +7586,7 @@
    "building_floor_area_m2": 610325,
    "building_coverage": 0.349,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.586,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Govandi",
@@ -7386,7 +7605,7 @@
   ]
  },
  "88608b1929fffff": {
-  "score": 84,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7403,6 +7622,7 @@
    "building_floor_area_m2": 485400,
    "building_coverage": 0.325,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.497,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7421,7 +7641,7 @@
   ]
  },
  "88608b1927fffff": {
-  "score": 91,
+  "score": 96,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7438,6 +7658,7 @@
    "building_floor_area_m2": 394572,
    "building_coverage": 0.241,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.636,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7456,7 +7677,7 @@
   ]
  },
  "88608b1925fffff": {
-  "score": 88,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7473,6 +7694,7 @@
    "building_floor_area_m2": 17370,
    "building_coverage": 0.008,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.028,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7490,7 +7712,7 @@
   ]
  },
  "88608b1923fffff": {
-  "score": 82,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7507,6 +7729,7 @@
    "building_floor_area_m2": 221000,
    "building_coverage": 0.097,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.003,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7524,7 +7747,7 @@
   ]
  },
  "88608b56cdfffff": {
-  "score": 94,
+  "score": 98,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7541,6 +7764,7 @@
    "building_floor_area_m2": 526081,
    "building_coverage": 0.324,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.646,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7559,7 +7783,7 @@
   ]
  },
  "88608b1921fffff": {
-  "score": 87,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7576,6 +7800,7 @@
    "building_floor_area_m2": 179894,
    "building_coverage": 0.12,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.434,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7594,7 +7819,7 @@
   ]
  },
  "88608b56cbfffff": {
-  "score": 84,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7611,6 +7836,7 @@
    "building_floor_area_m2": 373766,
    "building_coverage": 0.203,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.146,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mankhurd",
@@ -7629,7 +7855,7 @@
   ]
  },
  "88608b19cdfffff": {
-  "score": 20,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7646,6 +7872,7 @@
    "building_floor_area_m2": 221060,
    "building_coverage": 0.101,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.006,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Trombay / Cheeta Camp",
@@ -7663,7 +7890,7 @@
   ]
  },
  "88608b0b39fffff": {
-  "score": 62,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7680,6 +7907,7 @@
    "building_floor_area_m2": 450785,
    "building_coverage": 0.306,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.534,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vakola",
@@ -7698,7 +7926,7 @@
   ]
  },
  "88608b0b43fffff": {
-  "score": 17,
+  "score": 26,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7715,6 +7943,7 @@
    "building_floor_area_m2": 239043,
    "building_coverage": 0.113,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.335,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra Kurla Complex",
@@ -7732,7 +7961,7 @@
   ]
  },
  "88608b0b57fffff": {
-  "score": 64,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7749,6 +7978,7 @@
    "building_floor_area_m2": 117709,
    "building_coverage": 0.05,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.005,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra East (Kherwadi)",
@@ -7766,7 +7996,7 @@
   ]
  },
  "88608b0b6bfffff": {
-  "score": 6,
+  "score": 9,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7783,6 +8013,7 @@
    "building_floor_area_m2": 308920,
    "building_coverage": 0.135,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.033,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra Kurla Complex",
@@ -7799,7 +8030,7 @@
   ]
  },
  "88608b0b03fffff": {
-  "score": 31,
+  "score": 46,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7816,6 +8047,7 @@
    "building_floor_area_m2": 498958,
    "building_coverage": 0.271,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.308,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra East (Kherwadi)",
@@ -7833,7 +8065,7 @@
   ]
  },
  "88608b0b0dfffff": {
-  "score": 2,
+  "score": 3,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7850,6 +8082,7 @@
    "building_floor_area_m2": 556028,
    "building_coverage": 0.212,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.003,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra Kurla Complex",
@@ -7866,7 +8099,7 @@
   ]
  },
  "88608b0b2bfffff": {
-  "score": 11,
+  "score": 16,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7883,6 +8116,7 @@
    "building_floor_area_m2": 560940,
    "building_coverage": 0.276,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.207,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vakola",
@@ -7900,7 +8134,7 @@
   ]
  },
  "88608b0b35fffff": {
-  "score": 18,
+  "score": 26,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7917,6 +8151,7 @@
    "building_floor_area_m2": 476046,
    "building_coverage": 0.249,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.29,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vakola",
@@ -7934,7 +8169,7 @@
   ]
  },
  "88608b0b07fffff": {
-  "score": 22,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7951,6 +8186,7 @@
    "building_floor_area_m2": 295689,
    "building_coverage": 0.135,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.064,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vakola",
@@ -7967,7 +8203,7 @@
   ]
  },
  "88608b0b09fffff": {
-  "score": 3,
+  "score": 5,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7984,6 +8220,7 @@
    "building_floor_area_m2": 213697,
    "building_coverage": 0.087,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.071,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra Kurla Complex",
@@ -8000,7 +8237,7 @@
   ]
  },
  "88608b0b1dfffff": {
-  "score": 19,
+  "score": 28,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8017,6 +8254,7 @@
    "building_floor_area_m2": 503733,
    "building_coverage": 0.268,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.173,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra East (Kherwadi)",
@@ -8034,7 +8272,7 @@
   ]
  },
  "88608b0b63fffff": {
-  "score": 7,
+  "score": 10,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8051,6 +8289,7 @@
    "building_floor_area_m2": 624629,
    "building_coverage": 0.294,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.15,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kalina / Santacruz East",
@@ -8068,7 +8307,7 @@
   ]
  },
  "88608b0b05fffff": {
-  "score": 22,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8085,6 +8324,7 @@
    "building_floor_area_m2": 406878,
    "building_coverage": 0.186,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.094,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kalina / Santacruz East",
@@ -8102,7 +8342,7 @@
   ]
  },
  "88608b0b23fffff": {
-  "score": 6,
+  "score": 9,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8119,6 +8359,7 @@
    "building_floor_area_m2": 206118,
    "building_coverage": 0.182,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.648,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vakola",
@@ -8137,7 +8378,7 @@
   ]
  },
  "88608b0b55fffff": {
-  "score": 8,
+  "score": 12,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8154,6 +8395,7 @@
    "building_floor_area_m2": 95190,
    "building_coverage": 0.057,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.219,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra East (Kherwadi)",
@@ -8170,7 +8412,7 @@
   ]
  },
  "88608b0b01fffff": {
-  "score": 8,
+  "score": 12,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8187,6 +8429,7 @@
    "building_floor_area_m2": 296937,
    "building_coverage": 0.172,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.315,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra East (Kherwadi)",
@@ -8204,7 +8447,7 @@
   ]
  },
  "88608b0b0bfffff": {
-  "score": 9,
+  "score": 13,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8221,6 +8464,7 @@
    "building_floor_area_m2": 465970,
    "building_coverage": 0.195,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.008,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra East (Kherwadi)",
@@ -8238,7 +8482,7 @@
   ]
  },
  "88608b0b29fffff": {
-  "score": 4,
+  "score": 7,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8255,6 +8499,7 @@
    "building_floor_area_m2": 489684,
    "building_coverage": 0.262,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.08,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kalina / Santacruz East",
@@ -8289,6 +8534,7 @@
    "building_floor_area_m2": 517606,
    "building_coverage": 0.269,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.189,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vakola",
@@ -8306,7 +8552,7 @@
   ]
  },
  "88608b0b47fffff": {
-  "score": 2,
+  "score": 3,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8323,6 +8569,7 @@
    "building_floor_area_m2": 382982,
    "building_coverage": 0.157,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.05,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Bandra Kurla Complex",
@@ -8339,7 +8586,7 @@
   ]
  },
  "88608b094dfffff": {
-  "score": 15,
+  "score": 23,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8356,6 +8603,7 @@
    "building_floor_area_m2": 693679,
    "building_coverage": 0.293,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.019,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vile Parle East",
@@ -8373,7 +8621,7 @@
   ]
  },
  "88608b0b21fffff": {
-  "score": 5,
+  "score": 8,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8390,6 +8638,7 @@
    "building_floor_area_m2": 130078,
    "building_coverage": 0.067,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.045,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vile Parle East",
@@ -8407,7 +8656,7 @@
   ]
  },
  "88608b5491fffff": {
-  "score": 16,
+  "score": 24,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8424,6 +8673,7 @@
    "building_floor_area_m2": 559471,
    "building_coverage": 0.254,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.081,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chakala",
@@ -8441,7 +8691,7 @@
   ]
  },
  "88608b54abfffff": {
-  "score": 77,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8458,6 +8708,7 @@
    "building_floor_area_m2": 95003,
    "building_coverage": 0.051,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.169,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "SEEPZ / MIDC",
@@ -8474,7 +8725,7 @@
   ]
  },
  "88608b548bfffff": {
-  "score": 20,
+  "score": 30,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8491,6 +8742,7 @@
    "building_floor_area_m2": 632182,
    "building_coverage": 0.315,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.19,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marol",
@@ -8508,7 +8760,7 @@
   ]
  },
  "88608b54b9fffff": {
-  "score": 7,
+  "score": 10,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8525,6 +8777,7 @@
    "building_floor_area_m2": 618737,
    "building_coverage": 0.263,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.102,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "SEEPZ / MIDC",
@@ -8542,7 +8795,7 @@
   ]
  },
  "88608b54d3fffff": {
-  "score": 1,
+  "score": 2,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8559,6 +8812,7 @@
    "building_floor_area_m2": 186215,
    "building_coverage": 0.114,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.009,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Sahar",
@@ -8575,7 +8829,7 @@
   ]
  },
  "88608b5499fffff": {
-  "score": 18,
+  "score": 27,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8592,6 +8846,7 @@
    "building_floor_area_m2": 474351,
    "building_coverage": 0.246,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.291,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Sahar",
@@ -8609,7 +8864,7 @@
   ]
  },
  "88608b54b3fffff": {
-  "score": 24,
+  "score": 36,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8626,6 +8881,7 @@
    "building_floor_area_m2": 632841,
    "building_coverage": 0.354,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.419,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Jogeshwari East",
@@ -8644,7 +8900,7 @@
   ]
  },
  "88608b0969fffff": {
-  "score": 24,
+  "score": 36,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8661,6 +8917,7 @@
    "building_floor_area_m2": 559702,
    "building_coverage": 0.255,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.08,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Andheri East (station)",
@@ -8678,7 +8935,7 @@
   ]
  },
  "88608b5493fffff": {
-  "score": 31,
+  "score": 47,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8695,6 +8952,7 @@
    "building_floor_area_m2": 544490,
    "building_coverage": 0.248,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.185,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chakala",
@@ -8712,7 +8970,7 @@
   ]
  },
  "88608b0949fffff": {
-  "score": 26,
+  "score": 39,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8729,6 +8987,7 @@
    "building_floor_area_m2": 533577,
    "building_coverage": 0.254,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.073,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vile Parle East",
@@ -8746,7 +9005,7 @@
   ]
  },
  "88608b54dbfffff": {
-  "score": 33,
+  "score": 50,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8763,6 +9022,7 @@
    "building_floor_area_m2": 51479,
    "building_coverage": 0.033,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.322,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Sahar",
@@ -8780,7 +9040,7 @@
   ]
  },
  "88608b5487fffff": {
-  "score": 10,
+  "score": 15,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8797,6 +9057,7 @@
    "building_floor_area_m2": 378065,
    "building_coverage": 0.156,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.026,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "SEEPZ / MIDC",
@@ -8814,7 +9075,7 @@
   ]
  },
  "88608b54bbfffff": {
-  "score": 9,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8831,6 +9092,7 @@
    "building_floor_area_m2": 625709,
    "building_coverage": 0.284,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.091,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "SEEPZ / MIDC",
@@ -8848,7 +9110,7 @@
   ]
  },
  "88608b5481fffff": {
-  "score": 10,
+  "score": 15,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8865,6 +9127,7 @@
    "building_floor_area_m2": 593554,
    "building_coverage": 0.235,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.087,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marol",
@@ -8899,6 +9162,7 @@
    "building_floor_area_m2": 288619,
    "building_coverage": 0.171,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.346,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vile Parle East",
@@ -8916,7 +9180,7 @@
   ]
  },
  "88608b54b5fffff": {
-  "score": 32,
+  "score": 48,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8933,6 +9197,7 @@
    "building_floor_area_m2": 252077,
    "building_coverage": 0.117,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.094,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "SEEPZ / MIDC",
@@ -8950,7 +9215,7 @@
   ]
  },
  "88608b0b25fffff": {
-  "score": 2,
+  "score": 4,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8967,6 +9232,7 @@
    "building_floor_area_m2": 148272,
    "building_coverage": 0.137,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.096,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Sahar",
@@ -8983,7 +9249,7 @@
   ]
  },
  "88608b5495fffff": {
-  "score": 4,
+  "score": 6,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9000,6 +9266,7 @@
    "building_floor_area_m2": 749395,
    "building_coverage": 0.301,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.054,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chakala",
@@ -9016,7 +9283,7 @@
   ]
  },
  "88608b0965fffff": {
-  "score": 18,
+  "score": 27,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9033,6 +9300,7 @@
    "building_floor_area_m2": 526710,
    "building_coverage": 0.266,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.254,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Jogeshwari East",
@@ -9050,7 +9318,7 @@
   ]
  },
  "88608b0945fffff": {
-  "score": 17,
+  "score": 25,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9067,6 +9335,7 @@
    "building_floor_area_m2": 546744,
    "building_coverage": 0.268,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.086,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vile Parle East",
@@ -9084,7 +9353,7 @@
   ]
  },
  "88608b54bdfffff": {
-  "score": 73,
+  "score": 74,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9101,6 +9370,7 @@
    "building_floor_area_m2": 234783,
    "building_coverage": 0.124,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.257,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "SEEPZ / MIDC",
@@ -9118,7 +9388,7 @@
   ]
  },
  "88608b54d7fffff": {
-  "score": 35,
+  "score": 53,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9135,6 +9405,7 @@
    "building_floor_area_m2": 357584,
    "building_coverage": 0.193,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.206,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Sahar",
@@ -9152,7 +9423,7 @@
   ]
  },
  "88608b0b2dfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9169,6 +9440,7 @@
    "building_floor_area_m2": 115044,
    "building_coverage": 0.053,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.002,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Sahar",
@@ -9185,7 +9457,7 @@
   ]
  },
  "88608b5483fffff": {
-  "score": 7,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9202,6 +9474,7 @@
    "building_floor_area_m2": 646699,
    "building_coverage": 0.313,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.217,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marol",
@@ -9219,7 +9492,7 @@
   ]
  },
  "88608b549dfffff": {
-  "score": 12,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9236,6 +9509,7 @@
    "building_floor_area_m2": 510407,
    "building_coverage": 0.258,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.186,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chakala",
@@ -9253,7 +9527,7 @@
   ]
  },
  "88608b54b7fffff": {
-  "score": 28,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9270,6 +9544,7 @@
    "building_floor_area_m2": 609429,
    "building_coverage": 0.326,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.478,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Jogeshwari East",
@@ -9288,7 +9563,7 @@
   ]
  },
  "88608b54d1fffff": {
-  "score": 19,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9305,6 +9580,7 @@
    "building_floor_area_m2": 322457,
    "building_coverage": 0.202,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.47,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Sahar",
@@ -9323,7 +9599,7 @@
   ]
  },
  "88608b4659fffff": {
-  "score": 70,
+  "score": 69,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9340,6 +9616,7 @@
    "building_floor_area_m2": 588878,
    "building_coverage": 0.326,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.51,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Jogeshwari East",
@@ -9358,7 +9635,7 @@
   ]
  },
  "88608b096dfffff": {
-  "score": 14,
+  "score": 21,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9375,6 +9652,7 @@
    "building_floor_area_m2": 620668,
    "building_coverage": 0.298,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.266,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Andheri East (station)",
@@ -9392,7 +9670,7 @@
   ]
  },
  "88608b0b27fffff": {
-  "score": 5,
+  "score": 8,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9409,6 +9687,7 @@
    "building_floor_area_m2": 497125,
    "building_coverage": 0.237,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.052,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Vile Parle East",
@@ -9425,7 +9704,7 @@
   ]
  },
  "88608b5497fffff": {
-  "score": 3,
+  "score": 5,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9442,6 +9721,7 @@
    "building_floor_area_m2": 699666,
    "building_coverage": 0.283,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.015,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Andheri East (station)",
@@ -9458,7 +9738,7 @@
   ]
  },
  "88608b54b1fffff": {
-  "score": 26,
+  "score": 39,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9475,6 +9755,7 @@
    "building_floor_area_m2": 641060,
    "building_coverage": 0.307,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.274,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "SEEPZ / MIDC",
@@ -9492,7 +9773,7 @@
   ]
  },
  "88608b4759fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9509,6 +9790,7 @@
    "building_floor_area_m2": 4179,
    "building_coverage": 0.003,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.039,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -9542,6 +9824,7 @@
    "building_floor_area_m2": 566372,
    "building_coverage": 0.362,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.561,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -9560,7 +9843,7 @@
   ]
  },
  "88608b46a1fffff": {
-  "score": 89,
+  "score": 94,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9577,6 +9860,7 @@
    "building_floor_area_m2": 35858,
    "building_coverage": 0.025,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.35,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -9595,7 +9879,7 @@
   ]
  },
  "88608b46a9fffff": {
-  "score": 95,
+  "score": 99,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9612,6 +9896,7 @@
    "building_floor_area_m2": 253581,
    "building_coverage": 0.206,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.87,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -9630,7 +9915,7 @@
   ]
  },
  "88608b55b7fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9647,6 +9932,7 @@
    "building_floor_area_m2": 2518,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.007,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -9663,7 +9949,7 @@
   ]
  },
  "88608b444bfffff": {
-  "score": 37,
+  "score": 56,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9680,6 +9966,7 @@
    "building_floor_area_m2": 552956,
    "building_coverage": 0.245,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.043,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -9697,7 +9984,7 @@
   ]
  },
  "88608b46c7fffff": {
-  "score": 78,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9714,6 +10001,7 @@
    "building_floor_area_m2": 2462,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.054,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -9731,7 +10019,7 @@
   ]
  },
  "88608b463dfffff": {
-  "score": 36,
+  "score": 53,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9748,6 +10036,7 @@
    "building_floor_area_m2": 699045,
    "building_coverage": 0.293,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.224,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -9765,7 +10054,7 @@
   ]
  },
  "88608b44cdfffff": {
-  "score": 5,
+  "score": 8,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9782,6 +10071,7 @@
    "building_floor_area_m2": 56816,
    "building_coverage": 0.026,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.012,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -9799,7 +10089,7 @@
   ]
  },
  "88608b46d7fffff": {
-  "score": 81,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9816,6 +10106,7 @@
    "building_floor_area_m2": 96292,
    "building_coverage": 0.052,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.017,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -9833,7 +10124,7 @@
   ]
  },
  "88608b4443fffff": {
-  "score": 76,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9850,6 +10141,7 @@
    "building_floor_area_m2": 657871,
    "building_coverage": 0.382,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.597,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -9868,7 +10160,7 @@
   ]
  },
  "88608b445bfffff": {
-  "score": 75,
+  "score": 76,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9885,6 +10177,7 @@
    "building_floor_area_m2": 681712,
    "building_coverage": 0.474,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.359,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -9903,7 +10196,7 @@
   ]
  },
  "88608b4635fffff": {
-  "score": 67,
+  "score": 65,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9920,6 +10213,7 @@
    "building_floor_area_m2": 608487,
    "building_coverage": 0.276,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.077,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -9937,7 +10231,7 @@
   ]
  },
  "88608b44c5fffff": {
-  "score": 94,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9954,6 +10248,7 @@
    "building_floor_area_m2": 29318,
    "building_coverage": 0.019,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.018,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -9971,7 +10266,7 @@
   ]
  },
  "88608b46e5fffff": {
-  "score": 74,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -9988,6 +10283,7 @@
    "building_floor_area_m2": 18255,
    "building_coverage": 0.012,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.026,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -10005,7 +10301,7 @@
   ]
  },
  "88608b443bfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10022,6 +10318,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -10038,7 +10335,7 @@
   ]
  },
  "88608b4689fffff": {
-  "score": 95,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10055,6 +10352,7 @@
    "building_floor_area_m2": 2428,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.064,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -10072,7 +10370,7 @@
   ]
  },
  "88608b462dfffff": {
-  "score": 81,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10089,6 +10387,7 @@
    "building_floor_area_m2": 449659,
    "building_coverage": 0.286,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.734,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -10107,7 +10406,7 @@
   ]
  },
  "88608b44ebfffff": {
-  "score": 90,
+  "score": 95,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10124,6 +10423,7 @@
    "building_floor_area_m2": 47722,
    "building_coverage": 0.031,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.027,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10141,7 +10441,7 @@
   ]
  },
  "88608b4681fffff": {
-  "score": 98,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10158,6 +10458,7 @@
    "building_floor_area_m2": 2354,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.083,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -10175,7 +10476,7 @@
   ]
  },
  "88608b5597fffff": {
-  "score": 79,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10192,6 +10493,7 @@
    "building_floor_area_m2": 14746,
    "building_coverage": 0.011,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.034,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -10209,7 +10511,7 @@
   ]
  },
  "88608b44e3fffff": {
-  "score": 89,
+  "score": 93,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10226,6 +10528,7 @@
    "building_floor_area_m2": 68702,
    "building_coverage": 0.045,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.022,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10243,7 +10546,7 @@
   ]
  },
  "88608b4459fffff": {
-  "score": 63,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10260,6 +10563,7 @@
    "building_floor_area_m2": 195176,
    "building_coverage": 0.126,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.078,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -10277,7 +10581,7 @@
   ]
  },
  "88608b46d5fffff": {
-  "score": 30,
+  "score": 44,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10294,6 +10598,7 @@
    "building_floor_area_m2": 167110,
    "building_coverage": 0.11,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.202,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -10311,7 +10616,7 @@
   ]
  },
  "88608b46a7fffff": {
-  "score": 29,
+  "score": 43,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10328,6 +10633,7 @@
    "building_floor_area_m2": 164740,
    "building_coverage": 0.086,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.184,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10346,7 +10652,7 @@
   ]
  },
  "88608b4451fffff": {
-  "score": 77,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10363,6 +10669,7 @@
    "building_floor_area_m2": 483828,
    "building_coverage": 0.299,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.267,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -10381,7 +10688,7 @@
   ]
  },
  "88608b4449fffff": {
-  "score": 72,
+  "score": 73,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10398,6 +10705,7 @@
    "building_floor_area_m2": 538862,
    "building_coverage": 0.249,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.185,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -10415,7 +10723,7 @@
   ]
  },
  "88608b441bfffff": {
-  "score": 92,
+  "score": 97,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10432,6 +10740,7 @@
    "building_floor_area_m2": 46404,
    "building_coverage": 0.029,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.041,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10449,7 +10758,7 @@
   ]
  },
  "88608b4669fffff": {
-  "score": 30,
+  "score": 45,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10466,6 +10775,7 @@
    "building_floor_area_m2": 427774,
    "building_coverage": 0.2,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.24,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -10483,7 +10793,7 @@
   ]
  },
  "88608b46ebfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10500,6 +10810,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -10516,7 +10827,7 @@
   ]
  },
  "88608b4413fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10533,6 +10844,7 @@
    "building_floor_area_m2": 13,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 1.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10549,7 +10861,7 @@
   ]
  },
  "88608b4661fffff": {
-  "score": 73,
+  "score": 74,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10566,6 +10878,7 @@
    "building_floor_area_m2": 609802,
    "building_coverage": 0.308,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.412,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -10584,7 +10897,7 @@
   ]
  },
  "88608b4633fffff": {
-  "score": 11,
+  "score": 16,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10601,6 +10914,7 @@
    "building_floor_area_m2": 308466,
    "building_coverage": 0.135,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.002,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -10617,7 +10931,7 @@
   ]
  },
  "88608b46e3fffff": {
-  "score": 90,
+  "score": 95,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10634,6 +10948,7 @@
    "building_floor_area_m2": 61354,
    "building_coverage": 0.049,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.752,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -10652,7 +10967,7 @@
   ]
  },
  "88608b4687fffff": {
-  "score": 93,
+  "score": 97,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10669,6 +10984,7 @@
    "building_floor_area_m2": 42626,
    "building_coverage": 0.028,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.032,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10686,7 +11002,7 @@
   ]
  },
  "88608b462bfffff": {
-  "score": 66,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10703,6 +11019,7 @@
    "building_floor_area_m2": 677003,
    "building_coverage": 0.275,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.213,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -10720,7 +11037,7 @@
   ]
  },
  "88608b44e9fffff": {
-  "score": 85,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10737,6 +11054,7 @@
    "building_floor_area_m2": 6895,
    "building_coverage": 0.006,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.054,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10754,7 +11072,7 @@
   ]
  },
  "88608b46adfffff": {
-  "score": 83,
+  "score": 88,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10771,6 +11089,7 @@
    "building_floor_area_m2": 113441,
    "building_coverage": 0.071,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.405,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -10789,7 +11108,7 @@
   ]
  },
  "88608b4623fffff": {
-  "score": 35,
+  "score": 52,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10806,6 +11125,7 @@
    "building_floor_area_m2": 680756,
    "building_coverage": 0.292,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.097,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -10823,7 +11143,7 @@
   ]
  },
  "88608b44e1fffff": {
-  "score": 93,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10840,6 +11160,7 @@
    "building_floor_area_m2": 10586,
    "building_coverage": 0.008,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.026,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10857,7 +11178,7 @@
   ]
  },
  "88608b4457fffff": {
-  "score": 75,
+  "score": 77,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10874,6 +11195,7 @@
    "building_floor_area_m2": 435168,
    "building_coverage": 0.185,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.184,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -10891,7 +11213,7 @@
   ]
  },
  "88608b46a5fffff": {
-  "score": 62,
+  "score": 58,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10908,6 +11230,7 @@
    "building_floor_area_m2": 357025,
    "building_coverage": 0.181,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.098,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -10925,7 +11248,7 @@
   ]
  },
  "88608b55bbfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10942,6 +11265,7 @@
    "building_floor_area_m2": 34,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 1.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -10958,7 +11282,7 @@
   ]
  },
  "88608b469dfffff": {
-  "score": 30,
+  "score": 45,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -10975,6 +11299,7 @@
    "building_floor_area_m2": 82890,
    "building_coverage": 0.046,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.038,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -10992,7 +11317,7 @@
   ]
  },
  "88608b55b3fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11009,6 +11334,7 @@
    "building_floor_area_m2": 159,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.619,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -11025,7 +11351,7 @@
   ]
  },
  "88608b4419fffff": {
-  "score": 65,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11042,6 +11368,7 @@
    "building_floor_area_m2": 467684,
    "building_coverage": 0.239,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.007,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -11059,7 +11386,7 @@
   ]
  },
  "88608b4667fffff": {
-  "score": 75,
+  "score": 77,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11076,6 +11403,7 @@
    "building_floor_area_m2": 375145,
    "building_coverage": 0.212,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.609,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -11094,7 +11422,7 @@
   ]
  },
  "88608b4411fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11111,6 +11439,7 @@
    "building_floor_area_m2": 6472,
    "building_coverage": 0.005,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.013,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -11127,7 +11456,7 @@
   ]
  },
  "88608b468dfffff": {
-  "score": 77,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11144,6 +11473,7 @@
    "building_floor_area_m2": 51230,
    "building_coverage": 0.029,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.015,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -11161,7 +11491,7 @@
   ]
  },
  "88608b44c1fffff": {
-  "score": 81,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11178,6 +11508,7 @@
    "building_floor_area_m2": 25610,
    "building_coverage": 0.017,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.022,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -11195,7 +11526,7 @@
   ]
  },
  "88608b46e1fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11212,6 +11543,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -11228,7 +11560,7 @@
   ]
  },
  "88608b4685fffff": {
-  "score": 92,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11245,6 +11577,7 @@
    "building_floor_area_m2": 2226,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.119,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -11262,7 +11595,7 @@
   ]
  },
  "88608b4629fffff": {
-  "score": 62,
+  "score": 58,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11279,6 +11612,7 @@
    "building_floor_area_m2": 781239,
    "building_coverage": 0.374,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.503,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -11297,7 +11631,7 @@
   ]
  },
  "88608b445dfffff": {
-  "score": 69,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11314,6 +11648,7 @@
    "building_floor_area_m2": 342896,
    "building_coverage": 0.135,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.022,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -11331,7 +11666,7 @@
   ]
  },
  "88608b46abfffff": {
-  "score": 68,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11348,6 +11683,7 @@
    "building_floor_area_m2": 63280,
    "building_coverage": 0.033,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.01,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -11365,7 +11701,7 @@
   ]
  },
  "88608b4621fffff": {
-  "score": 80,
+  "score": 84,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11382,6 +11718,7 @@
    "building_floor_area_m2": 668427,
    "building_coverage": 0.374,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.532,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -11400,7 +11737,7 @@
   ]
  },
  "88608b475bfffff": {
-  "score": 94,
+  "score": 98,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11417,6 +11754,7 @@
    "building_floor_area_m2": 223712,
    "building_coverage": 0.188,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.917,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -11435,7 +11773,7 @@
   ]
  },
  "88608b4455fffff": {
-  "score": 83,
+  "score": 87,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11452,6 +11790,7 @@
    "building_floor_area_m2": 535829,
    "building_coverage": 0.26,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.353,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -11470,7 +11809,7 @@
   ]
  },
  "88608b466dfffff": {
-  "score": 25,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11487,6 +11826,7 @@
    "building_floor_area_m2": 288857,
    "building_coverage": 0.111,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.017,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -11504,7 +11844,7 @@
   ]
  },
  "88608b55b1fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11521,6 +11861,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -11537,7 +11878,7 @@
   ]
  },
  "88608b4417fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11554,6 +11895,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -11570,7 +11912,7 @@
   ]
  },
  "88608b4665fffff": {
-  "score": 5,
+  "score": 7,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11587,6 +11929,7 @@
    "building_floor_area_m2": 90370,
    "building_coverage": 0.044,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.008,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad East",
@@ -11604,7 +11947,7 @@
   ]
  },
  "88608b4637fffff": {
-  "score": 23,
+  "score": 34,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11621,6 +11964,7 @@
    "building_floor_area_m2": 525141,
    "building_coverage": 0.226,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.148,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malad West",
@@ -11637,7 +11981,7 @@
   ]
  },
  "88608b46e7fffff": {
-  "score": 64,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11654,6 +11998,7 @@
    "building_floor_area_m2": 367748,
    "building_coverage": 0.226,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.071,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -11671,7 +12016,7 @@
   ]
  },
  "88608b468bfffff": {
-  "score": 65,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11688,6 +12033,7 @@
    "building_floor_area_m2": 12498,
    "building_coverage": 0.01,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.033,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Malvani",
@@ -11705,7 +12051,7 @@
   ]
  },
  "88608b44edfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11722,6 +12068,7 @@
    "building_floor_area_m2": 86,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -11738,7 +12085,7 @@
   ]
  },
  "88608b4683fffff": {
-  "score": 80,
+  "score": 83,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11755,6 +12102,7 @@
    "building_floor_area_m2": 51443,
    "building_coverage": 0.027,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.014,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Marve / Madh",
@@ -11772,7 +12120,7 @@
   ]
  },
  "88608b4447fffff": {
-  "score": 24,
+  "score": 36,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11789,6 +12137,7 @@
    "building_floor_area_m2": 571223,
    "building_coverage": 0.228,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.007,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kandivali West",
@@ -11806,7 +12155,7 @@
   ]
  },
  "88608b4751fffff": {
-  "score": 74,
+  "score": 75,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11823,6 +12172,7 @@
    "building_floor_area_m2": 193439,
    "building_coverage": 0.12,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.445,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -11841,7 +12191,7 @@
   ]
  },
  "88608b4719fffff": {
-  "score": 8,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11858,6 +12208,7 @@
    "building_floor_area_m2": 694802,
    "building_coverage": 0.373,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.24,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -11875,7 +12226,7 @@
   ]
  },
  "88608b4711fffff": {
-  "score": 63,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11892,6 +12243,7 @@
    "building_floor_area_m2": 441109,
    "building_coverage": 0.183,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.062,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -11909,7 +12261,7 @@
   ]
  },
  "88608b4709fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11926,6 +12278,7 @@
    "building_floor_area_m2": 2416,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.039,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -11942,7 +12295,7 @@
   ]
  },
  "88608b444dfffff": {
-  "score": 36,
+  "score": 54,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11959,6 +12312,7 @@
    "building_floor_area_m2": 482686,
    "building_coverage": 0.234,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.13,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kandivali West",
@@ -11976,7 +12330,7 @@
   ]
  },
  "88608b4445fffff": {
-  "score": 27,
+  "score": 41,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -11993,6 +12347,7 @@
    "building_floor_area_m2": 480582,
    "building_coverage": 0.213,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.125,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -12010,7 +12365,7 @@
   ]
  },
  "88608b441dfffff": {
-  "score": 13,
+  "score": 19,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12027,6 +12382,7 @@
    "building_floor_area_m2": 138379,
    "building_coverage": 0.075,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.017,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Charkop",
@@ -12044,7 +12400,7 @@
   ]
  },
  "88608b4415fffff": {
-  "score": 26,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12061,6 +12417,7 @@
    "building_floor_area_m2": 66116,
    "building_coverage": 0.035,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.009,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Charkop",
@@ -12078,7 +12435,7 @@
   ]
  },
  "88608b440dfffff": {
-  "score": 34,
+  "score": 52,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12095,6 +12452,7 @@
    "building_floor_area_m2": 677845,
    "building_coverage": 0.354,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.255,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Charkop",
@@ -12112,7 +12470,7 @@
   ]
  },
  "88608b4757fffff": {
-  "score": 25,
+  "score": 37,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12129,6 +12487,7 @@
    "building_floor_area_m2": 658115,
    "building_coverage": 0.358,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.446,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -12147,7 +12506,7 @@
   ]
  },
  "88608b440bfffff": {
-  "score": 29,
+  "score": 43,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12164,6 +12523,7 @@
    "building_floor_area_m2": 650281,
    "building_coverage": 0.278,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.084,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Charkop",
@@ -12181,7 +12541,7 @@
   ]
  },
  "88608b4403fffff": {
-  "score": 21,
+  "score": 31,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12198,6 +12558,7 @@
    "building_floor_area_m2": 425668,
    "building_coverage": 0.217,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.007,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Charkop",
@@ -12215,7 +12576,7 @@
   ]
  },
  "88608b4627fffff": {
-  "score": 16,
+  "score": 24,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12232,6 +12593,7 @@
    "building_floor_area_m2": 457500,
    "building_coverage": 0.208,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.117,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kandivali West",
@@ -12249,7 +12611,7 @@
   ]
  },
  "88608b475dfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12266,6 +12628,7 @@
    "building_floor_area_m2": 2021,
    "building_coverage": 0.002,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.06,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -12299,6 +12662,7 @@
    "building_floor_area_m2": 34773,
    "building_coverage": 0.032,
    "low_data": true,
+   "no_data": false,
    "informal_floor_share": 0.755,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -12317,7 +12681,7 @@
   ]
  },
  "88608b55b5fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12334,6 +12698,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -12350,7 +12715,7 @@
   ]
  },
  "88608b471dfffff": {
-  "score": 29,
+  "score": 44,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12367,6 +12732,7 @@
    "building_floor_area_m2": 582933,
    "building_coverage": 0.198,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.024,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -12384,7 +12750,7 @@
   ]
  },
  "88608b4441fffff": {
-  "score": 14,
+  "score": 21,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12401,6 +12767,7 @@
    "building_floor_area_m2": 635756,
    "building_coverage": 0.268,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.079,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kandivali West",
@@ -12418,7 +12785,7 @@
   ]
  },
  "88608b4409fffff": {
-  "score": 71,
+  "score": 72,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12435,6 +12802,7 @@
    "building_floor_area_m2": 863004,
    "building_coverage": 0.407,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.521,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Charkop",
@@ -12453,7 +12821,7 @@
   ]
  },
  "88608b4401fffff": {
-  "score": 33,
+  "score": 50,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12470,6 +12838,7 @@
    "building_floor_area_m2": 692848,
    "building_coverage": 0.391,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.009,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Charkop",
@@ -12487,7 +12856,7 @@
   ]
  },
  "88608b4625fffff": {
-  "score": 38,
+  "score": 56,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12504,6 +12873,7 @@
    "building_floor_area_m2": 461067,
    "building_coverage": 0.308,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.583,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kandivali West",
@@ -12522,7 +12892,7 @@
   ]
  },
  "88608b4753fffff": {
-  "score": 28,
+  "score": 41,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12539,6 +12909,7 @@
    "building_floor_area_m2": 661654,
    "building_coverage": 0.349,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.402,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kandivali West",
@@ -12557,7 +12928,7 @@
   ]
  },
  "88608b470bfffff": {
-  "score": 23,
+  "score": 34,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12574,6 +12945,7 @@
    "building_floor_area_m2": 310884,
    "building_coverage": 0.151,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.232,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -12591,7 +12963,7 @@
   ]
  },
  "88608b474bfffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12608,6 +12980,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -12624,7 +12997,7 @@
   ]
  },
  "88608b4743fffff": {
-  "score": 50,
+  "score": null,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12641,6 +13014,7 @@
    "building_floor_area_m2": 0,
    "building_coverage": 0.0,
    "low_data": true,
+   "no_data": true,
    "informal_floor_share": 0.0,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "",
@@ -12657,7 +13031,7 @@
   ]
  },
  "88608b471bfffff": {
-  "score": 66,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12674,6 +13048,7 @@
    "building_floor_area_m2": 438447,
    "building_coverage": 0.214,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.091,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -12691,7 +13066,7 @@
   ]
  },
  "88608b4713fffff": {
-  "score": 14,
+  "score": 20,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12708,6 +13083,7 @@
    "building_floor_area_m2": 386834,
    "building_coverage": 0.232,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.301,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Mahavir Nagar",
@@ -12725,7 +13101,7 @@
   ]
  },
  "88608b5489fffff": {
-  "score": 10,
+  "score": 15,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12742,6 +13118,7 @@
    "building_floor_area_m2": 749489,
    "building_coverage": 0.299,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.084,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Saki Naka",
@@ -12758,7 +13135,7 @@
   ]
  },
  "88608b54d9fffff": {
-  "score": 67,
+  "score": 65,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12775,6 +13152,7 @@
    "building_floor_area_m2": 659984,
    "building_coverage": 0.389,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.333,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Jarimari",
@@ -12793,7 +13171,7 @@
   ]
  },
  "88608b0b67fffff": {
-  "score": 32,
+  "score": 48,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12810,6 +13188,7 @@
    "building_floor_area_m2": 361478,
    "building_coverage": 0.179,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.278,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla West",
@@ -12828,7 +13207,7 @@
   ]
  },
  "88608b56bbfffff": {
-  "score": 11,
+  "score": 17,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12845,6 +13224,7 @@
    "building_floor_area_m2": 317568,
    "building_coverage": 0.148,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.019,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla West",
@@ -12862,7 +13242,7 @@
   ]
  },
  "88608b54c7fffff": {
-  "score": 12,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12879,6 +13259,7 @@
    "building_floor_area_m2": 799473,
    "building_coverage": 0.333,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.211,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chandivali",
@@ -12895,7 +13276,7 @@
   ]
  },
  "88608b0b45fffff": {
-  "score": 69,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12912,6 +13293,7 @@
    "building_floor_area_m2": 590471,
    "building_coverage": 0.344,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.52,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla station area",
@@ -12930,7 +13312,7 @@
   ]
  },
  "88608b0b65fffff": {
-  "score": 66,
+  "score": 63,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12947,6 +13329,7 @@
    "building_floor_area_m2": 505310,
    "building_coverage": 0.236,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.113,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Jarimari",
@@ -12964,7 +13347,7 @@
   ]
  },
  "88608b0b69fffff": {
-  "score": 23,
+  "score": 35,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -12981,6 +13364,7 @@
    "building_floor_area_m2": 707356,
    "building_coverage": 0.38,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.297,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla station area",
@@ -12998,7 +13382,7 @@
   ]
  },
  "88608b5485fffff": {
-  "score": 18,
+  "score": 27,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13015,6 +13399,7 @@
    "building_floor_area_m2": 407591,
    "building_coverage": 0.202,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.2,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chandivali",
@@ -13032,7 +13417,7 @@
   ]
  },
  "88608b54c5fffff": {
-  "score": 28,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13049,6 +13434,7 @@
    "building_floor_area_m2": 304284,
    "building_coverage": 0.13,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.069,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chandivali",
@@ -13066,7 +13452,7 @@
   ]
  },
  "88608b54d5fffff": {
-  "score": 17,
+  "score": 25,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13083,6 +13469,7 @@
    "building_floor_area_m2": 670509,
    "building_coverage": 0.307,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.042,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Saki Naka",
@@ -13100,7 +13487,7 @@
   ]
  },
  "88608b5697fffff": {
-  "score": 80,
+  "score": 84,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13117,6 +13504,7 @@
    "building_floor_area_m2": 287861,
    "building_coverage": 0.137,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.1,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla station area",
@@ -13134,7 +13522,7 @@
   ]
  },
  "88608b56b7fffff": {
-  "score": 9,
+  "score": 13,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13151,6 +13539,7 @@
    "building_floor_area_m2": 746974,
    "building_coverage": 0.452,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.472,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Asalpha",
@@ -13169,7 +13558,7 @@
   ]
  },
  "88608b54c3fffff": {
-  "score": 79,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13186,6 +13575,7 @@
    "building_floor_area_m2": 1044660,
    "building_coverage": 0.576,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.734,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Saki Naka",
@@ -13204,7 +13594,7 @@
   ]
  },
  "88608b0b41fffff": {
-  "score": 74,
+  "score": 76,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13221,6 +13611,7 @@
    "building_floor_area_m2": 500554,
    "building_coverage": 0.226,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.194,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla station area",
@@ -13238,7 +13629,7 @@
   ]
  },
  "88608b54ebfffff": {
-  "score": 32,
+  "score": 48,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13255,6 +13646,7 @@
    "building_floor_area_m2": 288987,
    "building_coverage": 0.122,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.044,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chandivali",
@@ -13272,7 +13664,7 @@
   ]
  },
  "88608b0b61fffff": {
-  "score": 72,
+  "score": 73,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13289,6 +13681,7 @@
    "building_floor_area_m2": 881038,
    "building_coverage": 0.393,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.566,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla West",
@@ -13307,7 +13700,7 @@
   ]
  },
  "88608b54c1fffff": {
-  "score": 38,
+  "score": 57,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13324,6 +13717,7 @@
    "building_floor_area_m2": 811229,
    "building_coverage": 0.346,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.412,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chandivali",
@@ -13342,7 +13736,7 @@
   ]
  },
  "88608b5693fffff": {
-  "score": 77,
+  "score": 79,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13359,6 +13753,7 @@
    "building_floor_area_m2": 485947,
    "building_coverage": 0.25,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.115,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla station area",
@@ -13376,7 +13771,7 @@
   ]
  },
  "88608b56b3fffff": {
-  "score": 25,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13393,6 +13788,7 @@
    "building_floor_area_m2": 687461,
    "building_coverage": 0.313,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.055,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Jarimari",
@@ -13409,7 +13805,7 @@
   ]
  },
  "88608b0b4dfffff": {
-  "score": 78,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13426,6 +13822,7 @@
    "building_floor_area_m2": 276642,
    "building_coverage": 0.137,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.19,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla station area",
@@ -13443,7 +13840,7 @@
   ]
  },
  "88608b0b6dfffff": {
-  "score": 34,
+  "score": 51,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13460,6 +13857,7 @@
    "building_floor_area_m2": 742550,
    "building_coverage": 0.371,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.255,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Kurla West",
@@ -13477,7 +13875,7 @@
   ]
  },
  "88608b548dfffff": {
-  "score": 21,
+  "score": 31,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13494,6 +13892,7 @@
    "building_floor_area_m2": 693196,
    "building_coverage": 0.307,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.112,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Chandivali",
@@ -13511,7 +13910,7 @@
   ]
  },
  "88608b54ddfffff": {
-  "score": 38,
+  "score": 58,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13528,6 +13927,7 @@
    "building_floor_area_m2": 774836,
    "building_coverage": 0.479,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.541,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Asalpha",
@@ -13546,7 +13946,7 @@
   ]
  },
  "88608b54cbfffff": {
-  "score": 85,
+  "score": 91,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -13563,6 +13963,7 @@
    "building_floor_area_m2": 905004,
    "building_coverage": 0.526,
    "low_data": false,
+   "no_data": false,
    "informal_floor_share": 0.759,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
    "nearest_rate_locality": "Asalpha",

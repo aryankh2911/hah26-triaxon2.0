@@ -101,6 +101,14 @@ python report_cards.py           # → reports/ward_*.md (one-page brief per war
   hexes (fresher OSM data and border roads). Malad hex populations shift by a median of 0.2% (max ±6%) as two hexes gained
   floor area; the ward total is unchanged.
 
+## No-data rule (team rule from docs/expansion/FEASIBILITY.md)
+- **Money:** a hex with no roads, no buildings, or essentially empty land (<2% built up and <1,000 residents) gets
+  `"score": null` and `metrics.no_data: true` instead of a filled-in median. 135 of 401 hexes, holding 43k residents
+  (Sanjay Gandhi National Park, creeks, mangroves). `low_data` still marks hexes with a little data (<5% built up or <1 lane-km).
+- **Combined score (`score.py`):** scores every hex in `areas.geojson`. A layer that has no entry, `score: null` or
+  `no_data` for a hex is **skipped there, not counted as 0**; the other layers' weights are rescaled to sum to 1.
+  Each record lists `missing_layers`. The formula is otherwise unchanged.
+
 ## Findings (calibrated, still estimates)
 - L ward (Kurla) earns least per lane-km: median score 76 vs 48 (K/E) and 27 (H/E).
 - Kurla collects only 0.41× of what its property values imply (K/E 0.54×, H/E 0.69×).
