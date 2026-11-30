@@ -58,17 +58,46 @@ def roads_by_hex(hexes):
     return agg
 
 
+def levels_from_size(area_m2):
+    return next(lv for upper, lv in C.FOOTPRINT_LEVELS if area_m2 <= upper)
+
+
+def load_buildings():
+    """Footprints + type + floors + informal flag, from Open Buildings (preferred) or OSM."""
+    osm = gpd.read_file(C.RAW / "buildings.gpkg").to_crs(METRIC_CRS)
+    osm["btype"] = osm.building.astype(str).str.lower()
+    osm["osm_levels"] = osm["building:levels"] if "building:levels" in osm else None
+    ob_file = C.RAW / "open_buildings.gpkg"
+    if C.BUILDINGS_SOURCE == "open_buildings" and ob_file.exists():
+        b = gpd.read_file(ob_file).to_crs(METRIC_CRS)[["geometry"]]
+        b["footprint_m2"] = b.geometry.area
+        pts = gpd.GeoDataFrame(geometry=b.geometry.representative_point(), crs=METRIC_CRS)
+        hit = gpd.sjoin(pts, osm[["btype", "osm_levels", "geometry"]], predicate="within", how="left")
+        hit = hit[~hit.index.duplicated()]
+        b["btype"] = hit["btype"].fillna("unknown")
+        b["osm_levels"] = hit["osm_levels"]
+        b["levels"] = [min(first_number(l, levels_from_size(a) if t in ("unknown", "yes")
+                                        else C.DEFAULT_LEVELS.get(t, C.DEFAULT_LEVELS_OTHER)), 60)
+                       for l, t, a in zip(b.osm_levels, b.btype, b.footprint_m2)]
+        b["informal"] = (b.footprint_m2 < C.SMALL_FOOTPRINT_INFORMAL_M2) & b.btype.isin(["unknown", "yes", "hut"])
+        b.attrs["source"] = "Google Open Buildings v3 (+OSM tags where overlapping)"
+    else:
+        b = osm
+        b["footprint_m2"] = b.geometry.area
+        b["levels"] = [min(first_number(l, C.DEFAULT_LEVELS.get(t, C.DEFAULT_LEVELS_OTHER)), 60)
+                       for l, t in zip(b.osm_levels, b.btype)]
+        b["informal"] = False
+        b.attrs["source"] = "OpenStreetMap"
+    return b
+
+
 def buildings_by_hex(hexes):
-    b = gpd.read_file(C.RAW / "buildings.gpkg").to_crs(METRIC_CRS)
-    b["footprint_m2"] = b.geometry.area
-    b["type"] = b.building.astype(str).str.lower()
-    lv = b["building:levels"] if "building:levels" in b else pd.Series([None] * len(b))
-    b["levels"] = [min(first_number(l, C.DEFAULT_LEVELS.get(t, C.DEFAULT_LEVELS_OTHER)), 60) for l, t in zip(lv, b.type)]
-    b["use"] = b.type.map(C.USE_CLASS).fillna("residential")
+    b = load_buildings()
+    source = b.attrs["source"]
+    b["use"] = b.btype.map(C.USE_CLASS).fillna("residential")
     b["carpet_m2"] = b.footprint_m2 * b.levels * C.CARPET_TO_GROSS
 
     inf = gpd.read_file(C.RAW / "informal.gpkg")
-    b["informal"] = False
     if len(inf):
         hit = gpd.sjoin(b[["geometry"]], inf.to_crs(METRIC_CRS), predicate="intersects").index.unique()
         b.loc[hit, "informal"] = True
@@ -87,16 +116,27 @@ def buildings_by_hex(hexes):
     agg = b.groupby("h3_id").agg(n_buildings=("tax_inr", "size"), footprint_m2=("footprint_m2", "sum"),
                                  carpet_m2=("carpet_m2", "sum"), tax_inr=("tax_inr", "sum"),
                                  commercial_m2=("carpet_m2", lambda s: s[b.loc[s.index, "use"] != "residential"].sum()),
+                                 informal_m2=("carpet_m2", lambda s: s[b.loc[s.index, "informal"]].sum()),
                                  locality=("locality", lambda s: s.mode().iat[0] if len(s) else ""))
+    agg.attrs["source"] = source
     return agg
 
 
 def main():
     hexes = hex_grid()
-    df = hexes.join(roads_by_hex(hexes)).join(buildings_by_hex(hexes))
-    num = ["lane_km", "upkeep_lakh", "n_buildings", "footprint_m2", "carpet_m2", "tax_inr", "commercial_m2"]
+    bld = buildings_by_hex(hexes)
+    source = bld.attrs["source"]
+    df = hexes.join(roads_by_hex(hexes)).join(bld)
+    num = ["lane_km", "upkeep_lakh", "n_buildings", "footprint_m2", "carpet_m2", "tax_inr", "commercial_m2", "informal_m2"]
     df[num] = df[num].fillna(0)
     df["ha"] = df.area_m2 / 10_000
+    # Calibrate: scale each ward's modelled tax so it sums to BMC's actual collection (if entered).
+    df["calibrated"] = False
+    for ward, crore in C.WARD_TAX_COLLECTION_CR.items():
+        m = df.ward == ward
+        if crore and df.loc[m, "tax_inr"].sum() > 0:
+            df.loc[m, "tax_inr"] *= crore * 1e7 / df.loc[m, "tax_inr"].sum()
+            df.loc[m, "calibrated"] = True
     df["tax_lakh"] = df.tax_inr / 1e5
     df["coverage"] = df.footprint_m2 / df.area_m2
     df["ratio"] = np.where(df.tax_lakh > 0, df.upkeep_lakh / df.tax_lakh.clip(lower=1e-6), RATIO_CAP).clip(max=RATIO_CAP)
@@ -111,21 +151,27 @@ def main():
     out = {}
     for hid, r in df.iterrows():
         reasons = []
-        if r.lane_km > 0:
+        if r.lane_km > 0 and r.calibrated:
             reasons.append(f"Earns ≈ ₹{r.yield_per_lane_km:.0f}L property tax per lane-km of road it needs, "
                            f"{r.rel_to_median:.1f}× the demo-area median")
             reasons.append(f"Roads alone cost ≈ {r.ratio:.0%} of its property tax ({r.lane_km:.0f} lane-km, mostly "
                            f"{r.main_road_class}); water, sewers and drains come on top")
+        elif r.lane_km > 0:  # uncalibrated: relative statements only, no absolute ₹
+            reasons.append(f"Earns {r.rel_to_median:.1f}× the demo-area median in property tax per lane-km of road it needs")
+            reasons.append(f"{r.lane_km:.0f} lane-km of road to maintain, mostly {r.main_road_class}")
         else:
             reasons.append("No mapped roads in this hex")
+        informal_share = r.informal_m2 / r.carpet_m2 if r.carpet_m2 else 0
         if r.coverage < LOW_COVERAGE:
-            reasons.append(f"Only {r.coverage:.0%} of this area has buildings mapped in OSM, so the estimate is uncertain")
+            reasons.append(f"Only {r.coverage:.0%} of this area is built up, so the estimate is uncertain")
+        elif informal_share >= 0.25:
+            reasons.append(f"≈{informal_share:.0%} of floor space is informal housing that pays little or no property tax")
         elif r.carpet_m2 and r.commercial_m2 / r.carpet_m2 < 0.05:
             reasons.append("Almost no commercial floor space to broaden the tax base")
         out[hid] = {
             "score": int(r.score),
             "metrics": {
-                "simulated": False, "estimate": True,
+                "simulated": False, "estimate": True, "tax_calibrated": bool(r.calibrated),
                 "lane_km": round(r.lane_km, 2),
                 "road_upkeep_inr_per_ha": int(r.upkeep_lakh * 1e5 / r.ha),
                 "tax_yield_inr_per_ha": int(r.tax_inr / r.ha),
@@ -133,7 +179,9 @@ def main():
                 "tax_inr_per_lane_km": None if np.isnan(r.yield_per_lane_km) else int(r.yield_per_lane_km * 1e5),
                 "tax_per_lane_km_vs_median": None if np.isnan(r.rel_to_median) else round(float(r.rel_to_median), 2),
                 "building_floor_area_m2": int(r.carpet_m2),
-                "osm_building_coverage": round(float(r.coverage), 3),
+                "building_coverage": round(float(r.coverage), 3),
+                "informal_floor_share": round(float(informal_share), 3),
+                "buildings_source": source,
                 "nearest_rate_locality": r.locality if isinstance(r.locality, str) else "",
                 "rates_status": "placeholder",
                 "sources": {"upkeep": C.UPKEEP_SOURCE, "tax": C.TAX_SOURCE},
@@ -143,7 +191,9 @@ def main():
     C.OUT.mkdir(parents=True, exist_ok=True)
     (C.OUT / "layer_fiscal.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, allow_nan=False), encoding="utf-8")
 
-    print(f"{len(df)} hexes | lane-km {df.lane_km.sum():,.0f} | buildings {int(df.n_buildings.sum()):,}")
+    print(f"buildings source: {source}")
+    print(f"{len(df)} hexes | lane-km {df.lane_km.sum():,.0f} | buildings {int(df.n_buildings.sum()):,} | "
+          f"informal floor share {df.informal_m2.sum() / df.carpet_m2.sum():.0%}")
     print(f"hexes with <{LOW_COVERAGE:.0%} mapped building coverage: {(df.coverage < LOW_COVERAGE).sum()}")
     print(df.groupby("ward")[["lane_km", "tax_lakh", "yield_per_lane_km", "coverage", "score"]].median().round(2))
     print("corr(score, building coverage):", round(df.score.rank().corr(df.coverage.rank()), 2))

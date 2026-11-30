@@ -54,4 +54,16 @@ COMMERCIAL_RATE_MULT = 1.4
 INDUSTRIAL_RATE_MULT = 0.8
 # Floor area inside OSM-tagged informal settlements is treated as untaxed.
 INFORMAL_TAXED_SHARE = 0.0
-TAX_SOURCE = "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
+
+# Google Open Buildings has footprints but no heights. Floors come from OSM `building:levels`
+# where an OSM building overlaps, else from footprint size (upper bound m², floors). PLACEHOLDER.
+BUILDINGS_SOURCE = "open_buildings"  # or "osm"
+FOOTPRINT_LEVELS = [(40, 1), (120, 2), (400, 4), (1500, 6), (float("inf"), 4)]
+# Tiny footprints in Mumbai are overwhelmingly slum structures → treated as informal (untaxed).
+SMALL_FOOTPRINT_INFORMAL_M2 = 40
+# BMC's actual annual property-tax collection per ward, ₹ crore (fill from BMC budget / ward data).
+# When set, modelled tax in that ward is scaled to match, and reasons quote absolute ₹.
+# Uncalibrated, the model overstates tax (≈₹40 cr/hex vs a city average near ₹1 cr/hex),
+# mainly because the ≤500 sq ft exemption and low effective rates aren't modelled.
+WARD_TAX_COLLECTION_CR = {"K/E": None, "H/E": None, "L": None}
+TAX_SOURCE ="Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
