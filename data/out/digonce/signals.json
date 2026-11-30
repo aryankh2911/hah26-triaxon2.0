@@ -1,0 +1,5518 @@
+{
+ "88608b0b39fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 307,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b43fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b57fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 1368,
+  "metro_works_m": 1657,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b6bfffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 2428,
+  "schools_on_main_roads": 3,
+  "flood_spot": "LBS Road, Kurla (West)",
+  "osm_fetched": true
+ },
+ "88608b0b03fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 530,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 2,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b0dfffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 4020,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b2bfffff": {
+  "ward": "H/E",
+  "tender_road_m": 1174,
+  "tender_roads": [
+   "Side strips of Jawaharlal Nehru Road",
+   "St Anthony Road"
+  ],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 852,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b35fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b07fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 716,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b09fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1489,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b1dfffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [
+   "Side strip of Ram Mandir"
+  ],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 932,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b63fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 341,
+  "metro_works_m": 90,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b05fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b23fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b55fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b01fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 97,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b0bfffff": {
+  "ward": "H/E",
+  "tender_road_m": 628,
+  "tender_roads": [
+   "Abbasaheb Shinde Marg"
+  ],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1550,
+  "schools_on_main_roads": 2,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b29fffff": {
+  "ward": "H/E",
+  "tender_road_m": 569,
+  "tender_roads": [
+   "Side strips of Jawaharlal Nehru Road",
+   "St Anthony Road"
+  ],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b3dfffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [
+   "Side strips of Jawaharlal Nehru Road"
+  ],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 131,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b47fffff": {
+  "ward": "H/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 42,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b094dfffff": {
+  "ward": "K/E",
+  "tender_road_m": 156,
+  "tender_roads": [
+   "Nehru Road"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 5,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b21fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 918,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5491fffff": {
+  "ward": "K/E",
+  "tender_road_m": 765,
+  "tender_roads": [
+   "Charatsingh Colony"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": "J B Nagar, Andheri-Kurla Road",
+  "osm_fetched": true
+ },
+ "88608b54abfffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 805,
+  "metro_works_m": 1495,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b548bfffff": {
+  "ward": "K/E",
+  "tender_road_m": 727,
+  "tender_roads": [
+   "Church Road (Main)"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Marol Naka, Andheri-Kurla Road",
+  "osm_fetched": true
+ },
+ "88608b54b9fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54d3fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5499fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 1838,
+  "metro_works_m": 69,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54b3fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0969fffff": {
+  "ward": "K/E",
+  "tender_road_m": 3293,
+  "tender_roads": [
+   "N S Phadke Marg ( Side Western Exp Highway Strip)",
+   "N S Phadke Marg strip"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5493fffff": {
+  "ward": "K/E",
+  "tender_road_m": 73,
+  "tender_roads": [
+   "N S Phadke Marg ( Side Western Exp Highway Strip)",
+   "N S Phadke Marg strip"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 3,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0949fffff": {
+  "ward": "K/E",
+  "tender_road_m": 3222,
+  "tender_roads": [
+   "Dayaldas Main Road ( Part Nehru Road 1)",
+   "Dayaldas Main Road ( Part Nehru Road 2)",
+   "Dixit Road",
+   "Nehru Road",
+   "Sant Chokha Mela Marg"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54dbfffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Bail Bazar, Kurla",
+  "osm_fetched": true
+ },
+ "88608b5487fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 1874,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54bbfffff": {
+  "ward": "K/E",
+  "tender_road_m": 558,
+  "tender_roads": [
+   "Road,Guru Govind singh"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5481fffff": {
+  "ward": "K/E",
+  "tender_road_m": 909,
+  "tender_roads": [
+   "off Military Road"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b549bfffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 575,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54b5fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1871,
+  "schools_on_main_roads": 2,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b25fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 1013,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5495fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "J B Nagar, Andheri-Kurla Road",
+  "osm_fetched": true
+ },
+ "88608b0965fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0945fffff": {
+  "ward": "K/E",
+  "tender_road_m": 1476,
+  "tender_roads": [
+   "Shahaji Raje Marg Side strip",
+   "Tejpal Scheme Road no 2",
+   "Thanawala lane"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54bdfffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1908,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54d7fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Marol Naka, Andheri-Kurla Road",
+  "osm_fetched": true
+ },
+ "88608b0b2dfffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5483fffff": {
+  "ward": "K/E",
+  "tender_road_m": 492,
+  "tender_roads": [
+   "Church Road (Main)"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 1837,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b549dfffff": {
+  "ward": "K/E",
+  "tender_road_m": 1153,
+  "tender_roads": [
+   "Church Road (Main)",
+   "Kondivita Road"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 1837,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": "J B Nagar, Andheri-Kurla Road",
+  "osm_fetched": true
+ },
+ "88608b54b7fffff": {
+  "ward": "K/E",
+  "tender_road_m": 191,
+  "tender_roads": [
+   "RR Thakur Marg (Maharaj Jogeshwari Gumpha road"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1749,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54d1fffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4659fffff": {
+  "ward": "K/E",
+  "tender_road_m": 1098,
+  "tender_roads": [
+   "RR Thakur Marg (Maharaj Jogeshwari Gumpha road"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1372,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b096dfffff": {
+  "ward": "K/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b27fffff": {
+  "ward": "K/E",
+  "tender_road_m": 1212,
+  "tender_roads": [
+   "Dayaldas Main Road ( Part Nehru Road 1)",
+   "Dayaldas Main Road ( Part Nehru Road 2)",
+   "Nehru Road"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5497fffff": {
+  "ward": "K/E",
+  "tender_road_m": 228,
+  "tender_roads": [
+   "Charatsingh Colony"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54b1fffff": {
+  "ward": "K/E",
+  "tender_road_m": 1129,
+  "tender_roads": [
+   "Road,Guru Govind singh"
+  ],
+  "tender_roads_named_in_ward": 82,
+  "tenders": [
+   "W-421"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5489fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 1014,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Saki Naka junction",
+  "osm_fetched": true
+ },
+ "88608b54d9fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Bail Bazar, Kurla",
+  "osm_fetched": true
+ },
+ "88608b0b67fffff": {
+  "ward": "L",
+  "tender_road_m": 283,
+  "tender_roads": [
+   "Church road (Dwarka hotel LBS to Holly cross church gate)"
+  ],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56bbfffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54c7fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b45fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "LBS Road, Kurla (West)",
+  "osm_fetched": true
+ },
+ "88608b0b65fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": "Bail Bazar, Kurla",
+  "osm_fetched": true
+ },
+ "88608b0b69fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": "LBS Road, Kurla (West)",
+  "osm_fetched": true
+ },
+ "88608b5485fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 1281,
+  "metro_works_m": 1313,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54c5fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54d5fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Saki Naka junction",
+  "osm_fetched": true
+ },
+ "88608b5697fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 143,
+  "metro_works_m": 1975,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56b7fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54c3fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 871,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": "Saki Naka junction",
+  "osm_fetched": true
+ },
+ "88608b0b41fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54ebfffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1450,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b61fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 64,
+  "metro_works_m": 4446,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54c1fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5693fffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 585,
+  "metro_works_m": 1807,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56b3fffff": {
+  "ward": "L",
+  "tender_road_m": 890,
+  "tender_roads": [
+   "premier road (amar nagar municipal clinic to kohinoor mall)"
+  ],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1695,
+  "schools_on_main_roads": 2,
+  "flood_spot": "Bail Bazar, Kurla",
+  "osm_fetched": true
+ },
+ "88608b0b4dfffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 863,
+  "metro_works_m": 1490,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b0b6dfffff": {
+  "ward": "L",
+  "tender_road_m": 889,
+  "tender_roads": [
+   "premier road (amar nagar municipal clinic to kohinoor mall)"
+  ],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 2652,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b548dfffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 621,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54ddfffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 2,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54cbfffff": {
+  "ward": "L",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 34,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 902,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56c7fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 3,
+  "flood_spot": "Baiganwadi, Govandi",
+  "osm_fetched": true
+ },
+ "88608b5619fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b191bfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56c5fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Baiganwadi, Govandi",
+  "osm_fetched": true
+ },
+ "88608b56c3fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b19c5fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1917fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56c1fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Baiganwadi, Govandi",
+  "osm_fetched": true
+ },
+ "88608b1915fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56ebfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Rafiq Nagar, Govandi",
+  "osm_fetched": true
+ },
+ "88608b19edfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1913fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b19ebfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b193dfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1911fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b19e9fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b193bfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b19e7fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1939fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b19e5fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1937fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [
+   "V.N.Purav Marg (SS)"
+  ],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1935fffff": {
+  "ward": "M/E",
+  "tender_road_m": 439,
+  "tender_roads": [
+   "Agarwadi village Road",
+   "V.N.Purav Marg (SS)"
+  ],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5689fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 3,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b19e1fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1933fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1907fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56ddfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1931fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56c9fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Maharashtra Nagar subway, Mankhurd",
+  "osm_fetched": true
+ },
+ "88608b1905fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56dbfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5657fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56d9fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b192dfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 2,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1827fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b192bfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b19adfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5653fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56d5fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1929fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [
+   "V.N.Purav Marg (SS)"
+  ],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1927fffff": {
+  "ward": "M/E",
+  "tender_road_m": 1611,
+  "tender_roads": [
+   "Maharashtra Nagar Road"
+  ],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Maharashtra Nagar subway, Mankhurd",
+  "osm_fetched": true
+ },
+ "88608b1925fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1923fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [
+   "V.N.Purav Marg (SS)"
+  ],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Maharashtra Nagar subway, Mankhurd",
+  "osm_fetched": true
+ },
+ "88608b56cdfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b1921fffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [
+   "V.N.Purav Marg (SS)"
+  ],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b56cbfffff": {
+  "ward": "M/E",
+  "tender_road_m": 792,
+  "tender_roads": [
+   "Agarwadi village Road"
+  ],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b19cdfffff": {
+  "ward": "M/E",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 64,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4759fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4453fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46a1fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46a9fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55b7fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b444bfffff": {
+  "ward": "P/N",
+  "tender_road_m": 1074,
+  "tender_roads": [
+   "D' monte Lane Malad (W)"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46c7fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b463dfffff": {
+  "ward": "P/N",
+  "tender_road_m": 265,
+  "tender_roads": [
+   "Jitendra Road, Malad (East)"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Malad subway",
+  "osm_fetched": true
+ },
+ "88608b44cdfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46d7fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4443fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b445bfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4635fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Malad subway",
+  "osm_fetched": true
+ },
+ "88608b44c5fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46e5fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b443bfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4689fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b462dfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b44ebfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4681fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5597fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b44e3fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4459fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46d5fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46a7fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4451fffff": {
+  "ward": "P/N",
+  "tender_road_m": 56,
+  "tender_roads": [
+   "Bhoomi Park Road ( From Marina Enclave"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4449fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Malad subway",
+  "osm_fetched": true
+ },
+ "88608b441bfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4669fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46ebfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4413fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4661fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4633fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46e3fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4687fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b462bfffff": {
+  "ward": "P/N",
+  "tender_road_m": 375,
+  "tender_roads": [
+   "Jitendra Road, Malad (East)"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b44e9fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46adfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4623fffff": {
+  "ward": "P/N",
+  "tender_road_m": 1378,
+  "tender_roads": [
+   "Dattamandir Road (Bottel neck Patche)",
+   "Khandwala Lane, Malad (East)"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": "Malad subway",
+  "osm_fetched": true
+ },
+ "88608b44e1fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4457fffff": {
+  "ward": "P/N",
+  "tender_road_m": 892,
+  "tender_roads": [
+   "Bhoomi Park Road ( From Marina Enclave"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46a5fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55bbfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b469dfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55b3fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4419fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4667fffff": {
+  "ward": "P/N",
+  "tender_road_m": 688,
+  "tender_roads": [
+   "Pimpri Pada road from Bhanushali Complex"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4411fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b468dfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b44c1fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46e1fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4685fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4629fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b445dfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46abfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4621fffff": {
+  "ward": "P/N",
+  "tender_road_m": 342,
+  "tender_roads": [
+   "Dattamandir Road (Bottel neck Patche)",
+   "Tanaji nagar road, Malad ( East )"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b475bfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4455fffff": {
+  "ward": "P/N",
+  "tender_road_m": 1152,
+  "tender_roads": [
+   "Bhoomi Park Road ( From Marina Enclave"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b466dfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55b1fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4417fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4665fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4637fffff": {
+  "ward": "P/N",
+  "tender_road_m": 22,
+  "tender_roads": [
+   "D' monte Lane Malad (W)"
+  ],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b46e7fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b468bfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b44edfffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4683fffff": {
+  "ward": "P/N",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 77,
+  "tenders": [
+   "W-414"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b4559fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b44adfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4725fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b472bfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4731fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4407fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4463fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4469fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45d3fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b473dfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45d9fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4589fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4425fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b442bfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4431fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4705fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4761fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4437fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4767fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b443dfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4717fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4723fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4729fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4405fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4461fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45cbfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4735fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4467fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45d1fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4769fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b473bfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b446dfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45d7fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4741fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4581fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45ddfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b470dfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4747fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b474dfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4423fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4429fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4599fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4703fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b44e7fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4435fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4765fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4439fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b476bfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4715fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b455bfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b44a9fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4721fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4763fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45c3fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b472dfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45c9fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4733fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4465fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4739fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4707fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b446bfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45d5fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b45dbfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4745fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b459dfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4421fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b458bfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4427fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b442dfffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4433fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4701fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b44e5fffff": {
+  "ward": "R/C",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4447fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4751fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4719fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4711fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4709fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b444dfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4445fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b441dfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4415fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b440dfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4757fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b440bfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4403fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4627fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b475dfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4755fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55b5fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b471dfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4441fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4409fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4401fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4625fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4753fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b470bfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b474bfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4743fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b471bfffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4713fffff": {
+  "ward": "R/S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 0,
+  "tenders": [],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5401fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5405fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 490,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b540dfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5411fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5415fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1677,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b541dfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1505,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5421fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5425fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5429fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b542dfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5431fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 672,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5435fffff": {
+  "ward": "S",
+  "tender_road_m": 1614,
+  "tender_roads": [
+   "Quarry Road, Bhandup West"
+  ],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 855,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5439fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 3314,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b543dfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1104,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55cbfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 2840,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55dbfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 991,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54e3fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1692,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5461fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54e7fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 3873,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5403fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 72,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5407fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 2136,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b540bfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 2,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5413fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5417fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b551bfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 353,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b541bfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5423fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1400,
+  "schools_on_main_roads": 1,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54a9fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 3113,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5427fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1359,
+  "schools_on_main_roads": 0,
+  "flood_spot": "LBS Marg, Bhandup West",
+  "osm_fetched": true
+ },
+ "88608b542bfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54adfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 248,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5433fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5437fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 349,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b543bfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 2421,
+  "schools_on_main_roads": 2,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55c1fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 1936,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55c5fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 1861,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55c9fffff": {
+  "ward": "S",
+  "tender_road_m": 509,
+  "tender_roads": [
+   "Sanman Sing Road, Bhandup West"
+  ],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 1,
+  "flood_spot": "LBS Marg, Bhandup West",
+  "osm_fetched": true
+ },
+ "88608b5447fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55cdfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1767,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54e1fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54e5fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 1603,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5463fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54e9fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1471,
+  "schools_on_main_roads": 3,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b5467fffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b54edfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 1645,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b546bfffff": {
+  "ward": "S",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 21,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": 0,
+  "metro_works_m": 0,
+  "schools_on_main_roads": 0,
+  "flood_spot": null,
+  "osm_fetched": true
+ },
+ "88608b55a1fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b429bfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b558bfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5533fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b551dfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55e7fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55d1fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55a5fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b550bfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55ebfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55d5fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55a9fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5551fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b553bfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": "LBS Marg, Mulund",
+  "osm_fetched": false
+ },
+ "88608b55d9fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b42d3fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55e3fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55c3fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55adfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4291fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5581fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5555fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5513fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55ddfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b42d7fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55c7fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5585fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5559fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5517fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": "LBS Marg, Mulund",
+  "osm_fetched": false
+ },
+ "88608b5501fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4749fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55e1fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b42dbfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b4299fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5589fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b555dfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55e5fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55b9fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55a3fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b558dfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5509fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55e9fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55d3fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55bdfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55a7fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5591fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5539fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55edfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": "LBS Marg, Mulund",
+  "osm_fetched": false
+ },
+ "88608b55d7fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b55abfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5595fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5553fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5511fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5599fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5583fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5557fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5515fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5503fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b559dfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5587fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b555bfffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ },
+ "88608b5519fffff": {
+  "ward": "T",
+  "tender_road_m": 0,
+  "tender_roads": [],
+  "tender_roads_named_in_ward": 51,
+  "tenders": [
+   "E-322"
+  ],
+  "trunk_pipeline_m": null,
+  "metro_works_m": null,
+  "schools_on_main_roads": null,
+  "flood_spot": null,
+  "osm_fetched": false
+ }
+}
