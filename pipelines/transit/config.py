@@ -19,8 +19,8 @@ HERE = Path(__file__).resolve().parent
 DEMO_BBOX = (19.045, 72.835, 19.145, 72.905)
 # Region used for rail/metro lines and job sites (Greater Mumbai + near suburbs).
 REGION_BBOX = (18.88, 72.75, 19.50, 73.25)
-# Optional ward polygon file (GeoJSON). If present it replaces DEMO_BBOX for the hex grid.
-WARDS_FILE = RAW / "demo_wards.geojson"
+# Ward polygons for the hex grid (shared reference file, committed).
+WARDS_FILE = ROOT / "data" / "ref" / "demo_wards.geojson"
 
 H3_RES = 8
 
