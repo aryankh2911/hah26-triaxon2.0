@@ -28,6 +28,7 @@ SSL "unable to get local issuer certificate" errors on Windows: run `git config 
 2. Only write your own files in `data/out/`. Never change the contract alone (see `CLAUDE.md`).
 3. Push your branch, open a PR into `main`, and get one teammate to look before merging. Nobody pushes to `main` directly.
 4. Pull `main` into your branch often (`git pull origin main`) so integration never surprises anyone.
+5. Tick boxes in your GitHub issue as you finish tasks. `python scripts/progress_report.py` builds a team progress report from issues, branches, PRs and whether each output file is still a stub.
 
 ## Layout
 ```
