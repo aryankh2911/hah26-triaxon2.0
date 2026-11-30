@@ -24,6 +24,7 @@ export interface CitySite { name: string; lnglat: LngLat }
 
 const COL = { fiscal: '#F5B942', dig: '#F08A45', transit: '#EF5350', good: '#43C98B', flood: '#3FA7DC' }
 const T = { open: 2.6, money: 7.6, dig: 16.4, night: 22.6, end: 27.5 }
+const ACT_AT: Record<string, number> = { open: 0, money: T.open, dig: T.money, rain: T.money, night: T.dig, bill: T.night + 0.2 }
 const SEASON_END = '2027-06-25'
 const clamp01 = (x: number) => Math.min(Math.max(x, 0), 1)
 const ramp = (t: number, a: number, b: number) => clamp01((t - a) / (b - a))
@@ -434,11 +435,35 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter,
         const act: Act = t < T.open ? 'open' : t < T.money ? 'money' : t < T.dig ? (date >= S.cutoff ? 'rain' : 'dig') : t < T.night ? 'night' : 'bill'
         setHud({ act, date, open: open.length, km: open.reduce((a, p) => a + p.length_m, 0) / 1000 })
       }
-      if (t < T.end + 2) raf = requestAnimationFrame(tick)
+      raf = requestAnimationFrame(tick) // keeps running so scrolling back to an earlier act works
     }
     raf = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(raf)
   }, [reduced, dig, S, cutDay, seasonLen, run])
+
+  // scroll, arrow keys or the act chips move between acts (the story still plays on its own)
+  const jump = (at: number) => { if (reduced) return; start.current = performance.now() - at * 1000 }
+  useEffect(() => {
+    if (reduced) return
+    const stops = [0, T.open, T.money, T.dig, T.night + 0.2]
+    let lastMove = 0
+    const step = (dir: 1 | -1) => {
+      const now = performance.now()
+      if (now - lastMove < 650) return
+      lastMove = now
+      const t = el.current
+      const next = dir > 0 ? stops.find((x) => x > t + 0.3) : [...stops].reverse().find((x) => x < t - 1.2)
+      if (next !== undefined) start.current = now - next * 1000
+    }
+    const onWheel = (e: WheelEvent) => { if (Math.abs(e.deltaY) > 8) step(e.deltaY > 0 ? 1 : -1) }
+    const onKey = (e: KeyboardEvent) => {
+      if (['ArrowDown', 'ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); step(1) }
+      if (['ArrowUp', 'ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); step(-1) }
+    }
+    window.addEventListener('wheel', onWheel, { passive: true })
+    window.addEventListener('keydown', onKey)
+    return () => { window.removeEventListener('wheel', onWheel); window.removeEventListener('keydown', onKey) }
+  }, [reduced])
 
   const enter = () => { setLeaving(true); setTimeout(onEnter, 650) }
   const enterDig = () => { setLeaving(true); setTimeout(onEnterDig ?? onEnter, 650) }
@@ -458,7 +483,7 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter,
   const clockSub = hud.act === 'open' ? `${wardCount} wards · ${hexes.length} hexagons` : hud.act === 'money' ? 'a year · fiscal shortfall' : hud.act === 'night' ? `${num(trips.dead)} of ${num(trips.all)} trips impossible` : hud.act === 'bill' ? 'a year · money + digging + time' : `${hud.open} trenches open · ${hud.km.toFixed(1)} km of road dug up`
 
   return (
-    <div className={`intro${leaving ? ' leaving' : ''}`} role="region" aria-label="The Invisible Bill, opening sequence">
+    <div className={`cityi${leaving ? ' leaving' : ''}`} role="region" aria-label="The Invisible Bill, opening sequence">
       <Canvas dpr={[1, 1.6]} camera={{ fov: 42, near: 0.5, far: 900, position: [0, 104, 128] }} gl={{ antialias: true }}>
         <color attach="background" args={['#0A1018']} />
         <fogExp2 attach="fog" args={['#0A1018', 0.0072]} />
@@ -480,29 +505,29 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter,
         </EffectComposer>
       </Canvas>
 
-      <div className={`intro-clock${hud.act === 'rain' ? ' flood' : ''}`} aria-live="off" style={{ color: hud.act === 'money' ? COL.fiscal : hud.act === 'night' ? COL.transit : undefined }}>
+      <div className={`ci-clock${hud.act === 'rain' ? ' flood' : ''}`} aria-live="off" style={{ color: hud.act === 'money' ? COL.fiscal : hud.act === 'night' ? COL.transit : undefined }}>
         {clock}
         <small>{clockSub}</small>
-        <div className="intro-acts" aria-hidden="true">
+        <div className="ci-acts">
           {ACTS.map(([acts, label, c]) => {
             const on = acts.includes(hud.act) || hud.act === 'bill'
-            return <span key={label} style={{ color: on ? c : undefined, borderColor: on ? c : undefined }}>{label}</span>
+            return <button key={label} onClick={() => jump(ACT_AT[acts[0]])} title={`Jump to ${label}`} style={{ color: on ? c : undefined, borderColor: on ? c : undefined }}>{label}</button>
           })}
         </div>
       </div>
-      <div className="intro-copy">
-        <div className="intro-line" key={hud.act}>{title}</div>
-        <p className="intro-sub">{sub}</p>
+      <div className="ci-copy">
+        <div className="ci-line" key={hud.act}>{title}</div>
+        <p className="ci-sub">{sub}</p>
         {hud.act === 'bill' && (
           <>
-            <div className="intro-bill">
-              <div className="intro-bill-items">
+            <div className="ci-bill">
+              <div className="ci-bill-items">
                 <span><i style={{ background: COL.fiscal }} />Roads that don't pay for themselves <b>{inr(totals.fiscal)}</b></span>
                 <span><i style={{ background: COL.dig }} />Roads dug again and again <b>{inr(totals.dig)}</b></span>
                 <span><i style={{ background: COL.transit }} />Night workers paying for autos and lost hours <b>{inr(totals.transit)}</b></span>
               </div>
             </div>
-            <div className="intro-actions">
+            <div className="ci-actions">
               <button className="btn-primary" onClick={enter} autoFocus>Open the city's bill</button>
               {onEnterDig && <button className="btn-quiet" onClick={enterDig}>See the digging</button>}
               <button className="btn-quiet" onClick={replay}>Replay</button>
@@ -510,7 +535,8 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter,
           </>
         )}
       </div>
-      {hud.act !== 'bill' && <button className="intro-skip" onClick={enter}>Skip intro</button>}
+      {hud.act !== 'bill' && <button className="ci-skip" onClick={enter}>Skip intro</button>}
+      {!reduced && hud.act !== 'bill' && <div className="ci-hint">Scroll or ← → to move between acts</div>}
     </div>
   )
 }

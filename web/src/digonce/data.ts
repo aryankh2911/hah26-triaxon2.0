@@ -63,10 +63,25 @@ export interface Summary {
 export interface BillItem { key: 'fiscal' | 'dig' | 'transit'; label: string; inr_per_year: number; basis: string; simulated: boolean }
 export interface BillRecord { total_inr_per_year: number; per_resident_inr: number; items: BillItem[]; complete: boolean }
 
+/** Real per-hex signals (pipelines/digonce/real_signals.py); null = that source isn't fetched for the ward yet */
+export interface Signal {
+  ward: string; tender_road_m: number; tender_roads: string[]; tender_roads_named_in_ward: number; tenders: string[]
+  trunk_pipeline_m: number | null; metro_works_m: number | null; schools_on_main_roads: number | null
+  flood_spot: string | null; osm_fetched: boolean
+}
+export interface TenderRoad { road: string; tender: string; tender_date: string; ward: string; osm_name: string; paths: LngLat[][] }
+export interface RecordRoad { tender: string; road: string; status: string; osm_name: string | null; length_m: number | null }
+export interface WardRecord {
+  tenders: Record<string, { date: string; url: string }>
+  roads: RecordRoad[]
+  flood_spots: { name: string; lnglat: LngLat; precision: string; note: string; source: string }[]
+}
 export interface DigWorld {
   summary: Summary; permits: Permit[]; current: Permit[]; byId: Map<string, Permit>
   clusters: Cluster[]; pairs: Pair[]; roads: Road[]; ctx: Ctx[]
   bill: Record<string, BillRecord> | null
+  /** real records (optional files): BMC tender roads placed on OSM, per-hex signals, ward-by-ward sources */
+  tenders: TenderRoad[]; signals: Record<string, Signal> | null; records: Record<string, WardRecord> | null
 }
 
 type Geo = { type: string; coordinates: unknown }
@@ -87,13 +102,16 @@ async function json<T>(path: string): Promise<T> {
 
 export async function loadDigWorld(): Promise<DigWorld> {
   type FC<P> = { features: { properties: P; geometry: Geo }[] }
-  const [summary, permitsFc, clusterFile, roadsFc, ctxFc, bill] = await Promise.all([
+  const [summary, permitsFc, clusterFile, roadsFc, ctxFc, bill, tenderFc, signals, records] = await Promise.all([
     json<Summary>('digonce/summary.json'),
     json<FC<Omit<Permit, 'paths'>>>('digonce/permits.geojson'),
     json<{ clusters: Cluster[]; pairs: Pair[] }>('digonce/clusters.json'),
     json<FC<Omit<Road, 'paths'>>>('digonce/roads.geojson'),
     json<FC<Omit<Ctx, 'paths' | 'point'>>>('digonce/context.geojson'),
     json<Record<string, BillRecord>>('invisible_bill.json').catch(() => null),
+    json<FC<Omit<TenderRoad, 'paths'>>>('digonce/tender_roads.geojson').catch(() => null),
+    json<Record<string, Signal>>('digonce/signals.json').catch(() => null),
+    json<Record<string, WardRecord>>('digonce/records.json').catch(() => null),
   ])
   const permits: Permit[] = permitsFc.features.map((f) => ({ ...f.properties, paths: toPaths(f.geometry) }))
   return {
@@ -103,6 +121,8 @@ export async function loadDigWorld(): Promise<DigWorld> {
     ctx: ctxFc.features.map((f) =>
       f.geometry.type === 'Point' ? { ...f.properties, point: f.geometry.coordinates as LngLat } : { ...f.properties, paths: toPaths(f.geometry) }),
     bill,
+    tenders: tenderFc ? tenderFc.features.map((f) => ({ ...f.properties, paths: toPaths(f.geometry) })) : [],
+    signals, records,
   }
 }
 

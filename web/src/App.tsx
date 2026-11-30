@@ -19,9 +19,9 @@ import { FindingBanner, HoverTooltip, LayerBadge, Legend, NetworkToggle, ResetBu
 import { Inspector } from './components/Inspector'
 import { WhatIfPanel, type WhatIfSettings } from './components/WhatIfPanel'
 import { DemoCaptionBar, DemoOverlay } from './components/DemoOverlays'
-import { useLiveDemo, type DemoUI, type Overlay, type Panel } from './demo/useLiveDemo'
+import { useLiveDemo, type DemoUI, type DigCmd, type Overlay, type Panel } from './demo/useLiveDemo'
 import { areaName, siteShort } from './format'
-import { addDays, loadDigWorld } from './digonce/data'
+import { addDays, inr, loadDigWorld } from './digonce/data'
 import type { DigWorld, Permit, Road } from './digonce/data'
 import { sameRoadStretch } from './digonce/logic'
 import { DigMapLayers } from './digonce/DigMapLayers'
@@ -34,12 +34,14 @@ import { MonsoonOverlay } from './digonce/Rain'
 import { MergeDesk } from './digonce/MergeDesk'
 import { StreetLab } from './digonce/StreetLab'
 import { AskPanel } from './digonce/AskPanel'
+import { RecordsPanel } from './digonce/Records'
+import type { LngLat } from './digonce/data'
 import CityIntro from './intro/CityIntro'
 import type { CityHex, CitySite } from './intro/CityIntro'
 
-type DigTab = 'clashes' | 'check' | 'people' | 'monsoon'
+type DigTab = 'clashes' | 'check' | 'people' | 'monsoon' | 'record'
 type Extra = null | 'ask' | DigTab
-const DIG_TABS: [DigTab, string][] = [['clashes', 'Clashes'], ['check', 'Before you sign'], ['people', 'Who pays'], ['monsoon', 'Monsoon']]
+const DIG_TABS: [DigTab, string][] = [['clashes', 'Clashes'], ['check', 'Permit check'], ['people', 'Who pays'], ['monsoon', 'Monsoon'], ['record', 'On record']]
 
 export default function App() {
   const [data, setData] = useState<AppData | null>(null)
@@ -115,6 +117,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
   const [selCluster, setSelCluster] = useState<string | null>(null)
   const [selPermit, setSelPermit] = useState<string | null>(null)
   const [checkRoads, setCheckRoads] = useState<Road[]>([])
+  const [focus, setFocus] = useState<LngLat[][] | null>(null)
   const [overlayTool, setOverlayTool] = useState<null | 'desk' | 'lab'>(null)
   const [digHover, setDigHover] = useState<DigHover | null>(null)
 
@@ -219,6 +222,25 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
   // ---- demo -----------------------------------------------------------------
   const wardCodes = useMemo(() => (data.wards?.features ?? []).map((f) => f.properties.ward), [data])
   const wardAreas = useMemo(() => (data.wards?.features ?? []).map((f) => areaName(f.properties.label ?? f.properties.ward)), [data])
+  const digFacts = useMemo(() => {
+    if (!dig || !dig.clusters.length) return null
+    const top = [...dig.clusters].sort((x, y) => y.savings_inr - x.savings_inr)[0]
+    const roads = dig.records ? Object.values(dig.records).flatMap((r) => r.roads) : []
+    return {
+      reSpent: inr(dig.summary.kpis.savings_inr), clashes: dig.clusters.length,
+      top: { id: top.id, road: top.roads[0], times: top.members.length, days: top.span_days, saves: inr(top.savings_inr), closureDays: top.closure_days_saved },
+      tenderRoads: roads.length, tenders: new Set(roads.map((r) => r.tender)).size,
+    }
+  }, [dig])
+  const digCmd = useCallback((c: DigCmd) => {
+    if (!dig) return
+    if (c.kind === 'reset') { setSelCluster(null); setSelPermit(null); setMerged(new Set()); setFocus(null); setExtra(null); setOverlayTool(null); return }
+    if (c.kind === 'tab') { setSelCluster(null); setExtra(c.tab); return }
+    const cl = dig.clusters.find((x) => x.id === c.id)
+    if (!cl) return
+    if (c.kind === 'clash') { setExtra('clashes'); setSelPermit(null); setSelCluster(cl.id); if (digDate < cl.windows[0][0]) setDigDate(addDays(cl.windows[0][0], 7)) }
+    if (c.kind === 'merge') setMerged((m) => new Set(m).add(cl.id))
+  }, [dig, digDate])
   const facts = useMemo(() => {
     const w = stats['0030']?.worst
     const info = w ? data.hexIndex[w.h3] : undefined
@@ -240,8 +262,9 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
       siteCount: stats['1100']?.sites ?? data.jobSites.length,
       areaList: wardAreas.join(', '),
       hasNetwork: Boolean(data.network),
+      dig: digFacts,
     }
-  }, [data, stats, wardAreas])
+  }, [data, stats, wardAreas, digFacts])
 
   const demo = useLiveDemo({
     getUI: () => ui,
@@ -251,6 +274,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
     dim: setDimmed,
     emphasis: setEmphasis,
     overlay: setOverlay,
+    dig: digCmd,
   }, facts)
 
   const layerFile = ui.layer === 'combined' ? data.combined : ui.layer === 'types' ? data.typologies?.hexes ?? null : data[ui.layer]
@@ -355,7 +379,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
           {dig && (
             <DigMapLayers
               map={map} w={dig} on={digOn} checking={digOn && extra === 'check'} date={digDate} merged={merged}
-              selCluster={selCluster} selPermit={selPermit} checkRoads={checkRoads} heights={heights}
+              selCluster={selCluster} selPermit={selPermit} checkRoads={checkRoads} heights={heights} focus={focus}
               onPickPermit={pickPermit} onPickRoad={pickRoad} onHover={setDigHover}
             />
           )}
@@ -368,7 +392,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
           {!digOn && <NetworkToggle available={Boolean(data.network)} value={ui.net} onChange={(net) => setUI({ net })} />}
           {!digOn && <ViewToggle view3d={ui.view3d} onChange={(view3d) => setUI({ view3d })} />}
           {!demo.running && !digOn && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
-          {digOn && dig && <DigTooltip w={dig} hover={digHover} />}
+          {digOn && dig && <DigTooltip w={dig} hover={digHover} layer={data.dig as Record<string, { score: number | null; reasons: string[] }> | null} />}
           {digOn && dig && <SeasonTimeline w={dig} date={digDate} setDate={setDigDate} merged={merged} />}
           <DemoCaptionBar caption={demo.caption} />
         </main>
@@ -398,7 +422,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
             <div className="flex shrink-0 border-b border-line bg-bg/40" role="tablist" aria-label="Dig once">
               {DIG_TABS.map(([t, label]) => (
                 <button key={t} role="tab" aria-selected={extra === t} onClick={() => { setExtra(t); if (t !== 'clashes') setSelCluster(null) }}
-                  className={`relative flex-1 py-2 text-[10.5px] font-semibold tracking-[0.06em] transition-colors ${extra === t ? 'text-ink' : 'text-ink-3 hover:text-ink-2'}`}>
+                  className={`relative flex-1 whitespace-nowrap px-1 py-2 text-[10px] font-semibold tracking-[0.02em] transition-colors ${extra === t ? 'text-ink' : 'text-ink-3 hover:text-ink-2'}`}>
                   {label}
                   <span className="absolute inset-x-3 bottom-0 h-[2px] bg-dig transition-opacity" style={{ opacity: extra === t ? 1 : 0 }} />
                 </button>
@@ -413,6 +437,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
                   : <ClashesPanel w={dig} merged={merged} onSelect={(id) => { setSelCluster(id); setSelPermit(null); const c = dig.clusters.find((x) => x.id === id); if (c && digDate < c.windows[0][0]) setDigDate(addDays(c.windows[0][0], 7)) }} />)
                 : extra === 'check' ? <CheckPanel w={dig} roads={checkRoads} />
                 : extra === 'people' ? <PeoplePanel w={dig} permit={selPermit ? dig.byId.get(selPermit) ?? null : null} onPick={(pm) => { setSelPermit(pm.id); setSelCluster(null) }} />
+                : extra === 'record' ? <RecordsPanel w={dig} onShow={(paths) => { setSelCluster(null); setSelPermit(null); setFocus(paths) }} />
                 : <MonsoonPanel w={dig} onPick={(pm) => { setSelPermit(pm.id); setSelCluster(null); setExtra('people') }} />
               ) : ui.panel === 'why' ? (
                 <Inspector

@@ -1,7 +1,7 @@
-import { fmtDate, num, SHORT_AGENCY } from './data'
+import { fmtDate, fmtDateY, num, SHORT_AGENCY } from './data'
 import type { DigWorld } from './data'
 import type { DigHover } from './DigMapLayers'
-import { TRENCH } from './DigMapLayers'
+import { TENDER, TRENCH } from './DigMapLayers'
 
 export function DigLegend({ checking, monsoon }: { checking: boolean; monsoon: boolean }) {
   const rows: [string, string][] = checking
@@ -15,15 +15,52 @@ export function DigLegend({ checking, monsoon }: { checking: boolean; monsoon: b
         {rows.map(([c, l]) => <li key={l} className="flex items-center gap-2 text-[11px] text-ink-2"><span className="h-[5px] w-5 rounded-full" style={{ background: c }} />{l}</li>)}
         {!checking && <li className="flex items-center gap-2 text-[11px] text-ink-2"><span className="h-[5px] w-5" style={{ background: 'repeating-linear-gradient(90deg,#338CED 0 5px,transparent 5px 8px)' }} />Trunk water main (OSM)</li>}
         {!checking && <li className="flex items-center gap-2 text-[11px] text-ink-2"><span className="ml-1.5 mr-1.5 h-2.5 w-2.5 rounded-full border-2" style={{ borderColor: TRENCH.flood }} />Known waterlogging spot</li>}
-        {!checking && <li className="flex items-center gap-2 text-[11px] text-ink-2"><span className="h-2.5 w-5 rounded-[1px] bg-[#3A4556]" />New wards: no roadwork data yet</li>}
+        {!checking && <li className="flex items-center gap-2 text-[11px] text-ink-2"><span className="h-[3px] w-5" style={{ background: `repeating-linear-gradient(90deg,${TENDER} 0 5px,transparent 5px 8px)` }} />Named in a BMC road tender <b className="ml-auto text-[8.5px] tracking-wider text-good">REAL</b></li>}
+        {!checking && <li className="flex items-center gap-2 text-[11px] text-ink-2"><span className="h-2.5 w-5 rounded-[1px] bg-[#3A4556]" />New wards: no permit data, hover for records</li>}
       </ul>
       {!checking && <p className="mt-2 text-[9.5px] leading-snug text-ink-3">Column height: money re-spent on repeat digging in that hexagon.</p>}
     </div>
   )
 }
 
-export function DigTooltip({ w, hover }: { w: DigWorld; hover: DigHover | null }) {
+type LayerRow = { score: number | null; reasons: string[] }
+export function DigTooltip({ w, hover, layer }: { w: DigWorld; hover: DigHover | null; layer?: Record<string, LayerRow> | null }) {
   if (!hover) return null
+  if (hover.kind === 'tender') {
+    const t = w.tenders[Number(hover.id)]
+    if (!t) return null
+    return (
+      <Box x={hover.x} y={hover.y}>
+        <div className="flex items-center gap-2"><span className="text-[12px] font-semibold text-ink">{t.osm_name}</span><b className="ml-auto text-[8.5px] tracking-wider text-good">REAL RECORD</b></div>
+        <div className="mt-0.5 text-[10.5px] leading-snug text-ink-2">Named in BMC tender {t.tender} ({fmtDateY(t.tender_date)}) for cement-concrete rebuilding:</div>
+        <div className="mt-0.5 text-[10.5px] italic leading-snug text-ink-3">“{t.road}”</div>
+        <div className="mt-1 text-[10px] text-ink-3">Every utility that isn't laid before the concrete has to break it later.</div>
+      </Box>
+    )
+  }
+  if (hover.kind === 'hex') {
+    const sg = w.signals?.[hover.id]
+    const row = layer?.[hover.id]
+    if (!sg && !row) return null
+    const facts: string[] = []
+    if (sg?.tender_road_m) facts.push(`${num(sg.tender_road_m)} m of road named in tender ${sg.tenders.join('/')}`)
+    if (sg?.flood_spot) facts.push(`Reported waterlogging: ${sg.flood_spot}`)
+    if (sg?.metro_works_m) facts.push(`${num(sg.metro_works_m)} m of Metro under construction`)
+    if (sg?.trunk_pipeline_m) facts.push(`${num(sg.trunk_pipeline_m)} m of mapped trunk pipeline`)
+    if (sg?.schools_on_main_roads) facts.push(`${sg.schools_on_main_roads} school${sg.schools_on_main_roads > 1 ? 's' : ''} on a main road`)
+    return (
+      <Box x={hover.x} y={hover.y}>
+        <div className="flex items-baseline gap-2">
+          <span className="text-[12px] font-semibold text-ink">Ward {sg?.ward}</span>
+          <span className="ml-auto text-[10px] text-ink-3">{row?.score == null ? 'no score: permits not public' : `score ${row.score} · simulated permits`}</span>
+        </div>
+        {facts.length ? (
+          <ul className="mt-1 flex flex-col gap-0.5 text-[10.5px] text-ink-2">{facts.map((f) => <li key={f}>· {f}</li>)}</ul>
+        ) : <div className="mt-1 text-[10.5px] text-ink-3">{sg && !sg.osm_fetched ? 'Street records for this ward are still being fetched.' : 'Nothing on public record for this hexagon.'}</div>}
+        {sg && sg.tender_roads_named_in_ward > 0 && <div className="mt-1 text-[10px] text-ink-3">{sg.tender_roads_named_in_ward} roads in this ward are named in BMC tenders · see On record</div>}
+      </Box>
+    )
+  }
   if (hover.kind === 'road') {
     const r = w.roads.find((x) => x.sid === hover.id)
     if (!r) return null
