@@ -1,24 +1,55 @@
 # Fiscal layer + Hidden Cost Score — owner: Aryan (Person A)
 
-Branch: `feat/fiscal` (score work can go on `feat/score`)
+Branch: `feat/fiscal`
 
 ## Question
-Which areas can't pay for their own infrastructure?
+Which areas earn too little to pay for the infrastructure they need?
 
-## Output
-- `data/out/layer_fiscal.json` (contract in `CLAUDE.md`)
-- `data/out/hidden_cost_score.json` (combined score)
+## Run it
+```bash
+cd pipelines/fiscal
+python fetch_osm.py              # roads, OSM buildings/tags (~7 min first time, then cached)
+python fetch_open_buildings.py   # Google Open Buildings footprints (~0.9 GB download, resumes after drops; keeps ~113k)
+python fetch_slums.py            # SRA slum-cluster polygons (via Datameet community digitisation)
+python fiscal_layer.py           # → data/out/layer_fiscal.json (+ data/interim/fiscal/fiscal_by_hex.csv)
+python score.py                  # → data/out/hidden_cost_score.json  (optional: --weights fiscal=2,dig=1,transit=1)
+```
 
-## Tasks
-- [ ] Roads per hex: `osmnx` road network for the 3 wards → lane-km by road class per `h3_id`
-- [ ] Upkeep cost: ₹ per lane-km per year by class (cite BMC budget / concretisation tender figures)
-- [ ] Property value per hex: IGR Maharashtra Ready Reckoner rates by zone → ₹/m²
-- [ ] Tax yield proxy: property value × built-up area estimate × BMC capital-value tax rate → ₹/ha
-- [ ] Metric: yield ÷ upkeep; score = percentile of the gap (higher = worse)
-- [ ] Reasons, e.g. "Tax yield ₹4.1L/ha vs ₹9.8L/ha road upkeep"
-- [ ] Hidden Cost Score: percentile-normalise the 3 layer scores, weighted sum (default 1/3 each), top reasons from each layer
-- [ ] "Why is this red?" card data: keep `breakdown` + `reasons` ordered by contribution
+## How it works
+1. **Roads**: OSM drivable network (714 km) → lane-km per hex (default lanes by class when untagged)
+   × upkeep ₹/lane-km/yr by class.
+2. **Buildings**: Google Open Buildings v3 footprints (98.6k in the wards; 19–31% built-up coverage).
+   OSM adds building type and floors where they overlap. Otherwise floors are guessed from footprint size.
+3. **Informal housing**: buildings inside SRA slum clusters (11% of H/E, 11% of K/E, 23% of L by land area)
+   are untaxed → 24% of floor area overall.
+4. **Property tax** = floor area × 0.75 carpet factor × Ready Reckoner rate of the nearest locality × use multiplier
+   × effective rate × (1 − 10% for the ≤500 sq ft exemption on residential).
+5. **Calibration**: each ward's modelled total is scaled to BMC's actual FY2025-26 collection. Actual ÷ modelled came out at
+   0.68 (K/E) and 0.76 (H/E), so the raw model was only ~1.4× high. L has no published figure, so it uses the average factor.
+6. **Score** = percentile of *property tax earned per lane-km of road* (lower → higher score). The score is now
+   independent of mapping completeness (correlation 0.07, was −0.52 with OSM-only buildings).
+7. **Hidden Cost Score** (`score.py`): re-ranks each layer to 0–100, takes a weighted mean (equal by default), and lists
+   each layer's top reason, biggest contributor first. `stub_layers` shows which inputs are still fake.
 
-## Rules
-- Write every cost assumption with its source in this README.
-- Only overwrite your own output files. Stubs: `python scripts/make_stubs.py --only fiscal`.
+## Findings (calibrated, still estimates)
+- L ward (Kurla) earns least per lane-km: median score 62 vs 50 (K/E) and 40 (H/E).
+- Worst hex: ≈76% informal floor space, earns 0.3× the area median per lane-km, and roads alone cost ≈34% of its tax.
+- Best hexes (BKC-type commercial): earn 5–6× the median; roads cost ~2% of tax.
+
+## Sources
+| Figure | Value | Source |
+|---|---|---|
+| Ward collections FY26 | K/E ₹719.23 cr, H/E ₹577.78 cr (city ₹7,610.90 cr) | [TechStory, citing BMC](https://techstory.in/brihanmumbai-municipal-corporation-crosses-%E2%82%B97610-cr-in-fy26-property-tax-collection/) |
+| Ward collections FY25 (cross-check) | K/E ₹568.56 cr, H/E ₹526.64 cr | [Mumbai Property Exchange](https://www.mumbaipropertyexchange.com/news-and-articles/bmc-considers-property-tax-hike-as-collection-soars-in-fy-2024-25/1477) |
+| Road concretisation | ₹6,080 cr for 397 km (incl. GST) ≈ ₹15.3 cr/km | [Free Press Journal](https://www.freepressjournal.in/amp/mumbai/mumbai-bmcs-ambitious-400-km-road-concretisation-program) |
+| ≤500 sq ft exemption | ~14.98 lakh units, ~₹400 cr/yr loss | [Free Press Journal](https://www.freepressjournal.in/mumbai/bmc-clears-proposal-to-raise-property-tax-exemption-limit-to-700-sq-ft) |
+| Ready Reckoner ranges | Andheri E ₹1.14–2.44 L/m², Bandra E ₹1.11–2.90 L/m², Kurla ₹0.90–1.20 L/m² | [Bajaj Finserv](https://www.bajajfinservmarkets.in/resources/stamp-duty/ready-reckoner-rate), [Ghar.tv](https://www.ghar.tv/blog/mumbai-rrr-2025-26-official-ready-reckoner-rates-for-all-zones-property-buyers-guide/artid4638) |
+| Slum clusters | SRA map digitised by Datameet community (2017) | [nishadhka/Municipal_Spatial_Data](https://github.com/nishadhka/Municipal_Spatial_Data/tree/master/Mumbai) |
+| Building footprints | Google Open Buildings v3 (CC BY 4.0 / ODbL) | [sites.research.google/open-buildings](https://sites.research.google/open-buildings/) |
+
+## Still open
+- [ ] **L ward collection**: no published figure found; it uses the average of the other two wards' calibration factors.
+- [ ] Ready Reckoner: values are from secondary sites (ranges); 6 localities are estimates. Spot-check on the IGR portal.
+- [ ] Effective tax rates and the 10% exemption share are derived assumptions, not BMC-published rates.
+- [ ] Slum-cluster data is from 2017 and its licence isn't stated: credit it, don't redistribute.
+- [ ] Rerun `score.py` once `feat/transit` and `feat/digonce` are merged into `main`.
