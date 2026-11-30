@@ -146,3 +146,5 @@ body {
 .intro-bill-items { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; color: #A3B1C4; }
 .intro-bill-items i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 7px; }
 .intro-bill-items b { color: #E6EDF6; margin-left: 4px; }
+.intro-acts { margin-top: 14px; display: flex; gap: 8px; }
+.intro-acts span { font: 700 11px/1 var(--font-sans); letter-spacing: .14em; text-transform: uppercase; color: #4A5A6E; border: 1px solid #263244; border-radius: 2px; padding: 5px 8px; transition: color .4s, border-color .4s; }

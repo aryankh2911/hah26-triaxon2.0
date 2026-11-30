@@ -31,8 +31,8 @@ import { MonsoonOverlay } from './digonce/Rain'
 import { MergeDesk } from './digonce/MergeDesk'
 import { StreetLab } from './digonce/StreetLab'
 import { AskPanel } from './digonce/AskPanel'
-import Intro from './digonce/Intro'
-import type { IntroHex } from './digonce/Intro'
+import CityIntro from './intro/CityIntro'
+import type { CityHex, CitySite } from './intro/CityIntro'
 
 type DigTab = 'clashes' | 'check' | 'people' | 'monsoon'
 type Extra = null | 'ask' | DigTab
@@ -48,11 +48,23 @@ export default function App() {
     loadData().then(setData).catch((e) => setLoadError(String(e?.message ?? e)))
     loadDigWorld().then(setDig).catch((e) => console.warn('[dig once] detail files unavailable:', e)).finally(() => setDigReady(true))
   }, [])
-  const introHexes = useMemo<IntroHex[]>(() => (data?.areas?.features ?? []).map((f) => ({
-    h3_id: f.properties.h3_id,
-    ring: f.geometry.coordinates[0] as [number, number][],
-    waste: Number((data?.dig?.[f.properties.h3_id]?.metrics as Record<string, unknown> | undefined)?.mergeable_savings_inr ?? 0),
-  })), [data])
+  const intro3 = useMemo(() => {
+    if (!data?.areas || !dig) return null
+    const item = (h: string, k: 'fiscal' | 'transit') => dig.bill?.[h]?.items.find((i) => i.key === k)?.inr_per_year ?? 0
+    const hexes: CityHex[] = data.areas.features.map((f) => {
+      const h = f.properties.h3_id
+      const sites = (data.transit?.[h]?.metrics?.sites ?? {}) as Record<string, { min_0030: number | null }>
+      return {
+        h3_id: h, ring: f.geometry.coordinates[0] as [number, number][],
+        fiscal: item(h, 'fiscal'), transit: item(h, 'transit'),
+        dig: Number((data.dig?.[h]?.metrics as Record<string, unknown> | undefined)?.mergeable_savings_inr ?? 0),
+        sites: Object.entries(sites).map(([name, v]) => ({ name, min0030: v?.min_0030 ?? null })),
+      }
+    })
+    const sites: CitySite[] = data.jobSites.map((j) => ({ name: j.name, lnglat: [j.lon, j.lat] }))
+    const totals = { fiscal: hexes.reduce((a, h) => a + h.fiscal, 0), dig: dig.summary.kpis.savings_inr, transit: hexes.reduce((a, h) => a + h.transit, 0) }
+    return { hexes, sites, totals }
+  }, [data, dig])
   const reduced = useMemo(() => matchMedia('(prefers-reduced-motion: reduce)').matches, [])
 
   if (loadError) return <Splash error={loadError} />
@@ -61,8 +73,8 @@ export default function App() {
   return (
     <>
       <Workspace data={data} dig={dig} onIntro={dig ? () => setIntro(true) : undefined} />
-      {intro && dig && (
-        <Intro dig={dig} hexes={introHexes} reduced={reduced}
+      {intro && dig && intro3 && (
+        <CityIntro dig={dig} hexes={intro3.hexes} sites={intro3.sites} totals={intro3.totals} reduced={reduced}
           onEnter={() => { setIntro(false); sessionStorage.setItem('ib-intro-seen', '1') }} />
       )}
     </>
