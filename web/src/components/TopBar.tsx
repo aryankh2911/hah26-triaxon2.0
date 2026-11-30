@@ -1,4 +1,4 @@
-import { Clock, Layers, Play, Square } from 'lucide-react'
+import { Clock, Film, Layers, Play, Square } from 'lucide-react'
 import type { DataStatus, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
 import { layerDef } from '../layers/layers'
@@ -12,9 +12,10 @@ interface Props {
   demoRunning: boolean
   onStartDemo: () => void
   onExitDemo: () => void
+  onReplayIntro: () => void
 }
 
-export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo }: Props) {
+export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo, onReplayIntro }: Props) {
   const def = layerDef(layer)
   const required = status.filter((s) => !s.optional)
   const loaded = required.filter((s) => s.ok).length
@@ -59,6 +60,13 @@ export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning,
       </Field>
       <Divider />
 
+      <button
+        onClick={onReplayIntro}
+        title="Replay the introduction"
+        className="flex items-center gap-1.5 rounded-sm border border-line px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.12em] text-ink-2 hover:text-ink hover:border-ink-3 transition-colors"
+      >
+        <Film size={11} /> INTRO
+      </button>
       {demoRunning ? (
         <div className="flex items-center gap-2">
           <span className="flex items-center gap-1.5 rounded-sm border border-transit/50 bg-transit/10 px-2 py-1 text-[10px] font-semibold tracking-[0.14em] text-transit">
@@ -66,6 +74,7 @@ export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning,
             DEMO IN PROGRESS
           </span>
           <button
+            data-demo-control
             onClick={onExitDemo}
             className="flex items-center gap-1.5 rounded-sm border border-line bg-panel-2 px-3 py-1.5 text-[11px] font-semibold tracking-[0.12em] text-ink hover:border-ink-3 transition-colors"
           >

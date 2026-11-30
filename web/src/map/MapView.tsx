@@ -15,8 +15,12 @@ import { loadBaseStyle } from './baseStyle'
 import { easeInOut, lerpColor } from './color'
 
 export interface CameraCommand {
-  kind: 'fit' | 'ward' | 'hex'
+  kind: 'fit' | 'ward' | 'hex' | 'tilt'
   target?: string
+  /** for 'tilt' (and optionally 'fit'): camera pitch and bearing in degrees */
+  pitch?: number
+  bearing?: number
+  duration?: number
   nonce: number
 }
 
@@ -37,6 +41,9 @@ interface Props {
   dimmed: boolean
   network: { rail: boolean; bus: boolean }
   time: TimeKey
+  /** h3 → 0..1 extrusion height (real data), or null for the flat map */
+  extrude: Record<string, number> | null
+  onReady?: (map: MLMap) => void
   onHover: (h: { h3: string; x: number; y: number } | null) => void
   onSelect: (h3: string | null) => void
   onBasemap: (online: boolean) => void
@@ -47,7 +54,7 @@ const FIT_PADDING = { top: 96, bottom: 40, left: 60, right: 60 }
 
 const LINK_COLORS = { fast: '#43C98B', slow: '#E8C547', none: '#EF5350' }
 
-export function MapView({ data, colors, selected, highlightWard, camera, links, dimmed, network, time, onHover, onSelect, onBasemap }: Props) {
+export function MapView({ data, colors, selected, highlightWard, camera, links, dimmed, network, time, extrude, onReady, onHover, onSelect, onBasemap }: Props) {
   const container = useRef<HTMLDivElement>(null)
   const mapRef = useRef<MLMap | null>(null)
   const [ready, setReady] = useState(false)
@@ -59,6 +66,8 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
   cb.current = { onHover, onSelect }
   const timeRef = useRef(time)
   timeRef.current = time
+  const onReadyRef = useRef(onReady)
+  onReadyRef.current = onReady
 
   const wardsBounds = useRef<Bounds | null>(null)
 
@@ -123,6 +132,18 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
             'fill-color': ['coalesce', ['feature-state', 'color'], '#3A4556'],
             'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.92, 0.74],
             'fill-opacity-transition': { duration: 400 },
+          },
+        }, firstSymbol)
+        map.addLayer({
+          id: 'hex-3d', type: 'fill-extrusion', source: 'hexes',
+          layout: { visibility: 'none' },
+          paint: {
+            'fill-extrusion-color': ['coalesce', ['feature-state', 'color'], '#3A4556'],
+            // up to ~1.8 km tall at the top of the scale: exaggerated on purpose, labelled as such in the UI
+            'fill-extrusion-height': ['*', ['coalesce', ['feature-state', 'h'], 0], 1800],
+            'fill-extrusion-base': 0,
+            'fill-extrusion-opacity': 0.92,
+            'fill-extrusion-height-transition': { duration: 900 },
           },
         }, firstSymbol)
         map.addLayer({
@@ -243,6 +264,7 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
         })
 
         setReady(true)
+        onReadyRef.current?.(map)
       })
     })()
     return () => {
@@ -304,6 +326,25 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
     map.setFilter('ward-glow', ['==', ['get', 'ward'], highlightWard ?? '__none__'])
   }, [highlightWard, ready])
 
+  // ---- 3D extrusion of the real hexagons --------------------------------------
+  useEffect(() => {
+    const map = mapRef.current
+    if (!ready || !map || !map.getLayer('hex-3d')) return
+    if (!extrude) {
+      for (const id of Object.keys(data.hexIndex)) map.setFeatureState({ source: 'hexes', id }, { h: 0 })
+      const t = setTimeout(() => map.getLayer('hex-3d') && map.setLayoutProperty('hex-3d', 'visibility', 'none'), 900)
+      map.setLayoutProperty('hex-line', 'visibility', 'visible')
+      return () => clearTimeout(t)
+    }
+    map.setLayoutProperty('hex-3d', 'visibility', 'visible')
+    map.setLayoutProperty('hex-line', 'visibility', 'none')
+    // start from 0 so heights grow in
+    const raf = requestAnimationFrame(() => {
+      for (const id of Object.keys(data.hexIndex)) map.setFeatureState({ source: 'hexes', id }, { h: Math.max(0.015, extrude[id] ?? 0) })
+    })
+    return () => cancelAnimationFrame(raf)
+  }, [extrude, ready, data.hexIndex])
+
   // ---- transit network: visibility + time ---------------------------------
   useEffect(() => {
     const map = mapRef.current
@@ -347,8 +388,10 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
   useEffect(() => {
     const map = mapRef.current
     if (!ready || !map) return
-    if (camera.kind === 'fit' && wardsBounds.current) {
-      map.fitBounds(wardsBounds.current, { padding: FIT_PADDING, duration: 1200 })
+    if (camera.kind === 'tilt') {
+      map.easeTo({ pitch: camera.pitch ?? 0, bearing: camera.bearing ?? 0, duration: camera.duration ?? 2400, essential: true })
+    } else if (camera.kind === 'fit' && wardsBounds.current) {
+      map.fitBounds(wardsBounds.current, { padding: FIT_PADDING, duration: camera.duration ?? 1200, pitch: camera.pitch ?? 0, bearing: camera.bearing ?? 0 })
     } else if (camera.kind === 'ward' && camera.target) {
       const geoms = (data.wards?.features ?? []).filter((f) => f.properties.ward === camera.target).map((f) => f.geometry)
       const b = geometryBounds(geoms)

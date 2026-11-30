@@ -1,7 +1,7 @@
 // Shared types. Mirrors the team data contract in CLAUDE.md.
 import type { Feature, FeatureCollection, Geometry, MultiPolygon, Polygon } from 'geojson'
 
-export type LayerId = 'combined' | 'fiscal' | 'dig' | 'transit'
+export type LayerId = 'combined' | 'fiscal' | 'dig' | 'transit' | 'types'
 export type TimeKey = '0500' | '1100' | '0030'
 export const TIMES: TimeKey[] = ['0500', '1100', '0030']
 export const TIME_LABEL: Record<TimeKey, string> = { '0500': '05:00', '1100': '11:00', '0030': '00:30' }
@@ -63,7 +63,7 @@ export interface JobSite {
   coordSource: string
 }
 
-export type DataKey = 'areas' | 'wards' | 'combined' | 'fiscal' | 'dig' | 'transit' | 'jobSites' | 'network'
+export type DataKey = 'areas' | 'wards' | 'combined' | 'fiscal' | 'dig' | 'transit' | 'jobSites' | 'network' | 'typologies' | 'briefings'
 
 export interface DataStatus {
   key: DataKey
@@ -87,6 +87,10 @@ export interface AppData {
   jobSites: JobSite[]
   /** optional map file from the transit pipeline: rail/metro lines, stations, bus segments */
   network: NetworkCollection | null
+  /** optional: k-means neighbourhood types (pipelines/insights/typologies.py) */
+  typologies: TypologyFile | null
+  /** optional: AI ward briefings, numbers verified against facts (pipelines/insights/ward_briefings.py) */
+  briefings: BriefingFile | null
   status: DataStatus[]
   /** h3_id → ward / label / population / centroid, built from areas.geojson */
   hexIndex: Record<string, HexInfo>
@@ -115,3 +119,24 @@ export interface NetworkProps {
   dep_0030?: number
 }
 export type NetworkCollection = FeatureCollection<Geometry, NetworkProps>
+
+export interface TypologyCluster {
+  id: number
+  name: string
+  description: string
+  hexes: number
+  centre: Record<string, number>
+  distinguishing: string[]
+  money: { mean_fiscal_score: number | null; hexes_with_fiscal_data: number }
+}
+export interface TypologyFile {
+  model: { method: string; features: string[]; k: number; silhouette: number; hexes_typed: number; generated: string; note?: string }
+  clusters: TypologyCluster[]
+  hexes: Record<string, { cluster: number; typicality: number }>
+}
+export interface BriefingFile {
+  generated_by: string
+  generated: string
+  method: string
+  wards: Record<string, { area: string; briefing: string[]; facts: Record<string, unknown> }>
+}

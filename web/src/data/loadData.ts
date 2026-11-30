@@ -2,7 +2,7 @@
 // is reported in `status` and the app keeps working with whatever is available.
 import type {
   AppData, AreaCollection, CombinedFile, DataKey, DataStatus, HexInfo, JobSite,
-  LayerFile, NetworkCollection, TransitMetrics, WardCollection,
+  BriefingFile, LayerFile, NetworkCollection, TransitMetrics, TypologyFile, WardCollection,
 } from '../types'
 import { parseJobSites } from './jobSites'
 import { haversineKm, pointInGeometry, polygonCentroid } from './geo'
@@ -20,6 +20,8 @@ const FILES: { key: DataKey; label: string; file: string; optional?: boolean }[]
   { key: 'transit', label: "People's time (transit)", file: 'layer_transit.json' },
   { key: 'jobSites', label: 'Job sites', file: 'job_sites.csv' },
   { key: 'network', label: 'Rail, metro & bus map', file: 'transit_network.geojson', optional: true },
+  { key: 'typologies', label: 'Neighbourhood types (ML)', file: 'typologies.json', optional: true },
+  { key: 'briefings', label: 'AI ward briefings', file: 'ward_briefings.json', optional: true },
 ]
 
 async function fetchFile(file: string): Promise<string> {
@@ -63,6 +65,8 @@ export async function loadData(): Promise<AppData> {
   const dig = parse<LayerFile>('dig')
   const transit = parse<LayerFile<TransitMetrics>>('transit')
   const network = parse<NetworkCollection>('network')
+  const typologies = parse<TypologyFile>('typologies')
+  const briefings = parse<BriefingFile>('briefings')
   let jobSites: JobSite[] = []
   if (raw.jobSites) {
     try {
@@ -73,7 +77,7 @@ export async function loadData(): Promise<AppData> {
   }
 
   const combinedStub = combined ? Object.values(combined).some((r) => (r.stub_layers ?? []).length > 0) : false
-  const loaded: Record<DataKey, unknown> = { areas, wards, combined, fiscal, dig, transit, jobSites: jobSites.length ? jobSites : null, network }
+  const loaded: Record<DataKey, unknown> = { areas, wards, combined, fiscal, dig, transit, jobSites: jobSites.length ? jobSites : null, network, typologies, briefings }
   const status: DataStatus[] = FILES.map((f) => {
     const file = loaded[f.key] as LayerFile | null
     const isLayer = f.key === 'fiscal' || f.key === 'dig' || f.key === 'transit'
@@ -140,5 +144,5 @@ export async function loadData(): Promise<AppData> {
     }
   })
 
-  return { areas, wards, combined, fiscal, dig, transit, jobSites, network, status, hexIndex }
+  return { areas, wards, combined, fiscal, dig, transit, jobSites, network, typologies, briefings, status, hexIndex }
 }

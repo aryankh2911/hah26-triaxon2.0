@@ -23,6 +23,8 @@ export interface DemoUI {
   whatIf: WhatIfSettings
   /** transit network overlay on the map */
   net: { rail: boolean; bus: boolean }
+  /** 3D extrusion of the hexagons */
+  view3d: boolean
 }
 
 export interface DemoActions {
@@ -86,7 +88,7 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
       const steps: { title: string; body?: string; ms: number; run: () => void }[] = [
         {
           title: 'The Invisible Bill', ms: 3500,
-          run: () => { a.overlay('title'); a.setUI({ layer: 'combined', selected: null, panel: 'why' }); a.camera('fit') },
+          run: () => { a.overlay('title'); a.setUI({ layer: 'combined', selected: null, panel: 'why', view3d: false }); a.camera('fit') },
         },
         {
           title: 'One map. Three hidden costs.', body: `${F.hexCount} neighbourhoods across ${F.areaList}, scored by the team pipelines.`, ms: 2800,
@@ -110,7 +112,7 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
         },
         {
           title: F.unreachablePct0030 != null ? `${Math.round(F.unreachablePct0030)}% of trips unreachable within 3 hours` : 'Trips become unreachable',
-          body: 'No bus, train or metro gets these workers there. The alternative is a paid auto-rickshaw.', ms: 4000,
+          body: 'No bus, train or metro gets these workers there; the alternative is a paid auto-rickshaw. Preliminary figures from community timetables.', ms: 4000,
           run: () => a.emphasis('unreachable'),
         },
         {
@@ -178,8 +180,18 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
   useEffect(() => {
     if (!running) return
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') exit() }
+    // never block the viewer: any click outside the demo's own controls stops the demo and restores the view;
+    // the click itself then lands on the restored dashboard
+    const onPointer = (e: PointerEvent) => {
+      if ((e.target as Element | null)?.closest?.('[data-demo-control]')) return
+      exit()
+    }
     window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    window.addEventListener('pointerdown', onPointer, true)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      window.removeEventListener('pointerdown', onPointer, true)
+    }
   }, [running, exit])
 
   useEffect(() => () => ctrl.current?.abort(), [])

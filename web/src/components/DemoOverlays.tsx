@@ -5,7 +5,7 @@ export function DemoCaptionBar({ caption }: { caption: DemoCaption | null }) {
   if (!caption) return null
   return (
     <div className="pointer-events-none absolute inset-x-0 bottom-6 z-30 flex justify-center px-6">
-      <div key={caption.step} className="anim-fade-up w-[560px] max-w-full overflow-hidden rounded-[3px] border border-line bg-panel/95 backdrop-blur shadow-[0_12px_40px_rgba(0,0,0,0.5)]">
+      <div key={caption.step} data-demo-control className="anim-fade-up w-[560px] max-w-full overflow-hidden rounded-[3px] border border-line bg-panel/95 backdrop-blur shadow-[0_12px_40px_rgba(0,0,0,0.5)]">
         <div className="flex items-start gap-3 px-4 py-3">
           <span className="mt-0.5 font-mono text-[10px] text-ink-3 num">{String(caption.step).padStart(2, '0')}/{String(caption.total).padStart(2, '0')}</span>
           <div className="min-w-0">

@@ -17,7 +17,7 @@ export const LAYERS: LayerDef[] = [
   {
     id: 'combined', name: 'All hidden costs', short: 'Combined',
     tagline: 'Team Hidden Cost Score: money + disruption + time',
-    accent: '#36C5F0',
+    accent: '#E6EDF6',
     ramp: ['#1C4456', '#2D7484', '#B79A4B', '#E47A43', '#EF5350'],
   },
   {
@@ -35,10 +35,20 @@ export const LAYERS: LayerDef[] = [
   {
     id: 'transit', name: "People's time", short: 'Transit',
     tagline: 'Who is stranded at 5am or after midnight',
-    accent: '#EF5350',
+    accent: '#36C5F0',
+    ramp: [],
+  },
+  {
+    id: 'types', name: 'Neighbourhood types', short: 'Types',
+    tagline: 'Machine learning groups places with the same problem',
+    accent: '#B39BF5',
     ramp: [],
   },
 ]
+
+/** Categorical colours for the k-means clusters (ids are ordered from least to most stranded at night). */
+export const TYPE_COLORS = ['#2FB5A8', '#9B7BF2', '#E86FA8', '#D9A441', '#7FA7D9', '#C7C76A']
+export const typeColor = (id: number) => TYPE_COLORS[id % TYPE_COLORS.length]
 
 export const layerDef = (id: LayerId) => LAYERS.find((l) => l.id === id)!
 
@@ -63,6 +73,7 @@ export function scoreFor(data: AppData, layer: LayerId, h3: string): number | nu
     case 'fiscal': return data.fiscal?.[h3]?.score ?? null
     case 'dig': return data.dig?.[h3]?.score ?? null
     case 'transit': return data.transit?.[h3]?.score ?? null
+    case 'types': return null
   }
 }
 
@@ -76,13 +87,28 @@ export function hexStyle(
     const category: AccessCategory = a ? a.category : 'nodata'
     return { color: CATEGORY_META[category].color, value: a ? a.within60 : null, category }
   }
+  if (layer === 'types') {
+    const t = data.typologies?.hexes[h3]
+    return { color: t ? typeColor(t.cluster) : NODATA_COLOR, value: t ? t.cluster : null }
+  }
   const s = scoreFor(data, layer, h3)
   return { color: rampColor(layerDef(layer).ramp, s), value: s }
 }
 
 export interface LegendItem { color: string; label: string; sub?: string }
 
-export function legendFor(layer: LayerId, hexCount: number, siteCount = 20): { title: string; items: LegendItem[]; note: string } {
+export function legendFor(layer: LayerId, hexCount: number, siteCount = 20, data?: AppData): { title: string; items: LegendItem[]; note: string } {
+  if (layer === 'types') {
+    const t = data?.typologies
+    return {
+      title: 'Neighbourhood type',
+      items: [
+        ...(t?.clusters ?? []).map((c) => ({ color: typeColor(c.id), label: c.name, sub: `${c.hexes}` })),
+        { color: NODATA_COLOR, label: 'Not typed', sub: 'no stop nearby' },
+      ],
+      note: t ? `k-means on ${t.model.features.length} transit features, k = ${t.model.k} (silhouette ${t.model.silhouette}).` : 'Typology file not available.',
+    }
+  }
   if (layer === 'transit') {
     return {
       title: 'Job sites reachable within 60 min',
@@ -99,4 +125,32 @@ export function legendFor(layer: LayerId, hexCount: number, siteCount = 20): { t
     items: [...def.ramp.map((c, i) => ({ color: c, label: bands[i] })).reverse(), { color: NODATA_COLOR, label: 'No data' }],
     note: `Percentile across the ${hexCount} hexes. Higher = bigger hidden cost.`,
   }
+}
+
+/**
+ * 0..1 extrusion height for the 3D view, straight from the data:
+ * score layers use score / 100; People's time uses the share of job sites with no transit at the selected time.
+ * Hexes without data, and "no stop nearby" hexes, stay flat.
+ */
+export function heightsFor(
+  data: AppData, layer: LayerId, time: TimeKey,
+  overrides?: Record<string, Record<string, SiteTimes>> | null,
+): Record<string, number> {
+  const out: Record<string, number> = {}
+  for (const h3 of Object.keys(data.hexIndex)) {
+    if (layer === 'transit') {
+      const m = data.transit?.[h3]?.metrics
+      const a = accessFromSites(overrides?.[h3] ?? m?.sites, time, m?.stops_within_walk)
+      out[h3] = a && !a.unserved && a.total ? a.unreachable / a.total : 0
+    } else if (layer === 'types') {
+      // height = the cluster centre's night unreachable share, so each type reads as one plateau
+      const t = data.typologies?.hexes[h3]
+      const c = t ? data.typologies?.clusters.find((x) => x.id === t.cluster) : undefined
+      out[h3] = c ? (c.centre.night_unreach_pct ?? 0) / 100 : 0
+    } else {
+      const s = scoreFor(data, layer, h3)
+      out[h3] = s == null ? 0 : s / 100
+    }
+  }
+  return out
 }

@@ -1,11 +1,11 @@
-import { AlertTriangle, Banknote, Bus, Clock3, Construction, Database, Footprints, Layers, TrainFront, TramFront } from 'lucide-react'
+import { AlertTriangle, Banknote, Bus, Clock3, Construction, Database, Footprints, Layers, Sparkles, TrainFront, TramFront } from 'lucide-react'
 import type { AppData, DataStatus, LayerId, TimeKey } from '../types'
 import { TIMES, TIME_LABEL } from '../types'
 import { LAYERS } from '../layers/layers'
 import type { NetworkStats } from '../transit/accessibility'
 import { areaName, pctShare } from '../format'
 
-const ICONS: Record<LayerId, typeof Layers> = { combined: Layers, fiscal: Banknote, dig: Construction, transit: Clock3 }
+const ICONS: Record<LayerId, typeof Layers> = { combined: Layers, fiscal: Banknote, dig: Construction, transit: Clock3, types: Sparkles }
 
 interface Props {
   data: AppData
@@ -27,7 +27,7 @@ export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }:
             {LAYERS.map((l, i) => {
               const Icon = ICONS[l.id]
               const active = l.id === layer
-              const st = status[l.id === 'combined' ? 'combined' : l.id]
+              const st = status[l.id === 'combined' ? 'combined' : l.id === 'types' ? 'typologies' : l.id]
               return (
                 <button
                   key={l.id}

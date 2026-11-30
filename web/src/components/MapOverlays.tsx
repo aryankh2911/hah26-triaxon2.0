@@ -1,12 +1,12 @@
 import { Bus, FlaskConical, Maximize2, TrainFront } from 'lucide-react'
 import type { AppData, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
-import { layerDef, legendFor, scoreFor } from '../layers/layers'
+import { layerDef, legendFor, scoreFor, typeColor } from '../layers/layers'
 import { CATEGORY_META, hexAccess, nearLabel, type NetworkStats } from '../transit/accessibility'
 import { areaName, pct, siteShort } from '../format'
 
-export function Legend({ layer, time, simulated, hexCount, siteCount, network }: { layer: LayerId; time: TimeKey; simulated: boolean; hexCount: number; siteCount: number; network: { rail: boolean; bus: boolean } | null }) {
-  const lg = legendFor(layer, hexCount, siteCount)
+export function Legend({ layer, time, simulated, hexCount, siteCount, network, data }: { layer: LayerId; time: TimeKey; simulated: boolean; hexCount: number; siteCount: number; network: { rail: boolean; bus: boolean } | null; data: AppData }) {
+  const lg = legendFor(layer, hexCount, siteCount, data)
   return (
     <div key={layer} className="anim-fade-up absolute left-4 bottom-4 z-10 w-[218px] rounded-[3px] border border-line bg-panel/92 backdrop-blur px-3 py-2.5">
       <div className="flex items-baseline justify-between">
@@ -79,6 +79,10 @@ export function HoverTooltip({ data, layer, time, hover }: { data: AppData; laye
         <Row k="Median trip" v={a.medianMin != null ? `${Math.round(a.medianMin)} min` : '—'} />
       </>
     ) : <Row k="Transit" v="no data" />
+  } else if (layer === 'types') {
+    const t = data.typologies?.hexes[hover.h3]
+    const c = t ? data.typologies?.clusters.find((x) => x.id === t.cluster) : undefined
+    main = c ? <Row k="Type" v={c.name} color={typeColor(c.id)} /> : <Row k="Type" v="not typed" />
   } else {
     const s = scoreFor(data, layer, hover.h3)
     main = <Row k={layer === 'combined' ? 'Hidden Cost Score' : `${def.name} score`} v={s != null ? String(Math.round(s)) : 'no data'} color={def.accent} />
@@ -144,6 +148,7 @@ export function FindingBanner({ data, time, stats, emphasis }: { data: AppData; 
       <div className={`rounded-[3px] border bg-panel/94 backdrop-blur px-4 py-2.5 ${emphasis === 'unreachable' ? 'emph' : ''}`} style={{ borderColor: `${color}66` }}>
         <div className="flex items-center gap-2">
           <span className="font-mono text-[10px] rounded-[2px] px-1.5 py-0.5 text-bg font-semibold" style={{ background: color }}>{TIME_LABEL[time]}</span>
+          <span className="rounded-[2px] border border-line px-1 py-px text-[8.5px] font-semibold tracking-[0.14em] text-ink-3" title="Community timetables and a draft model: validate before quoting">PRELIMINARY</span>
           <span className="text-[13.5px] font-semibold uppercase tracking-[0.06em] text-ink">{headline}</span>
         </div>
         {sub && <div className="mt-1 text-[11.5px]">{sub}</div>}
@@ -153,19 +158,24 @@ export function FindingBanner({ data, time, stats, emphasis }: { data: AppData; 
 }
 
 export function LayerBadge({ layer, data }: { layer: LayerId; data: AppData }) {
-  const st = data.status.find((s) => s.key === (layer === 'combined' ? 'combined' : layer))
+  const st = data.status.find((s) => s.key === (layer === 'combined' ? 'combined' : layer === 'types' ? 'typologies' : layer))
   if (!st) return null
+  if (layer === 'types') {
+    return st.ok
+      ? <Badge tone="info">Machine learning · k-means on transit profiles · {data.typologies?.model.hexes_typed} hexagons</Badge>
+      : <Badge tone="muted">Neighbourhood types not computed yet (pipelines/insights)</Badge>
+  }
   if (!st.ok) return <Badge tone="muted">{layerDef(layer).name} data not delivered yet</Badge>
   if (layer === 'dig' && (st.stub || st.simulated)) return <Badge tone="warn">Placeholder data — dig-once layer (Ayush) not delivered yet</Badge>
   if (layer === 'combined' && st.stub) return <Badge tone="warn">Includes placeholder dig-once scores</Badge>
   return null
 }
 
-function Badge({ tone, children }: { tone: 'warn' | 'muted'; children: React.ReactNode }) {
+function Badge({ tone, children }: { tone: 'warn' | 'muted' | 'info'; children: React.ReactNode }) {
   return (
     <div className="anim-fade-up absolute left-1/2 top-4 z-10 -translate-x-1/2 w-max max-w-[calc(100%-260px)]">
       <div className={`flex items-center gap-1.5 rounded-[3px] border px-3 py-1.5 text-[11px] font-semibold tracking-[0.06em] ${
-        tone === 'warn' ? 'border-warn/40 bg-warn/10 text-warn' : 'border-line bg-panel text-ink-3'}`}>
+        tone === 'warn' ? 'border-warn/40 bg-warn/10 text-warn' : tone === 'info' ? 'border-[#B39BF5]/40 bg-[#B39BF5]/10 text-[#C9B8FA]' : 'border-line bg-panel text-ink-3'}`}>
         <FlaskConical size={12} /> {children}
       </div>
     </div>
@@ -191,6 +201,20 @@ export function NetworkToggle({ available, value, onChange }: {
       <button disabled={!available} aria-pressed={value.bus} onClick={() => onChange({ ...value, bus: !value.bus })} className={btn(value.bus && available)}>
         <Bus size={11} /> BUSES
       </button>
+    </div>
+  )
+}
+
+export function ViewToggle({ view3d, onChange }: { view3d: boolean; onChange: (v: boolean) => void }) {
+  const btn = (on: boolean) =>
+    `px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.08em] transition-colors ${on ? 'bg-panel-2 text-ink' : 'text-ink-3 hover:text-ink-2'}`
+  return (
+    <div className="absolute right-4 top-[92px] z-10 flex flex-col items-end gap-1">
+      <div className="flex overflow-hidden rounded-[3px] border border-line bg-panel/92 backdrop-blur divide-x divide-line">
+        <button aria-pressed={!view3d} onClick={() => onChange(false)} className={btn(!view3d)}>2D</button>
+        <button aria-pressed={view3d} onClick={() => onChange(true)} className={btn(view3d)} title="Raise each hexagon by the active layer's value">3D</button>
+      </div>
+      {view3d && <span className="rounded-[2px] bg-panel/90 px-1.5 py-0.5 text-[9.5px] text-ink-3">Height = layer value, exaggerated</span>}
     </div>
   )
 }
