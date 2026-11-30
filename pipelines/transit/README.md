@@ -62,6 +62,7 @@ L 10%). Figures below exclude the 87 hexes with no stop within walking distance.
 - [x] Travel time per hex → job sites at 05:00, 11:00, 00:30 with auto fallback
 - [x] Score + reasons → `layer_transit.json`
 - [ ] Verify metro headways and `approx` job-site coordinates
-- [ ] Validate 10–15 trips by hand against m-Indicator / Google Maps; put the table here
+- [ ] Validate 15 trips by hand against m-Indicator / Google Maps: sheet ready at `validation/night_trip_checks.csv`
+  (`make_validation_sheet.py`, fixed seed; fill in the `checked_*` columns, set "Depart at" in Google Maps first)
 - [ ] Optional: worker population per hex (Kontur) to turn "hexes" into "workers stranded"
 - [ ] Check the 87 `stops_within_walk == 0` hexes (national-park ones are expected) against BEST routes (Madh/Marve/Erangal)
