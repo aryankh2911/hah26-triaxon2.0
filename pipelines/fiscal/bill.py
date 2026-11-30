@@ -20,10 +20,14 @@ import statistics
 import config as C
 
 # ---- assumptions (edit here; each one is shown on the bill as its "basis") ----
-NIGHT_SHIFT_SHARE = 0.03   # share of residents commuting to a night/early shift (PLACEHOLDER: find a PLFS figure)
+# Share of residents commuting to a night shift. No published Indian figure exists (PLFS doesn't record shift
+# timing), so this is an ASSUMPTION; the bill also reports the total at 1% and 5% (NIGHT_SHIFT_RANGE).
+NIGHT_SHIFT_SHARE = 0.03
+NIGHT_SHIFT_RANGE = (0.01, 0.05)
 WORK_NIGHTS_PER_YEAR = 300
 TRAIN_FARE_INR = 10
-VALUE_OF_TIME_INR_PER_HOUR = 60  # roughly a low daily wage ÷ 8 h (PLACEHOLDER)
+# Maharashtra minimum wage, Zone I (Mumbai), unskilled, shops & establishments: ≈₹524/day (Jan 2025) ÷ 8 h.
+VALUE_OF_TIME_INR_PER_HOUR = 65
 
 
 def load(name):
@@ -88,6 +92,7 @@ def main():
             "per_resident_inr": round(total / pop) if (total is not None and pop) else None,
             "items": items,
             "per_night_worker_inr_per_year": round(per_worker),
+            "night_commute_range_inr_per_year": [round(per_worker * pop * f) for f in NIGHT_SHIFT_RANGE] if pop else None,
             "complete": complete,
             "simulated_items": [i["key"] for i in items if i["simulated"]],
         }
@@ -101,6 +106,9 @@ def main():
               f"night commute ₹{v['per_night_worker_inr_per_year']:,}/worker/yr")
     pw = [v["per_night_worker_inr_per_year"] for v in out.values()]
     print(f"night commute per worker: median ₹{statistics.median(pw):,.0f}/yr, max ₹{max(pw):,}/yr")
+    if real_pop:
+        lo, hi = (sum(v["night_commute_range_inr_per_year"][i] for v in out.values()) / 1e7 for i in (0, 1))
+        print(f"night commute total at {NIGHT_SHIFT_RANGE[0]:.0%}-{NIGHT_SHIFT_RANGE[1]:.0%} night-shift share: ₹{lo:,.0f}-{hi:,.0f} cr/yr")
     print(f"total fiscal shortfall across the area: ₹{sum(v['items'][0]['inr_per_year'] for v in out.values()) / 1e7:,.0f} cr/yr")
 
 
