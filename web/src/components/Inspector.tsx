@@ -1,5 +1,7 @@
 import type { ReactNode } from 'react'
-import { ArrowRight, CircleSlash, MapPin, MousePointerClick, Sparkles } from 'lucide-react'
+import { ArrowRight, CircleSlash, FileText, MapPin, MousePointerClick, Sparkles } from 'lucide-react'
+import { openWardReport } from '../report/wardReport'
+import { FeedbackBox } from './FeedbackBox'
 import type { AppData, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
 import { LAYERS, layerDef, scoreFor, typeColor } from '../layers/layers'
@@ -55,6 +57,13 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
           {near && <span className="flex items-center gap-1"><MapPin size={11} className="text-ink-3" />{near}</span>}
           {info.population != null && <span className="num">≈ {info.population.toLocaleString('en-IN')} residents</span>}
         </div>
+        <button
+          onClick={() => openWardReport(data, info.ward)}
+          className="mt-2 flex items-center gap-1.5 rounded-[3px] border border-line px-2 py-1 text-[10.5px] font-semibold tracking-[0.08em] text-ink-2 hover:border-ink-3 hover:text-ink transition-colors"
+          title="One-page report for this ward: print it or save it as a PDF"
+        >
+          <FileText size={11} /> WARD REPORT · {info.ward}
+        </button>
         {info.derived && (
           <p className="mt-2 rounded-[2px] border border-line bg-panel-2 px-2 py-1.5 text-[10.5px] leading-snug text-ink-3">
             New ward: not yet in the team's hexagon grid. Population, Money and Disruption arrive when those pipelines are re-run.
@@ -149,6 +158,8 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
         </div>
         <TeamReasons data={data} layer={layer} selected={selected} />
       </Block>
+
+      <FeedbackBox h3={selected} ward={info.ward} layer={layer} time={time} />
 
       <div className="px-4 py-3">
         <button

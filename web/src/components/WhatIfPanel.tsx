@@ -4,6 +4,7 @@ import type { AppData } from '../types'
 import { TIME_LABEL } from '../types'
 import { INTERVENTIONS, interventionById } from '../simulation/interventions'
 import type { Scope, SimulationResult } from '../simulation/simulate'
+import { wardFixList } from '../simulation/fixList'
 import { CATEGORY_META, accessFromSites, type HexAccess } from '../transit/accessibility'
 import { areaName, inr, mins, pct, shortH3, siteShort } from '../format'
 
@@ -34,6 +35,9 @@ export function WhatIfPanel({ data, selected, settings, result, emphasis, onSele
       .sort((x, y) => (y.a!.unreachable - x.a!.unreachable) || (x.a!.within60 - y.a!.within60))
   }, [data])
 
+  const ward = selected ? data.hexIndex[selected]?.ward : undefined
+  const fix = useMemo(() => (ward ? wardFixList(data, ward, iv, settings.param) : null), [data, ward, iv, settings.param])
+
   if (!data.transit) {
     return <div className="p-6 text-[12px] text-ink-3">The transit output is needed for the What-If simulation.</div>
   }
@@ -60,6 +64,47 @@ export function WhatIfPanel({ data, selected, settings, result, emphasis, onSele
         </select>
         <p className="mt-1 text-[10px] text-ink-3">Sorted by night-shift sites unreachable. Or click a hexagon on the map.</p>
       </Group>
+
+      {fix && (
+        <Group label={`Fix-list · ${areaName(data.hexIndex[selected!]?.wardLabel ?? '')}`}>
+          <p className="mb-2 text-[10.5px] leading-snug text-ink-3">
+            Where "{iv.short}" would reconnect the most job sites in this ward ({fix.placesHelped} places gain something).
+            Hypothetical: the same rule as below, applied to each place; ties go to more residents, then shorter trips.
+          </p>
+          {fix.entries.length === 0 ? (
+            <p className="text-[11px] text-ink-3">This intervention reconnects nothing here.</p>
+          ) : (
+            <ol className="flex flex-col">
+              {fix.entries.map((e, i) => {
+                return (
+                  <li key={e.h3}>
+                    <button
+                      onClick={() => onSelect(e.h3)}
+                      className={`flex w-full items-center gap-2 border-b border-line-soft py-1.5 text-left text-[11.5px] transition-colors hover:bg-panel-2 ${e.h3 === selected ? 'bg-panel-2' : ''}`}
+                    >
+                      <span className="w-4 font-mono text-[10px] text-ink-3">{i + 1}</span>
+                      <span className="min-w-0 flex-1 truncate text-ink-2" title={e.h3}>{e.place}</span>
+                      {e.avgNewMin != null && <span className="font-mono text-[10px] text-ink-3 num">~{Math.round(e.avgNewMin)}m</span>}
+                      <span className="font-mono text-[10.5px] text-transit num">{e.strandedBefore} stranded</span>
+                      <span className="w-14 text-right font-mono text-[11px] font-semibold text-good num">+{e.gained} sites</span>
+                    </button>
+                  </li>
+                )
+              })}
+            </ol>
+          )}
+          <p className="mt-2 text-[10.5px] text-ink-2 num">
+            Applied across the whole ward: unreachable trips <span className="font-mono text-transit">{fix.wardStrandedBefore.toLocaleString('en-IN')}</span> →{' '}
+            <span className="font-mono text-good">{fix.wardStrandedAfter.toLocaleString('en-IN')}</span>
+            <span className="text-ink-3"> of {fix.wardTrips.toLocaleString('en-IN')}</span>
+          </p>
+          {iv.id === 'night-bus' && (
+            <p className="mt-1 text-[10px] leading-snug text-ink-3">
+              This rule reconnects any trip that works at midday, so its gains are an upper bound; compare with "Longer hours" or "Better transfers".
+            </p>
+          )}
+        </Group>
+      )}
 
       <Group label="Intervention">
         <div className="grid grid-cols-2 gap-1.5">
