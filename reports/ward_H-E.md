@@ -6,7 +6,7 @@
 
 | Line item | ₹ per year | Status |
 |---|---|---|
-| 💰 Fiscal shortfall | ₹43.4 cr | calibrated to BMC FY2024-25 ward collection |
+| 💰 Fiscal shortfall | ₹43.4 cr | calibrated to BMC FY2024-25 collections |
 | 🚧 Repeat digging | ₹5.5 cr | SAMPLE data |
 | ⏱️ Night commute | ₹27.1 cr | assumes 3% night-shift share (range 1–5%) |
 

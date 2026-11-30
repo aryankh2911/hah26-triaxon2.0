@@ -66,6 +66,15 @@ def nearby_sites(ids):
     return out
 
 
+def tm(transit, h):
+    """Transit metrics for a hex, or {} if the transit layer has no entry for it yet."""
+    return ((transit or {}).get(h) or {}).get("metrics") or {}
+
+
+def n_sites(transit, h):
+    return len(tm(transit, h).get("sites") or {}) or 1
+
+
 def ward_solutions(ward, ids, bill, fiscal, transit, redevelop, areas, fiscal_line, night_line, stub):
     """Fixes tied to the costs measured in this ward. Each is included only if its problem shows up in the data."""
     out = []
@@ -106,10 +115,11 @@ def ward_solutions(ward, ids, bill, fiscal, transit, redevelop, areas, fiscal_li
         worst = sorted(ids, key=lambda h: -(item(h, "transit")["inr_per_year"] or 0))[:5]
         cost5 = sum(item(h, "transit")["inr_per_year"] or 0 for h in worst)
         workers5 = sum(round((item(h, "transit")["inr_per_year"] or 0) / max(bill[h]["per_night_worker_inr_per_year"], 1)) for h in worst)
-        cut5 = round(sum(transit[h]["metrics"].get("late_auto_only_sites", 0) for h in worst) / len(worst))
+        cut5 = round(sum(tm(transit, h).get("late_auto_only_sites", 0) for h in worst) / len(worst))
+        sites5 = round(sum(n_sites(transit, h) for h in worst) / len(worst))
         out.append({"rank": cost5, "title": "00:30 feeder buses from the worst hexagons to the nearest late-running rail station",
                     "problem": f"⏱️ night commute cost of {cr(night_line)} a year",
-                    "evidence": f"in the 5 costliest hexagons ({', '.join(f'`{h}`' for h in worst)}), an average of {cut5} of 20 job sites "
+                    "evidence": f"in the 5 costliest hexagons ({', '.join(f'`{h}`' for h in worst)}), an average of {cut5} of {sites5} job sites "
                                 f"have no transit at 00:30, while suburban trains run until about 01:00",
                     "impact": f"{cr(cost5)} a year of night-commute cost for ≈{workers5:,} night-shift workers "
                               f"({cost5 / night_line:.0%} of the ward's night-commute line)"})
@@ -124,13 +134,13 @@ def ward_solutions(ward, ids, bill, fiscal, transit, redevelop, areas, fiscal_li
         near = nearby_sites(ids)
         cut_by_site = {}
         for h in ids:
-            for site, t in (transit[h]["metrics"].get("sites") or {}).items():
+            for site, t in (tm(transit, h).get("sites") or {}).items():
                 if t.get("min_0030") is None and site in near:
                     cut_by_site[site] = cut_by_site.get(site, 0) + 1
         if cut_by_site:
             site, n = max(cut_by_site.items(), key=lambda kv: kv[1])
-            fares = [transit[h]["metrics"]["sites"][site].get("auto_fare_0030_inr", 0) for h in ids
-                     if transit[h]["metrics"]["sites"].get(site, {}).get("min_0030") is None]
+            fares = [tm(transit, h)["sites"][site].get("auto_fare_0030_inr", 0) for h in ids
+                     if (tm(transit, h).get("sites") or {}).get(site, {}).get("min_0030") is None]
             out.append({"rank": 0, "title": f"Night shuttle run with {site}",
                         "problem": "⏱️ night-shift staff can't reach a major nearby employer",
                         "evidence": f"{site} is {near[site]:.0f} km away, yet has no transit at 00:30 from {n} of this ward's {len(ids)} hexagons; "
@@ -164,23 +174,32 @@ def main():
         ids = [h for h, a in areas.items() if a["ward"] == ward]
         if not ids:
             continue
-        line = lambda k: sum(next(i["inr_per_year"] or 0 for i in bill[h]["items"] if i["key"] == k) for h in ids)
-        total = sum(bill[h]["total_inr_per_year"] or 0 for h in ids)
+        item = lambda h, k: next((i for i in (bill.get(h) or {}).get("items", []) if i["key"] == k), {})
+        line = lambda k: sum(item(h, k).get("inr_per_year") or 0 for h in ids)
+        have = lambda k: sum(1 for h in ids if item(h, k).get("inr_per_year") is not None)
+        status = lambda k, ok: (f"not yet available for {len(ids) - have(k)} of {len(ids)} hexagons" if have(k) < len(ids) else ok)
+        dig_ok = ("SAMPLE data" if "dig" in stub else
+                  "simulated permits on real roads" if any(item(h, "dig").get("simulated") for h in ids) else "real")
+        total = sum((bill.get(h) or {}).get("total_inr_per_year") or 0 for h in ids)
+        complete = sum(1 for h in ids if (bill.get(h) or {}).get("complete"))
         pop = sum(areas[h]["population"] for h in ids)
-        cut = sum(transit[h]["metrics"].get("late_auto_only_sites", 0) for h in ids) / (20 * len(ids))
-        worst = sorted(ids, key=lambda h: -score[h]["total"])[:5]
+        cut = sum(tm(transit, h).get("late_auto_only_sites", 0) for h in ids) / max(sum(n_sites(transit, h) for h in ids if tm(transit, h)), 1)
+        worst = sorted((h for h in ids if (score.get(h) or {}).get("total") is not None), key=lambda h: -score[h]["total"])[:5]
         gain = sum(redevelop[h]["sale_tax_inr_per_year"]["mid"] for h in ids) if redevelop else None
         fiscal_line, night_line = line("fiscal"), line("transit")
         solutions = ward_solutions(ward, ids, bill, fiscal, transit, redevelop, areas, fiscal_line, night_line, stub)
 
         md = [f"# Ward report card: {name}", "",
               f"*The Invisible Bill · generated {date.today().isoformat()} from the team's pipeline outputs*", "",
-              f"**Invisible bill: {cr(total)} a year**, about ₹{total / pop:,.0f} per resident, for "
-              f"{pop:,} residents across {len(ids)} hexagons.", "",
+              (f"**Invisible bill: {cr(total)} a year**, about ₹{total / pop:,.0f} per resident, for "
+               f"{pop:,} residents across {len(ids)} hexagons." if complete == len(ids) else
+               f"**Invisible bill so far: {cr(fiscal_line + line('dig') + night_line)} a year** from the line items available, "
+               f"for {pop:,} residents across {len(ids)} hexagons. **Incomplete:** only {complete} of {len(ids)} hexagons "
+               f"have all three line items yet, so the real total is higher."), "",
               "| Line item | ₹ per year | Status |", "|---|---|---|",
-              f"| 💰 Fiscal shortfall | {cr(fiscal_line)} | calibrated to BMC FY2024-25 ward collection |",
-              f"| 🚧 Repeat digging | {cr(line('dig'))} | {'SAMPLE data' if 'dig' in stub else 'real'} |",
-              f"| ⏱️ Night commute | {cr(night_line)} | assumes 3% night-shift share (range 1–5%) |", "",
+              f"| 💰 Fiscal shortfall | {cr(fiscal_line)} | {status('fiscal', 'calibrated to BMC FY2024-25 collections')} |",
+              f"| 🚧 Repeat digging | {cr(line('dig'))} | {status('dig', dig_ok)} |",
+              f"| ⏱️ Night commute | {cr(night_line)} | {status('transit', 'assumes 3% night-shift share (range 1–5%)')} |", "",
               f"At 00:30, **{cut:.0%} of home-to-job trips** from this ward have no public transport within 3 hours.", "",
               "## Five worst hexagons", "",
               "| Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |", "|---|---|---|---|---|"]
