@@ -88,6 +88,11 @@ Both files are optional: without them the layer greys out and the inspector sect
 - [ ] Review the transit pipeline PR (`feat/transit`) — you own it after merge
 
 ## Deploy to Vercel
+**Live:** https://invisible-bill.vercel.app. The Vercel project `invisible-bill` is linked to this repo with Root
+Directory `web`, so pushes deploy automatically (previews for branches, production for `main`). On the free Hobby plan,
+Vercel only builds commits whose **author email belongs to the project owner's account**, so teammates' commits and
+merges are blocked there. The owner can redeploy by hand (below), or the team can move to a paid plan.
+
 The app is a static site (`web/dist`). Build settings live in `web/vercel.json`.
 1. Vercel → **Add New… → Project** → import this repo (grant the Vercel GitHub app access to it, since it's private).
 2. Set **Root Directory = `web`**. Keep **"Include files outside the Root Directory in the Build Step"** on: the
