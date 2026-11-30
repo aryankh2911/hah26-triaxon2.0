@@ -11,7 +11,19 @@ from datetime import date
 
 import config as C
 
-NAMES = {"K/E": "K-East · Andheri East", "H/E": "H-East · Bandra East / Santacruz East", "L": "L · Kurla"}
+def ward_names():
+    """Ward code → card title, read from the shared ward file, so new wards get a card automatically.
+    "K-East (Andheri E)" → "K-East · Andheri East"."""
+    import re
+    g = json.loads(C.WARDS_FILE.read_text(encoding="utf-8"))
+    names = {}
+    for f in g["features"]:
+        ward, label = f["properties"]["ward"], f["properties"].get("label") or f["properties"]["ward"]
+        m = re.match(r"^(.*?)\s*\((.*)\)\s*$", label)
+        head, place = (m.group(1), m.group(2)) if m else (ward, label)
+        place = re.sub(r"\bE\b", "East", re.sub(r"\bW\b", "West", place))
+        names[ward] = f"{head} · {place}"
+    return dict(sorted(names.items()))
 REPORTS = C.ROOT / "reports"
 
 
@@ -28,7 +40,9 @@ def cr(n):
 WARD_UNPAID_DUES_CR = {"L": 364.52}
 # Metro lines that serve each ward and stop around 23:00 (service_bands.csv / Metro GTFS), so a late extension
 # would reach night workers. Suburban rail runs to about 01:00.
-WARD_EARLY_CLOSING_METRO = {"K/E": ("Metro Line 7", "about 23:00"), "H/E": ("Metro Line 3 (Aqua)", "about 22:30")}
+WARD_EARLY_CLOSING_METRO = {"K/E": ("Metro Line 7", "about 23:00"), "H/E": ("Metro Line 3 (Aqua)", "about 22:30"),
+                            # last trains from the Metro GTFS (build_network.py): 2A ~23:00, 2B ~22:30. S has no Metro.
+                            "P/N": ("Metro Line 2A", "about 23:00"), "M/E": ("Metro Line 2B", "about 22:30")}
 NEAR_SITE_KM = 8  # shuttles only for big employers near the ward
 INFORMAL_SHARE_FOR_SHOP_TAX = 0.20
 
@@ -146,7 +160,7 @@ def main():
     stub = sorted({s for v in score.values() for s in v.get("stub_layers", [])})
     REPORTS.mkdir(exist_ok=True)
 
-    for ward, name in NAMES.items():
+    for ward, name in ward_names().items():
         ids = [h for h, a in areas.items() if a["ward"] == ward]
         if not ids:
             continue
