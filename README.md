@@ -2,6 +2,8 @@
 
 > Every city pays a bill nobody sends. We put it on one map.
 
+**▶ Live: [invisible-bill.vercel.app](https://invisible-bill.vercel.app)**
+
 **The Invisible Bill** measures three costs Mumbai pays that never show up on any single bill. It works out each one for every neighbourhood (an H3 hexagon) across **nine BMC wards**, from Govandi/Mankhurd to Borivali:
 
 | | Hidden cost | The question | Headline |
@@ -82,13 +84,11 @@ pip install -r requirements.txt
 # then follow each pipeline's README; python scripts/integrate.py rebuilds the combined score
 ```
 
-## Deploy (Vercel)
+## Live site and deploy
 
-`web/vercel.json` is ready: a static build plus one serverless function for the chat (`web/api/chat.mjs`).
+**Live: https://invisible-bill.vercel.app.** Pushes to `main` redeploy it. Setup details are in [web/README.md](web/README.md#deploy-to-vercel).
 
-1. In Vercel, import this repository and set **Root Directory** to `web`. Build and output settings come from `vercel.json`.
-2. Optional: add `ANTHROPIC_API_KEY` under *Settings → Environment Variables* for AI chat answers.
-3. Or from a terminal: `cd web && npx vercel login && npx vercel --prod`.
+`web/vercel.json` builds the static app and one serverless function for the chat (`web/api/chat.mjs`). For AI chat answers, add `ANTHROPIC_API_KEY` under *Settings → Environment Variables*. Without it, the chat answers offline.
 
 The build copies `data/out` into the site (`npm run build` runs `sync-data` first), so the deployed app needs no backend apart from the chat.
 
