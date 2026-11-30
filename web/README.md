@@ -86,3 +86,20 @@ Both files are optional: without them the layer greys out and the inspector sect
 - [ ] What-if for dig-once (needs Ayush's cluster data)
 - [ ] Backup: static build + screenshots + recorded demo video
 - [ ] Review the transit pipeline PR (`feat/transit`) — you own it after merge
+
+## Deploy to Vercel
+**Live:** https://invisible-bill.vercel.app. The Vercel project `invisible-bill` is linked to this repo with Root
+Directory `web`, so pushes deploy automatically (previews for branches, production for `main`). On the free Hobby plan,
+Vercel only builds commits whose **author email belongs to the project owner's account**, so teammates' commits and
+merges are blocked there. The owner can redeploy by hand (below), or the team can move to a paid plan.
+
+The app is a static site (`web/dist`). Build settings live in `web/vercel.json`.
+1. Vercel → **Add New… → Project** → import this repo (grant the Vercel GitHub app access to it, since it's private).
+2. Set **Root Directory = `web`**. Keep **"Include files outside the Root Directory in the Build Step"** on: the
+   `prebuild` step copies `../data/out` into `public/data`, so the build fails or ships without data if it's off.
+3. Node.js: the newest version offered (20+). Deploy. Pushes to `main` redeploy production; PRs get preview URLs.
+- CLI: run `vercel` / `vercel --prod` from the **repo root** (not `web/`), so `data/out` is uploaded too.
+- The **Ask Dig Once** chat (`/api/chat`, `server/chat.mjs`) isn't part of the static build; on Vercel the panel shows
+  as offline. Running it there means porting it to a Vercel Function and setting `ANTHROPIC_API_KEY` as a server-side
+  environment variable (never `VITE_…`, which would expose it in the browser).
+- A production URL is public; use Deployment Protection if only the team and judges should see it.

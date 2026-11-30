@@ -65,6 +65,14 @@ def main():
         # A hex can be missing from another layer while that layer is being extended: report it, don't invent it.
         dm = dig[hid]["metrics"] if hid in dig else None
         tm = transit[hid]["metrics"] if hid in transit else None
+        # A layer entry marked no_data (team rule) means "unknown", not zero: treat it like a missing entry.
+        dig_reason = tr_reason = None
+        if dm is not None and dm.get("no_data"):
+            dig_reason = (dig[hid].get("reasons") or ["no roadworks data for this hexagon"])[0]
+            dm = None
+        if tm is not None and tm.get("no_data"):
+            tr_reason = (transit[hid].get("reasons") or ["no transit data for this hexagon"])[0]
+            tm = None
         lane_km = fm.get("lane_km") or 0
         actual = (fm.get("tax_inr_per_lane_km") or 0) * lane_km
         shortfall = max(median_per_km * lane_km - actual, 0)
@@ -77,11 +85,13 @@ def main():
             "key": "dig", "label": "🚧 Repeat digging",
             "inr_per_year": round(dm.get("mergeable_savings_inr", 0)) if dm is not None else None,
             "basis": (f"{dm.get('overlapping_clusters', 0)} overlapping roadwork clusters could be merged" if dm is not None
+                      else f"not yet available: {dig_reason}" if dig_reason
                       else "not yet available: the dig-once layer has no entry for this hexagon"),
             "simulated": bool(dm.get("simulated") or dm.get("stub")) if dm is not None else False,
         }]
         if tm is None:
-            per_worker, basis = None, "not yet available: the transit layer has no entry for this hexagon"
+            per_worker, basis = None, (f"not yet available: {tr_reason}" if tr_reason
+                                       else "not yet available: the transit layer has no entry for this hexagon")
         else:
             per_worker, basis = night_cost_per_worker(tm.get("sites", {}))
         pop = props.get(hid, {}).get("population") if real_pop else None
