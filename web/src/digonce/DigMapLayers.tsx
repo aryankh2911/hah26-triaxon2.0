@@ -30,7 +30,7 @@ interface Props {
   onHover: (h: DigHover | null) => void
 }
 
-const LAYERS = ['hex-3d', 'dig-pipe', 'dig-sel', 'dig-trench-case', 'dig-trench', 'dig-flood-pulse', 'dig-flood', 'dig-roads', 'dig-check']
+const LAYERS = ['dig-hex-3d', 'dig-pipe', 'dig-sel', 'dig-trench-case', 'dig-trench', 'dig-flood-pulse', 'dig-flood', 'dig-roads', 'dig-check']
 
 export function DigMapLayers(p: Props) {
   const { map, w } = p
@@ -65,7 +65,7 @@ export function DigMapLayers(p: Props) {
     })
     const hidden = { visibility: 'none' as const }
     map.addLayer({
-      id: 'hex-3d', type: 'fill-extrusion', source: 'hexes', layout: hidden,
+      id: 'dig-hex-3d', type: 'fill-extrusion', source: 'hexes', layout: hidden,
       paint: {
         'fill-extrusion-color': ['coalesce', ['feature-state', 'color'], '#3A4556'],
         'fill-extrusion-height': ['coalesce', ['feature-state', 'h'], 0],
@@ -151,7 +151,7 @@ export function DigMapLayers(p: Props) {
   useEffect(() => {
     if (!map || !added.current) return
     const vis = (id: string, v: boolean) => map.getLayer(id) && map.setLayoutProperty(id, 'visibility', v ? 'visible' : 'none')
-    for (const id of LAYERS) vis(id, p.on && (id === 'dig-roads' || id === 'dig-check' ? p.checking : id === 'hex-3d' ? !p.checking : true))
+    for (const id of LAYERS) vis(id, p.on && (id === 'dig-roads' || id === 'dig-check' ? p.checking : id === 'dig-hex-3d' ? !p.checking : true))
     vis('hex-fill', !p.on)
     map.easeTo({ pitch: p.on ? 48 : 0, bearing: p.on ? -14 : 0, duration: 1400 })
   }, [map, p.on, p.checking])
