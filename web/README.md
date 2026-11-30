@@ -57,6 +57,22 @@ To connect a real backend, implement `SimulationEngine` in `src/simulation/simul
 Andheri East → worst hexagon (identified from the data) → "Why is this red?" → What-If → closing line.
 EXIT DEMO or Esc stops it at any point and restores the previous view.
 
+## Cinematic intro
+`src/components/intro/` plays once per browser session (top-bar **Intro** replays it; **Skip intro** or Esc leaves):
+real Mumbai photos → the real BMC ward boundaries and H3 hexagons drawn through the live map's own projection →
+the three layers filled from the data → the live map tilting into 3D (`fill-extrusion` of the real hexagons) →
+brand reveal → **Enter the city**. Reduced-motion users get a single still frame with the Enter button.
+Photos: six real photographs from Wikimedia Commons, credited in `public/intro/CREDITS.md` and on screen.
+GSAP drives the timeline; the intro is a lazy chunk (~80 KB) loaded only when it plays.
+The map's **2D / 3D** toggle raises each hexagon by the active layer's value (exaggerated, labelled as such).
+
+## Machine learning and AI (optional feeds from `pipelines/insights/`)
+- **Neighbourhood types** (5th layer): k-means clusters of each hexagon's transit profile, from `typologies.json`.
+  The inspector shows the hexagon's type on every layer, with how typical it is.
+- **AI ward briefings**: two short paragraphs per ward from `ward_briefings.json`, written by Claude from the ward's
+  facts and labelled as AI-generated; every number was checked against the data before publishing.
+Both files are optional: without them the layer greys out and the inspector sections don't appear.
+
 ## Tasks
 - [x] Vite + React + TypeScript app in this folder
 - [x] Map centred on the 3 wards, ward outlines from `data/ref/demo_wards.geojson`

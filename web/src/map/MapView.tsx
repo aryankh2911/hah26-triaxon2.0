@@ -8,14 +8,19 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 
 maplibregl.setWorkerUrl(workerUrl)
 import type { FeatureCollection, LineString, Point } from 'geojson'
-import type { AppData, WardCode } from '../types'
+import type { AppData, TimeKey, WardCode } from '../types'
+import { TIME_LABEL } from '../types'
 import { geometryBounds, type Bounds } from '../data/geo'
 import { loadBaseStyle } from './baseStyle'
 import { easeInOut, lerpColor } from './color'
 
 export interface CameraCommand {
-  kind: 'fit' | 'ward' | 'hex'
+  kind: 'fit' | 'ward' | 'hex' | 'tilt'
   target?: string
+  /** for 'tilt' (and optionally 'fit'): camera pitch and bearing in degrees */
+  pitch?: number
+  bearing?: number
+  duration?: number
   nonce: number
 }
 
@@ -34,11 +39,15 @@ interface Props {
   camera: CameraCommand
   links: { from: [number, number]; sites: SiteLink[] } | null
   dimmed: boolean
+  network: { rail: boolean; bus: boolean }
+  time: TimeKey
+  /** h3 → 0..1 extrusion height (real data), or null for the flat map */
+  extrude: Record<string, number> | null
+  onReady?: (map: MLMap) => void
   onHover: (h: { h3: string; x: number; y: number } | null) => void
   onSelect: (h3: string | null) => void
   onBasemap: (online: boolean) => void
   /** hands the map to add-on layers (dig-once) once its base layers exist */
-  onMap?: (map: MLMap) => void
 }
 
 /** room for the finding banner (top) and legend (bottom-left) */
@@ -46,7 +55,7 @@ const FIT_PADDING = { top: 96, bottom: 40, left: 60, right: 60 }
 
 const LINK_COLORS = { fast: '#43C98B', slow: '#E8C547', none: '#EF5350' }
 
-export function MapView({ data, colors, selected, highlightWard, camera, links, dimmed, onHover, onSelect, onBasemap, onMap }: Props) {
+export function MapView({ data, colors, selected, highlightWard, camera, links, dimmed, network, time, extrude, onReady, onHover, onSelect, onBasemap }: Props) {
   const container = useRef<HTMLDivElement>(null)
   const mapRef = useRef<MLMap | null>(null)
   const [ready, setReady] = useState(false)
@@ -54,8 +63,12 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
   const anim = useRef<number | null>(null)
   const hoverId = useRef<string | null>(null)
   const wardMarkers = useRef<maplibregl.Marker[]>([])
-  const cb = useRef({ onHover, onSelect, onMap })
-  cb.current = { onHover, onSelect, onMap }
+  const cb = useRef({ onHover, onSelect })
+  cb.current = { onHover, onSelect }
+  const timeRef = useRef(time)
+  timeRef.current = time
+  const onReadyRef = useRef(onReady)
+  onReadyRef.current = onReady
 
   const wardsBounds = useRef<Bounds | null>(null)
 
@@ -123,9 +136,60 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
           },
         }, firstSymbol)
         map.addLayer({
+          id: 'hex-3d', type: 'fill-extrusion', source: 'hexes',
+          layout: { visibility: 'none' },
+          paint: {
+            'fill-extrusion-color': ['coalesce', ['feature-state', 'color'], '#3A4556'],
+            // up to ~1.8 km tall at the top of the scale: exaggerated on purpose, labelled as such in the UI
+            'fill-extrusion-height': ['*', ['coalesce', ['feature-state', 'h'], 0], 1800],
+            'fill-extrusion-base': 0,
+            'fill-extrusion-opacity': 0.92,
+            'fill-extrusion-height-transition': { duration: 900 },
+          },
+        }, firstSymbol)
+        map.addLayer({
           id: 'hex-line', type: 'line', source: 'hexes',
           paint: { 'line-color': '#080B12', 'line-width': 1, 'line-opacity': 0.9 },
         }, firstSymbol)
+        // ---- transit network (optional file) ----
+        map.addSource('network', { type: 'geojson', data: data.network ?? { type: 'FeatureCollection', features: [] } })
+        const dep0: maplibregl.ExpressionSpecification = ['coalesce', ['get', `dep_${timeRef.current}`], 0]
+        map.addLayer({
+          id: 'net-bus', type: 'line', source: 'network', filter: ['==', ['get', 'kind'], 'bus'],
+          layout: { 'line-cap': 'round', visibility: 'none' },
+          paint: busPaint(dep0),
+        })
+        for (const kind of ['rail', 'metro'] as const) {
+          const w = kind === 'rail' ? 3.2 : 2.4
+          map.addLayer({
+            id: `net-${kind}-casing`, type: 'line', source: 'network', filter: ['==', ['get', 'kind'], kind],
+            layout: { 'line-cap': 'round', 'line-join': 'round' },
+            paint: { 'line-color': '#080B12', 'line-width': w + 2.6, 'line-opacity': 0.85 },
+          })
+          map.addLayer({
+            id: `net-${kind}`, type: 'line', source: 'network', filter: ['==', ['get', 'kind'], kind],
+            layout: { 'line-cap': 'round', 'line-join': 'round' },
+            paint: { 'line-color': ['coalesce', ['get', 'color'], '#C9D6E8'], 'line-width': w },
+          })
+        }
+        map.addLayer({
+          id: 'net-stations', type: 'circle', source: 'network', filter: ['==', ['get', 'kind'], 'station'],
+          paint: stationPaint(dep0),
+        })
+        const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, className: 'net-popup', offset: 10 })
+        map.on('mousemove', 'net-stations', (e) => {
+          const p = e.features?.[0]?.properties as Record<string, unknown> | undefined
+          if (!p) return
+          const t = timeRef.current
+          const n = Number(p[`dep_${t}`] ?? 0)
+          const mode = p.mode === 'metro' ? 'Metro' : 'Rail'
+          popup.setLngLat(e.lngLat).setHTML(
+            `<div class="np-name">${String(p.name ?? '')}</div><div class="np-sub">${mode} station · ${TIME_LABEL[t]}</div>` +
+            (n > 0 ? `<div class="np-val">${n % 1 ? n.toFixed(1) : n} ${n === 1 ? 'departure' : 'departures'} / hour</div>` : '<div class="np-none">No service this hour</div>'),
+          ).addTo(map!)
+        })
+        map.on('mouseleave', 'net-stations', () => popup.remove())
+
         map.addLayer({
           id: 'ward-glow', type: 'line', source: 'wards',
           filter: ['==', ['get', 'ward'], '__none__'],
@@ -201,7 +265,7 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
         })
 
         setReady(true)
-        cb.current.onMap?.(map)
+        onReadyRef.current?.(map)
       })
     })()
     return () => {
@@ -263,6 +327,40 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
     map.setFilter('ward-glow', ['==', ['get', 'ward'], highlightWard ?? '__none__'])
   }, [highlightWard, ready])
 
+  // ---- 3D extrusion of the real hexagons --------------------------------------
+  useEffect(() => {
+    const map = mapRef.current
+    if (!ready || !map || !map.getLayer('hex-3d')) return
+    if (!extrude) {
+      for (const id of Object.keys(data.hexIndex)) map.setFeatureState({ source: 'hexes', id }, { h: 0 })
+      const t = setTimeout(() => map.getLayer('hex-3d') && map.setLayoutProperty('hex-3d', 'visibility', 'none'), 900)
+      map.setLayoutProperty('hex-line', 'visibility', 'visible')
+      return () => clearTimeout(t)
+    }
+    map.setLayoutProperty('hex-3d', 'visibility', 'visible')
+    map.setLayoutProperty('hex-line', 'visibility', 'none')
+    // start from 0 so heights grow in
+    const raf = requestAnimationFrame(() => {
+      for (const id of Object.keys(data.hexIndex)) map.setFeatureState({ source: 'hexes', id }, { h: Math.max(0.015, extrude[id] ?? 0) })
+    })
+    return () => cancelAnimationFrame(raf)
+  }, [extrude, ready, data.hexIndex])
+
+  // ---- transit network: visibility + time ---------------------------------
+  useEffect(() => {
+    const map = mapRef.current
+    if (!ready || !map || !map.getLayer('net-bus')) return
+    const vis = (on: boolean) => (on && data.network ? 'visible' : 'none')
+    map.setLayoutProperty('net-bus', 'visibility', vis(network.bus))
+    for (const id of ['net-rail-casing', 'net-rail', 'net-metro-casing', 'net-metro', 'net-stations']) {
+      map.setLayoutProperty(id, 'visibility', vis(network.rail))
+    }
+    const dep: maplibregl.ExpressionSpecification = ['coalesce', ['get', `dep_${time}`], 0]
+    type PaintKey = Parameters<MLMap['setPaintProperty']>[1]
+    for (const [k, v] of Object.entries(busPaint(dep))) map.setPaintProperty('net-bus', k as PaintKey, v)
+    for (const [k, v] of Object.entries(stationPaint(dep))) map.setPaintProperty('net-stations', k as PaintKey, v)
+  }, [network.rail, network.bus, time, ready, data.network])
+
   // ---- dim hexes (demo emphasis) ------------------------------------------
   useEffect(() => {
     const map = mapRef.current
@@ -291,8 +389,10 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
   useEffect(() => {
     const map = mapRef.current
     if (!ready || !map) return
-    if (camera.kind === 'fit' && wardsBounds.current) {
-      map.fitBounds(wardsBounds.current, { padding: FIT_PADDING, duration: 1200 })
+    if (camera.kind === 'tilt') {
+      map.easeTo({ pitch: camera.pitch ?? 0, bearing: camera.bearing ?? 0, duration: camera.duration ?? 2400, essential: true })
+    } else if (camera.kind === 'fit' && wardsBounds.current) {
+      map.fitBounds(wardsBounds.current, { padding: FIT_PADDING, duration: camera.duration ?? 1200, pitch: camera.pitch ?? 0, bearing: camera.bearing ?? 0 })
     } else if (camera.kind === 'ward' && camera.target) {
       const geoms = (data.wards?.features ?? []).filter((f) => f.properties.ward === camera.target).map((f) => f.geometry)
       const b = geometryBounds(geoms)
@@ -316,4 +416,23 @@ function splitWardLabel(label: string, code: string): [string, string] {
   const m = label.match(/^(.*?)\s*\((.*)\)$/)
   if (m) return [m[2], m[1]]
   return [label, code]
+}
+
+/** Bus segments: thicker = more buses per hour around the selected time; faint when there are none. */
+function busPaint(dep: maplibregl.ExpressionSpecification) {
+  return {
+    'line-color': ['case', ['>', dep, 0], '#D5DEEA', '#4A5568'] as maplibregl.ExpressionSpecification,
+    'line-width': ['interpolate', ['linear'], dep, 0, 0.7, 4, 1.2, 15, 2.2, 40, 3.6] as maplibregl.ExpressionSpecification,
+    'line-opacity': ['case', ['>', dep, 0], 0.7, 0.22] as maplibregl.ExpressionSpecification,
+  }
+}
+
+/** Stations: filled when trains run around the selected time, hollow when they don't. */
+function stationPaint(dep: maplibregl.ExpressionSpecification) {
+  return {
+    'circle-radius': ['case', ['==', ['get', 'mode'], 'rail'], 4.2, 3.4] as maplibregl.ExpressionSpecification,
+    'circle-color': ['case', ['>', dep, 0], '#FFFFFF', '#080B12'] as maplibregl.ExpressionSpecification,
+    'circle-stroke-color': ['case', ['>', dep, 0], '#080B12', '#8592A6'] as maplibregl.ExpressionSpecification,
+    'circle-stroke-width': 1.6,
+  }
 }

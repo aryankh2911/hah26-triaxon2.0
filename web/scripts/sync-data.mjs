@@ -24,6 +24,9 @@ const files = [
   ['data/out/digonce/roads.geojson', 'digonce/roads.geojson'],
   ['data/out/digonce/context.geojson', 'digonce/context.geojson'],
   ['data/out/digonce/summary.json', 'digonce/summary.json'],
+  ['data/out/transit_network.geojson', 'transit_network.geojson'],
+  ['data/out/typologies.json', 'typologies.json'],
+  ['data/out/ward_briefings.json', 'ward_briefings.json'],
 ]
 
 let missing = 0

@@ -1,8 +1,11 @@
 import type { ReactNode } from 'react'
-import { ArrowRight, Bus, CircleSlash, MapPin, MousePointerClick, TrainFront, TramFront, Footprints } from 'lucide-react'
+import { ArrowRight, CircleSlash, FileText, MapPin, MousePointerClick, Sparkles } from 'lucide-react'
+import { openWardReport } from '../report/wardReport'
+import { FeedbackBox } from './FeedbackBox'
 import type { AppData, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
-import { LAYERS, layerDef, scoreFor } from '../layers/layers'
+import { LAYERS, layerDef, scoreFor, typeColor } from '../layers/layers'
+import { InvisibleBillReceipt } from './bill-receipt'
 import { CATEGORY_META, GOOD_TRIP_MIN, explainTransit, hexAccess, nearLabel } from '../transit/accessibility'
 import { areaName, inr, mins } from '../format'
 
@@ -27,7 +30,12 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
   const near = nearLabel(info)
   const access = layer === 'transit' ? hexAccess(data.transit, selected, time) : null
   const layerScore = scoreFor(data, layer, selected)
-  const severity = access ? CATEGORY_META[access.category] : bandFor(layerScore)
+  const typ = data.typologies?.hexes[selected]
+  const typCluster = typ ? data.typologies?.clusters.find((c) => c.id === typ.cluster) : undefined
+  const severity = access ? CATEGORY_META[access.category]
+    : layer === 'types' ? (typCluster ? { label: 'Typed', color: typeColor(typCluster.id) } : CATEGORY_META.nodata)
+    : bandFor(layerScore)
+  const briefing = data.briefings?.wards[info.ward]
 
   return (
     <div key={`${selected}-${layer}`} className="anim-fade-up flex flex-col">
@@ -49,6 +57,13 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
           {near && <span className="flex items-center gap-1"><MapPin size={11} className="text-ink-3" />{near}</span>}
           {info.population != null && <span className="num">≈ {info.population.toLocaleString('en-IN')} residents</span>}
         </div>
+        <button
+          onClick={() => openWardReport(data, info.ward)}
+          className="mt-2 flex items-center gap-1.5 rounded-[3px] border border-line px-2 py-1 text-[10.5px] font-semibold tracking-[0.08em] text-ink-2 hover:border-ink-3 hover:text-ink transition-colors"
+          title="One-page report for this ward: print it or save it as a PDF"
+        >
+          <FileText size={11} /> WARD REPORT · {info.ward}
+        </button>
         {info.derived && (
           <p className="mt-2 rounded-[2px] border border-line bg-panel-2 px-2 py-1.5 text-[10.5px] leading-snug text-ink-3">
             New ward: not yet in the team's hexagon grid. Population, Money and Disruption arrive when those pipelines are re-run.
@@ -83,12 +98,56 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
         </Block>
       )}
 
+      {/* Aryan's Invisible Bill: ₹ per year, printed as a receipt */}
+      {data.bill?.[selected] && (
+        <Block title="The Invisible Bill" right={<span className="text-[10px] text-ink-3">₹ per year</span>}>
+          <InvisibleBillReceipt
+            bill={data.bill[selected]}
+            subject={{ h3_id: selected, area: areaName(info.wardLabel), ward: info.ward,
+                       population: info.population, reasons: combined?.reasons.filter((r) => !r.includes('STUB')) }}
+          />
+        </Block>
+      )}
+
       {/* layer metrics */}
       {layer === 'transit' && (
         <TransitBlock data={data} selected={selected} time={time} />
       )}
       {layer === 'fiscal' && <FiscalBlock metrics={data.fiscal?.[selected]?.metrics} score={layerScore} />}
       {layer === 'dig' && <DigBlock metrics={data.dig?.[selected]?.metrics} score={layerScore} />}
+
+      {/* machine learning: neighbourhood type (shown on every layer) */}
+      {typCluster && data.typologies && (
+        <Block title="Neighbourhood type · machine learning" accent="#B39BF5" right={<span className="font-mono text-[10px] text-ink-3">k-means, k = {data.typologies.model.k}</span>}>
+          <div className="flex items-center gap-2">
+            <span className="h-2.5 w-2.5 rounded-[2px]" style={{ background: typeColor(typCluster.id) }} />
+            <span className="text-[13px] font-semibold text-ink">{typCluster.name}</span>
+            <span className="ml-auto rounded-[2px] border border-line px-1.5 py-px text-[9.5px] text-ink-3" title="Silhouette of this hexagon: how clearly it belongs to its group">
+              {typ!.typicality >= 0.4 ? 'typical' : typ!.typicality >= 0.15 ? 'fairly typical' : 'borderline'}
+            </span>
+          </div>
+          <p className="mt-1.5 text-[11.5px] leading-snug text-ink-2">{typCluster.description}</p>
+          <p className="mt-1.5 text-[10px] leading-snug text-ink-3">
+            One of {typCluster.hexes} hexagons in this group. Grouped by an unsupervised model on {data.typologies.model.features.length} transit
+            features (silhouette {data.typologies.model.silhouette}); names come from fixed rules on each group's centre.
+          </p>
+        </Block>
+      )}
+
+      {/* AI: ward briefing, numbers verified against the ward's facts */}
+      {briefing && data.briefings && (
+        <Block title={`AI briefing · ${areaName(briefing.area)}`} accent="#B39BF5">
+          <div className="flex flex-col gap-2">
+            {briefing.briefing.map((p, i) => (
+              <p key={i} className="text-[12px] leading-relaxed text-ink-2">{p}</p>
+            ))}
+          </div>
+          <p className="mt-2 flex gap-1.5 rounded-[2px] border border-[#B39BF5]/30 bg-[#B39BF5]/[0.07] px-2 py-1.5 text-[10px] leading-snug text-[#C9B8FA]">
+            <Sparkles size={11} className="mt-px shrink-0" />
+            <span>AI-generated by Claude from this ward's facts on {data.briefings.generated}. Every number was checked against the data before publishing.</span>
+          </p>
+        </Block>
+      )}
 
       {/* plain-English reason */}
       <Block title="The reason behind the score" accent={def.accent} emph={emphasis === 'reason'}>
@@ -99,6 +158,8 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
         </div>
         <TeamReasons data={data} layer={layer} selected={selected} />
       </Block>
+
+      <FeedbackBox h3={selected} ward={info.ward} layer={layer} time={time} />
 
       <div className="px-4 py-3">
         <button
@@ -171,16 +232,6 @@ function TransitBlock({ data, selected, time }: { data: AppData; selected: strin
           })}
         </ul>
       </div>
-      <div className="mt-3">
-        <div className="mb-1.5 text-[10px] font-semibold tracking-[0.12em] text-ink-3">MODELLED NETWORK (ALL HEXES)</div>
-        <div className="flex flex-wrap gap-1.5">
-          <Mode icon={<TrainFront size={11} />} label="Suburban rail" />
-          <Mode icon={<TramFront size={11} />} label="Metro" />
-          <Mode icon={<Bus size={11} />} label="BEST · NMMT · TMT · KDMT bus" />
-          <Mode icon={<Footprints size={11} />} label="Walk ≤ 1.2 km" />
-        </div>
-        <p className="mt-1.5 text-[9.5px] leading-snug text-ink-3">Per-hex mode split isn't in the transit output yet. Metro 2A/2B/7/9 headways are draft values.</p>
-      </div>
     </Block>
   )
 }
@@ -225,6 +276,17 @@ function DigBlock({ metrics, score }: { metrics?: Record<string, unknown>; score
 }
 
 function reasonParagraphs(data: AppData, layer: LayerId, time: TimeKey, h3: string): string[] {
+  if (layer === 'types') {
+    const t = data.typologies?.hexes[h3]
+    const c = t ? data.typologies?.clusters.find((x) => x.id === t.cluster) : undefined
+    if (!c) return ['This hexagon has no transit stop within walking distance, so the model did not type it.']
+    const out = [`The model put this place in "${c.name}": ${c.description}`]
+    if (c.distinguishing.length) out.push(`What sets this group apart: ${c.distinguishing.join(', ')}.`)
+    else out.push('This is the most common pattern in the study area, so no single feature sets it apart.')
+    if (c.money.mean_fiscal_score != null && c.money.hexes_with_fiscal_data >= 10)
+      out.push(`Where fiscal data exists (${c.money.hexes_with_fiscal_data} hexagons), this group's average Money score is ${c.money.mean_fiscal_score}.`)
+    return out
+  }
   const info = data.hexIndex[h3]
   if (layer === 'transit') {
     const a = hexAccess(data.transit, h3, time)
@@ -267,6 +329,7 @@ function reasonParagraphs(data: AppData, layer: LayerId, time: TimeKey, h3: stri
 }
 
 function TeamReasons({ data, layer, selected }: { data: AppData; layer: LayerId; selected: string }) {
+  if (layer === 'types') return null
   const reasons = layer === 'combined' ? data.combined?.[selected]?.reasons : data[layer]?.[selected]?.reasons
   if (!reasons?.length) return null
   return (
@@ -318,10 +381,6 @@ function Metric({ k, v, sub, color }: { k: string; v: string; sub?: string; colo
     </div>
   )
 }
-
-const Mode = ({ icon, label }: { icon: ReactNode; label: string }) => (
-  <span className="flex items-center gap-1 rounded-[2px] border border-line bg-panel-2 px-1.5 py-0.5 text-[10px] text-ink-2">{icon}{label}</span>
-)
 
 function EmptyState() {
   return (

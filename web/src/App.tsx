@@ -1,23 +1,26 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AlertTriangle } from 'lucide-react'
 import type { AppData, LayerId, TimeKey, WardCode } from './types'
 import { TIMES } from './types'
 import { loadData } from './data/loadData'
 import { haversineKm } from './data/geo'
-import { hexStyle } from './layers/layers'
+import { heightsFor, hexStyle } from './layers/layers'
+import type { Map as MLMap } from 'maplibre-gl'
+import type { IntroFacts, IntroStage } from './components/intro/CinematicIntro'
+// the intro (and GSAP) only download when the intro actually plays
+const CinematicIntro = lazy(() => import('./components/intro/CinematicIntro').then((m) => ({ default: m.CinematicIntro })))
 import { GOOD_TRIP_MIN, accessFromSites, networkStats, type NetworkStats } from './transit/accessibility'
 import { interventionById } from './simulation/interventions'
 import { runDemoSimulation } from './simulation/simulate'
 import { MapView, type CameraCommand, type SiteLink } from './map/MapView'
 import { TopBar, Logo } from './components/TopBar'
 import { Sidebar } from './components/Sidebar'
-import { FindingBanner, HoverTooltip, LayerBadge, Legend, ResetButton } from './components/MapOverlays'
+import { FindingBanner, HoverTooltip, LayerBadge, Legend, NetworkToggle, ResetButton, ViewToggle } from './components/MapOverlays'
 import { Inspector } from './components/Inspector'
 import { WhatIfPanel, type WhatIfSettings } from './components/WhatIfPanel'
 import { DemoCaptionBar, DemoOverlay } from './components/DemoOverlays'
 import { useLiveDemo, type DemoUI, type Overlay, type Panel } from './demo/useLiveDemo'
 import { areaName, siteShort } from './format'
-import type { Map as MLMap } from 'maplibre-gl'
 import { addDays, loadDigWorld } from './digonce/data'
 import type { DigWorld, Permit, Road } from './digonce/data'
 import { sameRoadStretch } from './digonce/logic'
@@ -43,7 +46,8 @@ export default function App() {
   const [loadError, setLoadError] = useState<string | null>(null)
   const [dig, setDig] = useState<DigWorld | null>(null)
   const [digReady, setDigReady] = useState(false)
-  const [intro, setIntro] = useState(() => !(location.hash === '#app' || sessionStorage.getItem('ib-intro-seen')))
+  // Vedansh's cinematic intro opens the app; the 3D bill story plays on request (STORY button or #story)
+  const [intro, setIntro] = useState(() => location.hash === '#story')
   useEffect(() => {
     loadData().then(setData).catch((e) => setLoadError(String(e?.message ?? e)))
     loadDigWorld().then(setDig).catch((e) => console.warn('[dig once] detail files unavailable:', e)).finally(() => setDigReady(true))
@@ -93,6 +97,8 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
     selected: null,
     panel: 'why',
     whatIf: { interventionId: 'night-bus', param: 30, scope: 'hex', preview: true },
+    net: { rail: true, bus: false },
+    view3d: false,
   })
   const [camera, setCamera] = useState<CameraCommand>({ kind: 'fit', nonce: 0 })
   const [highlightWard, setHighlightWard] = useState<WardCode | null>(null)
@@ -152,8 +158,21 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
   }, [dig, data.dig, merged, selCluster, selPermit])
   const cluster = dig?.clusters.find((c) => c.id === selCluster) ?? null
 
-  const moveCamera = useCallback((kind: CameraCommand['kind'], target?: string) =>
-    setCamera((c) => ({ kind, target, nonce: c.nonce + 1 })), [])
+  // 'fit' keeps the 3D tilt when the 3D view is on
+  const view3dRef = useRef(false)
+  const moveCamera = useCallback((kind: CameraCommand['kind'], target?: string, opts?: Partial<CameraCommand>) =>
+    setCamera((c) => ({
+      kind, target,
+      ...(kind === 'fit' && view3dRef.current ? { pitch: 50, bearing: -15 } : {}),
+      ...opts,
+      nonce: c.nonce + 1,
+    })), [])
+  const [mapInst, setMapInst] = useState<MLMap | null>(null)
+  const [introExtrude, setIntroExtrude] = useState<Record<string, number> | null>(null)
+  const [introOpen, setIntroOpen] = useState(() => {
+    if (location.hash === '#dig' || location.hash === '#story' || location.hash === '#app') return false
+    try { return sessionStorage.getItem('ib-intro-done') !== '1' } catch { return true }
+  })
 
   // ---- derived ------------------------------------------------------------
   const stats = useMemo(() => {
@@ -220,6 +239,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
       hexCount: Object.keys(data.hexIndex).length,
       siteCount: stats['1100']?.sites ?? data.jobSites.length,
       areaList: wardAreas.join(', '),
+      hasNetwork: Boolean(data.network),
     }
   }, [data, stats, wardAreas])
 
@@ -233,8 +253,74 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
     overlay: setOverlay,
   }, facts)
 
-  const layerFile = ui.layer === 'combined' ? data.combined : data[ui.layer]
+  const layerFile = ui.layer === 'combined' ? data.combined : ui.layer === 'types' ? data.typologies?.hexes ?? null : data[ui.layer]
   const layerHexCount = Object.keys(layerFile ?? data.hexIndex).length
+
+  // ---- 3D view + intro -----------------------------------------------------------
+  view3dRef.current = ui.view3d
+  const extrude = useMemo(() => {
+    if (introExtrude) return introExtrude
+    if (digOn) return null // dig-once mode draws its own 3D columns
+    return ui.view3d ? heightsFor(data, ui.layer, ui.time, overrides) : null
+  }, [introExtrude, digOn, ui.view3d, ui.layer, ui.time, data, overrides])
+  const prev3d = useRef(ui.view3d)
+  useEffect(() => {
+    if (prev3d.current === ui.view3d) return
+    prev3d.current = ui.view3d
+    moveCamera('tilt', undefined, ui.view3d ? { pitch: 50, bearing: -15, duration: 1400 } : { pitch: 0, bearing: 0, duration: 1000 })
+  }, [ui.view3d, moveCamera])
+
+  const introFacts = useMemo<IntroFacts>(() => {
+    const ids = Object.keys(data.hexIndex)
+    const money: Record<string, number> = {}, dig: Record<string, number> = {}, time: Record<string, number> = {}
+    const taxes: number[] = []
+    for (const h of ids) {
+      const f = data.fiscal?.[h]; const d = data.dig?.[h]
+      if (f?.score != null) money[h] = f.score / 100
+      if (d?.score != null) dig[h] = d.score / 100
+      const tax = (f?.metrics as Record<string, unknown> | undefined)?.tax_inr_per_lane_km
+      if (typeof tax === 'number' && tax > 0) taxes.push(tax)
+    }
+    Object.assign(time, Object.fromEntries(Object.entries(heightsFor(data, 'transit', '0030')).filter(([h, v]) => v > 0 || data.transit?.[h])))
+    taxes.sort((a, b) => a - b)
+    // 90th vs 10th percentile, so one odd hexagon can't inflate the spread
+    const p = (q: number) => taxes[Math.min(taxes.length - 1, Math.floor(q * taxes.length))]
+    return {
+      hexes: ids.length,
+      wards: data.wards?.features.length ?? 0,
+      sites: stats['1100']?.sites ?? data.jobSites.length,
+      nightPct: stats['0030']?.unreachablePct ?? null,
+      moneyHexes: Object.keys(money).length,
+      moneySpread: taxes.length > 10 ? Math.round(p(0.9) / p(0.1)) : null,
+      digPlaceholder: Boolean(data.status.find((s) => s.key === 'dig')?.stub),
+      money, dig, time,
+    }
+  }, [data, stats])
+
+  const onIntroStage = useCallback((s: IntroStage) => {
+    if (s === 'reveal-map') {
+      setUI({ layer: 'transit', time: '0030', selected: null, panel: 'why', view3d: false })
+      setHighlightWard(null)
+    } else if (s === 'tilt') {
+      setIntroExtrude(heightsFor(data, 'transit', '0030'))
+      moveCamera('tilt', undefined, { pitch: 58, bearing: -20, duration: 3600 })
+    } else {
+      setIntroExtrude(null)
+      moveCamera('fit', undefined, { pitch: 0, bearing: 0, duration: 1600 })
+    }
+  }, [data, setUI, moveCamera])
+  const onIntroDone = useCallback(() => {
+    setIntroOpen(false)
+    try { sessionStorage.setItem('ib-intro-done', '1') } catch { /* private mode: fine */ }
+  }, [])
+  const replayIntro = useCallback(() => {
+    if (demo.running) demo.exit()
+    setUI({ layer: 'combined', selected: null, panel: 'why', view3d: false })
+    setIntroExtrude(null)
+    moveCamera('fit', undefined, { pitch: 0, bearing: 0, duration: 0 })
+    setIntroOpen(true)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [setUI, moveCamera])
 
   const onSelect = useCallback((h3: string | null) => {
     if (demo.running) return
@@ -248,7 +334,8 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
       <TopBar
         wards={wardCodes}
         layer={ui.layer} time={ui.time} status={data.status} basemapOnline={basemapOnline}
-        demoRunning={demo.running} onStartDemo={demo.start} onExitDemo={demo.exit} onIntro={onIntro}
+        demoRunning={demo.running} onStartDemo={demo.start} onExitDemo={demo.exit}
+        onReplayIntro={replayIntro} onStory={onIntro}
       />
       <div className="flex min-h-0 flex-1">
         <Sidebar
@@ -261,8 +348,9 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
         <main className="relative min-w-0 flex-1 overflow-hidden bg-bg">
           <MapView
             data={data} colors={colors} selected={ui.selected} highlightWard={highlightWard}
-            camera={camera} links={links} dimmed={dimmed}
-            onHover={setHover} onSelect={onSelect} onBasemap={setBasemapOnline} onMap={setMap}
+            camera={camera} links={links} dimmed={dimmed} network={ui.net} time={ui.time}
+            extrude={extrude} onReady={(m) => { setMapInst(m); setMap(m) }}
+            onHover={setHover} onSelect={onSelect} onBasemap={setBasemapOnline}
           />
           {dig && (
             <DigMapLayers
@@ -275,8 +363,10 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
           {ui.layer === 'transit'
             ? <FindingBanner data={data} time={ui.time} stats={stats[ui.time]} emphasis={emphasis} />
             : <LayerBadge layer={ui.layer} data={data} />}
-          {digOn ? <DigLegend checking={extra === 'check'} monsoon={digDate > dig!.summary.cutoff} /> : <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} hexCount={layerHexCount} siteCount={stats['1100']?.sites ?? data.jobSites.length} />}
+          {digOn ? <DigLegend checking={extra === 'check'} monsoon={digDate > dig!.summary.cutoff} /> : <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} hexCount={layerHexCount} siteCount={stats['1100']?.sites ?? data.jobSites.length} network={data.network ? ui.net : null} data={data} />}
           <ResetButton onClick={() => { setHighlightWard(null); setSelCluster(null); setSelPermit(null); moveCamera('fit') }} />
+          {!digOn && <NetworkToggle available={Boolean(data.network)} value={ui.net} onChange={(net) => setUI({ net })} />}
+          {!digOn && <ViewToggle view3d={ui.view3d} onChange={(view3d) => setUI({ view3d })} />}
           {!demo.running && !digOn && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
           {digOn && dig && <DigTooltip w={dig} hover={digHover} />}
           {digOn && dig && <SeasonTimeline w={dig} date={digDate} setDate={setDigDate} merged={merged} />}
@@ -342,6 +432,11 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
       <DemoOverlay overlay={overlay} wards={wardAreas} />
       {dig && cluster && overlayTool === 'desk' && <MergeDesk w={dig} c={cluster} merged={merged.has(cluster.id)} onApply={() => toggleMerge(cluster.id)} onClose={() => setOverlayTool(null)} />}
       {dig && cluster && overlayTool === 'lab' && <StreetLab w={dig} c={cluster} merged={merged.has(cluster.id)} onMerge={() => toggleMerge(cluster.id)} onClose={() => setOverlayTool(null)} />}
+      {introOpen && (
+        <Suspense fallback={<div className="intro-root intro-backdrop" />}>
+          <CinematicIntro data={data} map={mapInst} facts={introFacts} onStage={onIntroStage} onDone={onIntroDone} />
+        </Suspense>
+      )}
     </div>
   )
 }

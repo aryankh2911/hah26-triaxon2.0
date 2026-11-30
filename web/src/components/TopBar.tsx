@@ -1,4 +1,4 @@
-import { Clock, Layers, Play, Square } from 'lucide-react'
+import { Box, Clock, Film, Layers, Play, Square } from 'lucide-react'
 import type { DataStatus, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
 import { layerDef } from '../layers/layers'
@@ -12,14 +12,17 @@ interface Props {
   demoRunning: boolean
   onStartDemo: () => void
   onExitDemo: () => void
-  onIntro?: () => void
+  onReplayIntro: () => void
+  /** the three-layer 3D story (dig once), optional */
+  onStory?: () => void
 }
 
-export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo, onIntro }: Props) {
+export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo, onReplayIntro, onStory }: Props) {
   const def = layerDef(layer)
-  const loaded = status.filter((s) => s.ok).length
+  const required = status.filter((s) => !s.optional)
+  const loaded = required.filter((s) => s.ok).length
   const stubs = status.filter((s) => s.ok && s.stub).length
-  const healthy = loaded === status.length
+  const healthy = loaded === required.length
   return (
     <header className="h-12 shrink-0 flex items-center border-b border-line bg-panel/95 px-4 gap-5 relative z-20">
       <div className="flex items-center gap-3 min-w-0">
@@ -52,16 +55,27 @@ export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning,
       <Field label="System" align="right">
         <span className="flex items-center gap-1.5 text-[11px] text-ink-2">
           <span className={`h-1.5 w-1.5 rounded-full ${healthy ? 'bg-good' : 'bg-warn'}`} />
-          <span className="num">{loaded}/{status.length} feeds</span>
+          <span className="num">{loaded}/{required.length} feeds</span>
           {stubs > 0 && <span className="text-warn">· {stubs} placeholder</span>}
           {basemapOnline === false && <span className="text-ink-3">· offline basemap</span>}
         </span>
       </Field>
       <Divider />
 
-      {onIntro && !demoRunning && (
-        <button onClick={onIntro} className="rounded-sm border border-line px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.14em] text-ink-2 hover:border-ink-3 hover:text-ink transition-colors">
-          INTRO
+      <button
+        onClick={onReplayIntro}
+        title="Replay the introduction"
+        className="flex items-center gap-1.5 rounded-sm border border-line px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.12em] text-ink-2 hover:text-ink hover:border-ink-3 transition-colors"
+      >
+        <Film size={11} /> INTRO
+      </button>
+      {onStory && !demoRunning && (
+        <button
+          onClick={onStory}
+          title="The bill in 3D: money, digging and the night commute"
+          className="flex items-center gap-1.5 rounded-sm border border-line px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.12em] text-ink-2 hover:text-ink hover:border-ink-3 transition-colors"
+        >
+          <Box size={11} /> 3D STORY
         </button>
       )}
       {demoRunning ? (
@@ -71,6 +85,7 @@ export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning,
             DEMO IN PROGRESS
           </span>
           <button
+            data-demo-control
             onClick={onExitDemo}
             className="flex items-center gap-1.5 rounded-sm border border-line bg-panel-2 px-3 py-1.5 text-[11px] font-semibold tracking-[0.12em] text-ink hover:border-ink-3 transition-colors"
           >
