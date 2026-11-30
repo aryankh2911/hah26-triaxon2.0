@@ -1,0 +1,319 @@
+{
+ "generated_by": "Claude (Anthropic), written in an assisted coding session from the facts below",
+ "generated": "2026-11-30",
+ "method": "Written only from each ward's facts (included below); every number checked against them.",
+ "wards": {
+  "K/E": {
+   "area": "K-East (Andheri E)",
+   "briefing": [
+    "Most of Andheri East stays connected at night: 31 of its 34 hexagons are typed 'connected round the clock'. Even so, 32% of night trips to the 29 job sites have no transit within 3 hours, and only 1 of its 22 stations has a train between 00:00 and 01:00. Buses carry the night: 206 of 523 bus segments still run at 00:30.",
+    "Money: its hexagons sit near the middle of the fiscal range (median score 49), earning about 1.1 times the study-area median in property tax per lane-km of road. Roadworks data is still a placeholder. A sensible first check is which night bus routes serve the 3 hexagons typed 'fine by day, stranded at night'."
+   ],
+   "facts": {
+    "ward": "K/E",
+    "area": "K-East (Andheri E)",
+    "hexes": 34,
+    "served_hexes": 34,
+    "no_stop_hexes": 0,
+    "night_unreachable_pct": 32,
+    "early_unreachable_trips": 0,
+    "fully_stranded_hexes": 0,
+    "main_type": "Connected round the clock",
+    "main_type_hexes": 31,
+    "type_counts": {
+     "Connected round the clock": 31,
+     "Fine by day, stranded at night": 3
+    },
+    "bus_segments_served_1100": 523,
+    "bus_segments_served_0030": 206,
+    "bus_night_share_pct": 39,
+    "stations": 22,
+    "stations_with_train_0030": 1,
+    "money_hexes": 34,
+    "money_median_score": 49,
+    "money_tax_vs_median_median": 1.1,
+    "population": 861760,
+    "disruption_data": "placeholder",
+    "job_sites_total": 29
+   }
+  },
+  "H/E": {
+   "area": "H-East (Bandra E / Santacruz E)",
+   "briefing": [
+    "Bandra East and Santacruz East are the least stranded ward in the study: all 20 hexagons are 'connected round the clock' and only 15% of night trips to the 29 job sites lack transit within 3 hours. Night service is thinner than it looks, though: 1 of 7 stations has a train between 00:00 and 01:00, and 82 of 220 bus segments run at 00:30.",
+    "Money: this ward pays its way most comfortably (median fiscal score 30), raising about 1.53 times the study-area median in property tax per lane-km. Roadworks data is still a placeholder. With transit and money both relatively strong, this ward is the natural comparison point for the others rather than a priority."
+   ],
+   "facts": {
+    "ward": "H/E",
+    "area": "H-East (Bandra E / Santacruz E)",
+    "hexes": 20,
+    "served_hexes": 20,
+    "no_stop_hexes": 0,
+    "night_unreachable_pct": 15,
+    "early_unreachable_trips": 0,
+    "fully_stranded_hexes": 0,
+    "main_type": "Connected round the clock",
+    "main_type_hexes": 20,
+    "type_counts": {
+     "Connected round the clock": 20
+    },
+    "bus_segments_served_1100": 220,
+    "bus_segments_served_0030": 82,
+    "bus_night_share_pct": 37,
+    "stations": 7,
+    "stations_with_train_0030": 1,
+    "money_hexes": 20,
+    "money_median_score": 30,
+    "money_tax_vs_median_median": 1.53,
+    "population": 582856,
+    "disruption_data": "placeholder",
+    "job_sites_total": 29
+   }
+  },
+  "L": {
+   "area": "L (Kurla)",
+   "briefing": [
+    "Kurla keeps much of its network after midnight: 24 of its 25 hexagons are 'connected round the clock', 3 of its 5 stations have a train between 00:00 and 01:00, and 18% of night trips to the 29 job sites have no transit within 3 hours. 137 of 277 bus segments still run at 00:30.",
+    "Money is the hidden cost here. Kurla's hexagons have the weakest fiscal position of the three original wards (median score 76), raising about 0.65 times the study-area median in property tax per lane-km. Roadworks data is still a placeholder. The question for officials is how its roads are paid for, not how residents get to work."
+   ],
+   "facts": {
+    "ward": "L",
+    "area": "L (Kurla)",
+    "hexes": 25,
+    "served_hexes": 25,
+    "no_stop_hexes": 0,
+    "night_unreachable_pct": 18,
+    "early_unreachable_trips": 0,
+    "fully_stranded_hexes": 0,
+    "main_type": "Connected round the clock",
+    "main_type_hexes": 24,
+    "type_counts": {
+     "Connected round the clock": 24,
+     "Fine by day, stranded at night": 1
+    },
+    "bus_segments_served_1100": 277,
+    "bus_segments_served_0030": 137,
+    "bus_night_share_pct": 49,
+    "stations": 5,
+    "stations_with_train_0030": 3,
+    "money_hexes": 25,
+    "money_median_score": 76,
+    "money_tax_vs_median_median": 0.65,
+    "population": 943702,
+    "disruption_data": "placeholder",
+    "job_sites_total": 29
+   }
+  },
+  "M/E": {
+   "area": "M-East (Govandi / Mankhurd)",
+   "briefing": [
+    "Govandi and Mankhurd lose most of their links at night: 68% of night trips to the 29 job sites have no transit within 3 hours, and in 8 hexagons none of the job sites can be reached after midnight. Only 2 of its 5 stations have a train between 00:00 and 01:00, and 98 of 218 bus segments run at 00:30.",
+    "The ward is split between 'fine by day, stranded at night' (19 hexagons) and 'far from jobs, dark at night' (15). Money, population and roadworks data have not been collected for this ward yet, so its full hidden bill is unknown. The 8 fully stranded hexagons are the place to start checking night bus coverage on the ground."
+   ],
+   "facts": {
+    "ward": "M/E",
+    "area": "M-East (Govandi / Mankhurd)",
+    "hexes": 47,
+    "served_hexes": 42,
+    "no_stop_hexes": 5,
+    "night_unreachable_pct": 68,
+    "early_unreachable_trips": 0,
+    "fully_stranded_hexes": 8,
+    "main_type": "Fine by day, stranded at night",
+    "main_type_hexes": 19,
+    "type_counts": {
+     "Fine by day, stranded at night": 19,
+     "Far from jobs, dark at night": 15,
+     "Slow mornings, cut off at night": 6,
+     "Connected round the clock": 2
+    },
+    "bus_segments_served_1100": 218,
+    "bus_segments_served_0030": 98,
+    "bus_night_share_pct": 45,
+    "stations": 5,
+    "stations_with_train_0030": 2,
+    "money_hexes": 0,
+    "money_median_score": null,
+    "money_tax_vs_median_median": null,
+    "population": null,
+    "disruption_data": "none",
+    "job_sites_total": 29
+   }
+  },
+  "S": {
+   "area": "S (Bhandup / Kanjurmarg)",
+   "briefing": [
+    "Bhandup and Kanjurmarg are better served at night than the other new wards: all 4 stations have a train between 00:00 and 01:00 and 227 of 402 bus segments run at 00:30. Still, 63% of night trips to the 29 job sites have no transit within 3 hours, and 2 hexagons are cut off from every job site after midnight.",
+    "Most of the ward (26 hexagons) is 'fine by day, stranded at night'; 8 are 'connected round the clock' and 8 have 'slow mornings, cut off at night'. Money, population and roadworks data are not yet available here. Because it borders Andheri East and Kurla, it is the easiest ward to compare directly with the original study area."
+   ],
+   "facts": {
+    "ward": "S",
+    "area": "S (Bhandup / Kanjurmarg)",
+    "hexes": 46,
+    "served_hexes": 43,
+    "no_stop_hexes": 3,
+    "night_unreachable_pct": 63,
+    "early_unreachable_trips": 0,
+    "fully_stranded_hexes": 2,
+    "main_type": "Fine by day, stranded at night",
+    "main_type_hexes": 26,
+    "type_counts": {
+     "Fine by day, stranded at night": 26,
+     "Slow mornings, cut off at night": 8,
+     "Connected round the clock": 8,
+     "Far from jobs, dark at night": 1
+    },
+    "bus_segments_served_1100": 402,
+    "bus_segments_served_0030": 227,
+    "bus_night_share_pct": 56,
+    "stations": 4,
+    "stations_with_train_0030": 4,
+    "money_hexes": 0,
+    "money_median_score": null,
+    "money_tax_vs_median_median": null,
+    "population": null,
+    "disruption_data": "none",
+    "job_sites_total": 29
+   }
+  },
+  "P/N": {
+   "area": "P-North (Malad / Malvani)",
+   "briefing": [
+    "Malad and Malvani are among the hardest-hit wards at night: 82% of night trips to the 29 job sites have no transit within 3 hours, and 18 hexagons cannot reach any job site after midnight, the most of any ward studied. Only 1 of its 5 stations has a train between 00:00 and 01:00, although 192 of 375 bus segments run at 00:30.",
+    "The ward's largest group is 'far from jobs, dark at night' (29 hexagons). 12 hexagons have no stop within 1.2 km at all; some are creek and coast, but the Madh and Marve villages may reflect missing stops in the bus data and need checking. Money, population and roadworks data are not yet available here."
+   ],
+   "facts": {
+    "ward": "P/N",
+    "area": "P-North (Malad / Malvani)",
+    "hexes": 67,
+    "served_hexes": 55,
+    "no_stop_hexes": 12,
+    "night_unreachable_pct": 82,
+    "early_unreachable_trips": 0,
+    "fully_stranded_hexes": 18,
+    "main_type": "Far from jobs, dark at night",
+    "main_type_hexes": 29,
+    "type_counts": {
+     "Far from jobs, dark at night": 29,
+     "Fine by day, stranded at night": 25,
+     "Connected round the clock": 1
+    },
+    "bus_segments_served_1100": 375,
+    "bus_segments_served_0030": 192,
+    "bus_night_share_pct": 51,
+    "stations": 5,
+    "stations_with_train_0030": 1,
+    "money_hexes": 0,
+    "money_median_score": null,
+    "money_tax_vs_median_median": null,
+    "population": null,
+    "disruption_data": "none",
+    "job_sites_total": 29
+   }
+  },
+  "R/S": {
+   "area": "R-South (Kandivali / Charkop)",
+   "briefing": [
+    "Kandivali and Charkop strand 82% of night trips to the 29 job sites, and in 4 hexagons no job site is reachable after midnight. Only 1 of its 5 stations has a train between 00:00 and 01:00; 123 of 282 bus segments run at 00:30.",
+    "Most of the ward (19 hexagons) is 'fine by day, stranded at night', with 6 'far from jobs, dark at night'. Money, population and roadworks data are not yet available here, so this summary covers people's time only."
+   ],
+   "facts": {
+    "ward": "R/S",
+    "area": "R-South (Kandivali / Charkop)",
+    "hexes": 28,
+    "served_hexes": 25,
+    "no_stop_hexes": 3,
+    "night_unreachable_pct": 82,
+    "early_unreachable_trips": 0,
+    "fully_stranded_hexes": 4,
+    "main_type": "Fine by day, stranded at night",
+    "main_type_hexes": 19,
+    "type_counts": {
+     "Fine by day, stranded at night": 19,
+     "Far from jobs, dark at night": 6
+    },
+    "bus_segments_served_1100": 282,
+    "bus_segments_served_0030": 123,
+    "bus_night_share_pct": 44,
+    "stations": 5,
+    "stations_with_train_0030": 1,
+    "money_hexes": 0,
+    "money_median_score": null,
+    "money_tax_vs_median_median": null,
+    "population": null,
+    "disruption_data": "none",
+    "job_sites_total": 29
+   }
+  },
+  "R/C": {
+   "area": "R-Central (Borivali)",
+   "briefing": [
+    "Borivali has the highest share of stranded night trips in the study: 85% of trips to the 29 job sites have no transit within 3 hours. Only 1 of its 7 stations has a train between 00:00 and 01:00, and just 116 of 340 bus segments run at 00:30, the smallest night share of any ward.",
+    "38 of its 72 hexagons have no stop within 1.2 km, mostly national park, so the figures cover the 34 hexagons where people can reach transit. Of those, 22 are 'fine by day, stranded at night'. Money, population and roadworks data are not yet available here."
+   ],
+   "facts": {
+    "ward": "R/C",
+    "area": "R-Central (Borivali)",
+    "hexes": 72,
+    "served_hexes": 34,
+    "no_stop_hexes": 38,
+    "night_unreachable_pct": 85,
+    "early_unreachable_trips": 1,
+    "fully_stranded_hexes": 2,
+    "main_type": "Fine by day, stranded at night",
+    "main_type_hexes": 22,
+    "type_counts": {
+     "Fine by day, stranded at night": 22,
+     "Far from jobs, dark at night": 10,
+     "Slow mornings, cut off at night": 2
+    },
+    "bus_segments_served_1100": 340,
+    "bus_segments_served_0030": 116,
+    "bus_night_share_pct": 34,
+    "stations": 7,
+    "stations_with_train_0030": 1,
+    "money_hexes": 0,
+    "money_median_score": null,
+    "money_tax_vs_median_median": null,
+    "population": null,
+    "disruption_data": "none",
+    "job_sites_total": 29
+   }
+  },
+  "T": {
+   "area": "T (Mulund)",
+   "briefing": [
+    "Mulund strands 84% of night trips to the 29 job sites, and 7 hexagons cannot reach any job site after midnight. Its 1 station in the data does have a train between 00:00 and 01:00, and 153 of 317 bus segments run at 00:30.",
+    "26 of its 62 hexagons have no stop within 1.2 km, largely national park. Among the 36 served hexagons, 16 are 'fine by day, stranded at night', 10 have 'slow mornings, cut off at night' and 10 are 'far from jobs, dark at night'. Money, population and roadworks data are not yet available here."
+   ],
+   "facts": {
+    "ward": "T",
+    "area": "T (Mulund)",
+    "hexes": 62,
+    "served_hexes": 36,
+    "no_stop_hexes": 26,
+    "night_unreachable_pct": 84,
+    "early_unreachable_trips": 1,
+    "fully_stranded_hexes": 7,
+    "main_type": "Fine by day, stranded at night",
+    "main_type_hexes": 16,
+    "type_counts": {
+     "Fine by day, stranded at night": 16,
+     "Slow mornings, cut off at night": 10,
+     "Far from jobs, dark at night": 10
+    },
+    "bus_segments_served_1100": 317,
+    "bus_segments_served_0030": 153,
+    "bus_night_share_pct": 48,
+    "stations": 1,
+    "stations_with_train_0030": 1,
+    "money_hexes": 0,
+    "money_median_score": null,
+    "money_tax_vs_median_median": null,
+    "population": null,
+    "disruption_data": "none",
+    "job_sites_total": 29
+   }
+  }
+ }
+}
