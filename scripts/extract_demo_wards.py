@@ -19,6 +19,10 @@ DEMO_WARDS = {
     "M/E": "M-East (Govandi / Mankhurd)",
     "S": "S (Bhandup / Kanjurmarg)",
     "P/N": "P-North (Malad / Malvani)",
+    # Second round: also strong night gaps; large parts of T and R/C are Sanjay Gandhi National Park.
+    "T": "T (Mulund)",
+    "R/S": "R-South (Kandivali / Charkop)",
+    "R/C": "R-Central (Borivali)",
 }
 OUT = Path(__file__).resolve().parents[1] / "data" / "ref" / "demo_wards.geojson"
 

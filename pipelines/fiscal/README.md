@@ -78,6 +78,29 @@ python report_cards.py           # → reports/ward_*.md (one-page brief per war
   original wards could borrow a neighbour's rate, e.g. Kurla buildings near BKC priced at BKC's ₹2.9 L/m²). Ward totals
   still match BMC exactly.
 
+## Nine wards (T, R/S, R/C added; same ward list as transit PR #16)
+- Grid: **401 hexes**, 6.48 M people. Added Mulund (T, 62), Kandivali / Charkop (R/S, 28), Borivali (R/C, 72), from
+  Census 2011 (slum shares 25%, 60%, 31%). OSM can be fetched from a mirror: `fetch_osm.py --overpass <url>`.
+- **Calibration for unpublished wards (M/E, P/N, T, R/S, R/C) changed.** Averaging the published wards' factors
+  over-assigned tax: our three western wards came to ₹1,142 cr of the ₹1,951 cr western remainder, leaving too little for
+  Andheri W and Bandra W, which are among BMC's top wards. Each unpublished ward now gets the **zone remainder × its share of
+  the zone's unpublished non-slum population** (Census 2011), so zone totals match BMC's FY25 figures exactly.
+
+  | Ward | Zone-factor method | Remainder by non-slum population (used) |
+  |---|---|---|
+  | M/E | ₹198 cr | **₹77 cr** |
+  | P/N | ₹369 cr | **₹223 cr** |
+  | R/S | ₹358 cr | **₹265 cr** |
+  | R/C | ₹414 cr | **₹372 cr** |
+  | T | ₹157 cr | **₹161 cr** |
+
+  Both are estimates. The remainder split assumes equal tax per formal resident across the zone's unpublished wards; richer
+  ones (H/W, K/W, N, M/W) likely pay more, so our wards may still be on the high side.
+- **`low_data`:** 175 of 401 hexes (much of Mulund and Borivali is Sanjay Gandhi National Park).
+- **Earlier hexes:** M/E and P/N values move because of the calibration change. The original three wards move ≤5% in a few
+  hexes (fresher OSM data and border roads). Malad hex populations shift by a median of 0.2% (max ±6%) as two hexes gained
+  floor area; the ward total is unchanged.
+
 ## Findings (calibrated, still estimates)
 - L ward (Kurla) earns least per lane-km: median score 76 vs 48 (K/E) and 27 (H/E).
 - Kurla collects only 0.41× of what its property values imply (K/E 0.54×, H/E 0.69×).

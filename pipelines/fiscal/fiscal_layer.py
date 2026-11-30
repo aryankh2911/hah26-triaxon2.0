@@ -180,10 +180,18 @@ def main():
             df.loc[m, ["calibrated", "calibration"]] = [True, "ward collection"]
         elif factors:
             zone = getattr(C, "WARD_ZONE", {}).get(ward)
-            same = [f for w, f in factors.items() if zone and C.WARD_ZONE.get(w) == zone]
-            factor = float(np.mean(same or list(factors.values())))
-            df.loc[m, "tax_inr"] *= factor
-            df.loc[m, ["calibrated", "calibration"]] = [True, f"inferred from {zone or 'other'} wards"]
+            shares = getattr(C, "ZONE_UNPUBLISHED_NON_SLUM", {}).get(zone, {})
+            if ward in shares and modelled.get(ward, 0) > 0:
+                # zone remainder × this ward's share of the zone's unpublished non-slum population
+                members = [w for w, z in C.WARD_ZONE.items() if z == zone]
+                remainder = C.ZONE_TOTAL_CR[zone] - sum(C.WARD_TAX_COLLECTION_CR.get(w) or 0 for w in members)
+                target_cr = remainder * shares[ward] / sum(shares.values())
+                df.loc[m, "tax_inr"] *= target_cr * 1e7 / modelled[ward]
+                df.loc[m, ["calibrated", "calibration"]] = [True, f"{zone} remainder share (non-slum population)"]
+            else:
+                same = [f for w, f in factors.items() if zone and C.WARD_ZONE.get(w) == zone]
+                df.loc[m, "tax_inr"] *= float(np.mean(same or list(factors.values())))
+                df.loc[m, ["calibrated", "calibration"]] = [True, f"inferred from {zone or 'other'} wards"]
     if factors and getattr(C, "ZONE_TOTAL_CR", None):
         ward_cr = df.groupby("ward").tax_inr.sum() / 1e7
         for zone, total in C.ZONE_TOTAL_CR.items():

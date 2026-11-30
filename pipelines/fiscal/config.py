@@ -79,22 +79,36 @@ SMALL_FOOTPRINT_INFORMAL_M2 = 40
 WARD_POPULATION = {"K/E": 861_762, "H/E": 582_857, "L": 943_703,
                    # Expansion wards: Census 2011 totals (MCGM Census FAQ PDF). The MCGM civic-demographics
                    # table used above was not available for these wards; unify the source in a later PR.
-                   "S": 743_783, "M/E": 807_720, "P/N": 941_366}
+                   "S": 743_783, "M/E": 807_720, "P/N": 941_366,
+                   "T": 341_463, "R/S": 691_229, "R/C": 562_162}
 WARD_SLUM_SHARE = {"K/E": 572_818 / 823_885, "H/E": 388_923 / 557_239,
                    # Census 2011 (MCGM Census FAQ): 758,108 slum of 902,225. Replaces the earlier inferred ~70%.
                    "L": 758_108 / 902_225,
-                   "S": 408_442 / 743_783, "M/E": 685_994 / 807_720, "P/N": 708_247 / 941_366}
+                   "S": 408_442 / 743_783, "M/E": 685_994 / 807_720, "P/N": 708_247 / 941_366,
+                   "T": 85_560 / 341_463, "R/S": 414_395 / 691_229, "R/C": 172_849 / 562_162}
 POPULATION_SOURCE = ("MCGM civic demographics (ward totals) + Census 2011 slum shares, spread by "
                      "informal vs formal residential floor area")
 
 WARD_TAX_COLLECTION_CR = {"K/E": 568.56, "H/E": 526.64, "L": 260.62,
                           "S": 330.80,    # published FY2024-25
                           "M/E": None,    # not published: inferred from the eastern-zone wards (L, S)
-                          "P/N": None}    # not published: inferred from the western-zone wards (K/E, H/E)
+                          "P/N": None,    # not published: inferred from the western-zone wards (K/E, H/E)
+                          "T": None,      # not published: inferred from the eastern zone
+                          "R/S": None,    # not published: inferred from the western zone
+                          "R/C": None}    # not published: inferred from the western zone
 # Calibration zones. A ward without its own figure uses the mean factor of the published wards in its zone,
 # then is checked against BMC's FY2024-25 zone total less the published wards ("remainder").
-WARD_ZONE = {"K/E": "western", "H/E": "western", "P/N": "western", "L": "eastern", "S": "eastern", "M/E": "eastern"}
+WARD_ZONE = {"K/E": "western", "H/E": "western", "P/N": "western", "R/S": "western", "R/C": "western",
+             "L": "eastern", "S": "eastern", "M/E": "eastern", "T": "eastern"}
 ZONE_TOTAL_CR = {"western": 6198.05 - 1933.26 - 1218.79, "eastern": 1218.79}  # city − island − eastern
+# Unpublished wards in each zone with their Census 2011 NON-SLUM population (MCGM Census FAQ). A ward without its own
+# figure gets the zone remainder (zone total − published wards) × its share of this non-slum population, since property
+# tax comes almost entirely from formal housing. Richer unpublished wards (H/W, K/W) likely pay more per resident,
+# so these shares are an upper-leaning estimate for our wards.
+ZONE_UNPUBLISHED_NON_SLUM = {
+    "western": {"H/W": 225_029, "K/W": 533_010, "P/S": 232_678, "P/N": 233_119, "R/S": 276_834, "R/C": 389_313, "R/N": 150_217},
+    "eastern": {"M/E": 121_726, "M/W": 246_901, "N": 373_624, "T": 255_903},
+}
 WARD_TAX_SOURCE = ("BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, "
-                   "L ₹260.62 cr, S ₹330.80 cr; M/E and P/N inferred from their zone (taxtmi.com zone totals)")
+                   "L ₹260.62 cr, S ₹330.80 cr; M/E, P/N, T, R/S, R/C inferred from their zone (taxtmi.com zone totals)")
 TAX_SOURCE ="Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
