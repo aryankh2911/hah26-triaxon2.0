@@ -11,7 +11,15 @@ from pathlib import Path
 import geopandas as gpd
 from shapely import force_2d
 
-DEMO_WARDS = {"K/E": "K-East (Andheri E)", "H/E": "H-East (Bandra E / Santacruz E)", "L": "L (Kurla)"}
+DEMO_WARDS = {
+    "K/E": "K-East (Andheri E)",
+    "H/E": "H-East (Bandra E / Santacruz E)",
+    "L": "L (Kurla)",
+    # Expansion (see the feasibility check in PR): strongest night-shift transit gaps among the candidate wards.
+    "M/E": "M-East (Govandi / Mankhurd)",
+    "S": "S (Bhandup / Kanjurmarg)",
+    "P/N": "P-North (Malad / Malvani)",
+}
 OUT = Path(__file__).resolve().parents[1] / "data" / "ref" / "demo_wards.geojson"
 
 g = gpd.read_file(sys.argv[1]).to_crs(4326)

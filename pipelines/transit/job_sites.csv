@@ -19,3 +19,12 @@ Bandra Kurla Complex,office,19.0671,72.8657,osm,large,Bandra Kurla Complex,
 Hiranandani Gardens (Powai),office,19.1184,72.9115,osm,large,Hiranandani Gardens,
 The Leela (Sahar),hotel,19.1066,72.8761,osm,medium,Leela,tourism=hotel
 ITC Maratha (Sahar),hotel,19.1037,72.8668,approx - verify,medium,ITC Maratha,tourism=hotel
+NESCO IT Park (Goregaon E),office,19.1522,72.8549,osm,large,Nesco IT Park,
+Film City (Goregaon E),industrial,19.1583,72.8901,osm,large,Chitranagari,amenity=studio
+Infinity IT Park (Malad E),office,19.1784,72.8807,osm,large,^Infinity Park,
+Shatabdi Hospital (Kandivali),hospital,19.2084,72.8514,osm,medium,^Shatabdi Hospital,building=hospital
+Bhagwati Hospital (Borivali),hospital,19.2405,72.8553,osm,medium,Harilal Bhagwati Municipal,building=hospital
+Kokilaben Hospital (Andheri W),hospital,19.1313,72.8246,osm,large,Kokilaben Dhirubhai Ambani Hospital,amenity=hospital
+Shatabdi Hospital (Govandi),hospital,19.0496,72.9111,osm,medium,^Shatabdi Hospital,amenity=hospital
+Rajawadi Hospital (Ghatkopar),hospital,19.0788,72.9014,osm,medium,^Rajawadi Hospital,amenity=hospital
+APMC Market (Vashi),market,19.0755,73.0118,osm,large,APMC Fruit,amenity=marketplace

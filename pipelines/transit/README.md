@@ -17,20 +17,30 @@ python travel_time.py      # writes data/out/layer_transit.json + data/interim/t
 2. **Network** (`build_network.py`): a Wednesday's services as 2.4M stop-to-stop connections, plus next-morning services before 06:00 shifted +24h so a 00:30 trip sees the first trains.
    Metro L1/L3 come from `frequencies.txt`; **2A, 2B, 7, 9, 7/9 only publish first/last trains, so trips in between use draft headways from `service_bands.csv`**.
 3. **Routing** (`travel_time.py`): Connection Scan Algorithm (earliest arrival), walk ≤ 1.2 km to the first stop and from the last stop, transfer walks ≤ 400 m, 1-min boarding slack, 3-hour cap.
-   For each of 79 H3 hexes → 20 job sites (`job_sites.csv`) at **05:00, 11:00, 00:30**. If there's no transit within 3 h, the trip needs an auto (Mumbai fare + 25% night surcharge).
+   For each of 239 H3 hexes (6 wards) → 29 job sites (`job_sites.csv`) at **05:00, 11:00, 00:30**. If there's no transit within 3 h, the trip needs an auto (Mumbai fare + 25% night surcharge).
+   `metrics.stops_within_walk` counts timetable stops within 1.2 km of the hex centre; **0 means no transit at any hour**
+   (20 hexes: mangroves/creeks in M/E and S, forest by Film City, and the Madh/Marve/Erangal villages in P/N, where
+   BEST does run buses, so the community bus feed is probably missing stops there). Treat these as "check", not as findings.
 4. **Score** (0–100, percentile across hexes; higher = worse):
    0.4 × 5am/11am time ratio + 0.3 × 00:30/11am ratio + 0.3 × share of sites with no transit (5am + 00:30). Unreachable counts as 4×.
 
-## First findings (draft — validate before quoting)
-- **5am is mostly fine**: trains start ~04:00, so 5am trips are ~1.2–1.4× slower than midday and every site is reachable.
-- **00:30 is the real gap**: 27% of hex→site trips have no transit within 3 h.
-- Worst: Andheri East (Marol/SEEPZ hexes): 16 of 20 job sites unreachable at 00:30 (₹100–560 auto instead).
-- Best: Kurla, where Central/Harbour trains run until ~01:00.
+## Findings (draft — validate before quoting)
+Wards: K/E, H/E, L (original) + **M/E (Govandi/Mankhurd), S (Bhandup/Kanjurmarg), P/N (Malad/Malvani)**, chosen after
+screening all 24 wards (night trips to job sites within 10 km with no transit at 00:30: P/N 64%, S 49%, M/E 47% vs
+K/E 22%, H/E 16%, L 10%). Figures below exclude the 20 hexes with no stop within walking distance.
+- **5am is mostly fine**: trains start ~04:00; every site is reachable from every served hex, just slower than midday.
+- **00:30 is the real gap**: 54% of hex→site trips (3,456 of 6,351) have no transit within 3 h.
+- By ward at 00:30: P/N 82%, M/E 68%, S 63%, K/E 32%, L 18%, H/E 15%.
+- Worst: parts of Govandi/Mankhurd (M/E) where none of the 29 job sites can be reached after midnight.
+- Original 3 wards with the original 20 sites are unchanged (27% unreachable; Andheri East 16 of 20). Adding sites
+  and wards changes the **percentile scores** of the original hexes (they now rank better against the new wards).
 - Pitch implication: lead with "the night shift", and use 5am as the "longer commute" angle.
 
 ## Assumptions to verify (all in `config.py` / CSVs)
 - Metro 2A/2B/7/9 headways in `service_bands.csv` (draft).
-- Job-site coordinates marked `approx - verify` in `job_sites.csv`.
+- Job-site coordinates marked `approx - verify` in `job_sites.csv`. The 9 sites added for the new wards (NESCO, Film City,
+  Infinity IT Park, Shatabdi Kandivali/Govandi, Bhagwati Borivali, Kokilaben, Rajawadi, Vashi APMC) are OSM coordinates.
+- Malad (P/N) shows unusually high night bus departures in the community feed (night/midday 0.84 vs ~0.3 elsewhere): check.
 - Auto fare ₹26 min + ₹17.14/km (Feb 2025 revision), +25% midnight–5am; road circuity 1.35; 22 km/h.
 - Bus feed intermediate stop times are interpolated by its publisher.
 
@@ -47,3 +57,4 @@ python travel_time.py      # writes data/out/layer_transit.json + data/interim/t
 - [ ] Verify metro headways and `approx` job-site coordinates
 - [ ] Validate 10–15 trips by hand against m-Indicator / Google Maps; put the table here
 - [ ] Optional: worker population per hex (Kontur) to turn "hexes" into "workers stranded"
+- [ ] Check the 20 `stops_within_walk == 0` hexes against BEST routes (Madh/Marve/Erangal)
