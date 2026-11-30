@@ -13,7 +13,7 @@
    "tax_inr_per_lane_km": 4064360,
    "population": 12450,
    "tax_inr_per_resident": 5903,
-   "tax_per_lane_km_vs_median": 0.68,
+   "tax_per_lane_km_vs_median": 0.69,
    "building_floor_area_m2": 283544,
    "building_coverage": 0.128,
    "low_data": false,
@@ -47,7 +47,7 @@
    "tax_inr_per_lane_km": 70332700,
    "population": 990,
    "tax_inr_per_resident": 31759,
-   "tax_per_lane_km_vs_median": 11.8,
+   "tax_per_lane_km_vs_median": 11.92,
    "building_floor_area_m2": 84734,
    "building_coverage": 0.075,
    "low_data": true,
@@ -62,7 +62,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹703L property tax per lane-km of road it needs, 11.8× the demo-area median",
+   "Earns ≈ ₹703L property tax per lane-km of road it needs, 11.9× the demo-area median",
    "Roads alone cost ≈ 1% of its property tax (0 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
@@ -113,7 +113,7 @@
    "tax_inr_per_lane_km": 6896028,
    "population": 14792,
    "tax_inr_per_resident": 3416,
-   "tax_per_lane_km_vs_median": 1.16,
+   "tax_per_lane_km_vs_median": 1.17,
    "building_floor_area_m2": 272856,
    "building_coverage": 0.131,
    "low_data": false,
@@ -147,7 +147,7 @@
    "tax_inr_per_lane_km": 8993488,
    "population": 31465,
    "tax_inr_per_resident": 3170,
-   "tax_per_lane_km_vs_median": 1.51,
+   "tax_per_lane_km_vs_median": 1.52,
    "building_floor_area_m2": 579134,
    "building_coverage": 0.272,
    "low_data": false,
@@ -181,7 +181,7 @@
    "tax_inr_per_lane_km": 7763735,
    "population": 26394,
    "tax_inr_per_resident": 5070,
-   "tax_per_lane_km_vs_median": 1.3,
+   "tax_per_lane_km_vs_median": 1.32,
    "building_floor_area_m2": 552531,
    "building_coverage": 0.278,
    "low_data": false,
@@ -339,7 +339,7 @@
   ]
  },
  "88608b5431fffff": {
-  "score": 23,
+  "score": 24,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -352,7 +352,7 @@
    "tax_inr_per_lane_km": 9502034,
    "population": 5075,
    "tax_inr_per_resident": 6828,
-   "tax_per_lane_km_vs_median": 1.59,
+   "tax_per_lane_km_vs_median": 1.61,
    "building_floor_area_m2": 123685,
    "building_coverage": 0.061,
    "low_data": false,
@@ -373,7 +373,7 @@
   ]
  },
  "88608b5435fffff": {
-  "score": 81,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -421,7 +421,7 @@
    "tax_inr_per_lane_km": 4346877,
    "population": 18057,
    "tax_inr_per_resident": 5858,
-   "tax_per_lane_km_vs_median": 0.73,
+   "tax_per_lane_km_vs_median": 0.74,
    "building_floor_area_m2": 404278,
    "building_coverage": 0.191,
    "low_data": false,
@@ -455,7 +455,7 @@
    "tax_inr_per_lane_km": 9798406,
    "population": 17518,
    "tax_inr_per_resident": 6765,
-   "tax_per_lane_km_vs_median": 1.64,
+   "tax_per_lane_km_vs_median": 1.66,
    "building_floor_area_m2": 443316,
    "building_coverage": 0.217,
    "low_data": false,
@@ -470,12 +470,12 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹98L property tax per lane-km of road it needs, 1.6× the demo-area median",
+   "Earns ≈ ₹98L property tax per lane-km of road it needs, 1.7× the demo-area median",
    "Roads alone cost ≈ 10% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top"
   ]
  },
  "88608b55cbfffff": {
-  "score": 85,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -488,7 +488,7 @@
    "tax_inr_per_lane_km": 2577841,
    "population": 37894,
    "tax_inr_per_resident": 609,
-   "tax_per_lane_km_vs_median": 0.43,
+   "tax_per_lane_km_vs_median": 0.44,
    "building_floor_area_m2": 555017,
    "building_coverage": 0.283,
    "low_data": false,
@@ -523,7 +523,7 @@
    "tax_inr_per_lane_km": 22605835,
    "population": 3390,
    "tax_inr_per_resident": 9507,
-   "tax_per_lane_km_vs_median": 3.79,
+   "tax_per_lane_km_vs_median": 3.83,
    "building_floor_area_m2": 71420,
    "building_coverage": 0.04,
    "low_data": true,
@@ -557,7 +557,7 @@
    "tax_inr_per_lane_km": 9483491,
    "population": 10540,
    "tax_inr_per_resident": 14381,
-   "tax_per_lane_km_vs_median": 1.59,
+   "tax_per_lane_km_vs_median": 1.61,
    "building_floor_area_m2": 262960,
    "building_coverage": 0.099,
    "low_data": false,
@@ -611,7 +611,7 @@
   ]
  },
  "88608b54e7fffff": {
-  "score": 18,
+  "score": 19,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -624,7 +624,7 @@
    "tax_inr_per_lane_km": 10635189,
    "population": 6407,
    "tax_inr_per_resident": 9423,
-   "tax_per_lane_km_vs_median": 1.79,
+   "tax_per_lane_km_vs_median": 1.8,
    "building_floor_area_m2": 134543,
    "building_coverage": 0.076,
    "low_data": false,
@@ -658,7 +658,7 @@
    "tax_inr_per_lane_km": 4075182,
    "population": 36396,
    "tax_inr_per_resident": 2469,
-   "tax_per_lane_km_vs_median": 0.68,
+   "tax_per_lane_km_vs_median": 0.69,
    "building_floor_area_m2": 630502,
    "building_coverage": 0.363,
    "low_data": false,
@@ -693,7 +693,7 @@
    "tax_inr_per_lane_km": 3771251,
    "population": 18095,
    "tax_inr_per_resident": 2417,
-   "tax_per_lane_km_vs_median": 0.63,
+   "tax_per_lane_km_vs_median": 0.64,
    "building_floor_area_m2": 313903,
    "building_coverage": 0.162,
    "low_data": false,
@@ -728,7 +728,7 @@
    "tax_inr_per_lane_km": 4009422,
    "population": 19017,
    "tax_inr_per_resident": 6274,
-   "tax_per_lane_km_vs_median": 0.67,
+   "tax_per_lane_km_vs_median": 0.68,
    "building_floor_area_m2": 435523,
    "building_coverage": 0.165,
    "low_data": false,
@@ -762,7 +762,7 @@
    "tax_inr_per_lane_km": 62403622,
    "population": 17574,
    "tax_inr_per_resident": 20434,
-   "tax_per_lane_km_vs_median": 10.47,
+   "tax_per_lane_km_vs_median": 10.58,
    "building_floor_area_m2": 434519,
    "building_coverage": 0.195,
    "low_data": false,
@@ -777,7 +777,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹624L property tax per lane-km of road it needs, 10.5× the demo-area median",
+   "Earns ≈ ₹624L property tax per lane-km of road it needs, 10.6× the demo-area median",
    "Roads alone cost ≈ 1% of its property tax (6 lane-km, mostly tertiary); water, sewers and drains come on top",
    "≈35% of floor space is informal housing that pays little or no property tax"
   ]
@@ -796,7 +796,7 @@
    "tax_inr_per_lane_km": 9420424,
    "population": 17378,
    "tax_inr_per_resident": 11193,
-   "tax_per_lane_km_vs_median": 1.58,
+   "tax_per_lane_km_vs_median": 1.6,
    "building_floor_area_m2": 386767,
    "building_coverage": 0.191,
    "low_data": false,
@@ -830,7 +830,7 @@
    "tax_inr_per_lane_km": 9985595,
    "population": 27812,
    "tax_inr_per_resident": 5736,
-   "tax_per_lane_km_vs_median": 1.68,
+   "tax_per_lane_km_vs_median": 1.69,
    "building_floor_area_m2": 664558,
    "building_coverage": 0.289,
    "low_data": false,
@@ -851,7 +851,7 @@
   ]
  },
  "88608b541bfffff": {
-  "score": 80,
+  "score": 81,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -886,7 +886,7 @@
   ]
  },
  "88608b5423fffff": {
-  "score": 37,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -899,7 +899,7 @@
    "tax_inr_per_lane_km": 7448757,
    "population": 16074,
    "tax_inr_per_resident": 6487,
-   "tax_per_lane_km_vs_median": 1.25,
+   "tax_per_lane_km_vs_median": 1.26,
    "building_floor_area_m2": 408725,
    "building_coverage": 0.198,
    "low_data": false,
@@ -933,7 +933,7 @@
    "tax_inr_per_lane_km": 25300649,
    "population": 7530,
    "tax_inr_per_resident": 11007,
-   "tax_per_lane_km_vs_median": 4.25,
+   "tax_per_lane_km_vs_median": 4.29,
    "building_floor_area_m2": 167633,
    "building_coverage": 0.097,
    "low_data": false,
@@ -948,13 +948,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹253L property tax per lane-km of road it needs, 4.2× the demo-area median",
+   "Earns ≈ ₹253L property tax per lane-km of road it needs, 4.3× the demo-area median",
    "Roads alone cost ≈ 2% of its property tax (3 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5427fffff": {
-  "score": 67,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -967,7 +967,7 @@
    "tax_inr_per_lane_km": 4854695,
    "population": 21552,
    "tax_inr_per_resident": 3983,
-   "tax_per_lane_km_vs_median": 0.81,
+   "tax_per_lane_km_vs_median": 0.82,
    "building_floor_area_m2": 441082,
    "building_coverage": 0.223,
    "low_data": false,
@@ -1036,7 +1036,7 @@
    "tax_inr_per_lane_km": 4541788,
    "population": 8927,
    "tax_inr_per_resident": 4651,
-   "tax_per_lane_km_vs_median": 0.76,
+   "tax_per_lane_km_vs_median": 0.77,
    "building_floor_area_m2": 153554,
    "building_coverage": 0.097,
    "low_data": false,
@@ -1070,7 +1070,7 @@
    "tax_inr_per_lane_km": 46065190,
    "population": 11805,
    "tax_inr_per_resident": 8526,
-   "tax_per_lane_km_vs_median": 7.73,
+   "tax_per_lane_km_vs_median": 7.81,
    "building_floor_area_m2": 292520,
    "building_coverage": 0.163,
    "low_data": false,
@@ -1085,13 +1085,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹461L property tax per lane-km of road it needs, 7.7× the demo-area median",
+   "Earns ≈ ₹461L property tax per lane-km of road it needs, 7.8× the demo-area median",
    "Roads alone cost ≈ 1% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5437fffff": {
-  "score": 92,
+  "score": 93,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1126,7 +1126,7 @@
   ]
  },
  "88608b543bfffff": {
-  "score": 65,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1139,7 +1139,7 @@
    "tax_inr_per_lane_km": 4965654,
    "population": 20129,
    "tax_inr_per_resident": 3894,
-   "tax_per_lane_km_vs_median": 0.83,
+   "tax_per_lane_km_vs_median": 0.84,
    "building_floor_area_m2": 385778,
    "building_coverage": 0.211,
    "low_data": false,
@@ -1195,7 +1195,7 @@
   ]
  },
  "88608b55c5fffff": {
-  "score": 78,
+  "score": 77,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1208,7 +1208,7 @@
    "tax_inr_per_lane_km": 3642113,
    "population": 41253,
    "tax_inr_per_resident": 1305,
-   "tax_per_lane_km_vs_median": 0.61,
+   "tax_per_lane_km_vs_median": 0.62,
    "building_floor_area_m2": 658427,
    "building_coverage": 0.386,
    "low_data": false,
@@ -1230,7 +1230,7 @@
   ]
  },
  "88608b55c9fffff": {
-  "score": 60,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1243,7 +1243,7 @@
    "tax_inr_per_lane_km": 5326444,
    "population": 40035,
    "tax_inr_per_resident": 2318,
-   "tax_per_lane_km_vs_median": 0.89,
+   "tax_per_lane_km_vs_median": 0.9,
    "building_floor_area_m2": 723439,
    "building_coverage": 0.392,
    "low_data": false,
@@ -1311,7 +1311,7 @@
    "tax_inr_per_lane_km": 9194053,
    "population": 30008,
    "tax_inr_per_resident": 4579,
-   "tax_per_lane_km_vs_median": 1.54,
+   "tax_per_lane_km_vs_median": 1.56,
    "building_floor_area_m2": 667009,
    "building_coverage": 0.295,
    "low_data": false,
@@ -1326,7 +1326,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹92L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Earns ≈ ₹92L property tax per lane-km of road it needs, 1.6× the demo-area median",
    "Roads alone cost ≈ 13% of its property tax (15 lane-km, mostly primary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -1431,7 +1431,7 @@
   ]
  },
  "88608b54e9fffff": {
-  "score": 21,
+  "score": 22,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1444,7 +1444,7 @@
    "tax_inr_per_lane_km": 9928724,
    "population": 16598,
    "tax_inr_per_resident": 13035,
-   "tax_per_lane_km_vs_median": 1.67,
+   "tax_per_lane_km_vs_median": 1.68,
    "building_floor_area_m2": 396302,
    "building_coverage": 0.175,
    "low_data": false,
@@ -1511,7 +1511,7 @@
    "tax_inr_per_lane_km": 14684625,
    "population": 5318,
    "tax_inr_per_resident": 17490,
-   "tax_per_lane_km_vs_median": 2.46,
+   "tax_per_lane_km_vs_median": 2.49,
    "building_floor_area_m2": 133905,
    "building_coverage": 0.056,
    "low_data": false,
@@ -1572,11 +1572,11 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 37.1,
    "road_upkeep_inr_per_ha": 470525,
-   "tax_yield_inr_per_ha": 234821,
-   "upkeep_to_tax_ratio": 2.0,
-   "tax_inr_per_lane_km": 426796,
+   "tax_yield_inr_per_ha": 239174,
+   "upkeep_to_tax_ratio": 1.97,
+   "tax_inr_per_lane_km": 434709,
    "population": 76427,
-   "tax_inr_per_resident": 207,
+   "tax_inr_per_resident": 211,
    "tax_per_lane_km_vs_median": 0.07,
    "building_floor_area_m2": 393097,
    "building_coverage": 0.383,
@@ -1593,8 +1593,8 @@
   },
   "reasons": [
    "Earns ≈ ₹4L property tax per lane-km of road it needs, 0.1× the demo-area median",
-   "Roads alone cost ≈ 200% of its property tax (37 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹207 property tax per resident a year for 76,427 people, 0.0× the area median",
+   "Roads alone cost ≈ 197% of its property tax (37 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹211 property tax per resident a year for 76,427 people, 0.0× the area median",
    "≈80% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -1607,9 +1607,9 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 19.89,
    "road_upkeep_inr_per_ha": 530675,
-   "tax_yield_inr_per_ha": 10890,
+   "tax_yield_inr_per_ha": 11092,
    "upkeep_to_tax_ratio": 20.0,
-   "tax_inr_per_lane_km": 36940,
+   "tax_inr_per_lane_km": 37625,
    "population": 119,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.01,
@@ -1641,11 +1641,11 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 195309,
+   "tax_yield_inr_per_ha": 198930,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 1023,
-   "tax_inr_per_resident": 12877,
+   "tax_inr_per_resident": 13116,
    "tax_per_lane_km_vs_median": null,
    "building_floor_area_m2": 60323,
    "building_coverage": 0.029,
@@ -1674,11 +1674,11 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 9.4,
    "road_upkeep_inr_per_ha": 101909,
-   "tax_yield_inr_per_ha": 114831,
-   "upkeep_to_tax_ratio": 0.89,
-   "tax_inr_per_lane_km": 823859,
+   "tax_yield_inr_per_ha": 116960,
+   "upkeep_to_tax_ratio": 0.87,
+   "tax_inr_per_lane_km": 839134,
    "population": 31525,
-   "tax_inr_per_resident": 245,
+   "tax_inr_per_resident": 250,
    "tax_per_lane_km_vs_median": 0.14,
    "building_floor_area_m2": 167651,
    "building_coverage": 0.156,
@@ -1695,13 +1695,13 @@
   },
   "reasons": [
    "Earns ≈ ₹8L property tax per lane-km of road it needs, 0.1× the demo-area median",
-   "Roads alone cost ≈ 89% of its property tax (9 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹246 property tax per resident a year for 31,525 people, 0.0× the area median",
+   "Roads alone cost ≈ 87% of its property tax (9 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹250 property tax per resident a year for 31,525 people, 0.0× the area median",
    "≈78% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b56c3fffff": {
-  "score": 37,
+  "score": 36,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1709,12 +1709,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 13.52,
    "road_upkeep_inr_per_ha": 169565,
-   "tax_yield_inr_per_ha": 1492203,
+   "tax_yield_inr_per_ha": 1519870,
    "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 7439724,
+   "tax_inr_per_lane_km": 7577662,
    "population": 18014,
-   "tax_inr_per_resident": 5585,
-   "tax_per_lane_km_vs_median": 1.25,
+   "tax_inr_per_resident": 5689,
+   "tax_per_lane_km_vs_median": 1.28,
    "building_floor_area_m2": 412566,
    "building_coverage": 0.238,
    "low_data": false,
@@ -1729,7 +1729,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹74L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Earns ≈ ₹76L property tax per lane-km of road it needs, 1.3× the demo-area median",
    "Roads alone cost ≈ 11% of its property tax (14 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
@@ -1742,12 +1742,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.17,
    "road_upkeep_inr_per_ha": 1527,
-   "tax_yield_inr_per_ha": 886756,
+   "tax_yield_inr_per_ha": 903197,
    "upkeep_to_tax_ratio": 0.0,
-   "tax_inr_per_lane_km": 348270007,
+   "tax_inr_per_lane_km": 354727169,
    "population": 4908,
-   "tax_inr_per_resident": 12182,
-   "tax_per_lane_km_vs_median": 58.46,
+   "tax_inr_per_resident": 12408,
+   "tax_per_lane_km_vs_median": 60.12,
    "building_floor_area_m2": 274905,
    "building_coverage": 0.135,
    "low_data": true,
@@ -1762,7 +1762,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹3483L property tax per lane-km of road it needs, 58.5× the demo-area median",
+   "Earns ≈ ₹3547L property tax per lane-km of road it needs, 60.1× the demo-area median",
    "Roads alone cost ≈ 0% of its property tax (0 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -1776,7 +1776,7 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 1315,
+   "tax_yield_inr_per_ha": 1340,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 18,
@@ -1809,12 +1809,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 33.2,
    "road_upkeep_inr_per_ha": 540207,
-   "tax_yield_inr_per_ha": 831040,
-   "upkeep_to_tax_ratio": 0.65,
-   "tax_inr_per_lane_km": 1688056,
+   "tax_yield_inr_per_ha": 846448,
+   "upkeep_to_tax_ratio": 0.64,
+   "tax_inr_per_lane_km": 1719354,
    "population": 44609,
-   "tax_inr_per_resident": 1256,
-   "tax_per_lane_km_vs_median": 0.28,
+   "tax_inr_per_resident": 1279,
+   "tax_per_lane_km_vs_median": 0.29,
    "building_floor_area_m2": 424785,
    "building_coverage": 0.276,
    "low_data": false,
@@ -1830,8 +1830,8 @@
   },
   "reasons": [
    "Earns ≈ ₹17L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 65% of its property tax (33 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,256 property tax per resident a year for 44,609 people, 0.2× the area median",
+   "Roads alone cost ≈ 64% of its property tax (33 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹1,280 property tax per resident a year for 44,609 people, 0.2× the area median",
    "≈40% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -1844,11 +1844,11 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 545504,
+   "tax_yield_inr_per_ha": 555618,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 2803,
-   "tax_inr_per_resident": 13127,
+   "tax_inr_per_resident": 13370,
    "tax_per_lane_km_vs_median": null,
    "building_floor_area_m2": 168262,
    "building_coverage": 0.075,
@@ -1877,12 +1877,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 2.54,
    "road_upkeep_inr_per_ha": 31367,
-   "tax_yield_inr_per_ha": 59315,
-   "upkeep_to_tax_ratio": 0.53,
-   "tax_inr_per_lane_km": 1575999,
+   "tax_yield_inr_per_ha": 60415,
+   "upkeep_to_tax_ratio": 0.52,
+   "tax_inr_per_lane_km": 1605219,
    "population": 9094,
-   "tax_inr_per_resident": 439,
-   "tax_per_lane_km_vs_median": 0.26,
+   "tax_inr_per_resident": 447,
+   "tax_per_lane_km_vs_median": 0.27,
    "building_floor_area_m2": 56372,
    "building_coverage": 0.046,
    "low_data": true,
@@ -1898,8 +1898,8 @@
   },
   "reasons": [
    "Earns ≈ ₹16L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 53% of its property tax (3 lane-km, mostly tertiary); water, sewers and drains come on top",
-   "≈₹440 property tax per resident a year for 9,094 people, 0.1× the area median",
+   "Roads alone cost ≈ 52% of its property tax (3 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "≈₹448 property tax per resident a year for 9,094 people, 0.1× the area median",
    "Only 5% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -1912,7 +1912,7 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 91790,
+   "tax_yield_inr_per_ha": 93492,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 458,
@@ -1945,7 +1945,7 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 18275,
+   "tax_yield_inr_per_ha": 18613,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 119,
@@ -1978,12 +1978,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 3.8,
    "road_upkeep_inr_per_ha": 56321,
-   "tax_yield_inr_per_ha": 1071592,
+   "tax_yield_inr_per_ha": 1091460,
    "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 19026239,
+   "tax_inr_per_lane_km": 19378999,
    "population": 5648,
-   "tax_inr_per_resident": 12791,
-   "tax_per_lane_km_vs_median": 3.19,
+   "tax_inr_per_resident": 13028,
+   "tax_per_lane_km_vs_median": 3.28,
    "building_floor_area_m2": 324964,
    "building_coverage": 0.149,
    "low_data": false,
@@ -1998,7 +1998,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹190L property tax per lane-km of road it needs, 3.2× the demo-area median",
+   "Earns ≈ ₹194L property tax per lane-km of road it needs, 3.3× the demo-area median",
    "Roads alone cost ≈ 5% of its property tax (4 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -2012,12 +2012,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 7.97,
    "road_upkeep_inr_per_ha": 71788,
-   "tax_yield_inr_per_ha": 623208,
-   "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 5277685,
+   "tax_yield_inr_per_ha": 634762,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 5375536,
    "population": 3059,
-   "tax_inr_per_resident": 13743,
-   "tax_per_lane_km_vs_median": 0.89,
+   "tax_inr_per_resident": 13997,
+   "tax_per_lane_km_vs_median": 0.91,
    "building_floor_area_m2": 188634,
    "building_coverage": 0.075,
    "low_data": false,
@@ -2032,8 +2032,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹53L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 12% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹54L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -2046,11 +2046,11 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 912749,
+   "tax_yield_inr_per_ha": 929672,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 4587,
-   "tax_inr_per_resident": 13422,
+   "tax_inr_per_resident": 13670,
    "tax_per_lane_km_vs_median": null,
    "building_floor_area_m2": 281098,
    "building_coverage": 0.123,
@@ -2079,12 +2079,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 3.14,
    "road_upkeep_inr_per_ha": 27942,
-   "tax_yield_inr_per_ha": 924275,
+   "tax_yield_inr_per_ha": 941412,
    "upkeep_to_tax_ratio": 0.03,
-   "tax_inr_per_lane_km": 19846860,
+   "tax_inr_per_lane_km": 20214834,
    "population": 7072,
-   "tax_inr_per_resident": 8812,
-   "tax_per_lane_km_vs_median": 3.33,
+   "tax_inr_per_resident": 8976,
+   "tax_per_lane_km_vs_median": 3.43,
    "building_floor_area_m2": 294770,
    "building_coverage": 0.136,
    "low_data": false,
@@ -2099,13 +2099,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹198L property tax per lane-km of road it needs, 3.3× the demo-area median",
+   "Earns ≈ ₹202L property tax per lane-km of road it needs, 3.4× the demo-area median",
    "Roads alone cost ≈ 3% of its property tax (3 lane-km, mostly unclassified); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b193bfffff": {
-  "score": 69,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2113,12 +2113,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.4,
    "road_upkeep_inr_per_ha": 3577,
-   "tax_yield_inr_per_ha": 28348,
-   "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 4754693,
+   "tax_yield_inr_per_ha": 28874,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 4842849,
    "population": 169,
    "tax_inr_per_resident": null,
-   "tax_per_lane_km_vs_median": 0.8,
+   "tax_per_lane_km_vs_median": 0.82,
    "building_floor_area_m2": 8840,
    "building_coverage": 0.005,
    "low_data": true,
@@ -2134,7 +2134,7 @@
   },
   "reasons": [
    "Earns ≈ ₹48L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 13% of its property tax (0 lane-km, mostly residential); water, sewers and drains come on top",
+   "Roads alone cost ≈ 12% of its property tax (0 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 0% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -2147,12 +2147,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 16.19,
    "road_upkeep_inr_per_ha": 179245,
-   "tax_yield_inr_per_ha": 1169330,
+   "tax_yield_inr_per_ha": 1191010,
    "upkeep_to_tax_ratio": 0.15,
-   "tax_inr_per_lane_km": 4868234,
+   "tax_inr_per_lane_km": 4958494,
    "population": 36877,
-   "tax_inr_per_resident": 2137,
-   "tax_per_lane_km_vs_median": 0.82,
+   "tax_inr_per_resident": 2177,
+   "tax_per_lane_km_vs_median": 0.84,
    "building_floor_area_m2": 452991,
    "building_coverage": 0.223,
    "low_data": false,
@@ -2167,9 +2167,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Earns ≈ ₹50L property tax per lane-km of road it needs, 0.8× the demo-area median",
    "Roads alone cost ≈ 15% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,138 property tax per resident a year for 36,877 people, 0.4× the area median",
+   "≈₹2,177 property tax per resident a year for 36,877 people, 0.4× the area median",
    "≈29% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -2182,12 +2182,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 2.17,
    "road_upkeep_inr_per_ha": 19894,
-   "tax_yield_inr_per_ha": 304942,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 9485894,
+   "tax_yield_inr_per_ha": 310596,
+   "upkeep_to_tax_ratio": 0.06,
+   "tax_inr_per_lane_km": 9661769,
    "population": 1381,
-   "tax_inr_per_resident": 14895,
-   "tax_per_lane_km_vs_median": 1.59,
+   "tax_inr_per_resident": 15171,
+   "tax_per_lane_km_vs_median": 1.64,
    "building_floor_area_m2": 83533,
    "building_coverage": 0.036,
    "low_data": true,
@@ -2202,13 +2202,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹95L property tax per lane-km of road it needs, 1.6× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹97L property tax per lane-km of road it needs, 1.6× the demo-area median",
+   "Roads alone cost ≈ 6% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 4% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b19e5fffff": {
-  "score": 79,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2216,12 +2216,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 8.55,
    "road_upkeep_inr_per_ha": 76062,
-   "tax_yield_inr_per_ha": 450607,
+   "tax_yield_inr_per_ha": 458962,
    "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 3554507,
+   "tax_inr_per_lane_km": 3620410,
    "population": 23302,
-   "tax_inr_per_resident": 1303,
-   "tax_per_lane_km_vs_median": 0.6,
+   "tax_inr_per_resident": 1328,
+   "tax_per_lane_km_vs_median": 0.61,
    "building_floor_area_m2": 212799,
    "building_coverage": 0.126,
    "low_data": false,
@@ -2238,12 +2238,12 @@
   "reasons": [
    "Earns ≈ ₹36L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "Roads alone cost ≈ 17% of its property tax (9 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,304 property tax per resident a year for 23,302 people, 0.2× the area median",
+   "≈₹1,328 property tax per resident a year for 23,302 people, 0.2× the area median",
    "≈42% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b1937fffff": {
-  "score": 22,
+  "score": 23,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2251,12 +2251,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 8.26,
    "road_upkeep_inr_per_ha": 199941,
-   "tax_yield_inr_per_ha": 1172695,
+   "tax_yield_inr_per_ha": 1194438,
    "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 9572961,
+   "tax_inr_per_lane_km": 9750450,
    "population": 6581,
-   "tax_inr_per_resident": 12016,
-   "tax_per_lane_km_vs_median": 1.61,
+   "tax_inr_per_resident": 12239,
+   "tax_per_lane_km_vs_median": 1.65,
    "building_floor_area_m2": 330312,
    "building_coverage": 0.132,
    "low_data": false,
@@ -2271,7 +2271,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹96L property tax per lane-km of road it needs, 1.6× the demo-area median",
+   "Earns ≈ ₹98L property tax per lane-km of road it needs, 1.7× the demo-area median",
    "Roads alone cost ≈ 17% of its property tax (8 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -2285,12 +2285,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 6.25,
    "road_upkeep_inr_per_ha": 88742,
-   "tax_yield_inr_per_ha": 1030574,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 11126141,
+   "tax_yield_inr_per_ha": 1049682,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 11332427,
    "population": 5583,
-   "tax_inr_per_resident": 12450,
-   "tax_per_lane_km_vs_median": 1.87,
+   "tax_inr_per_resident": 12681,
+   "tax_per_lane_km_vs_median": 1.92,
    "building_floor_area_m2": 307714,
    "building_coverage": 0.136,
    "low_data": false,
@@ -2305,13 +2305,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹111L property tax per lane-km of road it needs, 1.9× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (6 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Earns ≈ ₹113L property tax per lane-km of road it needs, 1.9× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (6 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5689fffff": {
-  "score": 87,
+  "score": 88,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2319,12 +2319,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 38.52,
    "road_upkeep_inr_per_ha": 702871,
-   "tax_yield_inr_per_ha": 1310093,
-   "upkeep_to_tax_ratio": 0.54,
-   "tax_inr_per_lane_km": 2293007,
+   "tax_yield_inr_per_ha": 1334383,
+   "upkeep_to_tax_ratio": 0.53,
+   "tax_inr_per_lane_km": 2335521,
    "population": 42776,
-   "tax_inr_per_resident": 2064,
-   "tax_per_lane_km_vs_median": 0.38,
+   "tax_inr_per_resident": 2103,
+   "tax_per_lane_km_vs_median": 0.4,
    "building_floor_area_m2": 518052,
    "building_coverage": 0.268,
    "low_data": false,
@@ -2340,8 +2340,8 @@
   },
   "reasons": [
    "Earns ≈ ₹23L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 54% of its property tax (39 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,065 property tax per resident a year for 42,776 people, 0.4× the area median",
+   "Roads alone cost ≈ 53% of its property tax (39 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹2,103 property tax per resident a year for 42,776 people, 0.3× the area median",
    "≈30% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -2354,12 +2354,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 4.57,
    "road_upkeep_inr_per_ha": 37981,
-   "tax_yield_inr_per_ha": 1024408,
+   "tax_yield_inr_per_ha": 1043401,
    "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 15111635,
+   "tax_inr_per_lane_km": 15391815,
    "population": 33649,
-   "tax_inr_per_resident": 2052,
-   "tax_per_lane_km_vs_median": 2.54,
+   "tax_inr_per_resident": 2090,
+   "tax_per_lane_km_vs_median": 2.61,
    "building_floor_area_m2": 420474,
    "building_coverage": 0.233,
    "low_data": false,
@@ -2374,9 +2374,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹151L property tax per lane-km of road it needs, 2.5× the demo-area median",
+   "Earns ≈ ₹154L property tax per lane-km of road it needs, 2.6× the demo-area median",
    "Roads alone cost ≈ 4% of its property tax (5 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,053 property tax per resident a year for 33,649 people, 0.3× the area median",
+   "≈₹2,091 property tax per resident a year for 33,649 people, 0.3× the area median",
    "≈29% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -2389,11 +2389,11 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 125435,
+   "tax_yield_inr_per_ha": 127760,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 641,
-   "tax_inr_per_resident": 13196,
+   "tax_inr_per_resident": 13440,
    "tax_per_lane_km_vs_median": null,
    "building_floor_area_m2": 38108,
    "building_coverage": 0.016,
@@ -2422,11 +2422,11 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 151451,
+   "tax_yield_inr_per_ha": 154259,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 783,
-   "tax_inr_per_resident": 13049,
+   "tax_inr_per_resident": 13291,
    "tax_per_lane_km_vs_median": null,
    "building_floor_area_m2": 46742,
    "building_coverage": 0.02,
@@ -2455,12 +2455,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 24.35,
    "road_upkeep_inr_per_ha": 434490,
-   "tax_yield_inr_per_ha": 1820774,
-   "upkeep_to_tax_ratio": 0.24,
-   "tax_inr_per_lane_km": 5042631,
+   "tax_yield_inr_per_ha": 1854532,
+   "upkeep_to_tax_ratio": 0.23,
+   "tax_inr_per_lane_km": 5136124,
    "population": 7422,
-   "tax_inr_per_resident": 16541,
-   "tax_per_lane_km_vs_median": 0.85,
+   "tax_inr_per_resident": 16848,
+   "tax_per_lane_km_vs_median": 0.87,
    "building_floor_area_m2": 455150,
    "building_coverage": 0.209,
    "low_data": false,
@@ -2475,8 +2475,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹50L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 24% of its property tax (24 lane-km, mostly secondary); water, sewers and drains come on top"
+   "Earns ≈ ₹51L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 23% of its property tax (24 lane-km, mostly secondary); water, sewers and drains come on top"
   ]
  },
  "88608b1931fffff": {
@@ -2488,12 +2488,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.22,
    "road_upkeep_inr_per_ha": 2360,
-   "tax_yield_inr_per_ha": 2507358,
+   "tax_yield_inr_per_ha": 2553846,
    "upkeep_to_tax_ratio": 0.0,
-   "tax_inr_per_lane_km": 752638411,
+   "tax_inr_per_lane_km": 766592837,
    "population": 3590,
-   "tax_inr_per_resident": 47106,
-   "tax_per_lane_km_vs_median": 126.33,
+   "tax_inr_per_resident": 47980,
+   "tax_per_lane_km_vs_median": 129.92,
    "building_floor_area_m2": 363841,
    "building_coverage": 0.114,
    "low_data": true,
@@ -2508,7 +2508,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹7526L property tax per lane-km of road it needs, 126.3× the demo-area median",
+   "Earns ≈ ₹7666L property tax per lane-km of road it needs, 129.9× the demo-area median",
    "Roads alone cost ≈ 0% of its property tax (0 lane-km, mostly residential); water, sewers and drains come on top"
   ]
  },
@@ -2521,12 +2521,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 28.52,
    "road_upkeep_inr_per_ha": 580467,
-   "tax_yield_inr_per_ha": 823932,
-   "upkeep_to_tax_ratio": 0.7,
-   "tax_inr_per_lane_km": 1948372,
+   "tax_yield_inr_per_ha": 839208,
+   "upkeep_to_tax_ratio": 0.69,
+   "tax_inr_per_lane_km": 1984497,
    "population": 47223,
-   "tax_inr_per_resident": 1176,
-   "tax_per_lane_km_vs_median": 0.33,
+   "tax_inr_per_resident": 1198,
+   "tax_per_lane_km_vs_median": 0.34,
    "building_floor_area_m2": 434842,
    "building_coverage": 0.259,
    "low_data": false,
@@ -2541,9 +2541,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹19L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 70% of its property tax (29 lane-km, mostly trunk); water, sewers and drains come on top",
-   "≈₹1,177 property tax per resident a year for 47,223 people, 0.2× the area median",
+   "Earns ≈ ₹20L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 69% of its property tax (29 lane-km, mostly trunk); water, sewers and drains come on top",
+   "≈₹1,199 property tax per resident a year for 47,223 people, 0.2× the area median",
    "≈42% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -2556,12 +2556,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.87,
    "road_upkeep_inr_per_ha": 5129,
-   "tax_yield_inr_per_ha": 23664,
-   "upkeep_to_tax_ratio": 0.22,
-   "tax_inr_per_lane_km": 1845490,
+   "tax_yield_inr_per_ha": 24103,
+   "upkeep_to_tax_ratio": 0.21,
+   "tax_inr_per_lane_km": 1879707,
    "population": 147,
    "tax_inr_per_resident": null,
-   "tax_per_lane_km_vs_median": 0.31,
+   "tax_per_lane_km_vs_median": 0.32,
    "building_floor_area_m2": 7408,
    "building_coverage": 0.004,
    "low_data": true,
@@ -2576,13 +2576,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹18L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 22% of its property tax (1 lane-km, mostly living_street); water, sewers and drains come on top",
+   "Earns ≈ ₹19L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 21% of its property tax (1 lane-km, mostly living_street); water, sewers and drains come on top",
    "Only 0% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b56dbfffff": {
-  "score": 33,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2590,12 +2590,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 5.0,
    "road_upkeep_inr_per_ha": 42961,
-   "tax_yield_inr_per_ha": 606168,
+   "tax_yield_inr_per_ha": 617406,
    "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 8179049,
+   "tax_inr_per_lane_km": 8330694,
    "population": 15276,
-   "tax_inr_per_resident": 2675,
-   "tax_per_lane_km_vs_median": 1.37,
+   "tax_inr_per_resident": 2724,
+   "tax_per_lane_km_vs_median": 1.41,
    "building_floor_area_m2": 218684,
    "building_coverage": 0.123,
    "low_data": false,
@@ -2610,9 +2610,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹82L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Earns ≈ ₹83L property tax per lane-km of road it needs, 1.4× the demo-area median",
    "Roads alone cost ≈ 7% of its property tax (5 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,675 property tax per resident a year for 15,276 people, 0.5× the area median",
+   "≈₹2,725 property tax per resident a year for 15,276 people, 0.4× the area median",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -2625,12 +2625,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 5.55,
    "road_upkeep_inr_per_ha": 116067,
-   "tax_yield_inr_per_ha": 45830,
-   "upkeep_to_tax_ratio": 2.53,
-   "tax_inr_per_lane_km": 557759,
+   "tax_yield_inr_per_ha": 46679,
+   "upkeep_to_tax_ratio": 2.49,
+   "tax_inr_per_lane_km": 568100,
    "population": 447,
    "tax_inr_per_resident": null,
-   "tax_per_lane_km_vs_median": 0.09,
+   "tax_per_lane_km_vs_median": 0.1,
    "building_floor_area_m2": 15032,
    "building_coverage": 0.009,
    "low_data": true,
@@ -2646,7 +2646,7 @@
   },
   "reasons": [
    "Earns ≈ ₹6L property tax per lane-km of road it needs, 0.1× the demo-area median",
-   "Roads alone cost ≈ 253% of its property tax (6 lane-km, mostly motorway); water, sewers and drains come on top",
+   "Roads alone cost ≈ 249% of its property tax (6 lane-km, mostly motorway); water, sewers and drains come on top",
    "Only 1% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -2659,12 +2659,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 12.84,
    "road_upkeep_inr_per_ha": 230494,
-   "tax_yield_inr_per_ha": 887193,
+   "tax_yield_inr_per_ha": 903642,
    "upkeep_to_tax_ratio": 0.26,
-   "tax_inr_per_lane_km": 4660035,
+   "tax_inr_per_lane_km": 4746435,
    "population": 11671,
-   "tax_inr_per_resident": 5125,
-   "tax_per_lane_km_vs_median": 0.78,
+   "tax_inr_per_resident": 5220,
+   "tax_per_lane_km_vs_median": 0.8,
    "building_floor_area_m2": 272701,
    "building_coverage": 0.149,
    "low_data": false,
@@ -2685,7 +2685,7 @@
   ]
  },
  "88608b192dfffff": {
-  "score": 86,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2693,12 +2693,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.69,
    "road_upkeep_inr_per_ha": 9787,
-   "tax_yield_inr_per_ha": 25960,
-   "upkeep_to_tax_ratio": 0.38,
-   "tax_inr_per_lane_km": 2539652,
+   "tax_yield_inr_per_ha": 26441,
+   "upkeep_to_tax_ratio": 0.37,
+   "tax_inr_per_lane_km": 2586738,
    "population": 4761,
-   "tax_inr_per_resident": 367,
-   "tax_per_lane_km_vs_median": 0.43,
+   "tax_inr_per_resident": 374,
+   "tax_per_lane_km_vs_median": 0.44,
    "building_floor_area_m2": 27463,
    "building_coverage": 0.021,
    "low_data": true,
@@ -2713,9 +2713,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹25L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 38% of its property tax (1 lane-km, mostly tertiary); water, sewers and drains come on top",
-   "≈₹368 property tax per resident a year for 4,761 people, 0.1× the area median",
+   "Earns ≈ ₹26L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 37% of its property tax (1 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "≈₹375 property tax per resident a year for 4,761 people, 0.1× the area median",
    "Only 2% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -2728,7 +2728,7 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 57793,
+   "tax_yield_inr_per_ha": 58864,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 333,
@@ -2753,7 +2753,7 @@
   ]
  },
  "88608b192bfffff": {
-  "score": 71,
+  "score": 70,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2761,12 +2761,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 3.1,
    "road_upkeep_inr_per_ha": 27526,
-   "tax_yield_inr_per_ha": 208834,
+   "tax_yield_inr_per_ha": 212706,
    "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 4551987,
+   "tax_inr_per_lane_km": 4636384,
    "population": 1973,
-   "tax_inr_per_resident": 7141,
-   "tax_per_lane_km_vs_median": 0.76,
+   "tax_inr_per_resident": 7273,
+   "tax_per_lane_km_vs_median": 0.79,
    "building_floor_area_m2": 68209,
    "building_coverage": 0.03,
    "low_data": true,
@@ -2787,7 +2787,7 @@
   ]
  },
  "88608b19adfffff": {
-  "score": 63,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2795,12 +2795,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 15.39,
    "road_upkeep_inr_per_ha": 210628,
-   "tax_yield_inr_per_ha": 1160239,
+   "tax_yield_inr_per_ha": 1181751,
    "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 5080856,
+   "tax_inr_per_lane_km": 5175059,
    "population": 11303,
-   "tax_inr_per_resident": 6918,
-   "tax_per_lane_km_vs_median": 0.85,
+   "tax_inr_per_resident": 7047,
+   "tax_per_lane_km_vs_median": 0.88,
    "building_floor_area_m2": 343128,
    "building_coverage": 0.163,
    "low_data": false,
@@ -2815,7 +2815,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹51L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "Roads alone cost ≈ 18% of its property tax (15 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -2829,7 +2829,7 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 201,
+   "tax_yield_inr_per_ha": 205,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 40,
@@ -2862,12 +2862,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 22.55,
    "road_upkeep_inr_per_ha": 324140,
-   "tax_yield_inr_per_ha": 1010544,
-   "upkeep_to_tax_ratio": 0.32,
-   "tax_inr_per_lane_km": 3020666,
+   "tax_yield_inr_per_ha": 1029280,
+   "upkeep_to_tax_ratio": 0.31,
+   "tax_inr_per_lane_km": 3076671,
    "population": 88998,
-   "tax_inr_per_resident": 765,
-   "tax_per_lane_km_vs_median": 0.51,
+   "tax_inr_per_resident": 779,
+   "tax_per_lane_km_vs_median": 0.52,
    "building_floor_area_m2": 610325,
    "building_coverage": 0.349,
    "low_data": false,
@@ -2882,9 +2882,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹30L property tax per lane-km of road it needs, 0.5× the demo-area median",
-   "Roads alone cost ≈ 32% of its property tax (23 lane-km, mostly secondary); water, sewers and drains come on top",
-   "≈₹766 property tax per resident a year for 88,998 people, 0.1× the area median",
+   "Earns ≈ ₹31L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 31% of its property tax (23 lane-km, mostly secondary); water, sewers and drains come on top",
+   "≈₹780 property tax per resident a year for 88,998 people, 0.1× the area median",
    "≈59% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -2897,12 +2897,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 11.53,
    "road_upkeep_inr_per_ha": 113258,
-   "tax_yield_inr_per_ha": 794024,
+   "tax_yield_inr_per_ha": 808746,
    "upkeep_to_tax_ratio": 0.14,
-   "tax_inr_per_lane_km": 4647680,
+   "tax_inr_per_lane_km": 4733851,
    "population": 61266,
-   "tax_inr_per_resident": 874,
-   "tax_per_lane_km_vs_median": 0.78,
+   "tax_inr_per_resident": 890,
+   "tax_per_lane_km_vs_median": 0.8,
    "building_floor_area_m2": 485400,
    "building_coverage": 0.325,
    "low_data": false,
@@ -2917,9 +2917,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹46L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Earns ≈ ₹47L property tax per lane-km of road it needs, 0.8× the demo-area median",
    "Roads alone cost ≈ 14% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹875 property tax per resident a year for 61,266 people, 0.1× the area median",
+   "≈₹891 property tax per resident a year for 61,266 people, 0.1× the area median",
    "≈50% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -2932,12 +2932,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 13.22,
    "road_upkeep_inr_per_ha": 228309,
-   "tax_yield_inr_per_ha": 466515,
-   "upkeep_to_tax_ratio": 0.49,
-   "tax_inr_per_lane_km": 2381338,
+   "tax_yield_inr_per_ha": 475164,
+   "upkeep_to_tax_ratio": 0.48,
+   "tax_inr_per_lane_km": 2425490,
    "population": 62026,
-   "tax_inr_per_resident": 507,
-   "tax_per_lane_km_vs_median": 0.4,
+   "tax_inr_per_resident": 516,
+   "tax_per_lane_km_vs_median": 0.41,
    "building_floor_area_m2": 394572,
    "building_coverage": 0.241,
    "low_data": false,
@@ -2953,13 +2953,13 @@
   },
   "reasons": [
    "Earns ≈ ₹24L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 49% of its property tax (13 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹507 property tax per resident a year for 62,026 people, 0.1× the area median",
+   "Roads alone cost ≈ 48% of its property tax (13 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹517 property tax per resident a year for 62,026 people, 0.1× the area median",
    "≈64% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b1925fffff": {
-  "score": 80,
+  "score": 79,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -2967,12 +2967,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 1.06,
    "road_upkeep_inr_per_ha": 9466,
-   "tax_yield_inr_per_ha": 54914,
+   "tax_yield_inr_per_ha": 55932,
    "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 3480441,
+   "tax_inr_per_lane_km": 3544971,
    "population": 384,
    "tax_inr_per_resident": null,
-   "tax_per_lane_km_vs_median": 0.58,
+   "tax_per_lane_km_vs_median": 0.6,
    "building_floor_area_m2": 17370,
    "building_coverage": 0.008,
    "low_data": true,
@@ -3001,12 +3001,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 9.63,
    "road_upkeep_inr_per_ha": 104404,
-   "tax_yield_inr_per_ha": 723238,
+   "tax_yield_inr_per_ha": 736647,
    "upkeep_to_tax_ratio": 0.14,
-   "tax_inr_per_lane_km": 5066591,
+   "tax_inr_per_lane_km": 5160530,
    "population": 3693,
-   "tax_inr_per_resident": 13211,
-   "tax_per_lane_km_vs_median": 0.85,
+   "tax_inr_per_resident": 13456,
+   "tax_per_lane_km_vs_median": 0.87,
    "building_floor_area_m2": 221000,
    "building_coverage": 0.097,
    "low_data": false,
@@ -3021,7 +3021,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹51L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "Roads alone cost ≈ 14% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -3035,12 +3035,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 22.54,
    "road_upkeep_inr_per_ha": 347582,
-   "tax_yield_inr_per_ha": 605296,
-   "upkeep_to_tax_ratio": 0.57,
-   "tax_inr_per_lane_km": 1811378,
+   "tax_yield_inr_per_ha": 616519,
+   "upkeep_to_tax_ratio": 0.56,
+   "tax_inr_per_lane_km": 1844963,
    "population": 83834,
-   "tax_inr_per_resident": 487,
-   "tax_per_lane_km_vs_median": 0.3,
+   "tax_inr_per_resident": 496,
+   "tax_per_lane_km_vs_median": 0.31,
    "building_floor_area_m2": 526081,
    "building_coverage": 0.324,
    "low_data": false,
@@ -3056,13 +3056,13 @@
   },
   "reasons": [
    "Earns ≈ ₹18L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 57% of its property tax (23 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹487 property tax per resident a year for 83,834 people, 0.1× the area median",
+   "Roads alone cost ≈ 56% of its property tax (23 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹496 property tax per resident a year for 83,834 people, 0.1× the area median",
    "≈65% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b1921fffff": {
-  "score": 77,
+  "score": 76,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3070,12 +3070,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 6.04,
    "road_upkeep_inr_per_ha": 67663,
-   "tax_yield_inr_per_ha": 331297,
+   "tax_yield_inr_per_ha": 337440,
    "upkeep_to_tax_ratio": 0.2,
-   "tax_inr_per_lane_km": 3698679,
+   "tax_inr_per_lane_km": 3767255,
    "population": 20182,
-   "tax_inr_per_resident": 1107,
-   "tax_per_lane_km_vs_median": 0.62,
+   "tax_inr_per_resident": 1128,
+   "tax_per_lane_km_vs_median": 0.64,
    "building_floor_area_m2": 179894,
    "building_coverage": 0.12,
    "low_data": false,
@@ -3090,14 +3090,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹37L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Earns ≈ ₹38L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "Roads alone cost ≈ 20% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,108 property tax per resident a year for 20,182 people, 0.2× the area median",
+   "≈₹1,128 property tax per resident a year for 20,182 people, 0.2× the area median",
    "≈43% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b56cbfffff": {
-  "score": 68,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3105,12 +3105,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 15.6,
    "road_upkeep_inr_per_ha": 221349,
-   "tax_yield_inr_per_ha": 1117984,
-   "upkeep_to_tax_ratio": 0.2,
-   "tax_inr_per_lane_km": 4833014,
+   "tax_yield_inr_per_ha": 1138713,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 4922622,
    "population": 18104,
-   "tax_inr_per_resident": 4164,
-   "tax_per_lane_km_vs_median": 0.81,
+   "tax_inr_per_resident": 4241,
+   "tax_per_lane_km_vs_median": 0.83,
    "building_floor_area_m2": 373766,
    "building_coverage": 0.203,
    "low_data": false,
@@ -3125,13 +3125,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹48L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 20% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b19cdfffff": {
-  "score": 8,
+  "score": 7,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3139,12 +3139,12 @@
    "calibration": "inferred from eastern wards",
    "lane_km": 2.37,
    "road_upkeep_inr_per_ha": 35077,
-   "tax_yield_inr_per_ha": 714778,
+   "tax_yield_inr_per_ha": 728030,
    "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 20377398,
+   "tax_inr_per_lane_km": 20755208,
    "population": 3823,
-   "tax_inr_per_resident": 12608,
-   "tax_per_lane_km_vs_median": 3.42,
+   "tax_inr_per_resident": 12842,
+   "tax_per_lane_km_vs_median": 3.52,
    "building_floor_area_m2": 221060,
    "building_coverage": 0.101,
    "low_data": false,
@@ -3159,13 +3159,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹204L property tax per lane-km of road it needs, 3.4× the demo-area median",
+   "Earns ≈ ₹208L property tax per lane-km of road it needs, 3.5× the demo-area median",
    "Roads alone cost ≈ 5% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b39fffff": {
-  "score": 62,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3173,12 +3173,12 @@
    "calibration": "ward collection",
    "lane_km": 20.53,
    "road_upkeep_inr_per_ha": 296539,
-   "tax_yield_inr_per_ha": 1593573,
+   "tax_yield_inr_per_ha": 1569990,
    "upkeep_to_tax_ratio": 0.19,
-   "tax_inr_per_lane_km": 5225323,
+   "tax_inr_per_lane_km": 5147994,
    "population": 76272,
-   "tax_inr_per_resident": 1406,
-   "tax_per_lane_km_vs_median": 0.88,
+   "tax_inr_per_resident": 1385,
+   "tax_per_lane_km_vs_median": 0.87,
    "building_floor_area_m2": 450785,
    "building_coverage": 0.306,
    "low_data": false,
@@ -3193,14 +3193,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Earns ≈ ₹51L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "Roads alone cost ≈ 19% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,406 property tax per resident a year for 76,272 people, 0.2× the area median",
+   "≈₹1,386 property tax per resident a year for 76,272 people, 0.2× the area median",
    "≈53% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b43fffff": {
-  "score": 27,
+  "score": 28,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3208,12 +3208,12 @@
    "calibration": "ward collection",
    "lane_km": 15.57,
    "road_upkeep_inr_per_ha": 272818,
-   "tax_yield_inr_per_ha": 2094624,
+   "tax_yield_inr_per_ha": 2063626,
    "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 9062633,
+   "tax_inr_per_lane_km": 8928516,
    "population": 28085,
-   "tax_inr_per_resident": 5023,
-   "tax_per_lane_km_vs_median": 1.52,
+   "tax_inr_per_resident": 4948,
+   "tax_per_lane_km_vs_median": 1.51,
    "building_floor_area_m2": 239043,
    "building_coverage": 0.113,
    "low_data": false,
@@ -3228,13 +3228,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹91L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Earns ≈ ₹89L property tax per lane-km of road it needs, 1.5× the demo-area median",
    "Roads alone cost ≈ 13% of its property tax (16 lane-km, mostly primary); water, sewers and drains come on top",
    "≈34% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b57fffff": {
-  "score": 68,
+  "score": 69,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3242,11 +3242,11 @@
    "calibration": "ward collection",
    "lane_km": 22.0,
    "road_upkeep_inr_per_ha": 515514,
-   "tax_yield_inr_per_ha": 1579481,
+   "tax_yield_inr_per_ha": 1556107,
    "upkeep_to_tax_ratio": 0.33,
-   "tax_inr_per_lane_km": 4834087,
+   "tax_inr_per_lane_km": 4762548,
    "population": 3134,
-   "tax_inr_per_resident": 33932,
+   "tax_inr_per_resident": 33430,
    "tax_per_lane_km_vs_median": 0.81,
    "building_floor_area_m2": 117709,
    "building_coverage": 0.05,
@@ -3268,7 +3268,7 @@
   ]
  },
  "88608b0b6bfffff": {
-  "score": 13,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3276,12 +3276,12 @@
    "calibration": "ward collection",
    "lane_km": 23.12,
    "road_upkeep_inr_per_ha": 386710,
-   "tax_yield_inr_per_ha": 4285738,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 12482947,
+   "tax_yield_inr_per_ha": 5060893,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 14740721,
    "population": 11132,
-   "tax_inr_per_resident": 25931,
-   "tax_per_lane_km_vs_median": 2.1,
+   "tax_inr_per_resident": 30621,
+   "tax_per_lane_km_vs_median": 2.5,
    "building_floor_area_m2": 308920,
    "building_coverage": 0.135,
    "low_data": false,
@@ -3296,8 +3296,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹125L property tax per lane-km of road it needs, 2.1× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (23 lane-km, mostly primary); water, sewers and drains come on top"
+   "Earns ≈ ₹147L property tax per lane-km of road it needs, 2.5× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (23 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
  "88608b0b03fffff": {
@@ -3309,11 +3309,11 @@
    "calibration": "ward collection",
    "lane_km": 35.63,
    "road_upkeep_inr_per_ha": 599875,
-   "tax_yield_inr_per_ha": 3189965,
+   "tax_yield_inr_per_ha": 3142757,
    "upkeep_to_tax_ratio": 0.19,
-   "tax_inr_per_lane_km": 6027303,
+   "tax_inr_per_lane_km": 5938106,
    "population": 55083,
-   "tax_inr_per_resident": 3898,
+   "tax_inr_per_resident": 3841,
    "tax_per_lane_km_vs_median": 1.01,
    "building_floor_area_m2": 498958,
    "building_coverage": 0.271,
@@ -3329,7 +3329,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹60L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Earns ≈ ₹59L property tax per lane-km of road it needs, 1.0× the demo-area median",
    "Roads alone cost ≈ 19% of its property tax (36 lane-km, mostly residential); water, sewers and drains come on top",
    "≈31% of floor space is informal housing that pays little or no property tax"
   ]
@@ -3343,12 +3343,12 @@
    "calibration": "ward collection",
    "lane_km": 22.15,
    "road_upkeep_inr_per_ha": 376649,
-   "tax_yield_inr_per_ha": 13153643,
+   "tax_yield_inr_per_ha": 12958983,
    "upkeep_to_tax_ratio": 0.03,
-   "tax_inr_per_lane_km": 39987138,
+   "tax_inr_per_lane_km": 39395373,
    "population": 12574,
-   "tax_inr_per_resident": 70448,
-   "tax_per_lane_km_vs_median": 6.71,
+   "tax_inr_per_resident": 69405,
+   "tax_per_lane_km_vs_median": 6.68,
    "building_floor_area_m2": 556028,
    "building_coverage": 0.212,
    "low_data": false,
@@ -3363,7 +3363,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹400L property tax per lane-km of road it needs, 6.7× the demo-area median",
+   "Earns ≈ ₹394L property tax per lane-km of road it needs, 6.7× the demo-area median",
    "Roads alone cost ≈ 3% of its property tax (22 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
@@ -3376,12 +3376,12 @@
    "calibration": "ward collection",
    "lane_km": 20.89,
    "road_upkeep_inr_per_ha": 257608,
-   "tax_yield_inr_per_ha": 3392381,
+   "tax_yield_inr_per_ha": 3342178,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 10934630,
+   "tax_inr_per_lane_km": 10772810,
    "population": 46864,
-   "tax_inr_per_resident": 4873,
-   "tax_per_lane_km_vs_median": 1.84,
+   "tax_inr_per_resident": 4801,
+   "tax_per_lane_km_vs_median": 1.83,
    "building_floor_area_m2": 560940,
    "building_coverage": 0.276,
    "low_data": false,
@@ -3396,13 +3396,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹109L property tax per lane-km of road it needs, 1.8× the demo-area median",
+   "Earns ≈ ₹108L property tax per lane-km of road it needs, 1.8× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b35fffff": {
-  "score": 28,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3410,12 +3410,12 @@
    "calibration": "ward collection",
    "lane_km": 18.58,
    "road_upkeep_inr_per_ha": 279524,
-   "tax_yield_inr_per_ha": 2497530,
-   "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 9044891,
+   "tax_yield_inr_per_ha": 2318229,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 8395547,
    "population": 50327,
-   "tax_inr_per_resident": 3340,
-   "tax_per_lane_km_vs_median": 1.52,
+   "tax_inr_per_resident": 3100,
+   "tax_per_lane_km_vs_median": 1.42,
    "building_floor_area_m2": 476046,
    "building_coverage": 0.249,
    "low_data": false,
@@ -3430,8 +3430,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹90L property tax per lane-km of road it needs, 1.5× the demo-area median",
-   "Roads alone cost ≈ 11% of its property tax (19 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹84L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (19 lane-km, mostly residential); water, sewers and drains come on top",
    "≈29% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -3444,12 +3444,12 @@
    "calibration": "ward collection",
    "lane_km": 24.45,
    "road_upkeep_inr_per_ha": 464291,
-   "tax_yield_inr_per_ha": 2880625,
+   "tax_yield_inr_per_ha": 2837994,
    "upkeep_to_tax_ratio": 0.16,
-   "tax_inr_per_lane_km": 7932599,
+   "tax_inr_per_lane_km": 7815205,
    "population": 12448,
-   "tax_inr_per_resident": 15579,
-   "tax_per_lane_km_vs_median": 1.33,
+   "tax_inr_per_resident": 15348,
+   "tax_per_lane_km_vs_median": 1.32,
    "building_floor_area_m2": 295689,
    "building_coverage": 0.135,
    "low_data": false,
@@ -3464,7 +3464,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹79L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Earns ≈ ₹78L property tax per lane-km of road it needs, 1.3× the demo-area median",
    "Roads alone cost ≈ 16% of its property tax (24 lane-km, mostly trunk); water, sewers and drains come on top"
   ]
  },
@@ -3477,12 +3477,12 @@
    "calibration": "ward collection",
    "lane_km": 14.76,
    "road_upkeep_inr_per_ha": 259690,
-   "tax_yield_inr_per_ha": 5744815,
+   "tax_yield_inr_per_ha": 5659798,
    "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 26218313,
+   "tax_inr_per_lane_km": 25830310,
    "population": 7829,
-   "tax_inr_per_resident": 49414,
-   "tax_per_lane_km_vs_median": 4.4,
+   "tax_inr_per_resident": 48683,
+   "tax_per_lane_km_vs_median": 4.38,
    "building_floor_area_m2": 213697,
    "building_coverage": 0.087,
    "low_data": false,
@@ -3497,7 +3497,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹262L property tax per lane-km of road it needs, 4.4× the demo-area median",
+   "Earns ≈ ₹258L property tax per lane-km of road it needs, 4.4× the demo-area median",
    "Roads alone cost ≈ 5% of its property tax (15 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
@@ -3510,12 +3510,12 @@
    "calibration": "ward collection",
    "lane_km": 33.44,
    "road_upkeep_inr_per_ha": 532844,
-   "tax_yield_inr_per_ha": 4280669,
-   "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 8617875,
+   "tax_yield_inr_per_ha": 4217320,
+   "upkeep_to_tax_ratio": 0.13,
+   "tax_inr_per_lane_km": 8490340,
    "population": 37486,
-   "tax_inr_per_resident": 7687,
-   "tax_per_lane_km_vs_median": 1.45,
+   "tax_inr_per_resident": 7573,
+   "tax_per_lane_km_vs_median": 1.44,
    "building_floor_area_m2": 503733,
    "building_coverage": 0.268,
    "low_data": false,
@@ -3530,13 +3530,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹86L property tax per lane-km of road it needs, 1.4× the demo-area median",
-   "Roads alone cost ≈ 12% of its property tax (33 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹85L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Roads alone cost ≈ 13% of its property tax (33 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b63fffff": {
-  "score": 11,
+  "score": 12,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3544,12 +3544,12 @@
    "calibration": "ward collection",
    "lane_km": 27.3,
    "road_upkeep_inr_per_ha": 527854,
-   "tax_yield_inr_per_ha": 5508115,
-   "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 13588463,
+   "tax_yield_inr_per_ha": 5930111,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 14629524,
    "population": 43236,
-   "tax_inr_per_resident": 8579,
-   "tax_per_lane_km_vs_median": 2.28,
+   "tax_inr_per_resident": 9236,
+   "tax_per_lane_km_vs_median": 2.48,
    "building_floor_area_m2": 624629,
    "building_coverage": 0.294,
    "low_data": false,
@@ -3564,8 +3564,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹136L property tax per lane-km of road it needs, 2.3× the demo-area median",
-   "Roads alone cost ≈ 10% of its property tax (27 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Earns ≈ ₹146L property tax per lane-km of road it needs, 2.5× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (27 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -3578,11 +3578,11 @@
    "calibration": "ward collection",
    "lane_km": 28.02,
    "road_upkeep_inr_per_ha": 636510,
-   "tax_yield_inr_per_ha": 3285293,
-   "upkeep_to_tax_ratio": 0.19,
-   "tax_inr_per_lane_km": 7893659,
+   "tax_yield_inr_per_ha": 3236675,
+   "upkeep_to_tax_ratio": 0.2,
+   "tax_inr_per_lane_km": 7776841,
    "population": 22312,
-   "tax_inr_per_resident": 9914,
+   "tax_inr_per_resident": 9767,
    "tax_per_lane_km_vs_median": 1.32,
    "building_floor_area_m2": 406878,
    "building_coverage": 0.186,
@@ -3598,8 +3598,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹79L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "Roads alone cost ≈ 19% of its property tax (28 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Earns ≈ ₹78L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 20% of its property tax (28 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -3612,12 +3612,12 @@
    "calibration": "ward collection",
    "lane_km": 2.06,
    "road_upkeep_inr_per_ha": 16331,
-   "tax_yield_inr_per_ha": 548847,
+   "tax_yield_inr_per_ha": 498018,
    "upkeep_to_tax_ratio": 0.03,
-   "tax_inr_per_lane_km": 17934188,
+   "tax_inr_per_lane_km": 16273300,
    "population": 40939,
-   "tax_inr_per_resident": 902,
-   "tax_per_lane_km_vs_median": 3.01,
+   "tax_inr_per_resident": 818,
+   "tax_per_lane_km_vs_median": 2.76,
    "building_floor_area_m2": 206118,
    "building_coverage": 0.182,
    "low_data": false,
@@ -3632,9 +3632,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹179L property tax per lane-km of road it needs, 3.0× the demo-area median",
+   "Earns ≈ ₹163L property tax per lane-km of road it needs, 2.8× the demo-area median",
    "Roads alone cost ≈ 3% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹902 property tax per resident a year for 40,939 people, 0.2× the area median",
+   "≈₹819 property tax per resident a year for 40,939 people, 0.1× the area median",
    "≈65% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -3647,12 +3647,12 @@
    "calibration": "ward collection",
    "lane_km": 5.52,
    "road_upkeep_inr_per_ha": 101580,
-   "tax_yield_inr_per_ha": 1022884,
+   "tax_yield_inr_per_ha": 1007746,
    "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 12470669,
+   "tax_inr_per_lane_km": 12286117,
    "population": 7900,
-   "tax_inr_per_resident": 8719,
-   "tax_per_lane_km_vs_median": 2.09,
+   "tax_inr_per_resident": 8590,
+   "tax_per_lane_km_vs_median": 2.08,
    "building_floor_area_m2": 95190,
    "building_coverage": 0.057,
    "low_data": false,
@@ -3667,7 +3667,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹125L property tax per lane-km of road it needs, 2.1× the demo-area median",
+   "Earns ≈ ₹123L property tax per lane-km of road it needs, 2.1× the demo-area median",
    "Roads alone cost ≈ 10% of its property tax (6 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
@@ -3680,12 +3680,12 @@
    "calibration": "ward collection",
    "lane_km": 13.6,
    "road_upkeep_inr_per_ha": 162862,
-   "tax_yield_inr_per_ha": 2542761,
-   "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 12590383,
+   "tax_yield_inr_per_ha": 2505131,
+   "upkeep_to_tax_ratio": 0.07,
+   "tax_inr_per_lane_km": 12404059,
    "population": 33327,
-   "tax_inr_per_resident": 5137,
-   "tax_per_lane_km_vs_median": 2.11,
+   "tax_inr_per_resident": 5061,
+   "tax_per_lane_km_vs_median": 2.1,
    "building_floor_area_m2": 296937,
    "building_coverage": 0.172,
    "low_data": false,
@@ -3700,13 +3700,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹126L property tax per lane-km of road it needs, 2.1× the demo-area median",
-   "Roads alone cost ≈ 6% of its property tax (14 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Earns ≈ ₹124L property tax per lane-km of road it needs, 2.1× the demo-area median",
+   "Roads alone cost ≈ 7% of its property tax (14 lane-km, mostly tertiary); water, sewers and drains come on top",
    "≈32% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b0bfffff": {
-  "score": 14,
+  "score": 15,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3714,12 +3714,12 @@
    "calibration": "ward collection",
    "lane_km": 26.17,
    "road_upkeep_inr_per_ha": 386091,
-   "tax_yield_inr_per_ha": 4784255,
+   "tax_yield_inr_per_ha": 4713453,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 12310036,
+   "tax_inr_per_lane_km": 12127861,
    "population": 14545,
-   "tax_inr_per_resident": 22146,
-   "tax_per_lane_km_vs_median": 2.07,
+   "tax_inr_per_resident": 21819,
+   "tax_per_lane_km_vs_median": 2.06,
    "building_floor_area_m2": 465970,
    "building_coverage": 0.195,
    "low_data": false,
@@ -3734,13 +3734,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹123L property tax per lane-km of road it needs, 2.1× the demo-area median",
+   "Earns ≈ ₹121L property tax per lane-km of road it needs, 2.1× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (26 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b29fffff": {
-  "score": 7,
+  "score": 8,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3748,12 +3748,12 @@
    "calibration": "ward collection",
    "lane_km": 12.32,
    "road_upkeep_inr_per_ha": 171596,
-   "tax_yield_inr_per_ha": 3760204,
+   "tax_yield_inr_per_ha": 3704557,
    "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 20550937,
+   "tax_inr_per_lane_km": 20246805,
    "population": 25110,
-   "tax_inr_per_resident": 10083,
-   "tax_per_lane_km_vs_median": 3.45,
+   "tax_inr_per_resident": 9934,
+   "tax_per_lane_km_vs_median": 3.43,
    "building_floor_area_m2": 489684,
    "building_coverage": 0.262,
    "low_data": false,
@@ -3768,7 +3768,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹206L property tax per lane-km of road it needs, 3.4× the demo-area median",
+   "Earns ≈ ₹202L property tax per lane-km of road it needs, 3.4× the demo-area median",
    "Roads alone cost ≈ 5% of its property tax (12 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -3782,11 +3782,11 @@
    "calibration": "ward collection",
    "lane_km": 52.91,
    "road_upkeep_inr_per_ha": 1059285,
-   "tax_yield_inr_per_ha": 2920989,
-   "upkeep_to_tax_ratio": 0.36,
-   "tax_inr_per_lane_km": 3716382,
+   "tax_yield_inr_per_ha": 2877761,
+   "upkeep_to_tax_ratio": 0.37,
+   "tax_inr_per_lane_km": 3661383,
    "population": 41180,
-   "tax_inr_per_resident": 4774,
+   "tax_inr_per_resident": 4704,
    "tax_per_lane_km_vs_median": 0.62,
    "building_floor_area_m2": 517606,
    "building_coverage": 0.269,
@@ -3803,7 +3803,7 @@
   },
   "reasons": [
    "Earns ≈ ₹37L property tax per lane-km of road it needs, 0.6× the demo-area median",
-   "Roads alone cost ≈ 36% of its property tax (53 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Roads alone cost ≈ 37% of its property tax (53 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -3816,12 +3816,12 @@
    "calibration": "ward collection",
    "lane_km": 13.53,
    "road_upkeep_inr_per_ha": 215692,
-   "tax_yield_inr_per_ha": 9143958,
+   "tax_yield_inr_per_ha": 9008638,
    "upkeep_to_tax_ratio": 0.02,
-   "tax_inr_per_lane_km": 45532562,
+   "tax_inr_per_lane_km": 44858730,
    "population": 13073,
-   "tax_inr_per_resident": 47110,
-   "tax_per_lane_km_vs_median": 7.64,
+   "tax_inr_per_resident": 46413,
+   "tax_per_lane_km_vs_median": 7.6,
    "building_floor_area_m2": 382982,
    "building_coverage": 0.157,
    "low_data": false,
@@ -3836,12 +3836,12 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹455L property tax per lane-km of road it needs, 7.6× the demo-area median",
+   "Earns ≈ ₹449L property tax per lane-km of road it needs, 7.6× the demo-area median",
    "Roads alone cost ≈ 2% of its property tax (14 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
  "88608b094dfffff": {
-  "score": 26,
+  "score": 25,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3849,12 +3849,12 @@
    "calibration": "ward collection",
    "lane_km": 35.4,
    "road_upkeep_inr_per_ha": 568625,
-   "tax_yield_inr_per_ha": 4912373,
+   "tax_yield_inr_per_ha": 4891339,
    "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 9341004,
+   "tax_inr_per_lane_km": 9301007,
    "population": 17332,
-   "tax_inr_per_resident": 19077,
-   "tax_per_lane_km_vs_median": 1.57,
+   "tax_inr_per_resident": 18995,
+   "tax_per_lane_km_vs_median": 1.58,
    "building_floor_area_m2": 693679,
    "building_coverage": 0.293,
    "low_data": false,
@@ -3883,18 +3883,18 @@
    "calibration": "ward collection",
    "lane_km": 2.98,
    "road_upkeep_inr_per_ha": 43377,
-   "tax_yield_inr_per_ha": 793786,
-   "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 17932970,
+   "tax_yield_inr_per_ha": 779444,
+   "upkeep_to_tax_ratio": 0.06,
+   "tax_inr_per_lane_km": 17608954,
    "population": 3904,
-   "tax_inr_per_resident": 13689,
-   "tax_per_lane_km_vs_median": 3.01,
+   "tax_inr_per_resident": 13442,
+   "tax_per_lane_km_vs_median": 2.98,
    "building_floor_area_m2": 130078,
    "building_coverage": 0.067,
    "low_data": false,
    "informal_floor_share": 0.045,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
-   "nearest_rate_locality": "Vakola",
+   "nearest_rate_locality": "Vile Parle East",
    "rates_status": "secondary-source ranges, verify on IGR",
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
@@ -3903,8 +3903,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹179L property tax per lane-km of road it needs, 3.0× the demo-area median",
-   "Roads alone cost ≈ 5% of its property tax (3 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹176L property tax per lane-km of road it needs, 3.0× the demo-area median",
+   "Roads alone cost ≈ 6% of its property tax (3 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -3917,12 +3917,12 @@
    "calibration": "ward collection",
    "lane_km": 24.44,
    "road_upkeep_inr_per_ha": 387277,
-   "tax_yield_inr_per_ha": 3338221,
+   "tax_yield_inr_per_ha": 3323927,
    "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 9194963,
+   "tax_inr_per_lane_km": 9155591,
    "population": 20605,
-   "tax_inr_per_resident": 10906,
-   "tax_per_lane_km_vs_median": 1.54,
+   "tax_inr_per_resident": 10860,
+   "tax_per_lane_km_vs_median": 1.55,
    "building_floor_area_m2": 559471,
    "building_coverage": 0.254,
    "low_data": false,
@@ -3937,13 +3937,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹92L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Earns ≈ ₹92L property tax per lane-km of road it needs, 1.6× the demo-area median",
    "Roads alone cost ≈ 12% of its property tax (24 lane-km, mostly primary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54abfffff": {
-  "score": 84,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3951,11 +3951,11 @@
    "calibration": "ward collection",
    "lane_km": 13.86,
    "road_upkeep_inr_per_ha": 256259,
-   "tax_yield_inr_per_ha": 561407,
+   "tax_yield_inr_per_ha": 559003,
    "upkeep_to_tax_ratio": 0.46,
-   "tax_inr_per_lane_km": 2726825,
+   "tax_inr_per_lane_km": 2715150,
    "population": 4755,
-   "tax_inr_per_resident": 7950,
+   "tax_inr_per_resident": 7916,
    "tax_per_lane_km_vs_median": 0.46,
    "building_floor_area_m2": 95003,
    "building_coverage": 0.051,
@@ -3976,7 +3976,7 @@
   ]
  },
  "88608b548bfffff": {
-  "score": 34,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -3984,12 +3984,12 @@
    "calibration": "ward collection",
    "lane_km": 23.98,
    "road_upkeep_inr_per_ha": 376911,
-   "tax_yield_inr_per_ha": 2831405,
+   "tax_yield_inr_per_ha": 2847177,
    "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 7953184,
+   "tax_inr_per_lane_km": 7997486,
    "population": 36154,
-   "tax_inr_per_resident": 5274,
-   "tax_per_lane_km_vs_median": 1.33,
+   "tax_inr_per_resident": 5303,
+   "tax_per_lane_km_vs_median": 1.36,
    "building_floor_area_m2": 632182,
    "building_coverage": 0.315,
    "low_data": false,
@@ -4004,7 +4004,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹80L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Earns ≈ ₹80L property tax per lane-km of road it needs, 1.4× the demo-area median",
    "Roads alone cost ≈ 13% of its property tax (24 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -4018,12 +4018,12 @@
    "calibration": "ward collection",
    "lane_km": 14.15,
    "road_upkeep_inr_per_ha": 212129,
-   "tax_yield_inr_per_ha": 2830666,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 13464912,
+   "tax_yield_inr_per_ha": 2818545,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 13407257,
    "population": 24845,
-   "tax_inr_per_resident": 7670,
-   "tax_per_lane_km_vs_median": 2.26,
+   "tax_inr_per_resident": 7637,
+   "tax_per_lane_km_vs_median": 2.27,
    "building_floor_area_m2": 618737,
    "building_coverage": 0.263,
    "low_data": false,
@@ -4038,8 +4038,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹135L property tax per lane-km of road it needs, 2.3× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (14 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹134L property tax per lane-km of road it needs, 2.3× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (14 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -4052,12 +4052,12 @@
    "calibration": "ward collection",
    "lane_km": 1.54,
    "road_upkeep_inr_per_ha": 22646,
-   "tax_yield_inr_per_ha": 1092457,
+   "tax_yield_inr_per_ha": 1087779,
    "upkeep_to_tax_ratio": 0.02,
-   "tax_inr_per_lane_km": 47904134,
+   "tax_inr_per_lane_km": 47699016,
    "population": 4072,
-   "tax_inr_per_resident": 18066,
-   "tax_per_lane_km_vs_median": 8.04,
+   "tax_inr_per_resident": 17989,
+   "tax_per_lane_km_vs_median": 8.08,
    "building_floor_area_m2": 186215,
    "building_coverage": 0.114,
    "low_data": false,
@@ -4072,12 +4072,12 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹479L property tax per lane-km of road it needs, 8.0× the demo-area median",
+   "Earns ≈ ₹477L property tax per lane-km of road it needs, 8.1× the demo-area median",
    "Roads alone cost ≈ 2% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
  "88608b5499fffff": {
-  "score": 31,
+  "score": 30,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4085,12 +4085,12 @@
    "calibration": "ward collection",
    "lane_km": 23.05,
    "road_upkeep_inr_per_ha": 381704,
-   "tax_yield_inr_per_ha": 2985888,
+   "tax_yield_inr_per_ha": 2973103,
    "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 8721442,
+   "tax_inr_per_lane_km": 8684098,
    "population": 34981,
-   "tax_inr_per_resident": 5747,
-   "tax_per_lane_km_vs_median": 1.46,
+   "tax_inr_per_resident": 5722,
+   "tax_per_lane_km_vs_median": 1.47,
    "building_floor_area_m2": 474351,
    "building_coverage": 0.246,
    "low_data": false,
@@ -4119,12 +4119,12 @@
    "calibration": "ward collection",
    "lane_km": 17.37,
    "road_upkeep_inr_per_ha": 206770,
-   "tax_yield_inr_per_ha": 1875738,
+   "tax_yield_inr_per_ha": 1867706,
    "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 7268727,
+   "tax_inr_per_lane_km": 7237603,
    "population": 63855,
-   "tax_inr_per_resident": 1977,
-   "tax_per_lane_km_vs_median": 1.22,
+   "tax_inr_per_resident": 1968,
+   "tax_per_lane_km_vs_median": 1.23,
    "building_floor_area_m2": 632841,
    "building_coverage": 0.354,
    "low_data": false,
@@ -4139,9 +4139,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹73L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Earns ≈ ₹72L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "Roads alone cost ≈ 11% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,977 property tax per resident a year for 63,855 people, 0.3× the area median",
+   "≈₹1,969 property tax per resident a year for 63,855 people, 0.3× the area median",
    "≈42% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -4154,11 +4154,11 @@
    "calibration": "ward collection",
    "lane_km": 34.62,
    "road_upkeep_inr_per_ha": 503712,
-   "tax_yield_inr_per_ha": 3784895,
+   "tax_yield_inr_per_ha": 3768689,
    "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 7358252,
+   "tax_inr_per_lane_km": 7326745,
    "population": 20239,
-   "tax_inr_per_resident": 12585,
+   "tax_inr_per_resident": 12532,
    "tax_per_lane_km_vs_median": 1.24,
    "building_floor_area_m2": 559702,
    "building_coverage": 0.255,
@@ -4174,7 +4174,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹74L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Earns ≈ ₹73L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "Roads alone cost ≈ 13% of its property tax (35 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -4188,11 +4188,11 @@
    "calibration": "ward collection",
    "lane_km": 39.22,
    "road_upkeep_inr_per_ha": 785756,
-   "tax_yield_inr_per_ha": 3431175,
+   "tax_yield_inr_per_ha": 3416483,
    "upkeep_to_tax_ratio": 0.23,
-   "tax_inr_per_lane_km": 5888467,
+   "tax_inr_per_lane_km": 5863253,
    "population": 30302,
-   "tax_inr_per_resident": 7621,
+   "tax_inr_per_resident": 7589,
    "tax_per_lane_km_vs_median": 0.99,
    "building_floor_area_m2": 544490,
    "building_coverage": 0.248,
@@ -4222,11 +4222,11 @@
    "calibration": "ward collection",
    "lane_km": 33.97,
    "road_upkeep_inr_per_ha": 609271,
-   "tax_yield_inr_per_ha": 3569375,
+   "tax_yield_inr_per_ha": 3554092,
    "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 7072496,
+   "tax_inr_per_lane_km": 7042213,
    "population": 18834,
-   "tax_inr_per_resident": 12755,
+   "tax_inr_per_resident": 12701,
    "tax_per_lane_km_vs_median": 1.19,
    "building_floor_area_m2": 533577,
    "building_coverage": 0.254,
@@ -4242,13 +4242,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹71L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Earns ≈ ₹70L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "Roads alone cost ≈ 17% of its property tax (34 lane-km, mostly motorway); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54dbfffff": {
-  "score": 83,
+  "score": 60,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4256,18 +4256,18 @@
    "calibration": "ward collection",
    "lane_km": 2.43,
    "road_upkeep_inr_per_ha": 21616,
-   "tax_yield_inr_per_ha": 113216,
-   "upkeep_to_tax_ratio": 0.19,
-   "tax_inr_per_lane_km": 3142445,
+   "tax_yield_inr_per_ha": 200411,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 5562648,
    "population": 4251,
-   "tax_inr_per_resident": 1793,
-   "tax_per_lane_km_vs_median": 0.53,
+   "tax_inr_per_resident": 3175,
+   "tax_per_lane_km_vs_median": 0.94,
    "building_floor_area_m2": 51479,
    "building_coverage": 0.033,
    "low_data": true,
    "informal_floor_share": 0.322,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
-   "nearest_rate_locality": "Jarimari",
+   "nearest_rate_locality": "Sahar",
    "rates_status": "secondary-source ranges, verify on IGR",
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
@@ -4276,14 +4276,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹31L property tax per lane-km of road it needs, 0.5× the demo-area median",
-   "Roads alone cost ≈ 19% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,794 property tax per resident a year for 4,251 people, 0.3× the area median",
+   "Earns ≈ ₹56L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 3% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b5487fffff": {
-  "score": 18,
+  "score": 17,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4291,12 +4290,12 @@
    "calibration": "ward collection",
    "lane_km": 11.25,
    "road_upkeep_inr_per_ha": 167225,
-   "tax_yield_inr_per_ha": 1846034,
+   "tax_yield_inr_per_ha": 1838129,
    "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 11047805,
+   "tax_inr_per_lane_km": 11000500,
    "population": 9953,
-   "tax_inr_per_resident": 12489,
-   "tax_per_lane_km_vs_median": 1.85,
+   "tax_inr_per_resident": 12435,
+   "tax_per_lane_km_vs_median": 1.86,
    "building_floor_area_m2": 378065,
    "building_coverage": 0.156,
    "low_data": false,
@@ -4325,12 +4324,12 @@
    "calibration": "ward collection",
    "lane_km": 17.06,
    "road_upkeep_inr_per_ha": 223657,
-   "tax_yield_inr_per_ha": 2976216,
+   "tax_yield_inr_per_ha": 2963473,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 11744242,
+   "tax_inr_per_lane_km": 11693955,
    "population": 24135,
-   "tax_inr_per_resident": 8300,
-   "tax_per_lane_km_vs_median": 1.97,
+   "tax_inr_per_resident": 8265,
+   "tax_per_lane_km_vs_median": 1.98,
    "building_floor_area_m2": 625709,
    "building_coverage": 0.284,
    "low_data": false,
@@ -4351,7 +4350,7 @@
   ]
  },
  "88608b5481fffff": {
-  "score": 17,
+  "score": 16,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4359,12 +4358,12 @@
    "calibration": "ward collection",
    "lane_km": 17.84,
    "road_upkeep_inr_per_ha": 241563,
-   "tax_yield_inr_per_ha": 2931912,
+   "tax_yield_inr_per_ha": 2919358,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 11069478,
+   "tax_inr_per_lane_km": 11022080,
    "population": 22503,
-   "tax_inr_per_resident": 8774,
-   "tax_per_lane_km_vs_median": 1.86,
+   "tax_inr_per_resident": 8736,
+   "tax_per_lane_km_vs_median": 1.87,
    "building_floor_area_m2": 593554,
    "building_coverage": 0.235,
    "low_data": false,
@@ -4379,7 +4378,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹111L property tax per lane-km of road it needs, 1.9× the demo-area median",
+   "Earns ≈ ₹110L property tax per lane-km of road it needs, 1.9× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (18 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -4393,12 +4392,12 @@
    "calibration": "ward collection",
    "lane_km": 23.68,
    "road_upkeep_inr_per_ha": 378145,
-   "tax_yield_inr_per_ha": 1242885,
-   "upkeep_to_tax_ratio": 0.3,
-   "tax_inr_per_lane_km": 3532982,
+   "tax_yield_inr_per_ha": 1237563,
+   "upkeep_to_tax_ratio": 0.31,
+   "tax_inr_per_lane_km": 3517854,
    "population": 25076,
-   "tax_inr_per_resident": 3336,
-   "tax_per_lane_km_vs_median": 0.59,
+   "tax_inr_per_resident": 3322,
+   "tax_per_lane_km_vs_median": 0.6,
    "building_floor_area_m2": 288619,
    "building_coverage": 0.171,
    "low_data": false,
@@ -4414,12 +4413,12 @@
   },
   "reasons": [
    "Earns ≈ ₹35L property tax per lane-km of road it needs, 0.6× the demo-area median",
-   "Roads alone cost ≈ 30% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
+   "Roads alone cost ≈ 31% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
    "≈35% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54b5fffff": {
-  "score": 58,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4427,12 +4426,12 @@
    "calibration": "ward collection",
    "lane_km": 13.28,
    "road_upkeep_inr_per_ha": 239776,
-   "tax_yield_inr_per_ha": 1130693,
+   "tax_yield_inr_per_ha": 1125852,
    "upkeep_to_tax_ratio": 0.21,
-   "tax_inr_per_lane_km": 5730980,
+   "tax_inr_per_lane_km": 5706441,
    "population": 9901,
-   "tax_inr_per_resident": 7687,
-   "tax_per_lane_km_vs_median": 0.96,
+   "tax_inr_per_resident": 7654,
+   "tax_per_lane_km_vs_median": 0.97,
    "building_floor_area_m2": 252077,
    "building_coverage": 0.117,
    "low_data": false,
@@ -4461,12 +4460,12 @@
    "calibration": "ward collection",
    "lane_km": 1.59,
    "road_upkeep_inr_per_ha": 20767,
-   "tax_yield_inr_per_ha": 880209,
+   "tax_yield_inr_per_ha": 876440,
    "upkeep_to_tax_ratio": 0.02,
-   "tax_inr_per_lane_km": 37164660,
+   "tax_inr_per_lane_km": 37005527,
    "population": 4940,
-   "tax_inr_per_resident": 11996,
-   "tax_per_lane_km_vs_median": 6.24,
+   "tax_inr_per_resident": 11945,
+   "tax_per_lane_km_vs_median": 6.27,
    "building_floor_area_m2": 148272,
    "building_coverage": 0.137,
    "low_data": false,
@@ -4481,7 +4480,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹372L property tax per lane-km of road it needs, 6.2× the demo-area median",
+   "Earns ≈ ₹370L property tax per lane-km of road it needs, 6.3× the demo-area median",
    "Roads alone cost ≈ 2% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
@@ -4494,12 +4493,12 @@
    "calibration": "ward collection",
    "lane_km": 16.28,
    "road_upkeep_inr_per_ha": 243340,
-   "tax_yield_inr_per_ha": 5217502,
+   "tax_yield_inr_per_ha": 5195162,
    "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 21582395,
+   "tax_inr_per_lane_km": 21489983,
    "population": 22548,
-   "tax_inr_per_resident": 15578,
-   "tax_per_lane_km_vs_median": 3.62,
+   "tax_inr_per_resident": 15511,
+   "tax_per_lane_km_vs_median": 3.64,
    "building_floor_area_m2": 749395,
    "building_coverage": 0.301,
    "low_data": false,
@@ -4514,12 +4513,12 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹216L property tax per lane-km of road it needs, 3.6× the demo-area median",
+   "Earns ≈ ₹215L property tax per lane-km of road it needs, 3.6× the demo-area median",
    "Roads alone cost ≈ 5% of its property tax (16 lane-km, mostly secondary); water, sewers and drains come on top"
   ]
  },
  "88608b0965fffff": {
-  "score": 30,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4527,12 +4526,12 @@
    "calibration": "ward collection",
    "lane_km": 16.95,
    "road_upkeep_inr_per_ha": 224344,
-   "tax_yield_inr_per_ha": 2220219,
+   "tax_yield_inr_per_ha": 2210713,
    "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 8814062,
+   "tax_inr_per_lane_km": 8776321,
    "population": 36623,
-   "tax_inr_per_resident": 4079,
-   "tax_per_lane_km_vs_median": 1.48,
+   "tax_inr_per_resident": 4062,
+   "tax_per_lane_km_vs_median": 1.49,
    "building_floor_area_m2": 526710,
    "building_coverage": 0.266,
    "low_data": false,
@@ -4553,7 +4552,7 @@
   ]
  },
  "88608b0945fffff": {
-  "score": 28,
+  "score": 27,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4561,12 +4560,12 @@
    "calibration": "ward collection",
    "lane_km": 26.7,
    "road_upkeep_inr_per_ha": 334463,
-   "tax_yield_inr_per_ha": 3594915,
+   "tax_yield_inr_per_ha": 3579523,
    "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 9060510,
+   "tax_inr_per_lane_km": 9021714,
    "population": 20273,
-   "tax_inr_per_resident": 11933,
-   "tax_per_lane_km_vs_median": 1.52,
+   "tax_inr_per_resident": 11882,
+   "tax_per_lane_km_vs_median": 1.53,
    "building_floor_area_m2": 546744,
    "building_coverage": 0.268,
    "low_data": false,
@@ -4581,7 +4580,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹91L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Earns ≈ ₹90L property tax per lane-km of road it needs, 1.5× the demo-area median",
    "Roads alone cost ≈ 9% of its property tax (27 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -4595,11 +4594,11 @@
    "calibration": "ward collection",
    "lane_km": 17.05,
    "road_upkeep_inr_per_ha": 311409,
-   "tax_yield_inr_per_ha": 875285,
+   "tax_yield_inr_per_ha": 871537,
    "upkeep_to_tax_ratio": 0.36,
-   "tax_inr_per_lane_km": 3457052,
+   "tax_inr_per_lane_km": 3442249,
    "population": 16376,
-   "tax_inr_per_resident": 3598,
+   "tax_inr_per_resident": 3583,
    "tax_per_lane_km_vs_median": 0.58,
    "building_floor_area_m2": 234783,
    "building_coverage": 0.124,
@@ -4615,13 +4614,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹35L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Earns ≈ ₹34L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "Roads alone cost ≈ 36% of its property tax (17 lane-km, mostly secondary); water, sewers and drains come on top",
    "≈26% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54d7fffff": {
-  "score": 60,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4629,12 +4628,12 @@
    "calibration": "ward collection",
    "lane_km": 21.55,
    "road_upkeep_inr_per_ha": 382326,
-   "tax_yield_inr_per_ha": 1708022,
+   "tax_yield_inr_per_ha": 1719932,
    "upkeep_to_tax_ratio": 0.22,
-   "tax_inr_per_lane_km": 5337908,
+   "tax_inr_per_lane_km": 5375127,
    "population": 21385,
-   "tax_inr_per_resident": 5378,
-   "tax_per_lane_km_vs_median": 0.9,
+   "tax_inr_per_resident": 5416,
+   "tax_per_lane_km_vs_median": 0.91,
    "building_floor_area_m2": 357584,
    "building_coverage": 0.193,
    "low_data": false,
@@ -4649,7 +4648,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹53L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Earns ≈ ₹54L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "Roads alone cost ≈ 22% of its property tax (22 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -4663,18 +4662,18 @@
    "calibration": "ward collection",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 738444,
+   "tax_yield_inr_per_ha": 659654,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 2512,
-   "tax_inr_per_resident": 19795,
+   "tax_inr_per_resident": 17683,
    "tax_per_lane_km_vs_median": null,
    "building_floor_area_m2": 115044,
    "building_coverage": 0.053,
    "low_data": true,
    "informal_floor_share": 0.002,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
-   "nearest_rate_locality": "Kalina / Santacruz East",
+   "nearest_rate_locality": "Sahar",
    "rates_status": "secondary-source ranges, verify on IGR",
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
@@ -4688,7 +4687,7 @@
   ]
  },
  "88608b5483fffff": {
-  "score": 12,
+  "score": 13,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4696,12 +4695,12 @@
    "calibration": "ward collection",
    "lane_km": 13.52,
    "road_upkeep_inr_per_ha": 142722,
-   "tax_yield_inr_per_ha": 2609814,
+   "tax_yield_inr_per_ha": 2598639,
    "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 13001261,
+   "tax_inr_per_lane_km": 12945591,
    "population": 40418,
-   "tax_inr_per_resident": 4347,
-   "tax_per_lane_km_vs_median": 2.18,
+   "tax_inr_per_resident": 4329,
+   "tax_per_lane_km_vs_median": 2.19,
    "building_floor_area_m2": 646699,
    "building_coverage": 0.313,
    "low_data": false,
@@ -4716,7 +4715,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹130L property tax per lane-km of road it needs, 2.2× the demo-area median",
+   "Earns ≈ ₹129L property tax per lane-km of road it needs, 2.2× the demo-area median",
    "Roads alone cost ≈ 5% of its property tax (14 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -4730,11 +4729,11 @@
    "calibration": "ward collection",
    "lane_km": 19.66,
    "road_upkeep_inr_per_ha": 288230,
-   "tax_yield_inr_per_ha": 2931922,
+   "tax_yield_inr_per_ha": 2919368,
    "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 10040773,
+   "tax_inr_per_lane_km": 9997780,
    "population": 28489,
-   "tax_inr_per_resident": 6929,
+   "tax_inr_per_resident": 6899,
    "tax_per_lane_km_vs_median": 1.69,
    "building_floor_area_m2": 510407,
    "building_coverage": 0.258,
@@ -4764,12 +4763,12 @@
    "calibration": "ward collection",
    "lane_km": 15.94,
    "road_upkeep_inr_per_ha": 231487,
-   "tax_yield_inr_per_ha": 1614512,
+   "tax_yield_inr_per_ha": 1607599,
    "upkeep_to_tax_ratio": 0.14,
-   "tax_inr_per_lane_km": 6815455,
+   "tax_inr_per_lane_km": 6786272,
    "population": 68229,
-   "tax_inr_per_resident": 1592,
-   "tax_per_lane_km_vs_median": 1.14,
+   "tax_inr_per_resident": 1585,
+   "tax_per_lane_km_vs_median": 1.15,
    "building_floor_area_m2": 609429,
    "building_coverage": 0.326,
    "low_data": false,
@@ -4784,14 +4783,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹68L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Earns ≈ ₹68L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "Roads alone cost ≈ 14% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,593 property tax per resident a year for 68,229 people, 0.3× the area median",
+   "≈₹1,586 property tax per resident a year for 68,229 people, 0.3× the area median",
    "≈48% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54d1fffff": {
-  "score": 59,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -4799,18 +4798,18 @@
    "calibration": "ward collection",
    "lane_km": 8.16,
    "road_upkeep_inr_per_ha": 119437,
-   "tax_yield_inr_per_ha": 677818,
-   "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 5591902,
+   "tax_yield_inr_per_ha": 988137,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 8151990,
    "population": 35673,
-   "tax_inr_per_resident": 1279,
-   "tax_per_lane_km_vs_median": 0.94,
+   "tax_inr_per_resident": 1865,
+   "tax_per_lane_km_vs_median": 1.38,
    "building_floor_area_m2": 322457,
    "building_coverage": 0.202,
    "low_data": false,
    "informal_floor_share": 0.47,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
-   "nearest_rate_locality": "Jarimari",
+   "nearest_rate_locality": "Sahar",
    "rates_status": "secondary-source ranges, verify on IGR",
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
@@ -4819,9 +4818,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹56L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 18% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,280 property tax per resident a year for 35,673 people, 0.2× the area median",
+   "Earns ≈ ₹82L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹1,866 property tax per resident a year for 35,673 people, 0.3× the area median",
    "≈47% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -4834,11 +4833,11 @@
    "calibration": "ward collection",
    "lane_km": 25.55,
    "road_upkeep_inr_per_ha": 436166,
-   "tax_yield_inr_per_ha": 1469838,
+   "tax_yield_inr_per_ha": 1463544,
    "upkeep_to_tax_ratio": 0.3,
-   "tax_inr_per_lane_km": 3871905,
+   "tax_inr_per_lane_km": 3855326,
    "population": 69466,
-   "tax_inr_per_resident": 1423,
+   "tax_inr_per_resident": 1417,
    "tax_per_lane_km_vs_median": 0.65,
    "building_floor_area_m2": 588878,
    "building_coverage": 0.326,
@@ -4854,9 +4853,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹39L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Earns ≈ ₹39L property tax per lane-km of road it needs, 0.7× the demo-area median",
    "Roads alone cost ≈ 30% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,424 property tax per resident a year for 69,466 people, 0.2× the area median",
+   "≈₹1,418 property tax per resident a year for 69,466 people, 0.2× the area median",
    "≈51% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -4869,12 +4868,12 @@
    "calibration": "ward collection",
    "lane_km": 28.88,
    "road_upkeep_inr_per_ha": 507885,
-   "tax_yield_inr_per_ha": 4100395,
+   "tax_yield_inr_per_ha": 4082838,
    "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 9555130,
+   "tax_inr_per_lane_km": 9514216,
    "population": 43536,
-   "tax_inr_per_resident": 6338,
-   "tax_per_lane_km_vs_median": 1.6,
+   "tax_inr_per_resident": 6311,
+   "tax_per_lane_km_vs_median": 1.61,
    "building_floor_area_m2": 620668,
    "building_coverage": 0.298,
    "low_data": false,
@@ -4889,7 +4888,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹96L property tax per lane-km of road it needs, 1.6× the demo-area median",
+   "Earns ≈ ₹95L property tax per lane-km of road it needs, 1.6× the demo-area median",
    "Roads alone cost ≈ 12% of its property tax (29 lane-km, mostly trunk); water, sewers and drains come on top",
    "≈27% of floor space is informal housing that pays little or no property tax"
   ]
@@ -4903,12 +4902,12 @@
    "calibration": "ward collection",
    "lane_km": 18.1,
    "road_upkeep_inr_per_ha": 397938,
-   "tax_yield_inr_per_ha": 4964583,
+   "tax_yield_inr_per_ha": 4943325,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 18463271,
+   "tax_inr_per_lane_km": 18384214,
    "population": 13875,
-   "tax_inr_per_resident": 24086,
-   "tax_per_lane_km_vs_median": 3.1,
+   "tax_inr_per_resident": 23983,
+   "tax_per_lane_km_vs_median": 3.12,
    "building_floor_area_m2": 497125,
    "building_coverage": 0.237,
    "low_data": false,
@@ -4923,7 +4922,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹185L property tax per lane-km of road it needs, 3.1× the demo-area median",
+   "Earns ≈ ₹184L property tax per lane-km of road it needs, 3.1× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (18 lane-km, mostly motorway); water, sewers and drains come on top"
   ]
  },
@@ -4936,12 +4935,12 @@
    "calibration": "ward collection",
    "lane_km": 16.02,
    "road_upkeep_inr_per_ha": 224499,
-   "tax_yield_inr_per_ha": 6389877,
+   "tax_yield_inr_per_ha": 6362516,
    "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 26845617,
+   "tax_inr_per_lane_km": 26730668,
    "population": 14629,
-   "tax_inr_per_resident": 29401,
-   "tax_per_lane_km_vs_median": 4.51,
+   "tax_inr_per_resident": 29275,
+   "tax_per_lane_km_vs_median": 4.53,
    "building_floor_area_m2": 699666,
    "building_coverage": 0.283,
    "low_data": false,
@@ -4956,7 +4955,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹268L property tax per lane-km of road it needs, 4.5× the demo-area median",
+   "Earns ≈ ₹267L property tax per lane-km of road it needs, 4.5× the demo-area median",
    "Roads alone cost ≈ 4% of its property tax (16 lane-km, mostly secondary); water, sewers and drains come on top"
   ]
  },
@@ -4969,12 +4968,12 @@
    "calibration": "ward collection",
    "lane_km": 20.84,
    "road_upkeep_inr_per_ha": 274022,
-   "tax_yield_inr_per_ha": 2216388,
+   "tax_yield_inr_per_ha": 2206898,
    "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 7159515,
+   "tax_inr_per_lane_km": 7128859,
    "population": 47091,
-   "tax_inr_per_resident": 3168,
-   "tax_per_lane_km_vs_median": 1.2,
+   "tax_inr_per_resident": 3154,
+   "tax_per_lane_km_vs_median": 1.21,
    "building_floor_area_m2": 641060,
    "building_coverage": 0.307,
    "low_data": false,
@@ -4989,7 +4988,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹72L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Earns ≈ ₹71L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "Roads alone cost ≈ 12% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
    "≈27% of floor space is informal housing that pays little or no property tax"
   ]
@@ -5003,7 +5002,7 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 20874,
+   "tax_yield_inr_per_ha": 20661,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 115,
@@ -5036,11 +5035,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 10.34,
    "road_upkeep_inr_per_ha": 81503,
-   "tax_yield_inr_per_ha": 1026900,
+   "tax_yield_inr_per_ha": 1016427,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 6674729,
+   "tax_inr_per_lane_km": 6606657,
    "population": 57683,
-   "tax_inr_per_resident": 1196,
+   "tax_inr_per_resident": 1184,
    "tax_per_lane_km_vs_median": 1.12,
    "building_floor_area_m2": 566372,
    "building_coverage": 0.362,
@@ -5056,9 +5055,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹67L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Earns ≈ ₹66L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,197 property tax per resident a year for 57,683 people, 0.2× the area median",
+   "≈₹1,184 property tax per resident a year for 57,683 people, 0.2× the area median",
    "≈56% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -5071,11 +5070,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 2.93,
    "road_upkeep_inr_per_ha": 26163,
-   "tax_yield_inr_per_ha": 93127,
+   "tax_yield_inr_per_ha": 92177,
    "upkeep_to_tax_ratio": 0.28,
-   "tax_inr_per_lane_km": 2135670,
+   "tax_inr_per_lane_km": 2113890,
    "population": 2574,
-   "tax_inr_per_resident": 2431,
+   "tax_inr_per_resident": 2406,
    "tax_per_lane_km_vs_median": 0.36,
    "building_floor_area_m2": 35858,
    "building_coverage": 0.025,
@@ -5093,7 +5092,7 @@
   "reasons": [
    "Earns ≈ ₹21L property tax per lane-km of road it needs, 0.4× the demo-area median",
    "Roads alone cost ≈ 28% of its property tax (3 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,431 property tax per resident a year for 2,574 people, 0.4× the area median",
+   "≈₹2,406 property tax per resident a year for 2,574 people, 0.4× the area median",
    "Only 2% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -5106,11 +5105,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 8.54,
    "road_upkeep_inr_per_ha": 73186,
-   "tax_yield_inr_per_ha": 136497,
+   "tax_yield_inr_per_ha": 135105,
    "upkeep_to_tax_ratio": 0.54,
-   "tax_inr_per_lane_km": 1073725,
+   "tax_inr_per_lane_km": 1062774,
    "population": 36972,
-   "tax_inr_per_resident": 248,
+   "tax_inr_per_resident": 245,
    "tax_per_lane_km_vs_median": 0.18,
    "building_floor_area_m2": 253581,
    "building_coverage": 0.206,
@@ -5128,7 +5127,7 @@
   "reasons": [
    "Earns ≈ ₹11L property tax per lane-km of road it needs, 0.2× the demo-area median",
    "Roads alone cost ≈ 54% of its property tax (9 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹248 property tax per resident a year for 36,972 people, 0.0× the area median",
+   "≈₹246 property tax per resident a year for 36,972 people, 0.0× the area median",
    "≈87% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -5141,7 +5140,7 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 12997,
+   "tax_yield_inr_per_ha": 12865,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 58,
@@ -5174,11 +5173,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 23.04,
    "road_upkeep_inr_per_ha": 304533,
-   "tax_yield_inr_per_ha": 2993706,
+   "tax_yield_inr_per_ha": 2963175,
    "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 8738028,
+   "tax_inr_per_lane_km": 8648915,
    "population": 15509,
-   "tax_inr_per_resident": 12980,
+   "tax_inr_per_resident": 12847,
    "tax_per_lane_km_vs_median": 1.47,
    "building_floor_area_m2": 552956,
    "building_coverage": 0.245,
@@ -5194,7 +5193,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹87L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Earns ≈ ₹86L property tax per lane-km of road it needs, 1.5× the demo-area median",
    "Roads alone cost ≈ 10% of its property tax (23 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -5208,9 +5207,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.2,
    "road_upkeep_inr_per_ha": 1780,
-   "tax_yield_inr_per_ha": 13181,
+   "tax_yield_inr_per_ha": 13047,
    "upkeep_to_tax_ratio": 0.14,
-   "tax_inr_per_lane_km": 4442421,
+   "tax_inr_per_lane_km": 4397116,
    "population": 73,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.75,
@@ -5234,7 +5233,7 @@
   ]
  },
  "88608b463dfffff": {
-  "score": 29,
+  "score": 28,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5242,11 +5241,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 22.14,
    "road_upkeep_inr_per_ha": 326509,
-   "tax_yield_inr_per_ha": 2950348,
+   "tax_yield_inr_per_ha": 2920259,
    "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 8961714,
+   "tax_inr_per_lane_km": 8870319,
    "population": 37660,
-   "tax_inr_per_resident": 5269,
+   "tax_inr_per_resident": 5215,
    "tax_per_lane_km_vs_median": 1.5,
    "building_floor_area_m2": 699045,
    "building_coverage": 0.293,
@@ -5262,7 +5261,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹90L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Earns ≈ ₹89L property tax per lane-km of road it needs, 1.5× the demo-area median",
    "Roads alone cost ≈ 11% of its property tax (22 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -5276,12 +5275,12 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.48,
    "road_upkeep_inr_per_ha": 8605,
-   "tax_yield_inr_per_ha": 208823,
+   "tax_yield_inr_per_ha": 206693,
    "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 29118299,
+   "tax_inr_per_lane_km": 28821340,
    "population": 1343,
-   "tax_inr_per_resident": 10445,
-   "tax_per_lane_km_vs_median": 4.89,
+   "tax_inr_per_resident": 10338,
+   "tax_per_lane_km_vs_median": 4.88,
    "building_floor_area_m2": 56816,
    "building_coverage": 0.026,
    "low_data": true,
@@ -5296,13 +5295,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹291L property tax per lane-km of road it needs, 4.9× the demo-area median",
+   "Earns ≈ ₹288L property tax per lane-km of road it needs, 4.9× the demo-area median",
    "Roads alone cost ≈ 4% of its property tax (0 lane-km, mostly secondary); water, sewers and drains come on top",
    "Only 3% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b46d7fffff": {
-  "score": 79,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5310,11 +5309,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 7.09,
    "road_upkeep_inr_per_ha": 75149,
-   "tax_yield_inr_per_ha": 372410,
+   "tax_yield_inr_per_ha": 368612,
    "upkeep_to_tax_ratio": 0.2,
-   "tax_inr_per_lane_km": 3531111,
+   "tax_inr_per_lane_km": 3495100,
    "population": 2342,
-   "tax_inr_per_resident": 10685,
+   "tax_inr_per_resident": 10576,
    "tax_per_lane_km_vs_median": 0.59,
    "building_floor_area_m2": 96292,
    "building_coverage": 0.052,
@@ -5336,7 +5335,7 @@
   ]
  },
  "88608b4443fffff": {
-  "score": 63,
+  "score": 65,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5344,11 +5343,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 18.29,
    "road_upkeep_inr_per_ha": 222712,
-   "tax_yield_inr_per_ha": 1407908,
+   "tax_yield_inr_per_ha": 1393550,
    "upkeep_to_tax_ratio": 0.16,
-   "tax_inr_per_lane_km": 5175960,
+   "tax_inr_per_lane_km": 5123173,
    "population": 65923,
-   "tax_inr_per_resident": 1435,
+   "tax_inr_per_resident": 1421,
    "tax_per_lane_km_vs_median": 0.87,
    "building_floor_area_m2": 619444,
    "building_coverage": 0.363,
@@ -5364,14 +5363,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Earns ≈ ₹51L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "Roads alone cost ≈ 16% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,436 property tax per resident a year for 65,923 people, 0.2× the area median",
+   "≈₹1,421 property tax per resident a year for 65,923 people, 0.2× the area median",
    "≈59% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b445bfffff": {
-  "score": 61,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5379,11 +5378,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 23.09,
    "road_upkeep_inr_per_ha": 198148,
-   "tax_yield_inr_per_ha": 1828612,
+   "tax_yield_inr_per_ha": 1809963,
    "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 5323457,
+   "tax_inr_per_lane_km": 5269167,
    "population": 49775,
-   "tax_inr_per_resident": 2469,
+   "tax_inr_per_resident": 2444,
    "tax_per_lane_km_vs_median": 0.89,
    "building_floor_area_m2": 681712,
    "building_coverage": 0.474,
@@ -5401,12 +5400,12 @@
   "reasons": [
    "Earns ≈ ₹53L property tax per lane-km of road it needs, 0.9× the demo-area median",
    "Roads alone cost ≈ 11% of its property tax (23 lane-km, mostly living_street); water, sewers and drains come on top",
-   "≈₹2,469 property tax per resident a year for 49,775 people, 0.4× the area median",
+   "≈₹2,444 property tax per resident a year for 49,775 people, 0.4× the area median",
    "≈36% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b4635fffff": {
-  "score": 40,
+  "score": 41,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5414,11 +5413,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 30.07,
    "road_upkeep_inr_per_ha": 371135,
-   "tax_yield_inr_per_ha": 3167314,
+   "tax_yield_inr_per_ha": 3135012,
    "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 7083399,
+   "tax_inr_per_lane_km": 7011160,
    "population": 19992,
-   "tax_inr_per_resident": 10654,
+   "tax_inr_per_resident": 10546,
    "tax_per_lane_km_vs_median": 1.19,
    "building_floor_area_m2": 608487,
    "building_coverage": 0.276,
@@ -5434,7 +5433,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹71L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Earns ≈ ₹70L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "Roads alone cost ≈ 12% of its property tax (30 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -5448,11 +5447,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 6.41,
    "road_upkeep_inr_per_ha": 108168,
-   "tax_yield_inr_per_ha": 107130,
-   "upkeep_to_tax_ratio": 1.01,
-   "tax_inr_per_lane_km": 1122921,
+   "tax_yield_inr_per_ha": 106037,
+   "upkeep_to_tax_ratio": 1.02,
+   "tax_inr_per_lane_km": 1111469,
    "population": 717,
-   "tax_inr_per_resident": 10035,
+   "tax_inr_per_resident": 9933,
    "tax_per_lane_km_vs_median": 0.19,
    "building_floor_area_m2": 29318,
    "building_coverage": 0.019,
@@ -5469,7 +5468,7 @@
   },
   "reasons": [
    "Earns ≈ ₹11L property tax per lane-km of road it needs, 0.2× the demo-area median",
-   "Roads alone cost ≈ 101% of its property tax (6 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Roads alone cost ≈ 102% of its property tax (6 lane-km, mostly secondary); water, sewers and drains come on top",
    "Only 2% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -5482,9 +5481,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 1.1,
    "road_upkeep_inr_per_ha": 9831,
-   "tax_yield_inr_per_ha": 93180,
+   "tax_yield_inr_per_ha": 92230,
    "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 5686847,
+   "tax_inr_per_lane_km": 5628850,
    "population": 469,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.95,
@@ -5502,7 +5501,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹57L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Earns ≈ ₹56L property tax per lane-km of road it needs, 1.0× the demo-area median",
    "Roads alone cost ≈ 11% of its property tax (1 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 1% of this area is built up, so the estimate is uncertain"
   ]
@@ -5549,9 +5548,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 1.08,
    "road_upkeep_inr_per_ha": 9682,
-   "tax_yield_inr_per_ha": 11070,
-   "upkeep_to_tax_ratio": 0.87,
-   "tax_inr_per_lane_km": 685977,
+   "tax_yield_inr_per_ha": 10957,
+   "upkeep_to_tax_ratio": 0.88,
+   "tax_inr_per_lane_km": 678982,
    "population": 75,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.12,
@@ -5570,12 +5569,12 @@
   },
   "reasons": [
    "Earns ≈ ₹7L property tax per lane-km of road it needs, 0.1× the demo-area median",
-   "Roads alone cost ≈ 87% of its property tax (1 lane-km, mostly residential); water, sewers and drains come on top",
+   "Roads alone cost ≈ 88% of its property tax (1 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 0% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b462dfffff": {
-  "score": 77,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5583,11 +5582,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 11.4,
    "road_upkeep_inr_per_ha": 112300,
-   "tax_yield_inr_per_ha": 622256,
+   "tax_yield_inr_per_ha": 615910,
    "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 3672665,
+   "tax_inr_per_lane_km": 3635210,
    "population": 56858,
-   "tax_inr_per_resident": 736,
+   "tax_inr_per_resident": 728,
    "tax_per_lane_km_vs_median": 0.62,
    "building_floor_area_m2": 449659,
    "building_coverage": 0.286,
@@ -5603,9 +5602,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹37L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Earns ≈ ₹36L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "Roads alone cost ≈ 18% of its property tax (11 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹736 property tax per resident a year for 56,858 people, 0.1× the area median",
+   "≈₹729 property tax per resident a year for 56,858 people, 0.1× the area median",
    "≈73% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -5618,11 +5617,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 5.32,
    "road_upkeep_inr_per_ha": 58168,
-   "tax_yield_inr_per_ha": 172750,
+   "tax_yield_inr_per_ha": 170988,
    "upkeep_to_tax_ratio": 0.34,
-   "tax_inr_per_lane_km": 2178803,
+   "tax_inr_per_lane_km": 2156583,
    "population": 1231,
-   "tax_inr_per_resident": 9424,
+   "tax_inr_per_resident": 9328,
    "tax_per_lane_km_vs_median": 0.37,
    "building_floor_area_m2": 47722,
    "building_coverage": 0.031,
@@ -5652,9 +5651,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 2.27,
    "road_upkeep_inr_per_ha": 33756,
-   "tax_yield_inr_per_ha": 8099,
-   "upkeep_to_tax_ratio": 4.17,
-   "tax_inr_per_lane_km": 239933,
+   "tax_yield_inr_per_ha": 8016,
+   "upkeep_to_tax_ratio": 4.21,
+   "tax_inr_per_lane_km": 237486,
    "population": 79,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.04,
@@ -5673,7 +5672,7 @@
   },
   "reasons": [
    "Earns ≈ ₹2L property tax per lane-km of road it needs, 0.0× the demo-area median",
-   "Roads alone cost ≈ 417% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Roads alone cost ≈ 421% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Only 0% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -5686,9 +5685,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 1.27,
    "road_upkeep_inr_per_ha": 12768,
-   "tax_yield_inr_per_ha": 74023,
+   "tax_yield_inr_per_ha": 73268,
    "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 3935290,
+   "tax_inr_per_lane_km": 3895157,
    "population": 395,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.66,
@@ -5712,7 +5711,7 @@
   ]
  },
  "88608b44e3fffff": {
-  "score": 89,
+  "score": 90,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5720,11 +5719,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 7.83,
    "road_upkeep_inr_per_ha": 82985,
-   "tax_yield_inr_per_ha": 250079,
-   "upkeep_to_tax_ratio": 0.33,
-   "tax_inr_per_lane_km": 2143784,
+   "tax_yield_inr_per_ha": 247529,
+   "upkeep_to_tax_ratio": 0.34,
+   "tax_inr_per_lane_km": 2121920,
    "population": 1721,
-   "tax_inr_per_resident": 9757,
+   "tax_inr_per_resident": 9658,
    "tax_per_lane_km_vs_median": 0.36,
    "building_floor_area_m2": 68702,
    "building_coverage": 0.045,
@@ -5741,7 +5740,7 @@
   },
   "reasons": [
    "Earns ≈ ₹21L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 33% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
+   "Roads alone cost ≈ 34% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 4% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -5754,11 +5753,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 8.45,
    "road_upkeep_inr_per_ha": 88774,
-   "tax_yield_inr_per_ha": 1055372,
+   "tax_yield_inr_per_ha": 1044609,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 8396442,
+   "tax_inr_per_lane_km": 8310812,
    "population": 6311,
-   "tax_inr_per_resident": 11242,
+   "tax_inr_per_resident": 11128,
    "tax_per_lane_km_vs_median": 1.41,
    "building_floor_area_m2": 195176,
    "building_coverage": 0.126,
@@ -5774,7 +5773,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹84L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Earns ≈ ₹83L property tax per lane-km of road it needs, 1.4× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (8 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -5788,11 +5787,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 4.41,
    "road_upkeep_inr_per_ha": 43802,
-   "tax_yield_inr_per_ha": 693301,
+   "tax_yield_inr_per_ha": 686230,
    "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 10564139,
+   "tax_inr_per_lane_km": 10456402,
    "population": 8373,
-   "tax_inr_per_resident": 5565,
+   "tax_inr_per_resident": 5508,
    "tax_per_lane_km_vs_median": 1.77,
    "building_floor_area_m2": 167110,
    "building_coverage": 0.11,
@@ -5808,7 +5807,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹106L property tax per lane-km of road it needs, 1.8× the demo-area median",
+   "Earns ≈ ₹105L property tax per lane-km of road it needs, 1.8× the demo-area median",
    "Roads alone cost ≈ 6% of its property tax (4 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -5822,11 +5821,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 3.03,
    "road_upkeep_inr_per_ha": 41057,
-   "tax_yield_inr_per_ha": 499877,
+   "tax_yield_inr_per_ha": 494779,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 11080524,
+   "tax_inr_per_lane_km": 10967521,
    "population": 7941,
-   "tax_inr_per_resident": 4229,
+   "tax_inr_per_resident": 4186,
    "tax_per_lane_km_vs_median": 1.86,
    "building_floor_area_m2": 164740,
    "building_coverage": 0.086,
@@ -5842,13 +5841,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹111L property tax per lane-km of road it needs, 1.9× the demo-area median",
+   "Earns ≈ ₹110L property tax per lane-km of road it needs, 1.9× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (3 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b4451fffff": {
-  "score": 70,
+  "score": 71,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5856,11 +5855,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 21.66,
    "road_upkeep_inr_per_ha": 248457,
-   "tax_yield_inr_per_ha": 1470579,
+   "tax_yield_inr_per_ha": 1455581,
    "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 4563320,
+   "tax_inr_per_lane_km": 4516781,
    "population": 28996,
-   "tax_inr_per_resident": 3409,
+   "tax_inr_per_resident": 3374,
    "tax_per_lane_km_vs_median": 0.77,
    "building_floor_area_m2": 483828,
    "building_coverage": 0.299,
@@ -5876,13 +5875,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹46L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Earns ≈ ₹45L property tax per lane-km of road it needs, 0.8× the demo-area median",
    "Roads alone cost ≈ 17% of its property tax (22 lane-km, mostly residential); water, sewers and drains come on top",
    "≈27% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b4449fffff": {
-  "score": 57,
+  "score": 58,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5890,11 +5889,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 27.7,
    "road_upkeep_inr_per_ha": 407418,
-   "tax_yield_inr_per_ha": 2395340,
+   "tax_yield_inr_per_ha": 2370912,
    "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 5815840,
+   "tax_inr_per_lane_km": 5756528,
    "population": 26018,
-   "tax_inr_per_resident": 6191,
+   "tax_inr_per_resident": 6128,
    "tax_per_lane_km_vs_median": 0.98,
    "building_floor_area_m2": 538862,
    "building_coverage": 0.249,
@@ -5924,11 +5923,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 7.96,
    "road_upkeep_inr_per_ha": 112121,
-   "tax_yield_inr_per_ha": 173113,
+   "tax_yield_inr_per_ha": 171347,
    "upkeep_to_tax_ratio": 0.65,
-   "tax_inr_per_lane_km": 1461416,
+   "tax_inr_per_lane_km": 1446511,
    "population": 1290,
-   "tax_inr_per_resident": 9016,
+   "tax_inr_per_resident": 8924,
    "tax_per_lane_km_vs_median": 0.25,
    "building_floor_area_m2": 46404,
    "building_coverage": 0.029,
@@ -5944,13 +5943,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹15L property tax per lane-km of road it needs, 0.2× the demo-area median",
+   "Earns ≈ ₹14L property tax per lane-km of road it needs, 0.2× the demo-area median",
    "Roads alone cost ≈ 65% of its property tax (8 lane-km, mostly secondary); water, sewers and drains come on top",
    "Only 3% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b4669fffff": {
-  "score": 19,
+  "score": 20,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -5958,11 +5957,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 10.77,
    "road_upkeep_inr_per_ha": 126198,
-   "tax_yield_inr_per_ha": 1688773,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 10556881,
+   "tax_yield_inr_per_ha": 1671551,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 10449218,
    "population": 24028,
-   "tax_inr_per_resident": 4731,
+   "tax_inr_per_resident": 4682,
    "tax_per_lane_km_vs_median": 1.77,
    "building_floor_area_m2": 427774,
    "building_coverage": 0.2,
@@ -5978,8 +5977,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹106L property tax per lane-km of road it needs, 1.8× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (11 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹104L property tax per lane-km of road it needs, 1.8× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (11 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -6058,11 +6057,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 21.65,
    "road_upkeep_inr_per_ha": 279874,
-   "tax_yield_inr_per_ha": 1865211,
+   "tax_yield_inr_per_ha": 1846188,
    "upkeep_to_tax_ratio": 0.15,
-   "tax_inr_per_lane_km": 5799821,
+   "tax_inr_per_lane_km": 5740673,
    "population": 49118,
-   "tax_inr_per_resident": 2555,
+   "tax_inr_per_resident": 2529,
    "tax_per_lane_km_vs_median": 0.97,
    "building_floor_area_m2": 609802,
    "building_coverage": 0.308,
@@ -6078,9 +6077,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹58L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Earns ≈ ₹57L property tax per lane-km of road it needs, 1.0× the demo-area median",
    "Roads alone cost ≈ 15% of its property tax (22 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,556 property tax per resident a year for 49,118 people, 0.4× the area median",
+   "≈₹2,530 property tax per resident a year for 49,118 people, 0.4× the area median",
    "≈41% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -6093,11 +6092,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 9.66,
    "road_upkeep_inr_per_ha": 141255,
-   "tax_yield_inr_per_ha": 2600552,
+   "tax_yield_inr_per_ha": 2574030,
    "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 18106402,
+   "tax_inr_per_lane_km": 17921747,
    "population": 5655,
-   "tax_inr_per_resident": 30921,
+   "tax_inr_per_resident": 30606,
    "tax_per_lane_km_vs_median": 3.04,
    "building_floor_area_m2": 308466,
    "building_coverage": 0.135,
@@ -6113,7 +6112,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹181L property tax per lane-km of road it needs, 3.0× the demo-area median",
+   "Earns ≈ ₹179L property tax per lane-km of road it needs, 3.0× the demo-area median",
    "Roads alone cost ≈ 5% of its property tax (10 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
@@ -6126,11 +6125,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 2.5,
    "road_upkeep_inr_per_ha": 21096,
-   "tax_yield_inr_per_ha": 62783,
+   "tax_yield_inr_per_ha": 62143,
    "upkeep_to_tax_ratio": 0.34,
-   "tax_inr_per_lane_km": 1687094,
+   "tax_inr_per_lane_km": 1669889,
    "population": 7919,
-   "tax_inr_per_resident": 532,
+   "tax_inr_per_resident": 527,
    "tax_per_lane_km_vs_median": 0.28,
    "building_floor_area_m2": 61354,
    "building_coverage": 0.049,
@@ -6148,7 +6147,7 @@
   "reasons": [
    "Earns ≈ ₹17L property tax per lane-km of road it needs, 0.3× the demo-area median",
    "Roads alone cost ≈ 34% of its property tax (3 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹533 property tax per resident a year for 7,919 people, 0.1× the area median",
+   "≈₹527 property tax per resident a year for 7,919 people, 0.1× the area median",
    "Only 5% of this area is built up, so the estimate is uncertain"
   ]
  },
@@ -6161,11 +6160,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 8.0,
    "road_upkeep_inr_per_ha": 91452,
-   "tax_yield_inr_per_ha": 154116,
-   "upkeep_to_tax_ratio": 0.59,
-   "tax_inr_per_lane_km": 1294650,
+   "tax_yield_inr_per_ha": 152544,
+   "upkeep_to_tax_ratio": 0.6,
+   "tax_inr_per_lane_km": 1281447,
    "population": 1129,
-   "tax_inr_per_resident": 9172,
+   "tax_inr_per_resident": 9078,
    "tax_per_lane_km_vs_median": 0.22,
    "building_floor_area_m2": 42626,
    "building_coverage": 0.028,
@@ -6182,12 +6181,12 @@
   },
   "reasons": [
    "Earns ≈ ₹13L property tax per lane-km of road it needs, 0.2× the demo-area median",
-   "Roads alone cost ≈ 59% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
+   "Roads alone cost ≈ 60% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 3% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b462bfffff": {
-  "score": 38,
+  "score": 39,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6195,12 +6194,12 @@
    "calibration": "inferred from western wards",
    "lane_km": 25.52,
    "road_upkeep_inr_per_ha": 394111,
-   "tax_yield_inr_per_ha": 2769736,
+   "tax_yield_inr_per_ha": 2741489,
    "upkeep_to_tax_ratio": 0.14,
-   "tax_inr_per_lane_km": 7300420,
+   "tax_inr_per_lane_km": 7225968,
    "population": 35413,
-   "tax_inr_per_resident": 5261,
-   "tax_per_lane_km_vs_median": 1.23,
+   "tax_inr_per_resident": 5207,
+   "tax_per_lane_km_vs_median": 1.22,
    "building_floor_area_m2": 677003,
    "building_coverage": 0.275,
    "low_data": false,
@@ -6215,7 +6214,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹73L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Earns ≈ ₹72L property tax per lane-km of road it needs, 1.2× the demo-area median",
    "Roads alone cost ≈ 14% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -6229,9 +6228,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.62,
    "road_upkeep_inr_per_ha": 5533,
-   "tax_yield_inr_per_ha": 24258,
+   "tax_yield_inr_per_ha": 24011,
    "upkeep_to_tax_ratio": 0.23,
-   "tax_inr_per_lane_km": 2630196,
+   "tax_inr_per_lane_km": 2603372,
    "population": 205,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.44,
@@ -6263,11 +6262,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 5.96,
    "road_upkeep_inr_per_ha": 51458,
-   "tax_yield_inr_per_ha": 278773,
-   "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 3145020,
+   "tax_yield_inr_per_ha": 275930,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 3112946,
    "population": 9034,
-   "tax_inr_per_resident": 2073,
+   "tax_inr_per_resident": 2052,
    "tax_per_lane_km_vs_median": 0.53,
    "building_floor_area_m2": 113441,
    "building_coverage": 0.071,
@@ -6284,8 +6283,8 @@
   },
   "reasons": [
    "Earns ≈ ₹31L property tax per lane-km of road it needs, 0.5× the demo-area median",
-   "Roads alone cost ≈ 18% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,074 property tax per resident a year for 9,034 people, 0.4× the area median",
+   "Roads alone cost ≈ 19% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹2,053 property tax per resident a year for 9,034 people, 0.3× the area median",
    "≈41% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -6298,11 +6297,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 24.05,
    "road_upkeep_inr_per_ha": 307461,
-   "tax_yield_inr_per_ha": 3252122,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 9093914,
+   "tax_yield_inr_per_ha": 3218955,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 9001171,
    "population": 24269,
-   "tax_inr_per_resident": 9013,
+   "tax_inr_per_resident": 8921,
    "tax_per_lane_km_vs_median": 1.53,
    "building_floor_area_m2": 680756,
    "building_coverage": 0.292,
@@ -6318,8 +6317,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹91L property tax per lane-km of road it needs, 1.5× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹90L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -6332,9 +6331,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 1.88,
    "road_upkeep_inr_per_ha": 16801,
-   "tax_yield_inr_per_ha": 38359,
+   "tax_yield_inr_per_ha": 37968,
    "upkeep_to_tax_ratio": 0.44,
-   "tax_inr_per_lane_km": 1369829,
+   "tax_inr_per_lane_km": 1355859,
    "population": 272,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.23,
@@ -6358,7 +6357,7 @@
   ]
  },
  "88608b4457fffff": {
-  "score": 64,
+  "score": 66,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6366,11 +6365,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 19.57,
    "road_upkeep_inr_per_ha": 281260,
-   "tax_yield_inr_per_ha": 1470349,
+   "tax_yield_inr_per_ha": 1455354,
    "upkeep_to_tax_ratio": 0.19,
-   "tax_inr_per_lane_km": 5050570,
+   "tax_inr_per_lane_km": 4999063,
    "population": 20896,
-   "tax_inr_per_resident": 4729,
+   "tax_inr_per_resident": 4681,
    "tax_per_lane_km_vs_median": 0.85,
    "building_floor_area_m2": 435168,
    "building_coverage": 0.185,
@@ -6386,13 +6385,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹51L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Earns ≈ ₹50L property tax per lane-km of road it needs, 0.8× the demo-area median",
    "Roads alone cost ≈ 19% of its property tax (20 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b46a5fffff": {
-  "score": 32,
+  "score": 31,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6400,11 +6399,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 10.41,
    "road_upkeep_inr_per_ha": 92966,
-   "tax_yield_inr_per_ha": 1330998,
+   "tax_yield_inr_per_ha": 1317424,
    "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 8590161,
+   "tax_inr_per_lane_km": 8502555,
    "population": 12800,
-   "tax_inr_per_resident": 6987,
+   "tax_inr_per_resident": 6916,
    "tax_per_lane_km_vs_median": 1.44,
    "building_floor_area_m2": 357025,
    "building_coverage": 0.181,
@@ -6420,7 +6419,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹86L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Earns ≈ ₹85L property tax per lane-km of road it needs, 1.4× the demo-area median",
    "Roads alone cost ≈ 7% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -6467,11 +6466,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 2.03,
    "road_upkeep_inr_per_ha": 28519,
-   "tax_yield_inr_per_ha": 311429,
+   "tax_yield_inr_per_ha": 308253,
    "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 10326316,
+   "tax_inr_per_lane_km": 10221005,
    "population": 2056,
-   "tax_inr_per_resident": 10177,
+   "tax_inr_per_resident": 10073,
    "tax_per_lane_km_vs_median": 1.73,
    "building_floor_area_m2": 82890,
    "building_coverage": 0.046,
@@ -6487,7 +6486,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹103L property tax per lane-km of road it needs, 1.7× the demo-area median",
+   "Earns ≈ ₹102L property tax per lane-km of road it needs, 1.7× the demo-area median",
    "Roads alone cost ≈ 9% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Only 5% of this area is built up, so the estimate is uncertain"
   ]
@@ -6501,7 +6500,7 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 315,
+   "tax_yield_inr_per_ha": 311,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 18,
@@ -6526,7 +6525,7 @@
   ]
  },
  "88608b4419fffff": {
-  "score": 36,
+  "score": 37,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6534,11 +6533,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 16.86,
    "road_upkeep_inr_per_ha": 218223,
-   "tax_yield_inr_per_ha": 1918859,
+   "tax_yield_inr_per_ha": 1899290,
    "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 7647023,
+   "tax_inr_per_lane_km": 7569036,
    "population": 10722,
-   "tax_inr_per_resident": 12026,
+   "tax_inr_per_resident": 11903,
    "tax_per_lane_km_vs_median": 1.28,
    "building_floor_area_m2": 467684,
    "building_coverage": 0.239,
@@ -6560,7 +6559,7 @@
   ]
  },
  "88608b4667fffff": {
-  "score": 64,
+  "score": 66,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6568,11 +6567,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 10.15,
    "road_upkeep_inr_per_ha": 89839,
-   "tax_yield_inr_per_ha": 762536,
+   "tax_yield_inr_per_ha": 754759,
    "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 5058144,
+   "tax_inr_per_lane_km": 5006559,
    "population": 40766,
-   "tax_inr_per_resident": 1258,
+   "tax_inr_per_resident": 1245,
    "tax_per_lane_km_vs_median": 0.85,
    "building_floor_area_m2": 375145,
    "building_coverage": 0.212,
@@ -6588,9 +6587,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹51L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Earns ≈ ₹50L property tax per lane-km of road it needs, 0.8× the demo-area median",
    "Roads alone cost ≈ 12% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,259 property tax per resident a year for 40,766 people, 0.2× the area median",
+   "≈₹1,246 property tax per resident a year for 40,766 people, 0.2× the area median",
    "≈61% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -6603,7 +6602,7 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 26211,
+   "tax_yield_inr_per_ha": 25944,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 154,
@@ -6636,11 +6635,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 3.07,
    "road_upkeep_inr_per_ha": 33714,
-   "tax_yield_inr_per_ha": 211390,
+   "tax_yield_inr_per_ha": 209234,
    "upkeep_to_tax_ratio": 0.16,
-   "tax_inr_per_lane_km": 4633466,
+   "tax_inr_per_lane_km": 4586212,
    "population": 1235,
-   "tax_inr_per_resident": 11504,
+   "tax_inr_per_resident": 11387,
    "tax_per_lane_km_vs_median": 0.78,
    "building_floor_area_m2": 51230,
    "building_coverage": 0.029,
@@ -6670,11 +6669,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 1.84,
    "road_upkeep_inr_per_ha": 16397,
-   "tax_yield_inr_per_ha": 93212,
+   "tax_yield_inr_per_ha": 92261,
    "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 3410814,
+   "tax_inr_per_lane_km": 3376029,
    "population": 641,
-   "tax_inr_per_resident": 9767,
+   "tax_inr_per_resident": 9667,
    "tax_per_lane_km_vs_median": 0.57,
    "building_floor_area_m2": 25610,
    "building_coverage": 0.017,
@@ -6737,9 +6736,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.39,
    "road_upkeep_inr_per_ha": 3502,
-   "tax_yield_inr_per_ha": 8102,
-   "upkeep_to_tax_ratio": 0.43,
-   "tax_inr_per_lane_km": 1387812,
+   "tax_yield_inr_per_ha": 8019,
+   "upkeep_to_tax_ratio": 0.44,
+   "tax_inr_per_lane_km": 1373658,
    "population": 87,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 0.23,
@@ -6758,12 +6757,12 @@
   },
   "reasons": [
    "Earns ≈ ₹14L property tax per lane-km of road it needs, 0.2× the demo-area median",
-   "Roads alone cost ≈ 43% of its property tax (0 lane-km, mostly residential); water, sewers and drains come on top",
+   "Roads alone cost ≈ 44% of its property tax (0 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 0% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b4629fffff": {
-  "score": 32,
+  "score": 31,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6771,11 +6770,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 15.9,
    "road_upkeep_inr_per_ha": 158318,
-   "tax_yield_inr_per_ha": 2020381,
+   "tax_yield_inr_per_ha": 1999777,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 8548424,
+   "tax_inr_per_lane_km": 8461244,
    "population": 73058,
-   "tax_inr_per_resident": 1860,
+   "tax_inr_per_resident": 1841,
    "tax_per_lane_km_vs_median": 1.43,
    "building_floor_area_m2": 781239,
    "building_coverage": 0.374,
@@ -6793,12 +6792,12 @@
   "reasons": [
    "Earns ≈ ₹85L property tax per lane-km of road it needs, 1.4× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,861 property tax per resident a year for 73,058 people, 0.3× the area median",
+   "≈₹1,842 property tax per resident a year for 73,058 people, 0.3× the area median",
    "≈50% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b445dfffff": {
-  "score": 42,
+  "score": 43,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6806,11 +6805,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 18.63,
    "road_upkeep_inr_per_ha": 273177,
-   "tax_yield_inr_per_ha": 1859185,
+   "tax_yield_inr_per_ha": 1840224,
    "upkeep_to_tax_ratio": 0.15,
-   "tax_inr_per_lane_km": 6710342,
+   "tax_inr_per_lane_km": 6641907,
    "population": 8580,
-   "tax_inr_per_resident": 14568,
+   "tax_inr_per_resident": 14419,
    "tax_per_lane_km_vs_median": 1.13,
    "building_floor_area_m2": 342896,
    "building_coverage": 0.135,
@@ -6826,13 +6825,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹67L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Earns ≈ ₹66L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "Roads alone cost ≈ 15% of its property tax (19 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b46abfffff": {
-  "score": 41,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6840,11 +6839,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 2.35,
    "road_upkeep_inr_per_ha": 24089,
-   "tax_yield_inr_per_ha": 238869,
+   "tax_yield_inr_per_ha": 236433,
    "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 6816709,
+   "tax_inr_per_lane_km": 6747190,
    "population": 1483,
-   "tax_inr_per_resident": 10823,
+   "tax_inr_per_resident": 10712,
    "tax_per_lane_km_vs_median": 1.14,
    "building_floor_area_m2": 63280,
    "building_coverage": 0.033,
@@ -6860,13 +6859,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹68L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Earns ≈ ₹67L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "Roads alone cost ≈ 10% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 3% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b4621fffff": {
-  "score": 78,
+  "score": 79,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -6874,11 +6873,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 29.95,
    "road_upkeep_inr_per_ha": 460036,
-   "tax_yield_inr_per_ha": 1626878,
-   "upkeep_to_tax_ratio": 0.28,
-   "tax_inr_per_lane_km": 3654039,
+   "tax_yield_inr_per_ha": 1610286,
+   "upkeep_to_tax_ratio": 0.29,
+   "tax_inr_per_lane_km": 3616774,
    "population": 65302,
-   "tax_inr_per_resident": 1676,
+   "tax_inr_per_resident": 1658,
    "tax_per_lane_km_vs_median": 0.61,
    "building_floor_area_m2": 668427,
    "building_coverage": 0.374,
@@ -6894,9 +6893,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹37L property tax per lane-km of road it needs, 0.6× the demo-area median",
-   "Roads alone cost ≈ 28% of its property tax (30 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,676 property tax per resident a year for 65,302 people, 0.3× the area median",
+   "Earns ≈ ₹36L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 29% of its property tax (30 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹1,659 property tax per resident a year for 65,302 people, 0.3× the area median",
    "≈53% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -6909,11 +6908,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 5.76,
    "road_upkeep_inr_per_ha": 48181,
-   "tax_yield_inr_per_ha": 96554,
+   "tax_yield_inr_per_ha": 95569,
    "upkeep_to_tax_ratio": 0.5,
-   "tax_inr_per_lane_km": 1128773,
+   "tax_inr_per_lane_km": 1117261,
    "population": 34123,
-   "tax_inr_per_resident": 190,
+   "tax_inr_per_resident": 188,
    "tax_per_lane_km_vs_median": 0.19,
    "building_floor_area_m2": 223712,
    "building_coverage": 0.188,
@@ -6931,7 +6930,7 @@
   "reasons": [
    "Earns ≈ ₹11L property tax per lane-km of road it needs, 0.2× the demo-area median",
    "Roads alone cost ≈ 50% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹190 property tax per resident a year for 34,123 people, 0.0× the area median",
+   "≈₹188 property tax per resident a year for 34,123 people, 0.0× the area median",
    "≈92% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -6944,11 +6943,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 28.77,
    "road_upkeep_inr_per_ha": 376501,
-   "tax_yield_inr_per_ha": 1436103,
+   "tax_yield_inr_per_ha": 1421457,
    "upkeep_to_tax_ratio": 0.26,
-   "tax_inr_per_lane_km": 3355677,
+   "tax_inr_per_lane_km": 3321454,
    "population": 38619,
-   "tax_inr_per_resident": 2499,
+   "tax_inr_per_resident": 2474,
    "tax_per_lane_km_vs_median": 0.56,
    "building_floor_area_m2": 535416,
    "building_coverage": 0.26,
@@ -6964,9 +6963,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹34L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Earns ≈ ₹33L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "Roads alone cost ≈ 26% of its property tax (29 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,500 property tax per resident a year for 38,619 people, 0.4× the area median",
+   "≈₹2,474 property tax per resident a year for 38,619 people, 0.4× the area median",
    "≈35% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -6979,11 +6978,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 8.42,
    "road_upkeep_inr_per_ha": 134139,
-   "tax_yield_inr_per_ha": 1475102,
+   "tax_yield_inr_per_ha": 1460058,
    "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 11786847,
+   "tax_inr_per_lane_km": 11666641,
    "population": 7050,
-   "tax_inr_per_resident": 14084,
+   "tax_inr_per_resident": 13941,
    "tax_per_lane_km_vs_median": 1.98,
    "building_floor_area_m2": 288857,
    "building_coverage": 0.111,
@@ -6999,7 +6998,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹118L property tax per lane-km of road it needs, 2.0× the demo-area median",
+   "Earns ≈ ₹117L property tax per lane-km of road it needs, 2.0× the demo-area median",
    "Roads alone cost ≈ 9% of its property tax (8 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -7079,11 +7078,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 1.0,
    "road_upkeep_inr_per_ha": 8929,
-   "tax_yield_inr_per_ha": 465809,
+   "tax_yield_inr_per_ha": 461058,
    "upkeep_to_tax_ratio": 0.02,
-   "tax_inr_per_lane_km": 31298568,
+   "tax_inr_per_lane_km": 30979374,
    "population": 2089,
-   "tax_inr_per_resident": 15008,
+   "tax_inr_per_resident": 14855,
    "tax_per_lane_km_vs_median": 5.25,
    "building_floor_area_m2": 90370,
    "building_coverage": 0.044,
@@ -7099,7 +7098,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹313L property tax per lane-km of road it needs, 5.3× the demo-area median",
+   "Earns ≈ ₹310L property tax per lane-km of road it needs, 5.3× the demo-area median",
    "Roads alone cost ≈ 2% of its property tax (1 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 4% of this area is built up, so the estimate is uncertain"
   ]
@@ -7113,11 +7112,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 19.77,
    "road_upkeep_inr_per_ha": 309877,
-   "tax_yield_inr_per_ha": 3783875,
+   "tax_yield_inr_per_ha": 3745286,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 12868793,
+   "tax_inr_per_lane_km": 12737552,
    "population": 20822,
-   "tax_inr_per_resident": 12219,
+   "tax_inr_per_resident": 12094,
    "tax_per_lane_km_vs_median": 2.16,
    "building_floor_area_m2": 525141,
    "building_coverage": 0.226,
@@ -7133,12 +7132,12 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹129L property tax per lane-km of road it needs, 2.2× the demo-area median",
+   "Earns ≈ ₹127L property tax per lane-km of road it needs, 2.2× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (20 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
  "88608b46e7fffff": {
-  "score": 33,
+  "score": 34,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7146,11 +7145,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 11.91,
    "road_upkeep_inr_per_ha": 125403,
-   "tax_yield_inr_per_ha": 1422112,
+   "tax_yield_inr_per_ha": 1407609,
    "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 8024354,
+   "tax_inr_per_lane_km": 7942519,
    "population": 11767,
-   "tax_inr_per_resident": 8123,
+   "tax_inr_per_resident": 8040,
    "tax_per_lane_km_vs_median": 1.35,
    "building_floor_area_m2": 367748,
    "building_coverage": 0.226,
@@ -7166,7 +7165,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹80L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Earns ≈ ₹79L property tax per lane-km of road it needs, 1.3× the demo-area median",
    "Roads alone cost ≈ 9% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
@@ -7180,9 +7179,9 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.42,
    "road_upkeep_inr_per_ha": 3753,
-   "tax_yield_inr_per_ha": 48736,
+   "tax_yield_inr_per_ha": 48239,
    "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 7790713,
+   "tax_inr_per_lane_km": 7711260,
    "population": 332,
    "tax_inr_per_resident": null,
    "tax_per_lane_km_vs_median": 1.31,
@@ -7200,7 +7199,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹78L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Earns ≈ ₹77L property tax per lane-km of road it needs, 1.3× the demo-area median",
    "Roads alone cost ≈ 8% of its property tax (0 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 1% of this area is built up, so the estimate is uncertain"
   ]
@@ -7214,7 +7213,7 @@
    "calibration": "inferred from western wards",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 322,
+   "tax_yield_inr_per_ha": 318,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "population": 2,
@@ -7239,7 +7238,7 @@
   ]
  },
  "88608b4683fffff": {
-  "score": 76,
+  "score": 77,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7247,11 +7246,11 @@
    "calibration": "inferred from western wards",
    "lane_km": 3.42,
    "road_upkeep_inr_per_ha": 40748,
-   "tax_yield_inr_per_ha": 192144,
+   "tax_yield_inr_per_ha": 190184,
    "upkeep_to_tax_ratio": 0.21,
-   "tax_inr_per_lane_km": 3770757,
+   "tax_inr_per_lane_km": 3732302,
    "population": 1223,
-   "tax_inr_per_resident": 10556,
+   "tax_inr_per_resident": 10448,
    "tax_per_lane_km_vs_median": 0.63,
    "building_floor_area_m2": 51443,
    "building_coverage": 0.027,
@@ -7267,13 +7266,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹38L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Earns ≈ ₹37L property tax per lane-km of road it needs, 0.6× the demo-area median",
    "Roads alone cost ≈ 21% of its property tax (3 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 3% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b5489fffff": {
-  "score": 16,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7281,12 +7280,12 @@
    "calibration": "ward collection",
    "lane_km": 17.72,
    "road_upkeep_inr_per_ha": 293951,
-   "tax_yield_inr_per_ha": 3030167,
+   "tax_yield_inr_per_ha": 2856004,
    "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 11516503,
-   "population": 26990,
-   "tax_inr_per_resident": 7562,
-   "tax_per_lane_km_vs_median": 1.93,
+   "tax_inr_per_lane_km": 10854576,
+   "population": 19971,
+   "tax_inr_per_resident": 9632,
+   "tax_per_lane_km_vs_median": 1.84,
    "building_floor_area_m2": 749489,
    "building_coverage": 0.299,
    "low_data": false,
@@ -7301,7 +7300,7 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹115L property tax per lane-km of road it needs, 1.9× the demo-area median",
+   "Earns ≈ ₹109L property tax per lane-km of road it needs, 1.8× the demo-area median",
    "Roads alone cost ≈ 10% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
@@ -7314,12 +7313,12 @@
    "calibration": "ward collection",
    "lane_km": 18.26,
    "road_upkeep_inr_per_ha": 245818,
-   "tax_yield_inr_per_ha": 1110829,
-   "upkeep_to_tax_ratio": 0.22,
-   "tax_inr_per_lane_km": 4096925,
-   "population": 42341,
-   "tax_inr_per_resident": 1767,
-   "tax_per_lane_km_vs_median": 0.69,
+   "tax_yield_inr_per_ha": 1171832,
+   "upkeep_to_tax_ratio": 0.21,
+   "tax_inr_per_lane_km": 4321915,
+   "population": 42436,
+   "tax_inr_per_resident": 1860,
+   "tax_per_lane_km_vs_median": 0.73,
    "building_floor_area_m2": 659984,
    "building_coverage": 0.389,
    "low_data": false,
@@ -7334,14 +7333,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹41L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 22% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,767 property tax per resident a year for 42,341 people, 0.3× the area median",
+   "Earns ≈ ₹43L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 21% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹1,860 property tax per resident a year for 42,436 people, 0.3× the area median",
    "≈33% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b67fffff": {
-  "score": 29,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7349,12 +7348,12 @@
    "calibration": "ward collection",
    "lane_km": 8.96,
    "road_upkeep_inr_per_ha": 121169,
-   "tax_yield_inr_per_ha": 1189307,
-   "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 8937990,
-   "population": 21220,
-   "tax_inr_per_resident": 3774,
-   "tax_per_lane_km_vs_median": 1.5,
+   "tax_yield_inr_per_ha": 758652,
+   "upkeep_to_tax_ratio": 0.16,
+   "tax_inr_per_lane_km": 5701491,
+   "population": 20406,
+   "tax_inr_per_resident": 2503,
+   "tax_per_lane_km_vs_median": 0.97,
    "building_floor_area_m2": 361478,
    "building_coverage": 0.179,
    "low_data": false,
@@ -7369,13 +7368,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹89L property tax per lane-km of road it needs, 1.5× the demo-area median",
-   "Roads alone cost ≈ 10% of its property tax (9 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹57L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 16% of its property tax (9 lane-km, mostly secondary); water, sewers and drains come on top",
+   "≈₹2,504 property tax per resident a year for 20,406 people, 0.4× the area median",
    "≈28% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b56bbfffff": {
-  "score": 20,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7383,12 +7383,12 @@
    "calibration": "ward collection",
    "lane_km": 6.25,
    "road_upkeep_inr_per_ha": 72831,
-   "tax_yield_inr_per_ha": 941147,
-   "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 10139375,
-   "population": 9963,
-   "tax_inr_per_resident": 6364,
-   "tax_per_lane_km_vs_median": 1.7,
+   "tax_yield_inr_per_ha": 992832,
+   "upkeep_to_tax_ratio": 0.07,
+   "tax_inr_per_lane_km": 10696197,
+   "population": 5812,
+   "tax_inr_per_resident": 11510,
+   "tax_per_lane_km_vs_median": 1.81,
    "building_floor_area_m2": 317568,
    "building_coverage": 0.148,
    "low_data": false,
@@ -7403,13 +7403,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹101L property tax per lane-km of road it needs, 1.7× the demo-area median",
-   "Roads alone cost ≈ 8% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹107L property tax per lane-km of road it needs, 1.8× the demo-area median",
+   "Roads alone cost ≈ 7% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54c7fffff": {
-  "score": 25,
+  "score": 21,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7417,12 +7417,12 @@
    "calibration": "ward collection",
    "lane_km": 21.04,
    "road_upkeep_inr_per_ha": 222736,
-   "tax_yield_inr_per_ha": 2954171,
-   "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 9458469,
-   "population": 39131,
-   "tax_inr_per_resident": 5085,
-   "tax_per_lane_km_vs_median": 1.59,
+   "tax_yield_inr_per_ha": 3116405,
+   "upkeep_to_tax_ratio": 0.07,
+   "tax_inr_per_lane_km": 9977898,
+   "population": 36060,
+   "tax_inr_per_resident": 5822,
+   "tax_per_lane_km_vs_median": 1.69,
    "building_floor_area_m2": 799473,
    "building_coverage": 0.333,
    "low_data": false,
@@ -7437,8 +7437,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹95L property tax per lane-km of road it needs, 1.6× the demo-area median",
-   "Roads alone cost ≈ 8% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top"
+   "Earns ≈ ₹100L property tax per lane-km of road it needs, 1.7× the demo-area median",
+   "Roads alone cost ≈ 7% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top"
   ]
  },
  "88608b0b45fffff": {
@@ -7450,12 +7450,12 @@
    "calibration": "ward collection",
    "lane_km": 15.92,
    "road_upkeep_inr_per_ha": 221254,
-   "tax_yield_inr_per_ha": 940799,
-   "upkeep_to_tax_ratio": 0.24,
-   "tax_inr_per_lane_km": 3981870,
-   "population": 49723,
-   "tax_inr_per_resident": 1274,
-   "tax_per_lane_km_vs_median": 0.67,
+   "tax_yield_inr_per_ha": 945651,
+   "upkeep_to_tax_ratio": 0.23,
+   "tax_inr_per_lane_km": 4002405,
+   "population": 54325,
+   "tax_inr_per_resident": 1172,
+   "tax_per_lane_km_vs_median": 0.68,
    "building_floor_area_m2": 590471,
    "building_coverage": 0.344,
    "low_data": false,
@@ -7471,8 +7471,8 @@
   },
   "reasons": [
    "Earns ≈ ₹40L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 24% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,275 property tax per resident a year for 49,723 people, 0.2× the area median",
+   "Roads alone cost ≈ 23% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹1,173 property tax per resident a year for 54,325 people, 0.2× the area median",
    "≈52% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -7485,12 +7485,12 @@
    "calibration": "ward collection",
    "lane_km": 19.91,
    "road_upkeep_inr_per_ha": 323382,
-   "tax_yield_inr_per_ha": 1251947,
-   "upkeep_to_tax_ratio": 0.26,
-   "tax_inr_per_lane_km": 4234826,
-   "population": 20664,
-   "tax_inr_per_resident": 4081,
-   "tax_per_lane_km_vs_median": 0.71,
+   "tax_yield_inr_per_ha": 1320700,
+   "upkeep_to_tax_ratio": 0.24,
+   "tax_inr_per_lane_km": 4467389,
+   "population": 16127,
+   "tax_inr_per_resident": 5516,
+   "tax_per_lane_km_vs_median": 0.76,
    "building_floor_area_m2": 505310,
    "building_coverage": 0.236,
    "low_data": false,
@@ -7505,13 +7505,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹42L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 26% of its property tax (20 lane-km, mostly primary); water, sewers and drains come on top",
+   "Earns ≈ ₹45L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 24% of its property tax (20 lane-km, mostly primary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b69fffff": {
-  "score": 39,
+  "score": 37,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7519,12 +7519,12 @@
    "calibration": "ward collection",
    "lane_km": 15.07,
    "road_upkeep_inr_per_ha": 165828,
-   "tax_yield_inr_per_ha": 1590085,
+   "tax_yield_inr_per_ha": 1677408,
    "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 7109063,
-   "population": 42774,
-   "tax_inr_per_resident": 2504,
-   "tax_per_lane_km_vs_median": 1.19,
+   "tax_inr_per_lane_km": 7499470,
+   "population": 41803,
+   "tax_inr_per_resident": 2703,
+   "tax_per_lane_km_vs_median": 1.27,
    "building_floor_area_m2": 707356,
    "building_coverage": 0.38,
    "low_data": false,
@@ -7539,14 +7539,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹71L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Earns ≈ ₹75L property tax per lane-km of road it needs, 1.3× the demo-area median",
    "Roads alone cost ≈ 10% of its property tax (15 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,504 property tax per resident a year for 42,774 people, 0.4× the area median",
+   "≈₹2,703 property tax per resident a year for 41,803 people, 0.4× the area median",
    "≈30% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b5485fffff": {
-  "score": 24,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7554,18 +7554,18 @@
    "calibration": "ward collection",
    "lane_km": 9.51,
    "road_upkeep_inr_per_ha": 130394,
-   "tax_yield_inr_per_ha": 1338439,
-   "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 9476825,
-   "population": 20550,
-   "tax_inr_per_resident": 4386,
-   "tax_per_lane_km_vs_median": 1.59,
+   "tax_yield_inr_per_ha": 1229603,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 8706211,
+   "population": 18288,
+   "tax_inr_per_resident": 4528,
+   "tax_per_lane_km_vs_median": 1.48,
    "building_floor_area_m2": 407591,
    "building_coverage": 0.202,
    "low_data": false,
    "informal_floor_share": 0.2,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
-   "nearest_rate_locality": "Marol",
+   "nearest_rate_locality": "Chandivali",
    "rates_status": "secondary-source ranges, verify on IGR",
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
@@ -7574,13 +7574,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹95L property tax per lane-km of road it needs, 1.6× the demo-area median",
-   "Roads alone cost ≈ 10% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹87L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54c5fffff": {
-  "score": 43,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7588,12 +7588,12 @@
    "calibration": "ward collection",
    "lane_km": 10.7,
    "road_upkeep_inr_per_ha": 126497,
-   "tax_yield_inr_per_ha": 1014479,
+   "tax_yield_inr_per_ha": 1070191,
    "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 6387907,
-   "population": 11087,
-   "tax_inr_per_resident": 6165,
-   "tax_per_lane_km_vs_median": 1.07,
+   "tax_inr_per_lane_km": 6738711,
+   "population": 7758,
+   "tax_inr_per_resident": 9294,
+   "tax_per_lane_km_vs_median": 1.14,
    "building_floor_area_m2": 304284,
    "building_coverage": 0.13,
    "low_data": false,
@@ -7608,13 +7608,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹64L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Earns ≈ ₹67L property tax per lane-km of road it needs, 1.1× the demo-area median",
    "Roads alone cost ≈ 12% of its property tax (11 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54d5fffff": {
-  "score": 31,
+  "score": 26,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7622,12 +7622,12 @@
    "calibration": "ward collection",
    "lane_km": 17.99,
    "road_upkeep_inr_per_ha": 342830,
-   "tax_yield_inr_per_ha": 2303947,
-   "upkeep_to_tax_ratio": 0.15,
-   "tax_inr_per_lane_km": 8626173,
-   "population": 22051,
-   "tax_inr_per_resident": 7037,
-   "tax_per_lane_km_vs_median": 1.45,
+   "tax_yield_inr_per_ha": 2430473,
+   "upkeep_to_tax_ratio": 0.14,
+   "tax_inr_per_lane_km": 9099895,
+   "population": 14214,
+   "tax_inr_per_resident": 11516,
+   "tax_per_lane_km_vs_median": 1.54,
    "building_floor_area_m2": 670509,
    "building_coverage": 0.307,
    "low_data": false,
@@ -7642,13 +7642,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹86L property tax per lane-km of road it needs, 1.4× the demo-area median",
-   "Roads alone cost ≈ 15% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top",
+   "Earns ≈ ₹91L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 14% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5697fffff": {
-  "score": 90,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7656,12 +7656,12 @@
    "calibration": "ward collection",
    "lane_km": 26.26,
    "road_upkeep_inr_per_ha": 428459,
-   "tax_yield_inr_per_ha": 811461,
-   "upkeep_to_tax_ratio": 0.53,
-   "tax_inr_per_lane_km": 2082244,
-   "population": 11466,
-   "tax_inr_per_resident": 4768,
-   "tax_per_lane_km_vs_median": 0.35,
+   "tax_yield_inr_per_ha": 856024,
+   "upkeep_to_tax_ratio": 0.5,
+   "tax_inr_per_lane_km": 2196594,
+   "population": 8666,
+   "tax_inr_per_resident": 6655,
+   "tax_per_lane_km_vs_median": 0.37,
    "building_floor_area_m2": 287861,
    "building_coverage": 0.137,
    "low_data": false,
@@ -7676,13 +7676,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹21L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 53% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹22L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 50% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b56b7fffff": {
-  "score": 15,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7690,12 +7690,12 @@
    "calibration": "ward collection",
    "lane_km": 11.94,
    "road_upkeep_inr_per_ha": 102834,
-   "tax_yield_inr_per_ha": 2075179,
+   "tax_yield_inr_per_ha": 2189141,
    "upkeep_to_tax_ratio": 0.05,
-   "tax_inr_per_lane_km": 11706927,
-   "population": 54525,
-   "tax_inr_per_resident": 2564,
-   "tax_per_lane_km_vs_median": 1.96,
+   "tax_inr_per_lane_km": 12349835,
+   "population": 61062,
+   "tax_inr_per_resident": 2415,
+   "tax_per_lane_km_vs_median": 2.09,
    "building_floor_area_m2": 746974,
    "building_coverage": 0.452,
    "low_data": false,
@@ -7710,14 +7710,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹117L property tax per lane-km of road it needs, 2.0× the demo-area median",
+   "Earns ≈ ₹123L property tax per lane-km of road it needs, 2.1× the demo-area median",
    "Roads alone cost ≈ 5% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹2,564 property tax per resident a year for 54,525 people, 0.4× the area median",
+   "≈₹2,415 property tax per resident a year for 61,062 people, 0.4× the area median",
    "≈47% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54c3fffff": {
-  "score": 88,
+  "score": 87,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7725,12 +7725,12 @@
    "calibration": "ward collection",
    "lane_km": 27.7,
    "road_upkeep_inr_per_ha": 386368,
-   "tax_yield_inr_per_ha": 917942,
-   "upkeep_to_tax_ratio": 0.42,
-   "tax_inr_per_lane_km": 2232766,
-   "population": 111582,
-   "tax_inr_per_resident": 554,
-   "tax_per_lane_km_vs_median": 0.37,
+   "tax_yield_inr_per_ha": 968352,
+   "upkeep_to_tax_ratio": 0.4,
+   "tax_inr_per_lane_km": 2355383,
+   "population": 129048,
+   "tax_inr_per_resident": 505,
+   "tax_per_lane_km_vs_median": 0.4,
    "building_floor_area_m2": 1044660,
    "building_coverage": 0.576,
    "low_data": false,
@@ -7745,14 +7745,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹22L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 42% of its property tax (28 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹554 property tax per resident a year for 111,582 people, 0.1× the area median",
+   "Earns ≈ ₹24L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 40% of its property tax (28 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹505 property tax per resident a year for 129,048 people, 0.1× the area median",
    "≈73% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b41fffff": {
-  "score": 67,
+  "score": 83,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7760,12 +7760,12 @@
    "calibration": "ward collection",
    "lane_km": 28.84,
    "road_upkeep_inr_per_ha": 517779,
-   "tax_yield_inr_per_ha": 2110436,
-   "upkeep_to_tax_ratio": 0.25,
-   "tax_inr_per_lane_km": 4929783,
-   "population": 24948,
-   "tax_inr_per_resident": 5698,
-   "tax_per_lane_km_vs_median": 0.83,
+   "tax_yield_inr_per_ha": 1344676,
+   "upkeep_to_tax_ratio": 0.39,
+   "tax_inr_per_lane_km": 3141040,
+   "population": 22055,
+   "tax_inr_per_resident": 4107,
+   "tax_per_lane_km_vs_median": 0.53,
    "building_floor_area_m2": 500554,
    "building_coverage": 0.226,
    "low_data": false,
@@ -7780,13 +7780,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 25% of its property tax (29 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹31L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 39% of its property tax (29 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54ebfffff": {
-  "score": 59,
+  "score": 57,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7794,12 +7794,12 @@
    "calibration": "ward collection",
    "lane_km": 12.12,
    "road_upkeep_inr_per_ha": 175908,
-   "tax_yield_inr_per_ha": 987318,
-   "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 5486507,
-   "population": 9805,
-   "tax_inr_per_resident": 6783,
-   "tax_per_lane_km_vs_median": 0.92,
+   "tax_yield_inr_per_ha": 1041539,
+   "upkeep_to_tax_ratio": 0.17,
+   "tax_inr_per_lane_km": 5787808,
+   "population": 6320,
+   "tax_inr_per_resident": 11102,
+   "tax_per_lane_km_vs_median": 0.98,
    "building_floor_area_m2": 288987,
    "building_coverage": 0.122,
    "low_data": false,
@@ -7814,13 +7814,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹55L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 18% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹58L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 17% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b61fffff": {
-  "score": 82,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7828,12 +7828,12 @@
    "calibration": "ward collection",
    "lane_km": 37.67,
    "road_upkeep_inr_per_ha": 674650,
-   "tax_yield_inr_per_ha": 1861787,
-   "upkeep_to_tax_ratio": 0.36,
-   "tax_inr_per_lane_km": 3329370,
-   "population": 75986,
-   "tax_inr_per_resident": 1650,
-   "tax_per_lane_km_vs_median": 0.56,
+   "tax_yield_inr_per_ha": 1964030,
+   "upkeep_to_tax_ratio": 0.34,
+   "tax_inr_per_lane_km": 3512208,
+   "population": 85734,
+   "tax_inr_per_resident": 1543,
+   "tax_per_lane_km_vs_median": 0.6,
    "building_floor_area_m2": 881038,
    "building_coverage": 0.393,
    "low_data": false,
@@ -7848,14 +7848,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹33L property tax per lane-km of road it needs, 0.6× the demo-area median",
-   "Roads alone cost ≈ 36% of its property tax (38 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,650 property tax per resident a year for 75,986 people, 0.3× the area median",
+   "Earns ≈ ₹35L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 34% of its property tax (38 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹1,543 property tax per resident a year for 85,734 people, 0.3× the area median",
    "≈57% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54c1fffff": {
-  "score": 66,
+  "score": 63,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7863,12 +7863,12 @@
    "calibration": "ward collection",
    "lane_km": 22.63,
    "road_upkeep_inr_per_ha": 269043,
-   "tax_yield_inr_per_ha": 1657341,
-   "upkeep_to_tax_ratio": 0.16,
-   "tax_inr_per_lane_km": 4934777,
-   "population": 59052,
-   "tax_inr_per_resident": 1890,
-   "tax_per_lane_km_vs_median": 0.83,
+   "tax_yield_inr_per_ha": 1748357,
+   "upkeep_to_tax_ratio": 0.15,
+   "tax_inr_per_lane_km": 5205779,
+   "population": 61718,
+   "tax_inr_per_resident": 1908,
+   "tax_per_lane_km_vs_median": 0.88,
    "building_floor_area_m2": 811229,
    "building_coverage": 0.346,
    "low_data": false,
@@ -7883,14 +7883,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 16% of its property tax (23 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,891 property tax per resident a year for 59,052 people, 0.3× the area median",
+   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 15% of its property tax (23 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹1,909 property tax per resident a year for 61,718 people, 0.3× the area median",
    "≈41% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b5693fffff": {
-  "score": 85,
+  "score": 84,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7898,12 +7898,12 @@
    "calibration": "ward collection",
    "lane_km": 34.04,
    "road_upkeep_inr_per_ha": 430947,
-   "tax_yield_inr_per_ha": 1361980,
-   "upkeep_to_tax_ratio": 0.32,
-   "tax_inr_per_lane_km": 2695485,
-   "population": 20087,
-   "tax_inr_per_resident": 4568,
-   "tax_per_lane_km_vs_median": 0.45,
+   "tax_yield_inr_per_ha": 1436776,
+   "upkeep_to_tax_ratio": 0.3,
+   "tax_inr_per_lane_km": 2843512,
+   "population": 15709,
+   "tax_inr_per_resident": 6162,
+   "tax_per_lane_km_vs_median": 0.48,
    "building_floor_area_m2": 485947,
    "building_coverage": 0.25,
    "low_data": false,
@@ -7918,13 +7918,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹27L property tax per lane-km of road it needs, 0.5× the demo-area median",
-   "Roads alone cost ≈ 32% of its property tax (34 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹28L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 30% of its property tax (34 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b56b3fffff": {
-  "score": 42,
+  "score": 40,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7932,12 +7932,12 @@
    "calibration": "ward collection",
    "lane_km": 20.94,
    "road_upkeep_inr_per_ha": 324950,
-   "tax_yield_inr_per_ha": 2077433,
-   "upkeep_to_tax_ratio": 0.16,
-   "tax_inr_per_lane_km": 6682992,
-   "population": 22770,
-   "tax_inr_per_resident": 6146,
-   "tax_per_lane_km_vs_median": 1.12,
+   "tax_yield_inr_per_ha": 2191519,
+   "upkeep_to_tax_ratio": 0.15,
+   "tax_inr_per_lane_km": 7050000,
+   "population": 15432,
+   "tax_inr_per_resident": 9567,
+   "tax_per_lane_km_vs_median": 1.19,
    "building_floor_area_m2": 687461,
    "building_coverage": 0.313,
    "low_data": false,
@@ -7952,8 +7952,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹67L property tax per lane-km of road it needs, 1.1× the demo-area median",
-   "Roads alone cost ≈ 16% of its property tax (21 lane-km, mostly primary); water, sewers and drains come on top"
+   "Earns ≈ ₹71L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 15% of its property tax (21 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
  "88608b0b4dfffff": {
@@ -7965,12 +7965,12 @@
    "calibration": "ward collection",
    "lane_km": 23.48,
    "road_upkeep_inr_per_ha": 463342,
-   "tax_yield_inr_per_ha": 789032,
-   "upkeep_to_tax_ratio": 0.59,
-   "tax_inr_per_lane_km": 2263928,
-   "population": 13384,
-   "tax_inr_per_resident": 3971,
-   "tax_per_lane_km_vs_median": 0.38,
+   "tax_yield_inr_per_ha": 832364,
+   "upkeep_to_tax_ratio": 0.56,
+   "tax_inr_per_lane_km": 2388256,
+   "population": 11864,
+   "tax_inr_per_resident": 4726,
+   "tax_per_lane_km_vs_median": 0.4,
    "building_floor_area_m2": 276642,
    "building_coverage": 0.137,
    "low_data": false,
@@ -7985,13 +7985,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹23L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 59% of its property tax (23 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Earns ≈ ₹24L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 56% of its property tax (23 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b6dfffff": {
-  "score": 62,
+  "score": 60,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -7999,12 +7999,12 @@
    "calibration": "ward collection",
    "lane_km": 25.56,
    "road_upkeep_inr_per_ha": 374785,
-   "tax_yield_inr_per_ha": 1979708,
-   "upkeep_to_tax_ratio": 0.19,
-   "tax_inr_per_lane_km": 5217204,
-   "population": 40588,
-   "tax_inr_per_resident": 3285,
-   "tax_per_lane_km_vs_median": 0.88,
+   "tax_yield_inr_per_ha": 2088427,
+   "upkeep_to_tax_ratio": 0.18,
+   "tax_inr_per_lane_km": 5503717,
+   "population": 38708,
+   "tax_inr_per_resident": 3634,
+   "tax_per_lane_km_vs_median": 0.93,
    "building_floor_area_m2": 742550,
    "building_coverage": 0.371,
    "low_data": false,
@@ -8019,8 +8019,8 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 19% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹55L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 18% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
    "≈25% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -8033,18 +8033,18 @@
    "calibration": "ward collection",
    "lane_km": 21.14,
    "road_upkeep_inr_per_ha": 287803,
-   "tax_yield_inr_per_ha": 2515917,
-   "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 8014705,
-   "population": 28029,
-   "tax_inr_per_resident": 6046,
-   "tax_per_lane_km_vs_median": 1.35,
+   "tax_yield_inr_per_ha": 2476550,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 7889299,
+   "population": 21855,
+   "tax_inr_per_resident": 7632,
+   "tax_per_lane_km_vs_median": 1.34,
    "building_floor_area_m2": 693196,
    "building_coverage": 0.307,
    "low_data": false,
    "informal_floor_share": 0.112,
    "buildings_source": "Google Open Buildings v3 (+OSM tags where overlapping)",
-   "nearest_rate_locality": "Marol",
+   "nearest_rate_locality": "Chandivali",
    "rates_status": "secondary-source ranges, verify on IGR",
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
@@ -8053,13 +8053,13 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹80L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "Roads alone cost ≈ 11% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹79L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54ddfffff": {
-  "score": 66,
+  "score": 63,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8067,12 +8067,12 @@
    "calibration": "ward collection",
    "lane_km": 17.82,
    "road_upkeep_inr_per_ha": 199921,
-   "tax_yield_inr_per_ha": 1308976,
-   "upkeep_to_tax_ratio": 0.15,
-   "tax_inr_per_lane_km": 4948609,
-   "population": 65854,
-   "tax_inr_per_resident": 1338,
-   "tax_per_lane_km_vs_median": 0.83,
+   "tax_yield_inr_per_ha": 1380861,
+   "upkeep_to_tax_ratio": 0.14,
+   "tax_inr_per_lane_km": 5220371,
+   "population": 73088,
+   "tax_inr_per_resident": 1272,
+   "tax_per_lane_km_vs_median": 0.88,
    "building_floor_area_m2": 774836,
    "building_coverage": 0.479,
    "low_data": false,
@@ -8087,14 +8087,14 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 15% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹1,339 property tax per resident a year for 65,854 people, 0.2× the area median",
+   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 14% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹1,273 property tax per resident a year for 73,088 people, 0.2× the area median",
    "≈54% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54cbfffff": {
-  "score": 93,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8102,12 +8102,12 @@
    "calibration": "ward collection",
    "lane_km": 24.27,
    "road_upkeep_inr_per_ha": 344096,
-   "tax_yield_inr_per_ha": 568262,
-   "upkeep_to_tax_ratio": 0.61,
-   "tax_inr_per_lane_km": 1577520,
-   "population": 99136,
-   "tax_inr_per_resident": 386,
-   "tax_per_lane_km_vs_median": 0.26,
+   "tax_yield_inr_per_ha": 599470,
+   "upkeep_to_tax_ratio": 0.57,
+   "tax_inr_per_lane_km": 1664152,
+   "population": 115242,
+   "tax_inr_per_resident": 350,
+   "tax_per_lane_km_vs_median": 0.28,
    "building_floor_area_m2": 905004,
    "building_coverage": 0.526,
    "low_data": false,
@@ -8122,9 +8122,9 @@
    }
   },
   "reasons": [
-   "Earns ≈ ₹16L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 61% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
-   "≈₹386 property tax per resident a year for 99,136 people, 0.1× the area median",
+   "Earns ≈ ₹17L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 57% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
+   "≈₹350 property tax per resident a year for 115,242 people, 0.1× the area median",
    "≈76% of floor space is informal housing that pays little or no property tax"
   ]
  }

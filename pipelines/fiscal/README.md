@@ -72,8 +72,11 @@ python report_cards.py           # → reports/ward_*.md (one-page brief per war
 - **`bill.py`** now reports "not yet available" for a hexagon that another layer hasn't covered yet, instead of failing.
 - **Not done here, on purpose:** the combined score, bill, what-if and report cards are regenerated only after all three
   layers cover the 239 hexes. The bill's fiscal shortfall is measured against the area median, so the original hexes'
-  shortfalls will move then (six-ward total ≈₹370 cr/yr). Kurla's Census slum share (84%, the model still uses the old
-  inferred value) and strictly per-ward rate lookups for the original wards belong in a separate correction PR.
+  shortfalls will move then (six-ward total ≈₹370 cr/yr).
+- **Correction (Kurla + rates):** Kurla now uses its Census 2011 slum share, **84%** (758,108 of 902,225), in place of the
+  inferred ~70%. Every building takes the Ready Reckoner rate of the nearest locality **in its own ward** (previously the
+  original wards could borrow a neighbour's rate, e.g. Kurla buildings near BKC priced at BKC's ₹2.9 L/m²). Ward totals
+  still match BMC exactly.
 
 ## Findings (calibrated, still estimates)
 - L ward (Kurla) earns least per lane-km: median score 76 vs 48 (K/E) and 27 (H/E).

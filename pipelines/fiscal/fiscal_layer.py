@@ -111,22 +111,16 @@ def buildings_by_hex(hexes):
     rates = pd.read_csv(C.HERE / "property_rates.csv")
     rg = gpd.GeoDataFrame(rates, geometry=gpd.points_from_xy(rates.lon, rates.lat), crs=4326).to_crs(METRIC_CRS)
     cent = gpd.GeoDataFrame(geometry=b.geometry.centroid, crs=METRIC_CRS)
-    # Rates never leak across into an added ward: buildings in an added ward use that ward's localities only.
-    # The original wards keep their earlier lookup (nearest of the original localities) so existing outputs
-    # don't move; making that strictly per-ward belongs in the separate correction PR.
-    # A building's ward is its hexagon's ward (the same rule every other figure uses), so hexes that
-    # straddle a ward line stay consistent.
+    # Every building takes the rate of the nearest locality IN ITS OWN WARD, so a rate never crosses a ward line.
+    # A building's ward is its hexagon's ward (the rule every other figure uses), so hexes that straddle a ward
+    # line stay consistent. Buildings outside the grid get no rate and are dropped below.
     bw = to_hex(cent.geometry).map(hexes.ward)
-    original = set(getattr(C, "ORIGINAL_WARDS", ["K/E", "H/E", "L"]))
     near = pd.DataFrame(index=b.index, columns=["rr_inr_per_sqm", "locality"])
-    groups = [(sorted(original), ~bw.isin(original - {None}) & bw.notna(), False)]
-    for ward in sorted(set(bw.dropna()) - original):
-        groups.append(([ward], bw == ward, True))
-    for allowed, _, _ in groups:
-        mask = bw.isin(allowed) if allowed != sorted(original) else (bw.isin(original) | bw.isna())
-        if not mask.any():
-            continue
-        cand = rg[rg.ward.isin(allowed)][["rr_inr_per_sqm", "locality", "geometry"]]
+    for ward in sorted(set(bw.dropna())):
+        mask = bw == ward
+        cand = rg[rg.ward == ward][["rr_inr_per_sqm", "locality", "geometry"]]
+        if cand.empty:
+            raise SystemExit(f"property_rates.csv has no locality for ward {ward}")
         hit = gpd.sjoin_nearest(cent[mask], cand, how="left").groupby(level=0).first()
         near.loc[hit.index, ["rr_inr_per_sqm", "locality"]] = hit[["rr_inr_per_sqm", "locality"]].to_numpy()
     b["rr"] = pd.to_numeric(near.rr_inr_per_sqm)

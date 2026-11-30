@@ -73,8 +73,7 @@ SMALL_FOOTPRINT_INFORMAL_M2 = 40
 # A ward set to None gets the average scale factor of the others ("inferred").
 # ---------------------------------------------------------------- population (dasymetric)
 # Ward totals: MCGM civic demographics table (portal.mcgm.gov.in, qlCivicDemographics; year not stated).
-# Slum shares: MCGM Census 2011 FAQ (K/E 572,818 of 823,885; H/E 388,923 of 557,239). L has no figure found,
-# so it uses the mean of the other two (inferred).
+# Slum shares: MCGM Census 2011 FAQ (K/E 572,818 of 823,885; H/E 388,923 of 557,239; L 758,108 of 902,225; ...).
 # Slum residents are spread over informal floor area, everyone else over formal residential floor area.
 # Kontur Population was tried first and rejected: it saturates at ~31,000 people per hex in dense Mumbai.
 WARD_POPULATION = {"K/E": 861_762, "H/E": 582_857, "L": 943_703,
@@ -82,9 +81,8 @@ WARD_POPULATION = {"K/E": 861_762, "H/E": 582_857, "L": 943_703,
                    # table used above was not available for these wards; unify the source in a later PR.
                    "S": 743_783, "M/E": 807_720, "P/N": 941_366}
 WARD_SLUM_SHARE = {"K/E": 572_818 / 823_885, "H/E": 388_923 / 557_239,
-                   # L keeps its earlier inferred value (mean of K/E and H/E) so existing outputs don't move.
-                   # Census 2011 says 758,108 / 902,225 (84%): correct it in a separate, reviewed PR.
-                   "L": (572_818 / 823_885 + 388_923 / 557_239) / 2,
+                   # Census 2011 (MCGM Census FAQ): 758,108 slum of 902,225. Replaces the earlier inferred ~70%.
+                   "L": 758_108 / 902_225,
                    "S": 408_442 / 743_783, "M/E": 685_994 / 807_720, "P/N": 708_247 / 941_366}
 POPULATION_SOURCE = ("MCGM civic demographics (ward totals) + Census 2011 slum shares, spread by "
                      "informal vs formal residential floor area")
