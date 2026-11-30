@@ -1,6 +1,6 @@
 {
  "88608b0945fffff": {
-  "score": 7,
+  "score": 10,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -195,7 +195,7 @@
   ]
  },
  "88608b0949fffff": {
-  "score": 13,
+  "score": 17,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -390,7 +390,7 @@
   ]
  },
  "88608b094dfffff": {
-  "score": 12,
+  "score": 16,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -585,7 +585,7 @@
   ]
  },
  "88608b0965fffff": {
-  "score": 11,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -780,7 +780,7 @@
   ]
  },
  "88608b0969fffff": {
-  "score": 10,
+  "score": 12,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -975,7 +975,7 @@
   ]
  },
  "88608b096dfffff": {
-  "score": 10,
+  "score": 13,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -1170,7 +1170,7 @@
   ]
  },
  "88608b0b01fffff": {
-  "score": 15,
+  "score": 19,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -1365,7 +1365,7 @@
   ]
  },
  "88608b0b03fffff": {
-  "score": 10,
+  "score": 12,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -1560,7 +1560,7 @@
   ]
  },
  "88608b0b05fffff": {
-  "score": 7,
+  "score": 9,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -1755,7 +1755,7 @@
   ]
  },
  "88608b0b07fffff": {
-  "score": 15,
+  "score": 20,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -1950,7 +1950,7 @@
   ]
  },
  "88608b0b09fffff": {
-  "score": 5,
+  "score": 6,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -2145,7 +2145,7 @@
   ]
  },
  "88608b0b0bfffff": {
-  "score": 6,
+  "score": 8,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -2340,7 +2340,7 @@
   ]
  },
  "88608b0b0dfffff": {
-  "score": 4,
+  "score": 6,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -2535,7 +2535,7 @@
   ]
  },
  "88608b0b1dfffff": {
-  "score": 9,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -2730,7 +2730,7 @@
   ]
  },
  "88608b0b21fffff": {
-  "score": 13,
+  "score": 16,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -2925,7 +2925,7 @@
   ]
  },
  "88608b0b23fffff": {
-  "score": 14,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -3120,7 +3120,7 @@
   ]
  },
  "88608b0b25fffff": {
-  "score": 21,
+  "score": 26,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -3315,7 +3315,7 @@
   ]
  },
  "88608b0b27fffff": {
-  "score": 11,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -3510,7 +3510,7 @@
   ]
  },
  "88608b0b29fffff": {
-  "score": 7,
+  "score": 9,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -3705,7 +3705,7 @@
   ]
  },
  "88608b0b2bfffff": {
-  "score": 11,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -3900,7 +3900,7 @@
   ]
  },
  "88608b0b2dfffff": {
-  "score": 20,
+  "score": 26,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -4095,7 +4095,7 @@
   ]
  },
  "88608b0b35fffff": {
-  "score": 8,
+  "score": 10,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -4290,7 +4290,7 @@
   ]
  },
  "88608b0b39fffff": {
-  "score": 9,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -4485,7 +4485,7 @@
   ]
  },
  "88608b0b3dfffff": {
-  "score": 7,
+  "score": 8,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -4680,7 +4680,7 @@
   ]
  },
  "88608b0b41fffff": {
-  "score": 4,
+  "score": 5,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -4874,7 +4874,7 @@
   ]
  },
  "88608b0b43fffff": {
-  "score": 2,
+  "score": 3,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -5068,7 +5068,7 @@
   ]
  },
  "88608b0b45fffff": {
-  "score": 1,
+  "score": 2,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -5262,7 +5262,7 @@
   ]
  },
  "88608b0b47fffff": {
-  "score": 8,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -5457,7 +5457,7 @@
   ]
  },
  "88608b0b4dfffff": {
-  "score": 4,
+  "score": 5,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -5651,7 +5651,7 @@
   ]
  },
  "88608b0b55fffff": {
-  "score": 5,
+  "score": 6,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -5846,7 +5846,7 @@
   ]
  },
  "88608b0b57fffff": {
-  "score": 7,
+  "score": 8,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -6235,7 +6235,7 @@
   ]
  },
  "88608b0b63fffff": {
-  "score": 4,
+  "score": 5,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -6430,7 +6430,7 @@
   ]
  },
  "88608b0b65fffff": {
-  "score": 16,
+  "score": 21,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -6625,7 +6625,7 @@
   ]
  },
  "88608b0b67fffff": {
-  "score": 17,
+  "score": 22,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -6820,7 +6820,7 @@
   ]
  },
  "88608b0b69fffff": {
-  "score": 1,
+  "score": 2,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -7208,7 +7208,7 @@
   ]
  },
  "88608b0b6dfffff": {
-  "score": 2,
+  "score": 3,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -7402,7 +7402,7 @@
   ]
  },
  "88608b1827fffff": {
-  "score": 78,
+  "score": 99,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -7596,7 +7596,7 @@
   ]
  },
  "88608b1905fffff": {
-  "score": 64,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -7791,7 +7791,7 @@
   ]
  },
  "88608b1907fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -7977,14 +7977,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 276
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b1911fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -8170,14 +8171,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 344
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b1913fffff": {
-  "score": 74,
+  "score": 94,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -8371,7 +8373,7 @@
   ]
  },
  "88608b1915fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -8557,14 +8559,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 321
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b1917fffff": {
-  "score": 74,
+  "score": 94,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -8758,7 +8761,7 @@
   ]
  },
  "88608b191bfffff": {
-  "score": 77,
+  "score": 99,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -8952,7 +8955,7 @@
   ]
  },
  "88608b1921fffff": {
-  "score": 25,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -9146,7 +9149,7 @@
   ]
  },
  "88608b1923fffff": {
-  "score": 29,
+  "score": 37,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -9340,7 +9343,7 @@
   ]
  },
  "88608b1925fffff": {
-  "score": 31,
+  "score": 39,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -9535,7 +9538,7 @@
   ]
  },
  "88608b1927fffff": {
-  "score": 24,
+  "score": 30,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -9730,7 +9733,7 @@
   ]
  },
  "88608b1929fffff": {
-  "score": 33,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -9925,7 +9928,7 @@
   ]
  },
  "88608b192bfffff": {
-  "score": 26,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -10119,7 +10122,7 @@
   ]
  },
  "88608b192dfffff": {
-  "score": 64,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -10314,7 +10317,7 @@
   ]
  },
  "88608b1931fffff": {
-  "score": 26,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -10508,7 +10511,7 @@
   ]
  },
  "88608b1933fffff": {
-  "score": 33,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -10703,7 +10706,7 @@
   ]
  },
  "88608b1935fffff": {
-  "score": 23,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -10897,7 +10900,7 @@
   ]
  },
  "88608b1937fffff": {
-  "score": 25,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -11092,7 +11095,7 @@
   ]
  },
  "88608b1939fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -11278,14 +11281,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 298
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b193bfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -11471,14 +11475,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 320
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b193dfffff": {
-  "score": 26,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -11866,7 +11871,7 @@
   ]
  },
  "88608b19c5fffff": {
-  "score": 75,
+  "score": 96,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -12060,7 +12065,7 @@
   ]
  },
  "88608b19cdfffff": {
-  "score": 78,
+  "score": 100,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -12254,7 +12259,7 @@
   ]
  },
  "88608b19e1fffff": {
-  "score": 31,
+  "score": 40,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -12449,7 +12454,7 @@
   ]
  },
  "88608b19e5fffff": {
-  "score": 31,
+  "score": 39,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -12644,7 +12649,7 @@
   ]
  },
  "88608b19e7fffff": {
-  "score": 16,
+  "score": 21,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -12839,7 +12844,7 @@
   ]
  },
  "88608b19e9fffff": {
-  "score": 77,
+  "score": 98,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -13033,7 +13038,7 @@
   ]
  },
  "88608b19ebfffff": {
-  "score": 35,
+  "score": 45,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -13228,7 +13233,7 @@
   ]
  },
  "88608b19edfffff": {
-  "score": 71,
+  "score": 90,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -13421,7 +13426,7 @@
   ]
  },
  "88608b4291fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -13607,14 +13612,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 519
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4299fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -13800,14 +13806,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 494
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b429bfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -13993,14 +14000,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 506
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b42d3fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -14186,14 +14194,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 469
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b42d7fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -14379,14 +14388,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 482
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b42dbfffff": {
-  "score": 76,
+  "score": 97,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -14580,7 +14590,7 @@
   ]
  },
  "88608b4401fffff": {
-  "score": 22,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -14775,7 +14785,7 @@
   ]
  },
  "88608b4403fffff": {
-  "score": 25,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -14970,7 +14980,7 @@
   ]
  },
  "88608b4405fffff": {
-  "score": 23,
+  "score": 30,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -15165,7 +15175,7 @@
   ]
  },
  "88608b4407fffff": {
-  "score": 51,
+  "score": 65,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -15360,7 +15370,7 @@
   ]
  },
  "88608b4409fffff": {
-  "score": 27,
+  "score": 35,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -15555,7 +15565,7 @@
   ]
  },
  "88608b440bfffff": {
-  "score": 30,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -15750,7 +15760,7 @@
   ]
  },
  "88608b440dfffff": {
-  "score": 66,
+  "score": 84,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -15945,7 +15955,7 @@
   ]
  },
  "88608b4411fffff": {
-  "score": 67,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -16138,7 +16148,7 @@
   ]
  },
  "88608b4413fffff": {
-  "score": 67,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -16331,7 +16341,7 @@
   ]
  },
  "88608b4415fffff": {
-  "score": 57,
+  "score": 73,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -16526,7 +16536,7 @@
   ]
  },
  "88608b4417fffff": {
-  "score": 70,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -16719,7 +16729,7 @@
   ]
  },
  "88608b4419fffff": {
-  "score": 62,
+  "score": 79,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -16913,7 +16923,7 @@
   ]
  },
  "88608b441bfffff": {
-  "score": 72,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -17107,7 +17117,7 @@
   ]
  },
  "88608b441dfffff": {
-  "score": 46,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -17301,7 +17311,7 @@
   ]
  },
  "88608b4421fffff": {
-  "score": 60,
+  "score": 77,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -17496,7 +17506,7 @@
   ]
  },
  "88608b4423fffff": {
-  "score": 52,
+  "score": 66,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -17691,7 +17701,7 @@
   ]
  },
  "88608b4425fffff": {
-  "score": 74,
+  "score": 95,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -17885,7 +17895,7 @@
   ]
  },
  "88608b4427fffff": {
-  "score": 49,
+  "score": 63,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -18080,7 +18090,7 @@
   ]
  },
  "88608b4429fffff": {
-  "score": 62,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -18275,7 +18285,7 @@
   ]
  },
  "88608b442bfffff": {
-  "score": 29,
+  "score": 37,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -18470,7 +18480,7 @@
   ]
  },
  "88608b442dfffff": {
-  "score": 60,
+  "score": 77,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -18665,7 +18675,7 @@
   ]
  },
  "88608b4431fffff": {
-  "score": 78,
+  "score": 100,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -18860,7 +18870,7 @@
   ]
  },
  "88608b4433fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -19046,14 +19056,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 800
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4435fffff": {
-  "score": 52,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -19248,7 +19259,7 @@
   ]
  },
  "88608b4437fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -19434,14 +19445,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 804
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4439fffff": {
-  "score": 57,
+  "score": 73,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -19636,7 +19648,7 @@
   ]
  },
  "88608b443bfffff": {
-  "score": 73,
+  "score": 93,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -19830,7 +19842,7 @@
   ]
  },
  "88608b443dfffff": {
-  "score": 56,
+  "score": 71,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -20025,7 +20037,7 @@
   ]
  },
  "88608b4441fffff": {
-  "score": 52,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -20220,7 +20232,7 @@
   ]
  },
  "88608b4443fffff": {
-  "score": 27,
+  "score": 34,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -20415,7 +20427,7 @@
   ]
  },
  "88608b4445fffff": {
-  "score": 50,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -20610,7 +20622,7 @@
   ]
  },
  "88608b4447fffff": {
-  "score": 27,
+  "score": 34,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -20805,7 +20817,7 @@
   ]
  },
  "88608b4449fffff": {
-  "score": 29,
+  "score": 37,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -21000,7 +21012,7 @@
   ]
  },
  "88608b444bfffff": {
-  "score": 30,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -21195,7 +21207,7 @@
   ]
  },
  "88608b444dfffff": {
-  "score": 57,
+  "score": 73,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -21390,7 +21402,7 @@
   ]
  },
  "88608b4451fffff": {
-  "score": 26,
+  "score": 34,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -21585,7 +21597,7 @@
   ]
  },
  "88608b4453fffff": {
-  "score": 59,
+  "score": 76,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -21780,7 +21792,7 @@
   ]
  },
  "88608b4455fffff": {
-  "score": 28,
+  "score": 36,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -21975,7 +21987,7 @@
   ]
  },
  "88608b4457fffff": {
-  "score": 27,
+  "score": 34,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -22170,7 +22182,7 @@
   ]
  },
  "88608b4459fffff": {
-  "score": 32,
+  "score": 41,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -22365,7 +22377,7 @@
   ]
  },
  "88608b445bfffff": {
-  "score": 25,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -22560,7 +22572,7 @@
   ]
  },
  "88608b445dfffff": {
-  "score": 28,
+  "score": 36,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -22755,7 +22767,7 @@
   ]
  },
  "88608b4461fffff": {
-  "score": 61,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -22950,7 +22962,7 @@
   ]
  },
  "88608b4463fffff": {
-  "score": 64,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -23145,7 +23157,7 @@
   ]
  },
  "88608b4465fffff": {
-  "score": 61,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -23340,7 +23352,7 @@
   ]
  },
  "88608b4467fffff": {
-  "score": 55,
+  "score": 70,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -23535,7 +23547,7 @@
   ]
  },
  "88608b4469fffff": {
-  "score": 65,
+  "score": 83,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -23730,7 +23742,7 @@
   ]
  },
  "88608b446bfffff": {
-  "score": 64,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -23925,7 +23937,7 @@
   ]
  },
  "88608b446dfffff": {
-  "score": 58,
+  "score": 75,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -24120,7 +24132,7 @@
   ]
  },
  "88608b44a9fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -24306,14 +24318,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 857
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44adfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -24499,14 +24512,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 860
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44c1fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -24692,14 +24706,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 789
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44c5fffff": {
-  "score": 67,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -24892,7 +24907,7 @@
   ]
  },
  "88608b44cdfffff": {
-  "score": 68,
+  "score": 87,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -25085,7 +25100,7 @@
   ]
  },
  "88608b44e1fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -25271,14 +25286,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 815
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44e3fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -25464,14 +25480,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 835
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44e5fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -25657,14 +25674,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 818
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44e7fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -25850,14 +25868,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 838
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44e9fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -26043,14 +26062,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 792
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44ebfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -26236,14 +26256,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 812
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b44edfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -26429,14 +26450,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 796
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4559fffff": {
-  "score": 54,
+  "score": 69,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -26631,7 +26653,7 @@
   ]
  },
  "88608b455bfffff": {
-  "score": 58,
+  "score": 74,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -26826,7 +26848,7 @@
   ]
  },
  "88608b4581fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -27012,14 +27034,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 881
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4589fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -27205,14 +27228,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 858
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b458bfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -27398,14 +27422,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 875
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4599fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -27591,14 +27616,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 888
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b459dfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -27784,14 +27810,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 893
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45c3fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -27977,14 +28004,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 834
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45c9fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -28170,14 +28198,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 793
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45cbfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -28363,14 +28392,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 810
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45d1fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -28556,14 +28586,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 846
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45d3fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -28749,14 +28780,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 864
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45d5fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -28942,14 +28974,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 851
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45d7fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -29135,14 +29168,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 869
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45d9fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -29328,14 +29362,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 823
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45dbfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -29521,14 +29556,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 841
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b45ddfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -29714,14 +29750,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 828
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4621fffff": {
-  "score": 35,
+  "score": 44,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -29916,7 +29953,7 @@
   ]
  },
  "88608b4623fffff": {
-  "score": 12,
+  "score": 16,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -30111,7 +30148,7 @@
   ]
  },
  "88608b4625fffff": {
-  "score": 60,
+  "score": 76,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -30306,7 +30343,7 @@
   ]
  },
  "88608b4627fffff": {
-  "score": 55,
+  "score": 70,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -30501,7 +30538,7 @@
   ]
  },
  "88608b4629fffff": {
-  "score": 48,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -30694,7 +30731,7 @@
   ]
  },
  "88608b462bfffff": {
-  "score": 34,
+  "score": 44,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -30889,7 +30926,7 @@
   ]
  },
  "88608b462dfffff": {
-  "score": 53,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -31084,7 +31121,7 @@
   ]
  },
  "88608b4633fffff": {
-  "score": 32,
+  "score": 40,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -31279,7 +31316,7 @@
   ]
  },
  "88608b4635fffff": {
-  "score": 30,
+  "score": 39,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -31474,7 +31511,7 @@
   ]
  },
  "88608b4637fffff": {
-  "score": 28,
+  "score": 35,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -31669,7 +31706,7 @@
   ]
  },
  "88608b463dfffff": {
-  "score": 34,
+  "score": 43,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -31864,7 +31901,7 @@
   ]
  },
  "88608b4659fffff": {
-  "score": 13,
+  "score": 17,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -32059,7 +32096,7 @@
   ]
  },
  "88608b4661fffff": {
-  "score": 59,
+  "score": 75,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -32254,7 +32291,7 @@
   ]
  },
  "88608b4665fffff": {
-  "score": 47,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -32448,7 +32485,7 @@
   ]
  },
  "88608b4667fffff": {
-  "score": 48,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -32642,7 +32679,7 @@
   ]
  },
  "88608b4669fffff": {
-  "score": 48,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -32837,7 +32874,7 @@
   ]
  },
  "88608b466dfffff": {
-  "score": 48,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -33031,7 +33068,7 @@
   ]
  },
  "88608b4681fffff": {
-  "score": 68,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -33224,7 +33261,7 @@
   ]
  },
  "88608b4683fffff": {
-  "score": 69,
+  "score": 88,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -33417,7 +33454,7 @@
   ]
  },
  "88608b4685fffff": {
-  "score": 69,
+  "score": 88,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -33610,7 +33647,7 @@
   ]
  },
  "88608b4687fffff": {
-  "score": 68,
+  "score": 87,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -33803,7 +33840,7 @@
   ]
  },
  "88608b4689fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -33989,14 +34026,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 686
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b468bfffff": {
-  "score": 68,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -34189,7 +34227,7 @@
   ]
  },
  "88608b468dfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -34375,14 +34413,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 684
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b469dfffff": {
-  "score": 69,
+  "score": 88,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -34575,7 +34614,7 @@
   ]
  },
  "88608b46a1fffff": {
-  "score": 63,
+  "score": 81,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -34768,7 +34807,7 @@
   ]
  },
  "88608b46a5fffff": {
-  "score": 72,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -34962,7 +35001,7 @@
   ]
  },
  "88608b46a7fffff": {
-  "score": 73,
+  "score": 94,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -35156,7 +35195,7 @@
   ]
  },
  "88608b46a9fffff": {
-  "score": 46,
+  "score": 58,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -35350,7 +35389,7 @@
   ]
  },
  "88608b46abfffff": {
-  "score": 72,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -35544,7 +35583,7 @@
   ]
  },
  "88608b46adfffff": {
-  "score": 54,
+  "score": 69,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -35739,7 +35778,7 @@
   ]
  },
  "88608b46c7fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -35925,14 +35964,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 664
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b46d5fffff": {
-  "score": 68,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -36125,7 +36165,7 @@
   ]
  },
  "88608b46d7fffff": {
-  "score": 69,
+  "score": 88,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -36318,7 +36358,7 @@
   ]
  },
  "88608b46e1fffff": {
-  "score": 63,
+  "score": 81,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -36511,7 +36551,7 @@
   ]
  },
  "88608b46e3fffff": {
-  "score": 63,
+  "score": 81,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -36704,7 +36744,7 @@
   ]
  },
  "88608b46e5fffff": {
-  "score": 51,
+  "score": 65,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -36899,7 +36939,7 @@
   ]
  },
  "88608b46e7fffff": {
-  "score": 24,
+  "score": 31,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -37094,7 +37134,7 @@
   ]
  },
  "88608b46ebfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -37280,14 +37320,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 662
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4701fffff": {
-  "score": 70,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -37480,7 +37521,7 @@
   ]
  },
  "88608b4703fffff": {
-  "score": 61,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -37675,7 +37716,7 @@
   ]
  },
  "88608b4705fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -37861,14 +37902,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 608
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4707fffff": {
-  "score": 49,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -38063,7 +38105,7 @@
   ]
  },
  "88608b4709fffff": {
-  "score": 72,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -38257,7 +38299,7 @@
   ]
  },
  "88608b470bfffff": {
-  "score": 53,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -38452,7 +38494,7 @@
   ]
  },
  "88608b470dfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -38638,14 +38680,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 584
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4711fffff": {
-  "score": 56,
+  "score": 71,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -38840,7 +38883,7 @@
   ]
  },
  "88608b4713fffff": {
-  "score": 49,
+  "score": 63,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -39035,7 +39078,7 @@
   ]
  },
  "88608b4715fffff": {
-  "score": 63,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -39230,7 +39273,7 @@
   ]
  },
  "88608b4717fffff": {
-  "score": 53,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -39425,7 +39468,7 @@
   ]
  },
  "88608b4719fffff": {
-  "score": 52,
+  "score": 66,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -39619,7 +39662,7 @@
   ]
  },
  "88608b471bfffff": {
-  "score": 56,
+  "score": 72,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -39814,7 +39857,7 @@
   ]
  },
  "88608b471dfffff": {
-  "score": 55,
+  "score": 70,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -40009,7 +40052,7 @@
   ]
  },
  "88608b4721fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -40195,14 +40238,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 645
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4723fffff": {
-  "score": 55,
+  "score": 71,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -40397,7 +40441,7 @@
   ]
  },
  "88608b4725fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -40583,14 +40627,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 657
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4729fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -40776,14 +40821,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 620
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b472bfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -40969,14 +41015,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 633
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b472dfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -41162,14 +41209,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 632
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4731fffff": {
-  "score": 58,
+  "score": 74,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -41364,7 +41412,7 @@
   ]
  },
  "88608b4733fffff": {
-  "score": 51,
+  "score": 65,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -41559,7 +41607,7 @@
   ]
  },
  "88608b4735fffff": {
-  "score": 57,
+  "score": 72,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -41754,7 +41802,7 @@
   ]
  },
  "88608b4739fffff": {
-  "score": 46,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -41948,7 +41996,7 @@
   ]
  },
  "88608b473bfffff": {
-  "score": 59,
+  "score": 75,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -42143,7 +42191,7 @@
   ]
  },
  "88608b473dfffff": {
-  "score": 50,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -42337,7 +42385,7 @@
   ]
  },
  "88608b4741fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -42523,14 +42571,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 534
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4743fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -42716,14 +42765,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 549
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4745fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -42909,14 +42959,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 545
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4747fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -43102,14 +43153,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 559
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4749fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -43295,14 +43347,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 509
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b474bfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -43488,14 +43541,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 524
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b474dfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -43681,14 +43735,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 520
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4751fffff": {
-  "score": 70,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -43881,7 +43936,7 @@
   ]
  },
  "88608b4753fffff": {
-  "score": 58,
+  "score": 74,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -44076,7 +44131,7 @@
   ]
  },
  "88608b4755fffff": {
-  "score": 70,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -44269,7 +44324,7 @@
   ]
  },
  "88608b4757fffff": {
-  "score": 50,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -44463,7 +44518,7 @@
   ]
  },
  "88608b4759fffff": {
-  "score": 65,
+  "score": 83,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -44656,7 +44711,7 @@
   ]
  },
  "88608b475bfffff": {
-  "score": 54,
+  "score": 69,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -44851,7 +44906,7 @@
   ]
  },
  "88608b475dfffff": {
-  "score": 71,
+  "score": 91,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -45044,7 +45099,7 @@
   ]
  },
  "88608b4761fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -45230,14 +45285,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 582
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4763fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -45423,14 +45479,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 595
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4765fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -45616,14 +45673,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 594
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4767fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -45809,14 +45867,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 607
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b4769fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -46002,14 +46061,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 556
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b476bfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -46195,14 +46255,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 570
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b5401fffff": {
-  "score": 66,
+  "score": 84,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -46397,7 +46458,7 @@
   ]
  },
  "88608b5403fffff": {
-  "score": 40,
+  "score": 51,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -46592,7 +46653,7 @@
   ]
  },
  "88608b5405fffff": {
-  "score": 51,
+  "score": 66,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -46787,7 +46848,7 @@
   ]
  },
  "88608b5407fffff": {
-  "score": 42,
+  "score": 53,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -46982,7 +47043,7 @@
   ]
  },
  "88608b540bfffff": {
-  "score": 3,
+  "score": 4,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -47176,7 +47237,7 @@
   ]
  },
  "88608b540dfffff": {
-  "score": 44,
+  "score": 57,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -47371,7 +47432,7 @@
   ]
  },
  "88608b5411fffff": {
-  "score": 41,
+  "score": 52,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -47566,7 +47627,7 @@
   ]
  },
  "88608b5413fffff": {
-  "score": 47,
+  "score": 60,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -47761,7 +47822,7 @@
   ]
  },
  "88608b5415fffff": {
-  "score": 40,
+  "score": 51,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -47956,7 +48017,7 @@
   ]
  },
  "88608b5417fffff": {
-  "score": 28,
+  "score": 36,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -48151,7 +48212,7 @@
   ]
  },
  "88608b541bfffff": {
-  "score": 50,
+  "score": 64,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -48346,7 +48407,7 @@
   ]
  },
  "88608b541dfffff": {
-  "score": 3,
+  "score": 4,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -48540,7 +48601,7 @@
   ]
  },
  "88608b5421fffff": {
-  "score": 39,
+  "score": 50,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -48735,7 +48796,7 @@
   ]
  },
  "88608b5423fffff": {
-  "score": 3,
+  "score": 4,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -48929,7 +48990,7 @@
   ]
  },
  "88608b5425fffff": {
-  "score": 43,
+  "score": 55,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -49124,7 +49185,7 @@
   ]
  },
  "88608b5427fffff": {
-  "score": 44,
+  "score": 56,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -49319,7 +49380,7 @@
   ]
  },
  "88608b5429fffff": {
-  "score": 62,
+  "score": 79,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -49514,7 +49575,7 @@
   ]
  },
  "88608b542bfffff": {
-  "score": 42,
+  "score": 54,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -49709,7 +49770,7 @@
   ]
  },
  "88608b542dfffff": {
-  "score": 46,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -49904,7 +49965,7 @@
   ]
  },
  "88608b5431fffff": {
-  "score": 42,
+  "score": 54,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -50099,7 +50160,7 @@
   ]
  },
  "88608b5433fffff": {
-  "score": 41,
+  "score": 52,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -50294,7 +50355,7 @@
   ]
  },
  "88608b5435fffff": {
-  "score": 55,
+  "score": 70,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -50489,7 +50550,7 @@
   ]
  },
  "88608b5437fffff": {
-  "score": 56,
+  "score": 72,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -50684,7 +50745,7 @@
   ]
  },
  "88608b5439fffff": {
-  "score": 3,
+  "score": 4,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -50878,7 +50939,7 @@
   ]
  },
  "88608b543bfffff": {
-  "score": 34,
+  "score": 44,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -51073,7 +51134,7 @@
   ]
  },
  "88608b543dfffff": {
-  "score": 45,
+  "score": 58,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -51268,7 +51329,7 @@
   ]
  },
  "88608b5447fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -51454,14 +51515,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 220
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b5461fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -51647,14 +51709,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 232
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b5463fffff": {
-  "score": 62,
+  "score": 79,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -51849,7 +51912,7 @@
   ]
  },
  "88608b5467fffff": {
-  "score": 76,
+  "score": 96,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -52043,7 +52106,7 @@
   ]
  },
  "88608b546bfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -52229,14 +52292,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 224
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b5481fffff": {
-  "score": 16,
+  "score": 20,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -52431,7 +52495,7 @@
   ]
  },
  "88608b5483fffff": {
-  "score": 20,
+  "score": 25,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -52626,7 +52690,7 @@
   ]
  },
  "88608b5485fffff": {
-  "score": 17,
+  "score": 22,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -52821,7 +52885,7 @@
   ]
  },
  "88608b5487fffff": {
-  "score": 19,
+  "score": 25,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -53016,7 +53080,7 @@
   ]
  },
  "88608b5489fffff": {
-  "score": 14,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -53211,7 +53275,7 @@
   ]
  },
  "88608b548bfffff": {
-  "score": 17,
+  "score": 21,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -53406,7 +53470,7 @@
   ]
  },
  "88608b548dfffff": {
-  "score": 11,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -53601,7 +53665,7 @@
   ]
  },
  "88608b5491fffff": {
-  "score": 6,
+  "score": 7,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -53796,7 +53860,7 @@
   ]
  },
  "88608b5493fffff": {
-  "score": 8,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -53991,7 +54055,7 @@
   ]
  },
  "88608b5495fffff": {
-  "score": 18,
+  "score": 23,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -54186,7 +54250,7 @@
   ]
  },
  "88608b5497fffff": {
-  "score": 10,
+  "score": 13,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -54381,7 +54445,7 @@
   ]
  },
  "88608b5499fffff": {
-  "score": 21,
+  "score": 27,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -54576,7 +54640,7 @@
   ]
  },
  "88608b549bfffff": {
-  "score": 19,
+  "score": 24,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -54771,7 +54835,7 @@
   ]
  },
  "88608b549dfffff": {
-  "score": 5,
+  "score": 7,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -54966,7 +55030,7 @@
   ]
  },
  "88608b54a9fffff": {
-  "score": 33,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -55161,7 +55225,7 @@
   ]
  },
  "88608b54abfffff": {
-  "score": 19,
+  "score": 25,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -55356,7 +55420,7 @@
   ]
  },
  "88608b54adfffff": {
-  "score": 12,
+  "score": 16,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -55551,7 +55615,7 @@
   ]
  },
  "88608b54b1fffff": {
-  "score": 35,
+  "score": 45,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -55746,7 +55810,7 @@
   ]
  },
  "88608b54b3fffff": {
-  "score": 35,
+  "score": 45,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -55941,7 +56005,7 @@
   ]
  },
  "88608b54b5fffff": {
-  "score": 19,
+  "score": 24,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -56136,7 +56200,7 @@
   ]
  },
  "88608b54b7fffff": {
-  "score": 36,
+  "score": 46,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -56331,7 +56395,7 @@
   ]
  },
  "88608b54b9fffff": {
-  "score": 20,
+  "score": 26,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -56526,7 +56590,7 @@
   ]
  },
  "88608b54bbfffff": {
-  "score": 21,
+  "score": 27,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -56721,7 +56785,7 @@
   ]
  },
  "88608b54bdfffff": {
-  "score": 20,
+  "score": 25,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -56916,7 +56980,7 @@
   ]
  },
  "88608b54c1fffff": {
-  "score": 18,
+  "score": 23,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -57111,7 +57175,7 @@
   ]
  },
  "88608b54c3fffff": {
-  "score": 12,
+  "score": 15,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -57306,7 +57370,7 @@
   ]
  },
  "88608b54c5fffff": {
-  "score": 40,
+  "score": 52,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -57501,7 +57565,7 @@
   ]
  },
  "88608b54c7fffff": {
-  "score": 18,
+  "score": 23,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -57696,7 +57760,7 @@
   ]
  },
  "88608b54cbfffff": {
-  "score": 14,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -57891,7 +57955,7 @@
   ]
  },
  "88608b54d1fffff": {
-  "score": 6,
+  "score": 8,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -58086,7 +58150,7 @@
   ]
  },
  "88608b54d3fffff": {
-  "score": 22,
+  "score": 28,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -58281,7 +58345,7 @@
   ]
  },
  "88608b54d5fffff": {
-  "score": 8,
+  "score": 10,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -58476,7 +58540,7 @@
   ]
  },
  "88608b54d7fffff": {
-  "score": 17,
+  "score": 22,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -58671,7 +58735,7 @@
   ]
  },
  "88608b54d9fffff": {
-  "score": 14,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -58866,7 +58930,7 @@
   ]
  },
  "88608b54dbfffff": {
-  "score": 15,
+  "score": 19,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -59061,7 +59125,7 @@
   ]
  },
  "88608b54ddfffff": {
-  "score": 5,
+  "score": 7,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -59256,7 +59320,7 @@
   ]
  },
  "88608b54e1fffff": {
-  "score": 29,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -59451,7 +59515,7 @@
   ]
  },
  "88608b54e3fffff": {
-  "score": 16,
+  "score": 20,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -59646,7 +59710,7 @@
   ]
  },
  "88608b54e5fffff": {
-  "score": 45,
+  "score": 57,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -59841,7 +59905,7 @@
   ]
  },
  "88608b54e7fffff": {
-  "score": 13,
+  "score": 17,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -60036,7 +60100,7 @@
   ]
  },
  "88608b54e9fffff": {
-  "score": 18,
+  "score": 24,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -60231,7 +60295,7 @@
   ]
  },
  "88608b54ebfffff": {
-  "score": 15,
+  "score": 19,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -60426,7 +60490,7 @@
   ]
  },
  "88608b54edfffff": {
-  "score": 32,
+  "score": 41,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -60621,7 +60685,7 @@
   ]
  },
  "88608b5501fffff": {
-  "score": 71,
+  "score": 90,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -60816,7 +60880,7 @@
   ]
  },
  "88608b5503fffff": {
-  "score": 37,
+  "score": 48,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -61011,7 +61075,7 @@
   ]
  },
  "88608b5509fffff": {
-  "score": 77,
+  "score": 98,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -61205,7 +61269,7 @@
   ]
  },
  "88608b550bfffff": {
-  "score": 43,
+  "score": 55,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -61400,7 +61464,7 @@
   ]
  },
  "88608b5511fffff": {
-  "score": 44,
+  "score": 56,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -61595,7 +61659,7 @@
   ]
  },
  "88608b5513fffff": {
-  "score": 45,
+  "score": 58,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -61790,7 +61854,7 @@
   ]
  },
  "88608b5515fffff": {
-  "score": 36,
+  "score": 46,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -61984,7 +62048,7 @@
   ]
  },
  "88608b5517fffff": {
-  "score": 44,
+  "score": 56,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -62179,7 +62243,7 @@
   ]
  },
  "88608b5519fffff": {
-  "score": 40,
+  "score": 51,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -62374,7 +62438,7 @@
   ]
  },
  "88608b551bfffff": {
-  "score": 37,
+  "score": 47,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -62569,7 +62633,7 @@
   ]
  },
  "88608b551dfffff": {
-  "score": 38,
+  "score": 48,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -62764,7 +62828,7 @@
   ]
  },
  "88608b5533fffff": {
-  "score": 39,
+  "score": 50,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -62959,7 +63023,7 @@
   ]
  },
  "88608b5539fffff": {
-  "score": 37,
+  "score": 47,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -63154,7 +63218,7 @@
   ]
  },
  "88608b553bfffff": {
-  "score": 39,
+  "score": 49,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -63349,7 +63413,7 @@
   ]
  },
  "88608b5551fffff": {
-  "score": 61,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -63544,7 +63608,7 @@
   ]
  },
  "88608b5553fffff": {
-  "score": 42,
+  "score": 54,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -63739,7 +63803,7 @@
   ]
  },
  "88608b5555fffff": {
-  "score": 77,
+  "score": 98,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -63934,7 +63998,7 @@
   ]
  },
  "88608b5557fffff": {
-  "score": 60,
+  "score": 76,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -64129,7 +64193,7 @@
   ]
  },
  "88608b5559fffff": {
-  "score": 76,
+  "score": 97,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -64324,7 +64388,7 @@
   ]
  },
  "88608b555bfffff": {
-  "score": 76,
+  "score": 97,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -64519,7 +64583,7 @@
   ]
  },
  "88608b555dfffff": {
-  "score": 75,
+  "score": 96,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -64714,7 +64778,7 @@
   ]
  },
  "88608b5581fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -64900,14 +64964,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 427
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b5583fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -65093,14 +65158,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 444
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b5585fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -65286,14 +65352,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 435
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b5587fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -65479,14 +65546,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 451
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b5589fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -65672,14 +65740,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 402
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b558bfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -65865,14 +65934,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 420
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b558dfffff": {
-  "score": 73,
+  "score": 93,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -66065,7 +66135,7 @@
   ]
  },
  "88608b5591fffff": {
-  "score": 59,
+  "score": 75,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -66260,7 +66330,7 @@
   ]
  },
  "88608b5595fffff": {
-  "score": 78,
+  "score": 99,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -66455,7 +66525,7 @@
   ]
  },
  "88608b5597fffff": {
-  "score": 53,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -66649,7 +66719,7 @@
   ]
  },
  "88608b5599fffff": {
-  "score": 79,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -66835,14 +66905,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 433
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b559dfffff": {
-  "score": 79,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -67028,14 +67099,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 438
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55a1fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -67221,14 +67293,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 470
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55a3fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -67414,14 +67487,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 484
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55a5fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -67607,14 +67681,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 481
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55a7fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -67800,14 +67875,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 495
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55a9fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -67993,14 +68069,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 445
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55abfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -68186,14 +68263,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 460
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55adfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -68379,14 +68457,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 456
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55b1fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -68572,14 +68651,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 492
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55b3fffff": {
-  "score": 47,
+  "score": 60,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -68773,7 +68853,7 @@
   ]
  },
  "88608b55b5fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -68959,14 +69039,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 500
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55b7fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -69152,14 +69233,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 516
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55b9fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -69345,14 +69427,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 468
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55bbfffff": {
-  "score": 47,
+  "score": 60,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -69545,7 +69628,7 @@
   ]
  },
  "88608b55bdfffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -69731,14 +69814,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 475
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55c1fffff": {
-  "score": 41,
+  "score": 53,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -69933,7 +70017,7 @@
   ]
  },
  "88608b55c3fffff": {
-  "score": 36,
+  "score": 46,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -70127,7 +70211,7 @@
   ]
  },
  "88608b55c5fffff": {
-  "score": 43,
+  "score": 54,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -70322,7 +70406,7 @@
   ]
  },
  "88608b55c7fffff": {
-  "score": 38,
+  "score": 48,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -70516,7 +70600,7 @@
   ]
  },
  "88608b55c9fffff": {
-  "score": 45,
+  "score": 57,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -70711,7 +70795,7 @@
   ]
  },
  "88608b55cbfffff": {
-  "score": 41,
+  "score": 53,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -70906,7 +70990,7 @@
   ]
  },
  "88608b55cdfffff": {
-  "score": 49,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -71101,7 +71185,7 @@
   ]
  },
  "88608b55d1fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -71287,14 +71371,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 391
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55d3fffff": {
-  "score": 74,
+  "score": 95,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -71488,7 +71573,7 @@
   ]
  },
  "88608b55d5fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -71674,14 +71759,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 396
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55d7fffff": {
-  "score": 90,
+  "score": null,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -71867,14 +71953,15 @@
      "min_0030": null,
      "auto_fare_0030_inr": 414
     }
-   }
+   },
+   "no_data": true
   },
   "reasons": [
    "No transit stop within 1.2 km in the timetable data, at any time (uninhabited land, or a gap in the bus feed)"
   ]
  },
  "88608b55d9fffff": {
-  "score": 73,
+  "score": 93,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -72067,7 +72154,7 @@
   ]
  },
  "88608b55dbfffff": {
-  "score": 75,
+  "score": 96,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -72261,7 +72348,7 @@
   ]
  },
  "88608b55ddfffff": {
-  "score": 36,
+  "score": 46,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -72455,7 +72542,7 @@
   ]
  },
  "88608b55e1fffff": {
-  "score": 39,
+  "score": 49,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -72650,7 +72737,7 @@
   ]
  },
  "88608b55e3fffff": {
-  "score": 71,
+  "score": 91,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -72843,7 +72930,7 @@
   ]
  },
  "88608b55e5fffff": {
-  "score": 37,
+  "score": 47,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -73038,7 +73125,7 @@
   ]
  },
  "88608b55e7fffff": {
-  "score": 75,
+  "score": 95,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -73232,7 +73319,7 @@
   ]
  },
  "88608b55e9fffff": {
-  "score": 44,
+  "score": 56,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -73427,7 +73514,7 @@
   ]
  },
  "88608b55ebfffff": {
-  "score": 39,
+  "score": 50,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -73622,7 +73709,7 @@
   ]
  },
  "88608b55edfffff": {
-  "score": 38,
+  "score": 49,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -73817,7 +73904,7 @@
   ]
  },
  "88608b5619fffff": {
-  "score": 30,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -74012,7 +74099,7 @@
   ]
  },
  "88608b5653fffff": {
-  "score": 32,
+  "score": 41,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -74207,7 +74294,7 @@
   ]
  },
  "88608b5657fffff": {
-  "score": 33,
+  "score": 43,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -74402,7 +74489,7 @@
   ]
  },
  "88608b5689fffff": {
-  "score": 66,
+  "score": 84,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -74597,7 +74684,7 @@
   ]
  },
  "88608b5693fffff": {
-  "score": 0,
+  "score": 1,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -74791,7 +74878,7 @@
   ]
  },
  "88608b5697fffff": {
-  "score": 2,
+  "score": 3,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -74985,7 +75072,7 @@
   ]
  },
  "88608b56b3fffff": {
-  "score": 10,
+  "score": 12,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -75180,7 +75267,7 @@
   ]
  },
  "88608b56b7fffff": {
-  "score": 9,
+  "score": 12,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -75568,7 +75655,7 @@
   ]
  },
  "88608b56c1fffff": {
-  "score": 34,
+  "score": 43,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -75763,7 +75850,7 @@
   ]
  },
  "88608b56c3fffff": {
-  "score": 31,
+  "score": 40,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -75958,7 +76045,7 @@
   ]
  },
  "88608b56c5fffff": {
-  "score": 63,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -76153,7 +76240,7 @@
   ]
  },
  "88608b56c7fffff": {
-  "score": 65,
+  "score": 83,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -76348,7 +76435,7 @@
   ]
  },
  "88608b56c9fffff": {
-  "score": 21,
+  "score": 27,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -76543,7 +76630,7 @@
   ]
  },
  "88608b56cbfffff": {
-  "score": 22,
+  "score": 28,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -76737,7 +76824,7 @@
   ]
  },
  "88608b56cdfffff": {
-  "score": 24,
+  "score": 31,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -76932,7 +77019,7 @@
   ]
  },
  "88608b56d5fffff": {
-  "score": 23,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -77127,7 +77214,7 @@
   ]
  },
  "88608b56d9fffff": {
-  "score": 24,
+  "score": 31,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -77322,7 +77409,7 @@
   ]
  },
  "88608b56dbfffff": {
-  "score": 23,
+  "score": 30,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -77517,7 +77604,7 @@
   ]
  },
  "88608b56ddfffff": {
-  "score": 22,
+  "score": 28,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",
@@ -77712,7 +77799,7 @@
   ]
  },
  "88608b56ebfffff": {
-  "score": 66,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft",

@@ -21,7 +21,9 @@ import config as C
 
 METRIC_CRS = 32643  # UTM 43N (Mumbai)
 RATIO_CAP = 20.0
-LOW_COVERAGE = 0.05  # mapped building footprint below 5% of hex area → flag as uncertain
+LOW_COVERAGE = 0.05
+EMPTY_COVERAGE = 0.02  # with EMPTY_POP: treat as no data (see main)
+EMPTY_POP = 1000  # mapped building footprint below 5% of hex area → flag as uncertain
 
 
 def hex_grid():
@@ -111,8 +113,19 @@ def buildings_by_hex(hexes):
     rates = pd.read_csv(C.HERE / "property_rates.csv")
     rg = gpd.GeoDataFrame(rates, geometry=gpd.points_from_xy(rates.lon, rates.lat), crs=4326).to_crs(METRIC_CRS)
     cent = gpd.GeoDataFrame(geometry=b.geometry.centroid, crs=METRIC_CRS)
-    near = gpd.sjoin_nearest(cent, rg[["rr_inr_per_sqm", "locality", "geometry"]], how="left").groupby(level=0).first()
-    b["rr"] = near.rr_inr_per_sqm
+    # Every building takes the rate of the nearest locality IN ITS OWN WARD, so a rate never crosses a ward line.
+    # A building's ward is its hexagon's ward (the rule every other figure uses), so hexes that straddle a ward
+    # line stay consistent. Buildings outside the grid get no rate and are dropped below.
+    bw = to_hex(cent.geometry).map(hexes.ward)
+    near = pd.DataFrame(index=b.index, columns=["rr_inr_per_sqm", "locality"])
+    for ward in sorted(set(bw.dropna())):
+        mask = bw == ward
+        cand = rg[rg.ward == ward][["rr_inr_per_sqm", "locality", "geometry"]]
+        if cand.empty:
+            raise SystemExit(f"property_rates.csv has no locality for ward {ward}")
+        hit = gpd.sjoin_nearest(cent[mask], cand, how="left").groupby(level=0).first()
+        near.loc[hit.index, ["rr_inr_per_sqm", "locality"]] = hit[["rr_inr_per_sqm", "locality"]].to_numpy()
+    b["rr"] = pd.to_numeric(near.rr_inr_per_sqm)
     b["locality"] = near.locality
     mult = b.use.map({"residential": 1.0, "commercial": C.COMMERCIAL_RATE_MULT, "industrial": C.INDUSTRIAL_RATE_MULT})
     b["cv_inr"] = b.carpet_m2 * b.rr * mult
@@ -168,8 +181,28 @@ def main():
             df.loc[m, "tax_inr"] *= factors[ward]
             df.loc[m, ["calibrated", "calibration"]] = [True, "ward collection"]
         elif factors:
-            df.loc[m, "tax_inr"] *= float(np.mean(list(factors.values())))
-            df.loc[m, ["calibrated", "calibration"]] = [True, "inferred from other wards"]
+            zone = getattr(C, "WARD_ZONE", {}).get(ward)
+            shares = getattr(C, "ZONE_UNPUBLISHED_NON_SLUM", {}).get(zone, {})
+            if ward in shares and modelled.get(ward, 0) > 0:
+                # zone remainder × this ward's share of the zone's unpublished non-slum population
+                members = [w for w, z in C.WARD_ZONE.items() if z == zone]
+                remainder = C.ZONE_TOTAL_CR[zone] - sum(C.WARD_TAX_COLLECTION_CR.get(w) or 0 for w in members)
+                target_cr = remainder * shares[ward] / sum(shares.values())
+                df.loc[m, "tax_inr"] *= target_cr * 1e7 / modelled[ward]
+                df.loc[m, ["calibrated", "calibration"]] = [True, f"{zone} remainder share (non-slum population)"]
+            else:
+                same = [f for w, f in factors.items() if zone and C.WARD_ZONE.get(w) == zone]
+                df.loc[m, "tax_inr"] *= float(np.mean(same or list(factors.values())))
+                df.loc[m, ["calibrated", "calibration"]] = [True, f"inferred from {zone or 'other'} wards"]
+    if factors and getattr(C, "ZONE_TOTAL_CR", None):
+        ward_cr = df.groupby("ward").tax_inr.sum() / 1e7
+        for zone, total in C.ZONE_TOTAL_CR.items():
+            members = [w for w, z in C.WARD_ZONE.items() if z == zone]
+            published = sum(C.WARD_TAX_COLLECTION_CR.get(w) or 0 for w in members)
+            inferred = sum(ward_cr.get(w, 0) for w in members if not C.WARD_TAX_COLLECTION_CR.get(w))
+            if inferred:
+                print(f"check {zone}: inferred ₹{inferred:,.0f} cr vs zone remainder ₹{total - published:,.0f} cr "
+                      f"(shared by every unpublished ward in the zone, not only ours)")
     if factors:
         print("ward tax after calibration, ₹ cr:", (df.groupby("ward").tax_inr.sum() / 1e7).round(0).to_dict())
     df["tax_lakh"] = df.tax_inr / 1e5
@@ -182,7 +215,12 @@ def main():
     # Per resident (only with real population). Small populations (<500) make the ratio meaningless.
     df["tax_per_resident"] = np.where(df.population >= 500, df.tax_inr / df.population.clip(lower=1), np.nan)
     pr_med = float(np.nanmedian(df.tax_per_resident)) if df.tax_per_resident.notna().any() else np.nan
-    df["score"] = ((-df.yield_per_lane_km.fillna(med)).rank(pct=True) * 100).round().astype(int)
+    # Team rule: a hex with no real data gets score null + metrics.no_data, never a filled-in value.
+    # No roads or no buildings means tax per lane-km is undefined here.
+    # Also: essentially empty land (under 2% built up and under 1,000 residents: park, creek, mangrove, dumping
+    # ground), where a tax-per-road figure would rank uninhabited land as the "worst" place in the city.
+    df["no_data"] = (df.lane_km <= 0) | (df.carpet_m2 <= 0) | ((df.coverage < EMPTY_COVERAGE) & (df.population < EMPTY_POP))
+    df["score"] = (-df.yield_per_lane_km.where(~df.no_data)).rank(pct=True) * 100
     C.INTERIM.mkdir(parents=True, exist_ok=True)
     df.to_csv(C.INTERIM / "fiscal_by_hex.csv")
 
@@ -210,7 +248,7 @@ def main():
         elif r.carpet_m2 and r.commercial_m2 / r.carpet_m2 < 0.05:
             reasons.append("Almost no commercial floor space to broaden the tax base")
         out[hid] = {
-            "score": int(r.score),
+            "score": None if r.no_data else int(round(r.score)),
             "metrics": {
                 "simulated": False, "estimate": True, "tax_calibrated": bool(r.calibrated), "calibration": r.calibration,
                 "lane_km": round(r.lane_km, 2),
@@ -223,6 +261,10 @@ def main():
                 "tax_per_lane_km_vs_median": None if np.isnan(r.rel_to_median) else round(float(r.rel_to_median), 2),
                 "building_floor_area_m2": int(r.carpet_m2),
                 "building_coverage": round(float(r.coverage), 3),
+                # Mostly open land, water or forest: the score is still computed by the usual formula but rests on
+                # very little, so the map should show it as "too little data" rather than as a colour.
+                "low_data": bool(r.coverage < LOW_COVERAGE or r.lane_km < 1),
+                "no_data": bool(r.no_data),
                 "informal_floor_share": round(float(informal_share), 3),
                 "buildings_source": source,
                 "nearest_rate_locality": r.locality if isinstance(r.locality, str) else "",

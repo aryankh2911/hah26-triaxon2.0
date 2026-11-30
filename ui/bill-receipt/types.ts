@@ -12,7 +12,8 @@ export interface BillRecord {
   total_inr_per_year: number | null
   per_resident_inr: number | null
   items: BillItem[]
-  per_night_worker_inr_per_year: number
+  /** null when the transit layer has no entry for this hexagon yet */
+  per_night_worker_inr_per_year: number | null
   complete: boolean
   simulated_items: string[]
 }

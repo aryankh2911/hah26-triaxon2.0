@@ -590,7 +590,7 @@ def main():
     }
     (C.DETAIL / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     print(json.dumps(k, indent=1))
-    top = sorted(layer_out.items(), key=lambda kv: -kv[1]["score"])[:3]
+    top = sorted(((h, v) for h, v in layer_out.items() if v["score"] is not None), key=lambda kv: -kv[1]["score"])[:3]
     for h, v in top:
         print(h, v["score"], v["reasons"][:2])
 
