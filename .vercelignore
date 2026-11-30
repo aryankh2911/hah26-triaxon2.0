@@ -1,0 +1,12 @@
+# Keep CLI uploads small and free of secrets. Vercel builds web/ (Root Directory) and reads data/out.
+.venv
+data/raw
+data/interim
+**/node_modules
+web/dist
+web/public/data
+.vercel
+web/.vercel
+.env*
+web/.env*
+*.gpkg
