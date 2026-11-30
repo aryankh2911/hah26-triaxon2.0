@@ -1,0 +1,44 @@
+/* Invisible Bill receipt. Uses the web app's theme tokens (web/src/index.css @theme);
+   the paper itself stays light on the dark console, like a real printout. */
+.ib-printer { --ib-paper: #F2EEE3; --ib-ink: #14171C; --ib-muted: #6A6F76; min-width: 0; }
+.ib-slot { height: 12px; border-radius: 3px; background: #04060A; position: relative; z-index: 2;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,.85), 0 1px 0 var(--color-line, #263244); }
+.ib-feed { overflow: hidden; margin: -6px 8px 0; padding-bottom: 12px; }
+.ib-paper { background: var(--ib-paper); color: var(--ib-ink); font-family: var(--font-mono, ui-monospace, monospace);
+  padding: 18px 16px 22px; position: relative; transform: translateY(-101%); box-shadow: 0 14px 30px rgba(0,0,0,.5); }
+.ib-paper.is-printed { transform: none; transition: transform 1.05s cubic-bezier(.2,.8,.2,1); }
+.ib-paper::after { content: ""; position: absolute; left: 0; right: 0; bottom: -9px; height: 10px;
+  background: radial-gradient(circle at 7px 0, transparent 6px, var(--ib-paper) 6.5px) 0 0 / 14px 10px repeat-x; }
+.ib-title { font: 800 13px/1 var(--font-mono, monospace); letter-spacing: .24em; margin: 0; }
+.ib-meta { font-size: 10.5px; color: var(--ib-muted); margin: 6px 0 12px; line-height: 1.5; }
+.ib-row { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 4px 10px; padding: 8px 0;
+  border-top: 1px dashed rgba(0,0,0,.25); opacity: 0; transform: translateY(-3px); }
+.is-printed .ib-row { opacity: 1; transform: none; transition: opacity .3s, transform .3s; }
+.ib-label { font-size: 12px; font-weight: 600; display: flex; align-items: center; gap: 6px; min-width: 0; }
+.ib-dot { width: 7px; height: 7px; border-radius: 1px; flex: none; }
+.ib-basis { grid-column: 1 / -1; font-size: 10px; color: var(--ib-muted); line-height: 1.45; }
+.ib-amt { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ib-stamp { display: inline-block; transform: rotate(-6deg); border: 1.5px solid var(--color-transit, #EF5350);
+  color: var(--color-transit, #EF5350); font-size: 9px; font-weight: 800; letter-spacing: .12em; padding: 0 4px; border-radius: 2px; }
+.ib-total { display: flex; justify-content: space-between; align-items: baseline; font-weight: 800;
+  border-top: 2px solid var(--ib-ink); margin-top: 4px; padding-top: 10px; }
+.ib-total .ib-amt { font-size: 22px; }
+.ib-sub { display: flex; justify-content: space-between; gap: 8px; font-size: 10.5px; color: var(--ib-muted); margin-top: 5px; }
+.ib-sub b { color: var(--ib-ink); font-weight: 600; }
+.ib-why { margin: 12px 0 0; padding-left: 15px; font: 11px/1.45 var(--font-sans, system-ui, sans-serif); color: #2B2F35; display: grid; gap: 3px; }
+.ib-lost { margin-top: 12px; padding: 8px; border: 1px solid rgba(0,0,0,.18); text-align: center; }
+.ib-lost-k { font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--ib-muted); }
+.ib-lost-v { font-size: 18px; font-weight: 800; color: #B3261E; font-variant-numeric: tabular-nums; }
+.ib-barcode { height: 30px; margin-top: 12px; opacity: .85; background: repeating-linear-gradient(90deg,
+  var(--ib-ink) 0 2px, transparent 2px 4px, var(--ib-ink) 4px 5px, transparent 5px 8px, var(--ib-ink) 8px 11px, transparent 11px 12px); }
+.ib-cell { text-align: center; font-size: 9px; letter-spacing: .12em; color: var(--ib-muted); margin-top: 4px; }
+.is-compact { padding: 14px 12px 18px; }
+.is-compact .ib-total .ib-amt { font-size: 17px; }
+/* odometer */
+.ib-odo { display: inline-flex; }
+.ib-odo-digit { display: inline-block; height: 1.15em; overflow: hidden; vertical-align: bottom; }
+.ib-odo-strip { display: flex; flex-direction: column; transition: transform 1.15s cubic-bezier(.2,.8,.2,1); }
+.ib-odo-strip > i { font-style: normal; height: 1.15em; line-height: 1.15em; }
+@media (prefers-reduced-motion: reduce) {
+  .ib-paper, .ib-paper.is-printed, .is-printed .ib-row, .ib-odo-strip { transition: none !important; }
+}
