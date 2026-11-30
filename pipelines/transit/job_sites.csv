@@ -1,0 +1,21 @@
+name,category,osm_name_regex,prefer_tag,workers_hint
+CSMIA Terminal 2 (Sahar),airport,^Terminal 2|T2\b|Terminal-2,aeroway=terminal,large
+CSMIA Terminal 1 (Santacruz),airport,^Terminal 1|T1\b|Terminal-1,aeroway=terminal,medium
+KEM Hospital (Parel),hospital,King Edward Memorial|\bKEM\b,amenity=hospital,large
+Tata Memorial Hospital (Parel),hospital,Tata Memorial,amenity=hospital,large
+Sion Hospital (LTMGH),hospital,Lokmanya Tilak|Sion Hospital,amenity=hospital,large
+Nair Hospital,hospital,Nair Hospital|Nair Charitable,amenity=hospital,large
+Cooper Hospital (Juhu),hospital,Cooper,amenity=hospital,large
+JJ Hospital (Byculla),hospital,J\.? ?J\.? Hospital|Jamsetjee|Sir J\.? ?J,amenity=hospital,large
+Seven Hills Hospital (Marol),hospital,Seven Hills,amenity=hospital,medium
+Holy Spirit Hospital (Andheri E),hospital,Holy Spirit,amenity=hospital,medium
+Hiranandani Hospital (Powai),hospital,Hiranandani Hospital|L\.? ?H\.? Hiranandani,amenity=hospital,medium
+Kurla Bhabha Hospital,hospital,Bhabha,amenity=hospital,medium
+Lilavati Hospital (Bandra),hospital,Lilavati,amenity=hospital,medium
+Hinduja Hospital (Mahim),hospital,Hinduja,amenity=hospital,medium
+SEEPZ (Andheri E),industrial,SEEPZ|Santacruz Electronics,,large
+Marol MIDC (Andheri E),industrial,MIDC,,large
+Bandra Kurla Complex,office,Bandra Kurla Complex|\bBKC\b,,large
+Hiranandani Gardens (Powai),office,Hiranandani Gardens,,large
+The Leela (Sahar),hotel,\bLeela\b,tourism=hotel,medium
+ITC Maratha (Sahar),hotel,ITC Maratha,tourism=hotel,medium

@@ -1,0 +1,42 @@
+rule_id,mode_regex,text_regex,start,end,headway_min,speed_kmh,status,source_note
+harbour,^train$,Harbour|Panvel|Vashi|Belapur|Goregaon|Andheri.*(CSMT|Chhatrapati|Wadala)|(CSMT|Chhatrapati|Wadala).*Andheri,04:00,07:00,12,33,draft,verify vs CR harbour timetable
+harbour,^train$,,07:00,11:00,6,33,draft,
+harbour,^train$,,11:00,17:00,10,33,draft,
+harbour,^train$,,17:00,21:00,6,33,draft,
+harbour,^train$,,21:00,23:30,12,33,draft,
+harbour,^train$,,23:30,24:45,20,33,draft,
+transharbour,^train$,Trans|Thane.*(Vashi|Panvel|Nerul)|(Vashi|Panvel|Nerul).*Thane,05:00,07:00,20,35,draft,verify vs CR trans-harbour timetable
+transharbour,^train$,,07:00,21:00,12,35,draft,
+transharbour,^train$,,21:00,24:00,20,35,draft,
+central,^train$,Central|Kalyan|Kasara|Khopoli|Karjat|Thane|Ambernath|Badlapur|Titwala|Dombivli|CSMT|Chhatrapati,04:00,07:00,8,33,draft,verify vs CR main line timetable
+central,^train$,,07:00,11:00,4,33,draft,
+central,^train$,,11:00,17:00,6,33,draft,
+central,^train$,,17:00,21:00,4,33,draft,
+central,^train$,,21:00,23:30,8,33,draft,
+central,^train$,,23:30,24:45,15,33,draft,
+western,^train$,Western|Churchgate|Virar|Borivali|Dahanu|Bhayandar|Andheri|Bandra|Dadar,04:00,07:00,8,34,draft,verify vs WR suburban timetable
+western,^train$,,07:00,11:00,3,34,draft,
+western,^train$,,11:00,17:00,5,34,draft,
+western,^train$,,17:00,21:00,3,34,draft,
+western,^train$,,21:00,23:30,6,34,draft,
+western,^train$,,23:30,25:00,12,34,draft,
+metro3,^(subway|light_rail|train)$,Line ?3|Aqua|Cuffe|Aarey|Colaba,06:30,22:30,7,35,draft,verify MMRCL hours (may have changed)
+metro2a,^(subway|light_rail|train)$,2A|Yellow|D\.? ?N\.? ?Nagar|Andheri W,05:25,07:00,10,32,draft,verify MMMOCL hours
+metro2a,^(subway|light_rail|train)$,,07:00,21:00,8,32,draft,
+metro2a,^(subway|light_rail|train)$,,21:00,23:00,10,32,draft,
+metro7,^(subway|light_rail|train)$,Line ?7|Red|Gundavali|Andheri E,05:25,07:00,10,32,draft,verify MMMOCL hours
+metro7,^(subway|light_rail|train)$,,07:00,21:00,8,32,draft,
+metro7,^(subway|light_rail|train)$,,21:00,23:00,10,32,draft,
+metro1,^(subway|light_rail|train)$,Line ?1|Blue|Versova|Ghatkopar,05:30,07:00,8,33,draft,verify Mumbai Metro One hours
+metro1,^(subway|light_rail|train)$,,07:00,11:00,4,33,draft,
+metro1,^(subway|light_rail|train)$,,11:00,17:00,6,33,draft,
+metro1,^(subway|light_rail|train)$,,17:00,21:00,4,33,draft,
+metro1,^(subway|light_rail|train)$,,21:00,23:45,8,33,draft,
+monorail,^monorail$,,06:00,22:00,18,25,draft,service may be suspended - check before using
+metro_default,^(subway|light_rail)$,,06:00,22:30,10,32,draft,fallback for any other metro line
+bus_default,^(bus|trolleybus)$,,05:30,07:00,30,18,draft,BEST default; override per route with a ref-specific rule above this line
+bus_default,^(bus|trolleybus)$,,07:00,11:00,15,11,draft,
+bus_default,^(bus|trolleybus)$,,11:00,17:00,15,13,draft,
+bus_default,^(bus|trolleybus)$,,17:00,21:00,15,11,draft,
+bus_default,^(bus|trolleybus)$,,21:00,23:30,30,16,draft,
+share_taxi_default,^share_taxi$,,06:00,23:00,10,15,draft,
