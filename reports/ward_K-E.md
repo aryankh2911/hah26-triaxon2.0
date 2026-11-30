@@ -28,9 +28,39 @@ At 00:30, **36% of home-to-job trips** from this ward have no public transport w
 
 Rehab flats (300 sq ft) are exempt from property tax, so they add **₹0**. The developer's sale flats would add about **₹62.6 cr a year**, against a fiscal shortfall of ₹67.8 cr.
 
-## Suggested first action
+## Solutions
 
-Night transit first: a 00:30 feeder bus from the worst hexagons to the nearest rail station.
+Each fix answers a cost measured above, ranked by the ₹ of this ward's bill it addresses. "Addresses" is the cost the fix targets, not a guaranteed saving.
+
+### 1. Redevelop with a bigger sale and commercial share
+
+- **Problem it fixes:** 💰 informal housing pays little or no property tax
+- **Evidence:** rehab flats are 300 sq ft and exempt, so they add ₹0; the most informal hexagon (`88608b4659fffff`) has 30 ha of informal floor space
+- **Addresses:** ≈₹62.6 cr a year from developer sale flats (range ₹45.5 cr–₹79.6 cr), 92% of the shortfall; more sale or commercial floor space raises this
+
+### 2. 00:30 feeder buses from the worst hexagons to the nearest late-running rail station
+
+- **Problem it fixes:** ⏱️ night commute cost of ₹92.0 cr a year
+- **Evidence:** in the 5 costliest hexagons (`88608b54b7fffff`, `88608b54b3fffff`, `88608b54b1fffff`, `88608b5483fffff`, `88608b4659fffff`), an average of 12 of 20 job sites have no transit at 00:30, while suburban trains run until about 01:00
+- **Addresses:** ₹42.0 cr a year of night-commute cost for ≈8,673 night-shift workers (46% of the ward's night-commute line)
+
+### 3. Run Metro Line 7 later at night
+
+- **Problem it fixes:** ⏱️ the Metro stops well before the suburban trains
+- **Evidence:** Metro Line 7 serves this ward and its last trains run at about 23:00 in our timetable, against about 01:00 for suburban trains, so trips at 00:30 fall back to buses, autos or long walks
+- **Addresses:** part of the ₹92.0 cr night-commute line; the exact share needs a timetable run with later service
+
+### 4. Night shuttle run with Hiranandani Gardens (Powai)
+
+- **Problem it fixes:** ⏱️ night-shift staff can't reach a major nearby employer
+- **Evidence:** Hiranandani Gardens (Powai) is 5 km away, yet has no transit at 00:30 from 18 of this ward's 34 hexagons; the auto costs ₹140–211
+- **Addresses:** the commute of that employer's night staff living in those 18 hexagons
+
+### 5. One shared roadworks calendar, with digs finished before the monsoon ban
+
+- **Problem it fixes:** 🚧 the same roads dug up by different agencies at different times
+- **Evidence:** pending: the dig-once layer is still sample data
+- **Addresses:** ₹ to be calculated once the real dig-once layer lands
 
 ## Data notes
 
