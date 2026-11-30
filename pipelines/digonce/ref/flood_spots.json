@@ -1,0 +1,45 @@
+{
+  "_about": "Chronic waterlogging spots in wards K/E, H/E and L named in news reports about BMC's monsoon work. Points are approximate: snapped to the named road or taken from an OSM place in data/raw/digonce. Not an official BMC list (BMC counts 386-498 spots city-wide; its ward-wise list was not found online). Used only to flag digs that leave spoil near a drain that already floods.",
+  "spots": [
+    {
+      "name": "Saki Naka junction",
+      "ward": "L",
+      "lnglat": [72.88755, 19.10516],
+      "precision": "OSM bus stop 'Saki Naka'; within ~100 m",
+      "note": "Pre-monsoon showers in May 2025 flooded Saki Naka; locals blamed blocked drains. Saki Naka Metro station listed as awaiting a permanent fix.",
+      "source": "https://www.freepressjournal.in/amp/mumbai/mumbai-bmcs-monsoon-remedial-measures-fail-to-hold-water"
+    },
+    {
+      "name": "Marol Naka, Andheri-Kurla Road",
+      "ward": "K/E",
+      "lnglat": [72.87962, 19.10819],
+      "precision": "snapped to Andheri-Kurla Road near Marol Naka metro; within ~200 m",
+      "note": "Andheri-Kurla Road usually floods near Marol Naka and J B Nagar; BMC raised the road by about a foot.",
+      "source": "https://dnaindia.com/mumbai/report-dna-rain-check-when-it-rains-it-s-a-flood-of-woes-2612305"
+    },
+    {
+      "name": "J B Nagar, Andheri-Kurla Road",
+      "ward": "K/E",
+      "lnglat": [72.86572, 19.11246],
+      "precision": "snapped to Andheri-Kurla Road from an OSM place named 'JB NAGAR'; within ~300 m",
+      "note": "Same report as Marol Naka.",
+      "source": "https://dnaindia.com/mumbai/report-dna-rain-check-when-it-rains-it-s-a-flood-of-woes-2612305"
+    },
+    {
+      "name": "LBS Road, Kurla (West)",
+      "ward": "L",
+      "lnglat": [72.87459, 19.06505],
+      "precision": "point on LBS Marg nearest Kurla station; the low-lying stretch could be anywhere within ~500 m",
+      "note": "Listed among low-lying spots for BMC's proposed dewatering pumps.",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-preparedness-bmc-proposes-110-crore-dewatering-pump-plan-to-tackle-flooding-at-key-waterlogging-hotspots"
+    },
+    {
+      "name": "Bail Bazar, Kurla",
+      "ward": "L",
+      "lnglat": [72.88106, 19.08529],
+      "precision": "OSM 'Bail Bazar Police Station'; within ~200 m",
+      "note": "Listed by BMC among Kurla spots it says it has already addressed; kept because spoil in drains undoes that work.",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-bmc-identifies-new-flooding-spots-promises-relief-by-2025"
+    }
+  ]
+}
