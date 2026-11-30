@@ -1,0 +1,68 @@
+[
+ {
+  "file": "mumbai-night-skyline.webp",
+  "scene": 1,
+  "caption": "Mumbai skyline at night",
+  "title": "A night in Mumbai.jpg",
+  "author": "Siddharth Shah",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_night_in_Mumbai.jpg",
+  "date": "2019-05-13"
+ },
+ {
+  "file": "local-train-dadar.webp",
+  "scene": 2,
+  "caption": "Suburban local · Dadar",
+  "title": "Mumbai Local crossing track, Dadar.jpg",
+  "author": "Pratishkhedekar",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mumbai_Local_crossing_track,_Dadar.jpg",
+  "date": "10 August "
+ },
+ {
+  "file": "best-bus-andheri-east.webp",
+  "scene": 2,
+  "caption": "BEST bus · Agarkar Chowk, Andheri East",
+  "title": "BEST-AS422-Agarkar-Chowk.jpg",
+  "author": "Rsrikanth05",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BEST-AS422-Agarkar-Chowk.jpg",
+  "date": "2015-10-31"
+ },
+ {
+  "file": "traffic-linking-road-bandra.webp",
+  "scene": 2,
+  "caption": "Traffic · Linking Road, Bandra",
+  "title": "Linking road Bandra(Mumbai).jpg",
+  "author": "Erick Irani from Doha",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Linking_road_Bandra(Mumbai).jpg",
+  "date": "2016-02-20"
+ },
+ {
+  "file": "construction-bkc.webp",
+  "scene": 2,
+  "caption": "Road bridge works · BKC",
+  "title": "Road bridge under construction in BKC, Mumbai.jpg",
+  "author": "DesiBoy101",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Road_bridge_under_construction_in_BKC,_Mumbai.jpg",
+  "date": "21 June 20"
+ },
+ {
+  "file": "mumbai-night-aerial.webp",
+  "scene": 3,
+  "caption": "Mumbai from the air at night",
+  "title": "Night view of Mumbai.jpg",
+  "author": "Wasiul Bahar",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Night_view_of_Mumbai.jpg",
+  "date": "2023-05-01"
+ }
+]
