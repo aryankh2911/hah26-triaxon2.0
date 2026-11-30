@@ -1,0 +1,21 @@
+name,category,lat,lon,coord_source,workers_hint,osm_name_regex,prefer_tag
+CSMIA Terminal 2 (Sahar),airport,19.0970,72.8739,osm,large,^Terminal 2,aeroway=terminal
+CSMIA Terminal 1 (Santacruz),airport,19.0928,72.8546,osm,medium,^Terminal 1,aeroway=terminal
+KEM Hospital (Parel),hospital,19.0024,72.8420,approx - verify,large,King Edward Memorial,amenity=hospital
+Tata Memorial Hospital (Parel),hospital,19.0050,72.8432,osm,large,Tata Memorial,amenity=hospital
+Sion Hospital (LTMGH),hospital,19.0372,72.8600,approx - verify,large,Lokmanya Tilak Municipal General,amenity=hospital
+Nair Hospital (Mumbai Central),hospital,18.9712,72.8210,osm (adjacent dental college),large,Nair,amenity=hospital
+Cooper Hospital (Juhu),hospital,19.1079,72.8360,osm,large,Cooper,amenity=hospital
+JJ Hospital (Byculla),hospital,18.9639,72.8348,osm,large,J\. J\. Hospital,amenity=hospital
+Seven Hills Hospital (Marol),hospital,19.1186,72.8789,approx - verify,medium,Seven Hills,amenity=hospital
+Holy Spirit Hospital (Andheri E),hospital,19.1283,72.8662,osm,medium,Holy Spirit,amenity=hospital
+Hiranandani Hospital (Powai),hospital,19.1189,72.9104,approx - verify,medium,Hiranandani Hospital,amenity=hospital
+Kurla Bhabha Hospital,hospital,19.0708,72.8781,osm,medium,Bhabha,amenity=hospital
+Lilavati Hospital (Bandra),hospital,19.0510,72.8292,osm,medium,Lilavati,amenity=hospital
+Hinduja Hospital (Mahim),hospital,19.0333,72.8390,approx - verify,medium,Hinduja,amenity=hospital
+SEEPZ (Andheri E),industrial,19.1306,72.8750,osm,large,SEEPZ,
+Marol MIDC (Andheri E),industrial,19.1170,72.8700,approx - verify,large,MIDC,
+Bandra Kurla Complex,office,19.0671,72.8657,osm,large,Bandra Kurla Complex,
+Hiranandani Gardens (Powai),office,19.1184,72.9115,osm,large,Hiranandani Gardens,
+The Leela (Sahar),hotel,19.1066,72.8761,osm,medium,Leela,tourism=hotel
+ITC Maratha (Sahar),hotel,19.1037,72.8668,approx - verify,medium,ITC Maratha,tourism=hotel
