@@ -394,6 +394,8 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter,
   }, [dig, hexes, sites])
   const wardCount = useMemo(() => new Set(hexes.map((h) => h.ward)).size, [hexes])
   const measuredWards = useMemo(() => new Set(hexes.filter((h) => h.measured).map((h) => h.ward)).size, [hexes])
+  const digWards = useMemo(() => new Set(hexes.filter((h) => h.dig > 0).map((h) => h.ward)).size, [hexes])
+  const inWards = (n: number) => (n === wardCount ? `across all ${wardCount} wards` : `in the ${n} measured wards`)
   const S = dig.summary, K = S.kpis
   const cutDay = daysBetween(S.season_start, S.cutoff)
   const seasonLen = daysBetween(S.season_start, SEASON_END)
@@ -471,11 +473,11 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter,
 
   const COPY: Record<Act, [React.ReactNode, string]> = {
     open: ['Every city pays a bill nobody sends.', `${wardCount} wards of Mumbai, from Govandi to Borivali. Three hidden costs, finally on one page.`],
-    money: ['Money: roads that don\'t pay for themselves.', `${inr(totals.fiscal)} a year in Andheri East, Bandra/Santacruz East and Kurla: the gap between what they pay in property tax and what their roads cost to keep up. The other ${wardCount - measuredWards} wards are still being measured.`],
+    money: ['Money: roads that don\'t pay for themselves.', `${inr(totals.fiscal)} a year ${inWards(measuredWards)}: the gap between what areas pay in property tax and what their roads cost to keep up.${measuredWards < wardCount ? ` The other ${wardCount - measuredWards} wards are still being measured.` : ''}`],
     dig: ['Disruption: the same road, dug again and again.', `${K.permits_this_season} digging permits this season, ${K.trench_km} km of trench. ${K.clusters} roads get cut two to six times in a few months.`],
     rain: [<span className="hazard-text">Then the rain comes.</span>, `${Math.round(K.expected_open_on_cutoff)} digs are likely still open on ${fmtDateY(S.cutoff)}: ${num(K.expected_open_m_on_cutoff)} m of trench filling with water.`],
-    night: ['Time: at 00:30, the city stops for night workers.', `Across all ${wardCount} wards, ${trips.pct}% of trips to ${sites.length} night-shift workplaces can't be made by bus, train or metro. In the three measured wards, autos and lost hours cost ${inr(totals.transit)} a year.`],
-    bill: ['The Invisible Bill.', `${inr(total)} a year in the three fully measured wards, paid by people who never see it itemised. ${wardCount - measuredWards} more wards are on the map, their bills still being counted.`],
+    night: ['Time: at 00:30, the city stops for night workers.', `Across all ${wardCount} wards, ${trips.pct}% of trips to ${sites.length} night-shift workplaces can't be made by bus, train or metro. Autos and lost hours cost ${inr(totals.transit)} a year ${inWards(measuredWards)}.`],
+    bill: ['The Invisible Bill.', `${inr(total)} a year so far, paid by people who never see it itemised. Repeat digging is counted only in the ${digWards} wards with permit data; the rest are still being measured.`],
   }
   const [title, sub] = COPY[hud.act]
   const ACTS: [Act[], string, string][] = [[['money'], 'Money', COL.fiscal], [['dig', 'rain'], 'Disruption', COL.dig], [['night'], 'Time', COL.transit]]

@@ -139,7 +139,7 @@ export const fmtDateY = (s: string) => { const t = d(s); return `${t.getUTCDate(
 /** Indian grouping: 12,34,567 */
 export const num = (n: number) => Math.round(n).toLocaleString('en-IN')
 export function inr(n: number): string {
-  if (Math.abs(n) >= 1e7) return `₹${(n / 1e7).toFixed(n >= 1e8 ? 1 : 2)} cr`
+  if (Math.abs(n) >= 1e7) return `₹${(n / 1e7).toLocaleString('en-IN', { minimumFractionDigits: n >= 1e8 ? 1 : 2, maximumFractionDigits: n >= 1e8 ? 1 : 2 })} cr`
   if (Math.abs(n) >= 1e5) return `₹${(n / 1e5).toFixed(1)} lakh`
   return `₹${num(n)}`
 }
