@@ -14,6 +14,10 @@ python fetch_slums.py            # SRA slum-cluster polygons (via Datameet commu
 python fiscal_layer.py           # → data/out/layer_fiscal.json (+ data/interim/fiscal/fiscal_by_hex.csv)
 python ../../scripts/build_areas.py   # → shared data/out/areas.geojson with real population
 python score.py                  # → data/out/hidden_cost_score.json  (optional: --weights fiscal=2,dig=1,transit=1)
+python robustness.py             # adds "robustness" (2,000 random weightings) to hidden_cost_score.json
+python bill.py                   # → data/out/invisible_bill.json (₹ per year, itemised)
+python whatif_redevelop.py       # → data/out/whatif_redevelop.json (redevelopment what-if)
+python report_cards.py           # → reports/ward_*.md (one-page brief per ward)
 ```
 
 ## How it works
@@ -37,6 +41,19 @@ python score.py                  # → data/out/hidden_cost_score.json  (optiona
 8. **Hidden Cost Score** (`score.py`): re-ranks each layer to 0–100, takes a weighted mean (equal by default), and lists
    each layer's top reason, biggest contributor first. `stub_layers` shows which inputs are still fake.
 
+## Extras
+- **Invisible Bill** (`bill.py`): ₹/yr per hex = fiscal shortfall (vs area-median tax per lane-km) + repeat digging
+  (from dig-once) + night commute (auto fares + time at ₹65/h, the Zone I minimum wage ≈₹524/day ÷ 8 h).
+  Three wards: fiscal ₹266 cr + night commute ≈₹193 cr (₹64–321 cr at a 1–5% night-shift share; no published
+  figure exists, so 3% is an assumption) + digging (sample).
+- **Robustness** (`robustness.py`): the worst hex stays in the worst quarter under 100% of 2,000 random weightings,
+  even with the stub dig-once layer excluded. Five hexes stay there under ≥90% of real-layer weightings.
+- **Redevelopment trap** (`whatif_redevelop.py`): rehab flats are 300 sq ft and exempt (≤500 sq ft), so they add ₹0.
+  Only the developer's sale flats (40–70% of rehab FSI, DCPR 2034 Reg 33(10)) add tax: ≈₹178 cr/yr (₹129–226 cr)
+  if all informal housing were redeveloped, against a ₹266 cr shortfall.
+- **Ward report cards** (`report_cards.py` → `reports/`): one-page brief per ward with the bill, five worst hexes,
+  robustness, the redevelopment what-if and a suggested first action.
+
 ## Findings (calibrated, still estimates)
 - L ward (Kurla) earns least per lane-km: median score 76 vs 48 (K/E) and 27 (H/E).
 - Kurla collects only 0.41× of what its property values imply (K/E 0.54×, H/E 0.69×).
@@ -56,6 +73,8 @@ python score.py                  # → data/out/hidden_cost_score.json  (optiona
 | Slum clusters | SRA map digitised by Datameet community (2017) | [nishadhka/Municipal_Spatial_Data](https://github.com/nishadhka/Municipal_Spatial_Data/tree/master/Mumbai) |
 | Ward population | K/E 861,762, H/E 582,857, L 943,703 | [MCGM civic demographics](https://mcgm.gov.in/irj/portal/anonymous/qlCivicDemographics) |
 | Slum share (Census 2011) | K/E 572,818 of 823,885; H/E 388,923 of 557,239 | [MCGM Census FAQ](https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/Census%20FAQ%20%26%20Answer.pdf) |
+| Value of time | ₹65/h (≈₹524/day ÷ 8 h, Zone I unskilled, shops & establishments, Jan 2025) | [Zimyo](https://www.zimyo.com/resources/guides/minimum-wages/maharashtra) |
+| SRA rehab size / sale incentive | 300 sq ft; incentive FSI 40–70% of rehab | [DCPR 2034 Reg 33](https://mhada.gov.in/sites/default/files/DCPR_2034_Regulation_33_5-p_dtd_26-6-2023.pdf), [Housing.com](https://housing.com/news/sra-slum-rehabilitation-authority/) |
 | Building footprints | Google Open Buildings v3 (CC BY 4.0 / ODbL) | [sites.research.google/open-buildings](https://sites.research.google/open-buildings/) |
 
 ## Still open
