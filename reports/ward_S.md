@@ -7,7 +7,7 @@
 | Line item | ₹ per year | Status |
 |---|---|---|
 | 💰 Fiscal shortfall | ₹46.4 cr | calibrated to BMC FY2024-25 collections |
-| 🚧 Repeat digging | ₹0.0 cr | not yet available for 46 of 46 hexagons |
+| 🚧 Repeat digging | ₹0.0 cr | not yet available for 46 of 46 hexagons; on record: 21 roads in BMC tender E-322; waterlogging at LBS Marg, Bhandup West |
 | ⏱️ Night commute | ₹146.5 cr | not yet available for 5 of 46 hexagons |
 
 At 00:30, **66% of home-to-job trips** from this ward have no public transport within 3 hours.

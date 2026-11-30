@@ -7,7 +7,7 @@
 | Line item | ₹ per year | Status |
 |---|---|---|
 | 💰 Fiscal shortfall | ₹11.7 cr | calibrated to BMC FY2024-25 collections |
-| 🚧 Repeat digging | ₹3.6 cr | simulated permits on real roads |
+| 🚧 Repeat digging | ₹3.6 cr | simulated permits on real roads; on record: 82 roads in BMC tender W-421; waterlogging at Bail Bazar, Kurla; J B Nagar, Andheri-Kurla Road; Marol Naka, Andheri-Kurla Road |
 | ⏱️ Night commute | ₹85.0 cr | assumes 3% night-shift share (range 1–5%) |
 
 At 00:30, **32% of home-to-job trips** from this ward have no public transport within 3 hours.

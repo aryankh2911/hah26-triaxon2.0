@@ -7,7 +7,7 @@
 | Line item | ₹ per year | Status |
 |---|---|---|
 | 💰 Fiscal shortfall | ₹44.2 cr | calibrated to BMC FY2024-25 collections |
-| 🚧 Repeat digging | ₹0.0 cr | not yet available for 62 of 62 hexagons |
+| 🚧 Repeat digging | ₹0.0 cr | not yet available for 62 of 62 hexagons; on record: 51 roads in BMC tender E-322; waterlogging at LBS Marg, Mulund |
 | ⏱️ Night commute | ₹99.7 cr | not yet available for 34 of 62 hexagons |
 
 At 00:30, **91% of home-to-job trips** from this ward have no public transport within 3 hours.

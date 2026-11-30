@@ -7,7 +7,7 @@
 | Line item | ₹ per year | Status |
 |---|---|---|
 | 💰 Fiscal shortfall | ₹150.3 cr | calibrated to BMC FY2024-25 collections |
-| 🚧 Repeat digging | ₹0.0 cr | not yet available for 47 of 47 hexagons |
+| 🚧 Repeat digging | ₹0.0 cr | not yet available for 47 of 47 hexagons; on record: 64 roads in BMC tender E-322; waterlogging at Baiganwadi, Govandi; Maharashtra Nagar subway, Mankhurd; Rafiq Nagar, Govandi |
 | ⏱️ Night commute | ₹156.9 cr | not yet available for 5 of 47 hexagons |
 
 At 00:30, **72% of home-to-job trips** from this ward have no public transport within 3 hours.

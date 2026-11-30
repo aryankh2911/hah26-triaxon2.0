@@ -7,7 +7,7 @@
 | Line item | ₹ per year | Status |
 |---|---|---|
 | 💰 Fiscal shortfall | ₹92.2 cr | calibrated to BMC FY2024-25 collections |
-| 🚧 Repeat digging | ₹0.0 cr | not yet available for 67 of 67 hexagons |
+| 🚧 Repeat digging | ₹0.0 cr | not yet available for 67 of 67 hexagons; on record: 77 roads in BMC tender W-414; waterlogging at Malad subway |
 | ⏱️ Night commute | ₹245.2 cr | not yet available for 17 of 67 hexagons |
 
 At 00:30, **85% of home-to-job trips** from this ward have no public transport within 3 hours.

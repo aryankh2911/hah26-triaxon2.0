@@ -67,7 +67,24 @@ export function buildWardReport(data: AppData, ward: string): string {
   if (!bills.length) gaps.push('Money: no fiscal estimate for this ward yet (tax collections, land rates and population needed).')
   if (!population) gaps.push('Population: not yet estimated for this ward.')
   if (digStub) gaps.push('Disruption: placeholder numbers only; real roadworks data not yet collected.')
-  else if (!digHexes) gaps.push("Disruption: no roadworks data for this ward. Real permit data is not public, and the team simulates permits only for the first three wards, so this layer is left blank here instead of invented.")
+  else if (!digHexes) {
+    // No permit-level score here, but the dig-once layer carries real public records (BMC tenders, flood spots).
+    const real = hexes.map((h) => (data.dig?.[h.h3_id]?.metrics as Record<string, unknown> | undefined)?.real as
+      Record<string, unknown> | undefined).filter(Boolean) as Record<string, unknown>[]
+    const named = Math.max(0, ...real.map((r) => Number(r.tender_roads_named_in_ward) || 0))
+    const placedM = real.reduce((s, r) => s + (Number(r.tender_road_m) || 0), 0)
+    const tenders = [...new Set(real.flatMap((r) => (r.tenders as string[] | undefined) ?? []))]
+    const floods = [...new Set(real.map((r) => r.flood_spot as string | undefined).filter(Boolean))]
+    const schools = real.reduce((s, r) => s + (Number(r.schools_on_main_roads) || 0), 0)
+    const onRecord = [
+      named ? `${named} roads in BMC tender ${tenders.join(', ') || 'lists'}${placedM ? ` (${(placedM / 1000).toFixed(1)} km placed on the map)` : ''}` : '',
+      floods.length ? `waterlogging reported at ${floods.join('; ')}` : '',
+      schools ? `${schools} schools on main roads` : '',
+    ].filter(Boolean)
+    gaps.push(onRecord.length
+      ? `Disruption: no score yet, because roadwork permits aren't public for this ward. On record: ${onRecord.join('; ')}.`
+      : 'Disruption: no score and no public roadworks records for this ward yet (roadwork permits aren’t public).')
+  }
   else if (digHexes < hexes.length) gaps.push(`Disruption: roadworks data covers ${digHexes} of ${hexes.length} hexagons so far.`)
   if (incomplete) gaps.push(`Money: ${incomplete} of ${bills.length} hexagons have an incomplete bill (a layer hasn't covered them yet), so the bill total is a minimum.`)
   if (noStop) gaps.push(`${noStop} hexagons have no transit stop within 1.2 km in the timetable data (often uninhabited land; some may be gaps in the bus feed) and are left out of the figures.`)

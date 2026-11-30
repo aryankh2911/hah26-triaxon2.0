@@ -75,6 +75,20 @@ def n_sites(transit, h):
     return len(tm(transit, h).get("sites") or {}) or 1
 
 
+def dig_on_record(ward, ids):
+    """Real public roadworks records for a ward (BMC tenders, waterlogging spots) from the dig-once layer."""
+    dig = load("layer_digonce.json")
+    real = [((dig.get(h) or {}).get("metrics") or {}).get("real") or {} for h in ids]
+    real = [r for r in real if r]
+    if not real:
+        return ""
+    named = max(int(r.get("tender_roads_named_in_ward") or 0) for r in real)
+    tenders = sorted({t for r in real for t in (r.get("tenders") or [])})
+    floods = sorted({r["flood_spot"] for r in real if r.get("flood_spot")})
+    bits = ([f"{named} roads in BMC tender {', '.join(tenders)}"] if named else []) +            ([f"waterlogging at {'; '.join(floods)}"] if floods else [])
+    return f"; on record: {'; '.join(bits)}" if bits else ""
+
+
 def ward_solutions(ward, ids, bill, fiscal, transit, redevelop, areas, fiscal_line, night_line, stub):
     """Fixes tied to the costs measured in this ward. Each is included only if its problem shows up in the data."""
     out = []
@@ -198,7 +212,7 @@ def main():
                f"have all three line items yet, so the real total is higher."), "",
               "| Line item | ₹ per year | Status |", "|---|---|---|",
               f"| 💰 Fiscal shortfall | {cr(fiscal_line)} | {status('fiscal', 'calibrated to BMC FY2024-25 collections')} |",
-              f"| 🚧 Repeat digging | {cr(line('dig'))} | {status('dig', dig_ok)} |",
+              f"| 🚧 Repeat digging | {cr(line('dig'))} | {status('dig', dig_ok)}{dig_on_record(ward, ids)} |",
               f"| ⏱️ Night commute | {cr(night_line)} | {status('transit', 'assumes 3% night-shift share (range 1–5%)')} |", "",
               f"At 00:30, **{cut:.0%} of home-to-job trips** from this ward have no public transport within 3 hours.", "",
               "## Five worst hexagons", "",

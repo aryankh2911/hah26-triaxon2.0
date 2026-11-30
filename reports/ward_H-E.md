@@ -7,7 +7,7 @@
 | Line item | ₹ per year | Status |
 |---|---|---|
 | 💰 Fiscal shortfall | ₹7.7 cr | calibrated to BMC FY2024-25 collections |
-| 🚧 Repeat digging | ₹6.0 cr | simulated permits on real roads |
+| 🚧 Repeat digging | ₹6.0 cr | simulated permits on real roads; on record: 42 roads in BMC tender W-421; waterlogging at LBS Road, Kurla (West) |
 | ⏱️ Night commute | ₹27.3 cr | assumes 3% night-shift share (range 1–5%) |
 
 At 00:30, **15% of home-to-job trips** from this ward have no public transport within 3 hours.
