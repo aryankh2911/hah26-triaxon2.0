@@ -1,6 +1,6 @@
 # Ward report card: H-East · Bandra East / Santacruz East
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill: ₹41.1 cr a year**, about ₹705 per resident, for 582,856 residents across 20 hexagons.
 
@@ -16,11 +16,11 @@ At 00:30, **15% of home-to-job trips** from this ward have no public transport w
 
 | Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |
 |---|---|---|---|---|
-| `88608b0b57fffff` | 36 | ₹0.4 cr | 0% | 💰 Earns ≈ ₹53L property tax per lane-km of road it needs, 1.1× the demo-area median; 🚧 BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days; ⏱️ No transit at 0 |
-| `88608b0b6bfffff` | 36 | ₹4.4 cr | 6% | 🚧 LBS Marg: dug 6 times in 113 days (Adani Electricity · BMC Hydraulic Engineer · Mahanagar Gas · Telecom fibre). Merging saves ₹12.12 cr and 170 closure days; 💰 Earns ≈ ₹143L property tax per lane-km of road it needs, 2 |
-| `88608b0b35fffff` | 36 | ₹2.6 cr | 0% | 🚧 306 m of trench likely still open when the rain arrives on 31 May; 💰 Earns ≈ ₹65L property tax per lane-km of road it needs, 1.3× the demo-area median; ⏱️ No transit at 00:30 to 6 of 29 job sites, e.g. Hiranandani Gard |
-| `88608b0b0bfffff` | 36 | ₹1.2 cr | 2% | 🚧 BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days; 💰 Earns ≈ ₹118L property tax per lane-km of road it needs, 2.4× the demo-area median; ⏱️ No transit at  |
-| `88608b0b3dfffff` | 35 | ₹5.8 cr | 0% | 💰 Earns ≈ ₹41L property tax per lane-km of road it needs, 0.9× the demo-area median; 🚧 100 m of trench likely still open when the rain arrives on 31 May; ⏱️ No transit at 00:30 to 4 of 29 job sites, e.g. Hiranandani Hosp |
+| `88608b0b6bfffff` | 36 | ₹4.4 cr | 5% | 🚧 LBS Marg: dug 6 times in 113 days (Adani Electricity · BMC Hydraulic Engineer · Mahanagar Gas · Telecom fibre). Merging saves ₹12.12 cr and 170 closure days; 💰 Earns ≈ ₹143L property tax per lane-km of road it needs, 2 |
+| `88608b0b0bfffff` | 35 | ₹1.2 cr | 1% | 🚧 BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days; 💰 Earns ≈ ₹118L property tax per lane-km of road it needs, 2.4× the demo-area median; ⏱️ No transit at  |
+| `88608b0b35fffff` | 34 | ₹2.6 cr | 0% | 🚧 306 m of trench likely still open when the rain arrives on 31 May; 💰 Earns ≈ ₹65L property tax per lane-km of road it needs, 1.3× the demo-area median; ⏱️ No transit at 00:30 to 6 of 29 job sites, e.g. Hiranandani Gard |
+| `88608b0b57fffff` | 33 | ₹0.4 cr | 0% | 💰 Earns ≈ ₹53L property tax per lane-km of road it needs, 1.1× the demo-area median; 🚧 BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days; ⏱️ No transit at 0 |
+| `88608b0b63fffff` | 32 | ₹1.3 cr | 0% | 🚧 Kanzul Iman Road: dug 2 times in 21 days (Mahanagar Gas · Telecom fibre). Merging saves ₹31.5 lakh and 10 closure days; 💰 Earns ≈ ₹147L property tax per lane-km of road it needs, 3.0× the demo-area median; ⏱️ No transi |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 

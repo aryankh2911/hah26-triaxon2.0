@@ -1,6 +1,6 @@
 # Ward report card: R-Central · Borivali
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill so far: ₹230.8 cr a year** from the line items available, for 562,164 residents across 72 hexagons. **Incomplete:** only 0 of 72 hexagons have all three line items yet, so the real total is higher.
 
@@ -16,11 +16,11 @@ At 00:30, **93% of home-to-job trips** from this ward have no public transport w
 
 | Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |
 |---|---|---|---|---|
-| `88608b4431fffff` | 100 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹459 auto instead |
-| `88608b4425fffff` | 95 | — | 100% | ⏱️ No transit at 00:30 to 28 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹482 auto instead |
-| `88608b459dfffff` | 93 | — | 100% | 💰 Earns ≈ ₹13L property tax per lane-km of road it needs, 0.3× the demo-area median |
-| `88608b45d1fffff` | 90 | — | 100% | 💰 Earns ≈ ₹18L property tax per lane-km of road it needs, 0.4× the demo-area median |
-| `88608b45d3fffff` | 88 | — | 100% | 💰 Earns ≈ ₹19L property tax per lane-km of road it needs, 0.4× the demo-area median |
+| `88608b45cbfffff` | 98 | — | 100% | 💰 Low confidence: roads but no buildings to tax here (a highway or open land) |
+| `88608b4741fffff` | 98 | — | 100% | 💰 Low confidence: roads but no buildings to tax here (a highway or open land) |
+| `88608b470dfffff` | 98 | — | 100% | 💰 Low confidence: roads but no buildings to tax here (a highway or open land) |
+| `88608b474dfffff` | 98 | — | 100% | 💰 Low confidence: roads but no buildings to tax here (a highway or open land) |
+| `88608b4747fffff` | 91 | — | 100% | 💰 Low confidence: nearly empty land (0% built up, about 79 residents) |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 

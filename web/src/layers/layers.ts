@@ -53,6 +53,8 @@ export const typeColor = (id: number) => TYPE_COLORS[id % TYPE_COLORS.length]
 export const layerDef = (id: LayerId) => LAYERS.find((l) => l.id === id)!
 
 export const NODATA_COLOR = CATEGORY_META.nodata.color
+/** Money layer: hexes with no public roads (park, creek, mangrove, private campus), where tax per road can't exist */
+export const NOROADS_COLOR = '#2B4A44'
 
 export function rampColor(ramp: string[], score: number | null | undefined): string {
   if (score == null || !Number.isFinite(score)) return NODATA_COLOR
@@ -92,6 +94,9 @@ export function hexStyle(
     return { color: t ? typeColor(t.cluster) : NODATA_COLOR, value: t ? t.cluster : null }
   }
   const s = scoreFor(data, layer, h3)
+  if (layer === 'fiscal' && s == null && (data.fiscal?.[h3]?.metrics as Record<string, unknown> | undefined)?.no_roads) {
+    return { color: NOROADS_COLOR, value: null }
+  }
   return { color: rampColor(layerDef(layer).ramp, s), value: s }
 }
 
@@ -122,7 +127,9 @@ export function legendFor(layer: LayerId, hexCount: number, siteCount = 20, data
   const bands = ['0–20', '20–40', '40–60', '60–80', '80–100']
   return {
     title: layer === 'combined' ? 'Hidden Cost Score' : `${def.name} score`,
-    items: [...def.ramp.map((c, i) => ({ color: c, label: bands[i] })).reverse(), { color: NODATA_COLOR, label: 'No data' }],
+    items: [...def.ramp.map((c, i) => ({ color: c, label: bands[i] })).reverse(),
+      ...(layer === 'fiscal' ? [{ color: NOROADS_COLOR, label: 'No BMC roads', sub: 'park, creek, mangrove or campus' }] : []),
+      { color: NODATA_COLOR, label: 'No data' }],
     note: `Percentile across the ${hexCount} hexes. Higher = bigger hidden cost.`,
   }
 }

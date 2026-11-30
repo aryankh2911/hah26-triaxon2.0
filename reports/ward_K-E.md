@@ -1,6 +1,6 @@
 # Ward report card: K-East · Andheri East
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill: ₹100.3 cr a year**, about ₹1,164 per resident, for 861,760 residents across 34 hexagons.
 
@@ -16,11 +16,11 @@ At 00:30, **32% of home-to-job trips** from this ward have no public transport w
 
 | Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |
 |---|---|---|---|---|
-| `88608b54b3fffff` | 57 | ₹10.5 cr | 11% | 🚧 Jijamata Road was concreted Apr 2026; Telecom fibre digs it up 7 months later; ⏱️ No transit at 00:30 to 20 of 29 job sites, e.g. Rajawadi Hospital (Ghatkopar): ₹209 auto instead; 💰 Earns ≈ ₹73L property tax per lane-k |
-| `88608b54abfffff` | 54 | ₹3.5 cr | 0% | 💰 Earns ≈ ₹28L property tax per lane-km of road it needs, 0.6× the demo-area median; 🚧 Adani Electricity dig on Adi Sankaracharya Marg is 0 m from a mapped trunk water pipeline; ⏱️ No transit at 00:30 to 10 of 29 job sit |
-| `88608b4659fffff` | 53 | ₹8.1 cr | 0% | 🚧 Service Road was concreted Jan 2026; Adani Electricity digs it up 9 months later; 💰 Earns ≈ ₹39L property tax per lane-km of road it needs, 0.8× the demo-area median; ⏱️ No transit at 00:30 to 6 of 29 job sites, e.g. S |
-| `88608b54b1fffff` | 52 | ₹7.5 cr | 0% | 🚧 Lane off MHB Colony Rd: dug 4 times in 124 days (Adani Electricity · Mahanagar Gas). Merging saves ₹30.4 lakh and 100 closure days; ⏱️ No transit at 00:30 to 20 of 29 job sites, e.g. Bandra Kurla Complex: ₹205 auto ins |
-| `88608b548bfffff` | 50 | ₹4.9 cr | 12% | 🚧 Andheri-Kurla Road: dug 5 times in 112 days (BMC Hydraulic Engineer · Mahanagar Gas · MMRDA Metro utility diversion · Telecom fibre). Merging saves ₹2.07 cr and 197 closure days; 💰 Earns ≈ ₹78L property tax per lane-km |
+| `88608b54b3fffff` | 55 | ₹10.5 cr | 6% | 🚧 Jijamata Road was concreted Apr 2026; Telecom fibre digs it up 7 months later; ⏱️ No transit at 00:30 to 20 of 29 job sites, e.g. Rajawadi Hospital (Ghatkopar): ₹209 auto instead; 💰 Earns ≈ ₹73L property tax per lane-k |
+| `88608b54abfffff` | 50 | ₹3.5 cr | 0% | 💰 Earns ≈ ₹28L property tax per lane-km of road it needs, 0.6× the demo-area median; 🚧 Adani Electricity dig on Adi Sankaracharya Marg is 0 m from a mapped trunk water pipeline; ⏱️ No transit at 00:30 to 10 of 29 job sit |
+| `88608b54b1fffff` | 50 | ₹7.5 cr | 0% | 🚧 Lane off MHB Colony Rd: dug 4 times in 124 days (Adani Electricity · Mahanagar Gas). Merging saves ₹30.4 lakh and 100 closure days; ⏱️ No transit at 00:30 to 20 of 29 job sites, e.g. Bandra Kurla Complex: ₹205 auto ins |
+| `88608b548bfffff` | 49 | ₹4.9 cr | 10% | 🚧 Andheri-Kurla Road: dug 5 times in 112 days (BMC Hydraulic Engineer · Mahanagar Gas · MMRDA Metro utility diversion · Telecom fibre). Merging saves ₹2.07 cr and 197 closure days; 💰 Earns ≈ ₹78L property tax per lane-km |
+| `88608b4659fffff` | 49 | ₹8.1 cr | 0% | 🚧 Service Road was concreted Jan 2026; Adani Electricity digs it up 9 months later; 💰 Earns ≈ ₹39L property tax per lane-km of road it needs, 0.8× the demo-area median; ⏱️ No transit at 00:30 to 6 of 29 job sites, e.g. S |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 
