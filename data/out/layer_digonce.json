@@ -5114,7 +5114,7 @@
    "ward": "M/E",
    "real": {
     "ward": "M/E",
-    "tender_road_m": 558,
+    "tender_road_m": 0,
     "tender_roads": [
      "V.N.Purav Marg (SS)"
     ],
@@ -5130,8 +5130,7 @@
    }
   },
   "reasons": [
-   "Roadwork permits aren't public for this ward, so there's no score yet",
-   "Named in BMC tender E-322 for concrete rebuilding: V.N.Purav Marg (SS) (558 m here)"
+   "Roadwork permits aren't public for this ward, so there's no score yet"
   ],
   "clusters": []
  },
@@ -5143,7 +5142,7 @@
    "ward": "M/E",
    "real": {
     "ward": "M/E",
-    "tender_road_m": 2164,
+    "tender_road_m": 439,
     "tender_roads": [
      "Agarwadi village Road",
      "V.N.Purav Marg (SS)"
@@ -5161,7 +5160,7 @@
   },
   "reasons": [
    "Roadwork permits aren't public for this ward, so there's no score yet",
-   "Named in BMC tender E-322 for concrete rebuilding: Agarwadi village Road, V.N.Purav Marg (SS) (2164 m here)",
+   "Named in BMC tender E-322 for concrete rebuilding: Agarwadi village Road, V.N.Purav Marg (SS) (439 m here)",
    "1 school on a main road"
   ],
   "clusters": []
@@ -5620,7 +5619,7 @@
    "ward": "M/E",
    "real": {
     "ward": "M/E",
-    "tender_road_m": 1584,
+    "tender_road_m": 0,
     "tender_roads": [
      "V.N.Purav Marg (SS)"
     ],
@@ -5637,7 +5636,6 @@
   },
   "reasons": [
    "Roadwork permits aren't public for this ward, so there's no score yet",
-   "Named in BMC tender E-322 for concrete rebuilding: V.N.Purav Marg (SS) (1584 m here)",
    "1 school on a main road"
   ],
   "clusters": []
@@ -5706,7 +5704,7 @@
    "ward": "M/E",
    "real": {
     "ward": "M/E",
-    "tender_road_m": 1750,
+    "tender_road_m": 0,
     "tender_roads": [
      "V.N.Purav Marg (SS)"
     ],
@@ -5723,7 +5721,6 @@
   },
   "reasons": [
    "Roadwork permits aren't public for this ward, so there's no score yet",
-   "Named in BMC tender E-322 for concrete rebuilding: V.N.Purav Marg (SS) (1750 m here)",
    "Near a reported waterlogging spot: Maharashtra Nagar subway, Mankhurd"
   ],
   "clusters": []
@@ -5762,7 +5759,7 @@
    "ward": "M/E",
    "real": {
     "ward": "M/E",
-    "tender_road_m": 1146,
+    "tender_road_m": 0,
     "tender_roads": [
      "V.N.Purav Marg (SS)"
     ],
@@ -5779,7 +5776,6 @@
   },
   "reasons": [
    "Roadwork permits aren't public for this ward, so there's no score yet",
-   "Named in BMC tender E-322 for concrete rebuilding: V.N.Purav Marg (SS) (1146 m here)",
    "1 school on a main road"
   ],
   "clusters": []
@@ -5882,6 +5878,7 @@
    "307 m of mapped trunk pipeline under or beside these roads",
    "307 m of mapped trunk pipeline under or beside these roads",
    "307 m of mapped trunk pipeline under or beside these roads",
+   "307 m of mapped trunk pipeline under or beside these roads",
    "307 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
@@ -5968,6 +5965,7 @@
   "reasons": [
    "BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days",
    "56 m of trench likely still open when the rain arrives on 31 May",
+   "1368 m of mapped trunk pipeline under or beside these roads",
    "1368 m of mapped trunk pipeline under or beside these roads",
    "1368 m of mapped trunk pipeline under or beside these roads",
    "1368 m of mapped trunk pipeline under or beside these roads",
@@ -6145,6 +6143,7 @@
    "530 m of mapped trunk pipeline under or beside these roads",
    "530 m of mapped trunk pipeline under or beside these roads",
    "530 m of mapped trunk pipeline under or beside these roads",
+   "530 m of mapped trunk pipeline under or beside these roads",
    "530 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
@@ -6194,6 +6193,7 @@
    "4020 m of Metro line under construction",
    "4020 m of Metro line under construction",
    "4020 m of Metro line under construction",
+   "4020 m of Metro line under construction",
    "4020 m of Metro line under construction"
   ],
   "clusters": []
@@ -6222,7 +6222,7 @@
    "risk_raw": 126.0,
    "real": {
     "ward": "H/E",
-    "tender_road_m": 3293,
+    "tender_road_m": 1174,
     "tender_roads": [
      "Side strips of Jawaharlal Nehru Road",
      "St Anthony Road"
@@ -6240,7 +6240,7 @@
   },
   "reasons": [
    "126 m of trench likely still open when the rain arrives on 31 May",
-   "Named in BMC tender W-421 for concrete rebuilding: Side strips of Jawaharlal Nehru Road, St Anthony Road (3293 m here)"
+   "Named in BMC tender W-421 for concrete rebuilding: Side strips of Jawaharlal Nehru Road, St Anthony Road (1174 m here)"
   ],
   "clusters": []
  },
@@ -6284,6 +6284,7 @@
   "reasons": [
    "306 m of trench likely still open when the rain arrives on 31 May",
    "58 shop-days of trench outside shopfronts",
+   "1 school on a main road",
    "1 school on a main road",
    "1 school on a main road",
    "1 school on a main road",
@@ -6333,6 +6334,7 @@
    "716 m of mapped trunk pipeline under or beside these roads",
    "716 m of mapped trunk pipeline under or beside these roads",
    "716 m of mapped trunk pipeline under or beside these roads",
+   "716 m of mapped trunk pipeline under or beside these roads",
    "716 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
@@ -6378,6 +6380,7 @@
    "BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days",
    "Street 1: dug 2 times in 71 days (Adani Electricity · BMC Roads). Merging saves ₹57.2 lakh and 31 closure days",
    "449 m of trench likely still open when the rain arrives on 31 May",
+   "1489 m of Metro line under construction",
    "1489 m of Metro line under construction",
    "1489 m of Metro line under construction",
    "1489 m of Metro line under construction",
@@ -6460,7 +6463,7 @@
    "risk_raw": 0.0,
    "real": {
     "ward": "H/E",
-    "tender_road_m": 572,
+    "tender_road_m": 0,
     "tender_roads": [
      "Side strip of Ram Mandir"
     ],
@@ -6477,7 +6480,7 @@
   },
   "reasons": [
    "No digs planned here this season",
-   "Named in BMC tender W-421 for concrete rebuilding: Side strip of Ram Mandir (572 m here)"
+   "932 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
  },
@@ -6523,6 +6526,7 @@
    "Mahanagar Gas dig on Kanzul Iman Road is 5 m from a mapped trunk water pipeline",
    "Telecom fibre dig on Kanzul Iman Road is 5 m from a mapped trunk water pipeline",
    "44 shop-days of trench outside shopfronts",
+   "341 m of mapped trunk pipeline under or beside these roads",
    "341 m of mapped trunk pipeline under or beside these roads",
    "341 m of mapped trunk pipeline under or beside these roads",
    "341 m of mapped trunk pipeline under or beside these roads",
@@ -6597,6 +6601,7 @@
   },
   "reasons": [
    "No digs planned here this season",
+   "1 school on a main road",
    "1 school on a main road",
    "1 school on a main road",
    "1 school on a main road",
@@ -6757,6 +6762,7 @@
    "97 m of mapped trunk pipeline under or beside these roads",
    "97 m of mapped trunk pipeline under or beside these roads",
    "97 m of mapped trunk pipeline under or beside these roads",
+   "97 m of mapped trunk pipeline under or beside these roads",
    "97 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
@@ -6860,7 +6866,7 @@
    "risk_raw": 22.0,
    "real": {
     "ward": "H/E",
-    "tender_road_m": 2664,
+    "tender_road_m": 569,
     "tender_roads": [
      "Side strips of Jawaharlal Nehru Road",
      "St Anthony Road"
@@ -6878,7 +6884,7 @@
   },
   "reasons": [
    "No digs planned here this season",
-   "Named in BMC tender W-421 for concrete rebuilding: Side strips of Jawaharlal Nehru Road, St Anthony Road (2664 m here)"
+   "Named in BMC tender W-421 for concrete rebuilding: Side strips of Jawaharlal Nehru Road, St Anthony Road (569 m here)"
   ],
   "clusters": []
  },
@@ -6906,7 +6912,7 @@
    "risk_raw": 100.0,
    "real": {
     "ward": "H/E",
-    "tender_road_m": 957,
+    "tender_road_m": 0,
     "tender_roads": [
      "Side strips of Jawaharlal Nehru Road"
     ],
@@ -6923,7 +6929,7 @@
   },
   "reasons": [
    "100 m of trench likely still open when the rain arrives on 31 May",
-   "Named in BMC tender W-421 for concrete rebuilding: Side strips of Jawaharlal Nehru Road (957 m here)"
+   "131 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
  },
@@ -7059,6 +7065,7 @@
    "918 m of mapped trunk pipeline under or beside these roads",
    "918 m of mapped trunk pipeline under or beside these roads",
    "918 m of mapped trunk pipeline under or beside these roads",
+   "918 m of mapped trunk pipeline under or beside these roads",
    "918 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
@@ -7151,6 +7158,7 @@
    "Adani Electricity dig on Adi Sankaracharya Marg is 0 m from a mapped trunk water pipeline",
    "629 m of trench likely still open when the rain arrives on 31 May",
    "39 shop-days of trench outside shopfronts",
+   "805 m of mapped trunk pipeline under or beside these roads",
    "805 m of mapped trunk pipeline under or beside these roads",
    "805 m of mapped trunk pipeline under or beside these roads",
    "805 m of mapped trunk pipeline under or beside these roads",
@@ -7378,6 +7386,7 @@
    "Lane off Marol Pipeline Road was concreted Mar 2026; Adani Electricity digs it up 12 months later",
    "Telecom fibre dig on Marol Pipeline Road is 6 m from a mapped trunk water pipeline",
    "Adani Electricity dig on Lane off Marol Pipeline Road is 0 m from a mapped trunk water pipeline",
+   "1838 m of mapped trunk pipeline under or beside these roads",
    "1838 m of mapped trunk pipeline under or beside these roads",
    "1838 m of mapped trunk pipeline under or beside these roads",
    "1838 m of mapped trunk pipeline under or beside these roads",
@@ -7841,6 +7850,7 @@
    "1874 m of mapped trunk pipeline under or beside these roads",
    "1874 m of mapped trunk pipeline under or beside these roads",
    "1874 m of mapped trunk pipeline under or beside these roads",
+   "1874 m of mapped trunk pipeline under or beside these roads",
    "1874 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
@@ -8017,6 +8027,7 @@
    "575 m of Metro line under construction",
    "575 m of Metro line under construction",
    "575 m of Metro line under construction",
+   "575 m of Metro line under construction",
    "575 m of Metro line under construction"
   ],
   "clusters": []
@@ -8063,6 +8074,7 @@
    "1871 m of Metro line under construction",
    "1871 m of Metro line under construction",
    "1871 m of Metro line under construction",
+   "1871 m of Metro line under construction",
    "1871 m of Metro line under construction"
   ],
   "clusters": []
@@ -8106,6 +8118,7 @@
   },
   "reasons": [
    "No digs planned here this season",
+   "1013 m of mapped trunk pipeline under or beside these roads",
    "1013 m of mapped trunk pipeline under or beside these roads",
    "1013 m of mapped trunk pipeline under or beside these roads",
    "1013 m of mapped trunk pipeline under or beside these roads",
@@ -8252,7 +8265,7 @@
    "risk_raw": 282.0,
    "real": {
     "ward": "K/E",
-    "tender_road_m": 2262,
+    "tender_road_m": 1476,
     "tender_roads": [
      "Shahaji Raje Marg Side strip",
      "Tejpal Scheme Road no 2",
@@ -8273,7 +8286,7 @@
    "Mahatma Gandhi Road is dug during the SSC/HSC board exams with 6 schools within 200 m",
    "282 m of trench likely still open when the rain arrives on 31 May",
    "36 shop-days of trench outside shopfronts",
-   "Named in BMC tender W-421 for concrete rebuilding: Shahaji Raje Marg Side strip, Tejpal Scheme Road no 2 (2262 m here)"
+   "Named in BMC tender W-421 for concrete rebuilding: Shahaji Raje Marg Side strip, Tejpal Scheme Road no 2 (1476 m here)"
   ],
   "clusters": []
  },
@@ -8316,6 +8329,7 @@
   },
   "reasons": [
    "No digs planned here this season",
+   "1908 m of Metro line under construction",
    "1908 m of Metro line under construction",
    "1908 m of Metro line under construction",
    "1908 m of Metro line under construction",
@@ -8805,6 +8819,7 @@
    "Trench on Jijamata Road is 4 days past its deadline, 1 schools within 200 m",
    "Lane off Parsi Panchayat Road is dug during the SSC/HSC board exams with 1 school within 200 m",
    "235 m of trench likely still open when the rain arrives on 31 May",
+   "1 school on a main road",
    "1 school on a main road",
    "1 school on a main road",
    "1 school on a main road",
@@ -12155,6 +12170,7 @@
    "1281 m of mapped trunk pipeline under or beside these roads",
    "1281 m of mapped trunk pipeline under or beside these roads",
    "1281 m of mapped trunk pipeline under or beside these roads",
+   "1281 m of mapped trunk pipeline under or beside these roads",
    "1281 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
@@ -12198,6 +12214,7 @@
   },
   "reasons": [
    "201 m of trench likely still open when the rain arrives on 31 May",
+   "1 school on a main road",
    "1 school on a main road",
    "1 school on a main road",
    "1 school on a main road",
@@ -12371,6 +12388,7 @@
   "reasons": [
    "Lane off Mavla Maratha Road: dug 3 times in 44 days (Mahanagar Gas). Merging saves ₹19.7 lakh and 42 closure days",
    "11 shop-days of trench outside shopfronts",
+   "143 m of mapped trunk pipeline under or beside these roads",
    "143 m of mapped trunk pipeline under or beside these roads",
    "143 m of mapped trunk pipeline under or beside these roads",
    "143 m of mapped trunk pipeline under or beside these roads",
@@ -12684,6 +12702,7 @@
    "1450 m of Metro line under construction",
    "1450 m of Metro line under construction",
    "1450 m of Metro line under construction",
+   "1450 m of Metro line under construction",
    "1450 m of Metro line under construction"
   ],
   "clusters": []
@@ -12730,6 +12749,7 @@
    "A H Wadia Marg: dug 3 times in 138 days (BMC Roads · Telecom fibre). Merging saves ₹85.6 lakh and 15 closure days",
    "LBS Marg was concreted Mar 2026; Mahanagar Gas digs it up 10 months later",
    "LBS Marg was concreted Mar 2026; Adani Electricity digs it up 11 months later",
+   "64 m of mapped trunk pipeline under or beside these roads",
    "64 m of mapped trunk pipeline under or beside these roads",
    "64 m of mapped trunk pipeline under or beside these roads",
    "64 m of mapped trunk pipeline under or beside these roads",
@@ -12945,6 +12965,7 @@
    "1285 m of trench likely still open when the rain arrives on 31 May",
    "BMC Hydraulic Engineer dig on Vasantarao Naik Marg is 10 m from a mapped trunk water pipeline",
    "Mahanagar Gas dig on Vasantarao Naik Marg is 23 m from a mapped trunk water pipeline",
+   "585 m of mapped trunk pipeline under or beside these roads",
    "585 m of mapped trunk pipeline under or beside these roads",
    "585 m of mapped trunk pipeline under or beside these roads",
    "585 m of mapped trunk pipeline under or beside these roads",
@@ -13226,6 +13247,7 @@
    "863 m of mapped trunk pipeline under or beside these roads",
    "863 m of mapped trunk pipeline under or beside these roads",
    "863 m of mapped trunk pipeline under or beside these roads",
+   "863 m of mapped trunk pipeline under or beside these roads",
    "863 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": []
@@ -13320,6 +13342,7 @@
    "621 m of mapped trunk pipeline under or beside these roads",
    "621 m of mapped trunk pipeline under or beside these roads",
    "621 m of mapped trunk pipeline under or beside these roads",
+   "621 m of mapped trunk pipeline under or beside these roads",
    "621 m of mapped trunk pipeline under or beside these roads"
   ],
   "clusters": [
@@ -13395,6 +13418,7 @@
    "839 m of trench likely still open when the rain arrives on 31 May",
    "Mahanagar Gas dig on 90 Feet Road is 2 known lines in the way: Telecom telecom 0.6 m (2026), Adani power 1.2 m (2026)",
    "90 Feet Road is dug during the SSC/HSC board exams with 3 schools within 200 m",
+   "2 schools on a main road",
    "2 schools on a main road",
    "2 schools on a main road",
    "2 schools on a main road",
@@ -13506,6 +13530,7 @@
    "BMC Hydraulic Engineer dig on Lane off Sant Shitolebaba Maharaj Marg is 4 m from a mapped trunk water pipeline",
    "Mahanagar Gas dig on P R Kadam Marg is 34 m from a mapped trunk water pipeline",
    "Mahanagar Gas dig on JMM ROAD is 1 known line in the way: Adani power 1.2 m (2026)",
+   "902 m of mapped trunk pipeline under or beside these roads",
    "902 m of mapped trunk pipeline under or beside these roads",
    "902 m of mapped trunk pipeline under or beside these roads",
    "902 m of mapped trunk pipeline under or beside these roads",

@@ -85,7 +85,7 @@
  },
  "88608b0b2bfffff": {
   "ward": "H/E",
-  "tender_road_m": 3293,
+  "tender_road_m": 1174,
   "tender_roads": [
    "Side strips of Jawaharlal Nehru Road",
    "St Anthony Road"
@@ -144,7 +144,7 @@
  },
  "88608b0b1dfffff": {
   "ward": "H/E",
-  "tender_road_m": 572,
+  "tender_road_m": 0,
   "tender_roads": [
    "Side strip of Ram Mandir"
   ],
@@ -246,7 +246,7 @@
  },
  "88608b0b29fffff": {
   "ward": "H/E",
-  "tender_road_m": 2664,
+  "tender_road_m": 569,
   "tender_roads": [
    "Side strips of Jawaharlal Nehru Road",
    "St Anthony Road"
@@ -263,7 +263,7 @@
  },
  "88608b0b3dfffff": {
   "ward": "H/E",
-  "tender_road_m": 957,
+  "tender_road_m": 0,
   "tender_roads": [
    "Side strips of Jawaharlal Nehru Road"
   ],
@@ -609,7 +609,7 @@
  },
  "88608b0945fffff": {
   "ward": "K/E",
-  "tender_road_m": 2262,
+  "tender_road_m": 1476,
   "tender_roads": [
    "Shahaji Raje Marg Side strip",
    "Tejpal Scheme Road no 2",
@@ -1448,7 +1448,7 @@
  },
  "88608b1937fffff": {
   "ward": "M/E",
-  "tender_road_m": 558,
+  "tender_road_m": 0,
   "tender_roads": [
    "V.N.Purav Marg (SS)"
   ],
@@ -1464,7 +1464,7 @@
  },
  "88608b1935fffff": {
   "ward": "M/E",
-  "tender_road_m": 2164,
+  "tender_road_m": 439,
   "tender_roads": [
    "Agarwadi village Road",
    "V.N.Purav Marg (SS)"
@@ -1719,7 +1719,7 @@
  },
  "88608b1929fffff": {
   "ward": "M/E",
-  "tender_road_m": 1584,
+  "tender_road_m": 0,
   "tender_roads": [
    "V.N.Purav Marg (SS)"
   ],
@@ -1765,7 +1765,7 @@
  },
  "88608b1923fffff": {
   "ward": "M/E",
-  "tender_road_m": 1750,
+  "tender_road_m": 0,
   "tender_roads": [
    "V.N.Purav Marg (SS)"
   ],
@@ -1795,7 +1795,7 @@
  },
  "88608b1921fffff": {
   "ward": "M/E",
-  "tender_road_m": 1146,
+  "tender_road_m": 0,
   "tender_roads": [
    "V.N.Purav Marg (SS)"
   ],

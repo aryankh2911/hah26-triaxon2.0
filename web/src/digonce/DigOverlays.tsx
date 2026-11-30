@@ -32,7 +32,7 @@ export function DigTooltip({ w, hover, layer }: { w: DigWorld; hover: DigHover |
     return (
       <Box x={hover.x} y={hover.y}>
         <div className="flex items-center gap-2"><span className="text-[12px] font-semibold text-ink">{t.osm_name}</span><b className="ml-auto text-[8.5px] tracking-wider text-good">REAL RECORD</b></div>
-        <div className="mt-0.5 text-[10.5px] leading-snug text-ink-2">Named in BMC tender {t.tender} ({fmtDateY(t.tender_date)}) for cement-concrete rebuilding:</div>
+        <div className="mt-0.5 text-[10.5px] leading-snug text-ink-2">Named in BMC tender {t.tender} ({fmtDateY(t.tender_date)}) for {t.side_strips ? 'concrete work on its side strips (edges only)' : 'cement-concrete rebuilding'}:</div>
         <div className="mt-0.5 text-[10.5px] italic leading-snug text-ink-3">“{t.road}”</div>
         <div className="mt-1 text-[10px] text-ink-3">Every utility that isn't laid before the concrete has to break it later.</div>
       </Box>

@@ -2,7 +2,8 @@
 and adds them to layer_digonce.json (metrics.real + reasons) without touching any score.
 
 Every signal here comes from a public source; nothing is simulated:
-  tender_road_m          street length named in a BMC road-works tender and placed on OSM (match_tenders.py)
+  tender_road_m          street length named in a BMC road-works tender for concrete rebuilding, placed on OSM
+                         (match_tenders.py); side-strip-only works are listed in tender_roads but not counted
   trunk_pipeline_m       mapped pipelines (OSM man_made=pipeline): water mains a careless trench can strike
   metro_works_m          rail/metro under construction (OSM railway=construction)
   schools_on_main_roads  schools within 60 m of a primary/secondary/tertiary/trunk road: closures hit them first
@@ -73,9 +74,11 @@ def main():
         part = part.copy()
         named = [t for t in tenders if t["ward"] == ward]
         have_osm = (raw_dir(ward) / "drive.graphml").exists()
-        t_lines = tg[tg["ward"] == ward] if tg is not None else None
+        t_all = tg[tg["ward"] == ward] if tg is not None else None
+        # side-strip works touch only the road's edges: listed as tender roads, not counted as rebuilt length
+        t_lines = t_all[~t_all["side_strips"].astype(bool)] if t_all is not None and "side_strips" in t_all else t_all
         part["tender_road_m"] = length_in(part, t_lines)
-        hit = gpd.sjoin(part[["h3_id", "geometry"]], t_lines[["road", "tender", "geometry"]], predicate="intersects") if t_lines is not None and not t_lines.empty else None
+        hit = gpd.sjoin(part[["h3_id", "geometry"]], t_all[["road", "tender", "geometry"]], predicate="intersects") if t_all is not None and not t_all.empty else None
         if have_osm:
             part["trunk_pipeline_m"] = length_in(part, read(ward, "pipelines"))
             rail = read(ward, "rail")

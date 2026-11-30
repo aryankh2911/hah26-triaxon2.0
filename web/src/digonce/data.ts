@@ -69,7 +69,7 @@ export interface Signal {
   trunk_pipeline_m: number | null; metro_works_m: number | null; schools_on_main_roads: number | null
   flood_spot: string | null; osm_fetched: boolean
 }
-export interface TenderRoad { road: string; tender: string; tender_date: string; ward: string; osm_name: string; paths: LngLat[][] }
+export interface TenderRoad { road: string; tender: string; tender_date: string; ward: string; osm_name: string; side_strips?: boolean; paths: LngLat[][] }
 export interface RecordRoad { tender: string; road: string; status: string; osm_name: string | null; length_m: number | null }
 export interface WardRecord {
   tenders: Record<string, { date: string; url: string }>

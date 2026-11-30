@@ -25,6 +25,7 @@ IN = C.HERE / "ref" / "bmc_tender_roads.csv"
 OUT_CSV = C.HERE / "ref" / "bmc_tender_roads_matched.csv"
 OUT_GEO = C.OUT / "digonce" / "tender_roads.geojson"
 ORIGINAL = {"K/E", "H/E", "L"}
+SIDE = re.compile(r"side ?strip|\(ss\)", re.I)   # works on the road's edges only, not a full rebuild
 
 STOP = {"road", "rd", "marg", "lane", "ln", "gully", "galli", "gulli", "path", "side", "strip", "strips",
         "sidestrip", "sidestrips", "off", "internal", "of", "the", "main", "street", "st", "mtr", "mtrs", "m", "and",
@@ -103,7 +104,8 @@ def main():
             for _, r in seg.iterrows():
                 feats.append({"type": "Feature", "geometry": mapping(r.geometry),
                               "properties": {"tender": t["tender"], "tender_date": t["tender_date"], "ward": code,
-                                             "road": t["road"], "osm_name": r["name"], "match": how}})
+                                             "road": t["road"], "osm_name": r["name"], "match": how,
+                                             "side_strips": bool(SIDE.search(t["road"]))}})
         print(f"{code}: {found} of {len(todo)} tender roads located")
     fields = ["tender", "tender_date", "ward", "sr", "road", "status", "osm_name", "length_m", "source_url"]
     with OUT_CSV.open("w", newline="", encoding="utf-8") as f:
