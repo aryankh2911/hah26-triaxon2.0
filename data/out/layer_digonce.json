@@ -1,1187 +1,3907 @@
 {
  "88608b0b39fffff": {
-  "score": 16,
+  "score": 0,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2603987,
-   "closure_days_saved": 14,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b0b43fffff": {
-  "score": 8,
+  "score": 0,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 3985732,
-   "closure_days_saved": 39,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b0b57fffff": {
-  "score": 58,
+  "score": 19,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 3221044,
-   "closure_days_saved": 31,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 874,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2620936,
+   "closure_days_saved": 2,
+   "shop_days": 0,
+   "people_days": 305591,
+   "monsoon_open_m": 56,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 39.3,
+    "disruption": 4.5,
+    "risk": 7.9
+   },
+   "risk_raw": 56.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
+   "BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days",
+   "56 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": [
+   {
+    "id": "C-005",
+    "segment_ids": [
+     "s01203",
+     "s04339",
+     "s05370",
+     "s05616",
+     "s05673"
+    ],
+    "agencies": [
+     "aeml",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-02-02",
+      "2027-02-16"
+     ],
+     [
+      "2027-03-04",
+      "2027-04-18"
+     ]
+    ],
+    "savings_inr": 9068985,
+    "closure_days_saved": 7
+   }
   ]
  },
  "88608b0b6bfffff": {
-  "score": 23,
+  "score": 90,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 894119,
-   "closure_days_saved": 49,
    "simulated": true,
-   "stub": true
+   "planned_digs": 8,
+   "trench_m": 3370,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 42561040,
+   "closure_days_saved": 59,
+   "shop_days": 437,
+   "people_days": 6729670,
+   "monsoon_open_m": 913,
+   "redig_new_road_m": 1085,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 92.9,
+    "disruption": 86.3,
+    "risk": 90.5
+   },
+   "risk_raw": 2398.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
+   "LBS Marg: dug 6 times in 113 days (Adani Electricity · BMC Hydraulic Engineer · Mahanagar Gas · Telecom fibre). Merging saves ₹12.12 cr and 170 closure days",
+   "LBS Marg was concreted Mar 2026; Mahanagar Gas digs it up 10 months later",
+   "LBS Marg was concreted Mar 2026; Adani Electricity digs it up 11 months later",
+   "913 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": [
+   {
+    "id": "C-001",
+    "segment_ids": [
+     "s00683",
+     "s01069",
+     "s02107",
+     "s02395",
+     "s02439",
+     "s03141",
+     "s03832",
+     "s03841",
+     "s03849",
+     "s03946",
+     "s05194",
+     "s05355",
+     "s06205",
+     "s06207"
+    ],
+    "agencies": [
+     "aeml",
+     "bmc_hyd",
+     "mgl",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-12",
+      "2027-02-19"
+     ],
+     [
+      "2027-02-25",
+      "2027-04-10"
+     ],
+     [
+      "2027-03-20",
+      "2027-04-05"
+     ],
+     [
+      "2027-04-15",
+      "2027-06-20"
+     ],
+     [
+      "2027-04-23",
+      "2027-06-16"
+     ],
+     [
+      "2027-05-04",
+      "2027-06-01"
+     ]
+    ],
+    "savings_inr": 121221989,
+    "closure_days_saved": 170
+   }
   ]
  },
  "88608b0b03fffff": {
-  "score": 27,
+  "score": 7,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 421262,
-   "closure_days_saved": 35,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 491,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 35,
+   "people_days": 353847,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 24.5,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
-  ]
+   "JL Shirshekar Marg is dug during the SSC/HSC board exams with 5 schools within 200 m",
+   "35 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b0b0dfffff": {
-  "score": 63,
+  "score": 26,
   "metrics": {
-   "planned_digs": 1,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 4455457,
-   "closure_days_saved": 35,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 772,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 697365,
+   "monsoon_open_m": 263,
+   "redig_new_road_m": 24,
+   "strike_risk_digs": 1,
+   "overdue_digs": 1,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 17.9,
+    "risk": 68.3
+   },
+   "risk_raw": 1087.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "Bharat Nagar Road was concreted Jan 2026; Telecom fibre digs it up 9 months later",
+   "Trench on Bharat Nagar Road is 38 days past its deadline, 2 schools within 200 m",
+   "BMC Sewerage / storm drains dig on Street 5 is 1 known line in the way: Adani power 1.2 m (2026)",
+   "263 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b0b2bfffff": {
-  "score": 61,
+  "score": 14,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 4595883,
-   "closure_days_saved": 28,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 126,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 1985350,
+   "monsoon_open_m": 126,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 29.9,
+    "risk": 17.5
+   },
+   "risk_raw": 126.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "126 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b0b35fffff": {
-  "score": 62,
+  "score": 25,
   "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2326256,
-   "closure_days_saved": 49,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 308,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 58,
+   "people_days": 1378694,
+   "monsoon_open_m": 306,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 49.6,
+    "risk": 34.9
+   },
+   "risk_raw": 306.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "306 m of trench likely still open when the rain arrives on 31 May",
+   "58 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b0b07fffff": {
-  "score": 85,
+  "score": 0,
   "metrics": {
-   "planned_digs": 1,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 3689918,
-   "closure_days_saved": 4,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b0b09fffff": {
   "score": 35,
   "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 2681918,
-   "closure_days_saved": 57,
    "simulated": true,
-   "stub": true
+   "planned_digs": 7,
+   "trench_m": 1177,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 2210914,
+   "closure_days_saved": 11,
+   "shop_days": 0,
+   "people_days": 1216419,
+   "monsoon_open_m": 449,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 35.7,
+    "disruption": 23.1,
+    "risk": 44.4
+   },
+   "risk_raw": 449.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
+   "BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days",
+   "Street 1: dug 2 times in 71 days (Adani Electricity · BMC Roads). Merging saves ₹57.2 lakh and 31 closure days",
+   "449 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": [
+   {
+    "id": "C-005",
+    "segment_ids": [
+     "s01203",
+     "s04339",
+     "s05370",
+     "s05616",
+     "s05673"
+    ],
+    "agencies": [
+     "aeml",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-02-02",
+      "2027-02-16"
+     ],
+     [
+      "2027-03-04",
+      "2027-04-18"
+     ]
+    ],
+    "savings_inr": 9068985,
+    "closure_days_saved": 7
+   },
+   {
+    "id": "C-008",
+    "segment_ids": [
+     "s01553",
+     "s03113",
+     "s05674"
+    ],
+    "agencies": [
+     "aeml",
+     "bmc_rd"
+    ],
+    "windows": [
+     [
+      "2026-12-21",
+      "2027-01-30"
+     ],
+     [
+      "2027-03-01",
+      "2027-04-29"
+     ]
+    ],
+    "savings_inr": 5724760,
+    "closure_days_saved": 31
+   }
   ]
  },
  "88608b0b1dfffff": {
-  "score": 22,
+  "score": 0,
   "metrics": {
-   "planned_digs": 1,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 3213132,
-   "closure_days_saved": 44,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 2,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 912,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.7,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b0b63fffff": {
-  "score": 13,
+  "score": 50,
   "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2775634,
-   "closure_days_saved": 34,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 1006,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3071511,
+   "closure_days_saved": 9,
+   "shop_days": 44,
+   "people_days": 1542420,
+   "monsoon_open_m": 2,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 2,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 46.4,
+    "disruption": 46.9,
+    "risk": 57.1
+   },
+   "risk_raw": 802.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "Kanzul Iman Road: dug 2 times in 21 days (Mahanagar Gas · Telecom fibre). Merging saves ₹31.5 lakh and 10 closure days",
+   "Mahanagar Gas dig on Kanzul Iman Road is 5 m from a mapped trunk water pipeline",
+   "Telecom fibre dig on Kanzul Iman Road is 5 m from a mapped trunk water pipeline",
+   "44 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-012",
+    "segment_ids": [
+     "s03102",
+     "s03106",
+     "s04115",
+     "s06216",
+     "s06218",
+     "s06220"
+    ],
+    "agencies": [
+     "mgl",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-31",
+      "2027-03-02"
+     ],
+     [
+      "2027-02-20",
+      "2027-03-07"
+     ]
+    ],
+    "savings_inr": 3147040,
+    "closure_days_saved": 10
+   }
   ]
  },
  "88608b0b05fffff": {
-  "score": 12,
+  "score": 0,
   "metrics": {
-   "planned_digs": 1,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 3267168,
-   "closure_days_saved": 57,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b0b23fffff": {
-  "score": 78,
+  "score": 0,
   "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 49459,
-   "closure_days_saved": 60,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b0b55fffff": {
-  "score": 54,
+  "score": 33,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 4514921,
-   "closure_days_saved": 47,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 1128,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3627207,
+   "closure_days_saved": 19,
+   "shop_days": 0,
+   "people_days": 572337,
+   "monsoon_open_m": 210,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 53.6,
+    "disruption": 14.2,
+    "risk": 25.4
+   },
+   "risk_raw": 210.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
+   "Street 1: dug 2 times in 71 days (Adani Electricity · BMC Roads). Merging saves ₹57.2 lakh and 31 closure days",
+   "210 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": [
+   {
+    "id": "C-008",
+    "segment_ids": [
+     "s01553",
+     "s03113",
+     "s05674"
+    ],
+    "agencies": [
+     "aeml",
+     "bmc_rd"
+    ],
+    "windows": [
+     [
+      "2026-12-21",
+      "2027-01-30"
+     ],
+     [
+      "2027-03-01",
+      "2027-04-29"
+     ]
+    ],
+    "savings_inr": 5724760,
+    "closure_days_saved": 31
+   }
   ]
  },
  "88608b0b01fffff": {
-  "score": 67,
+  "score": 23,
   "metrics": {
-   "planned_digs": 1,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 3656057,
-   "closure_days_saved": 31,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 729,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 313973,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 729,
+   "strike_risk_digs": 0,
+   "overdue_digs": 1,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 6.0,
+    "risk": 69.8
+   },
+   "risk_raw": 1129.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "Bharat Nagar Road was concreted Jan 2026; Telecom fibre digs it up 9 months later",
+   "Trench on Bharat Nagar Road is 38 days past its deadline, 2 schools within 200 m"
+  ],
+  "clusters": []
  },
  "88608b0b0bfffff": {
-  "score": 48,
+  "score": 61,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 1384495,
-   "closure_days_saved": 53,
    "simulated": true,
-   "stub": true
+   "planned_digs": 4,
+   "trench_m": 2144,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 6333779,
+   "closure_days_saved": 4,
+   "shop_days": 139,
+   "people_days": 1750058,
+   "monsoon_open_m": 568,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 71.4,
+    "disruption": 58.4,
+    "risk": 50.8
+   },
+   "risk_raw": 568.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
+   "BKC Road: dug 2 times in 31 days (Adani Electricity · Telecom fibre). Merging saves ₹90.7 lakh and 7 closure days",
+   "568 m of trench likely still open when the rain arrives on 31 May",
+   "JL Shirshekar Marg is dug during the SSC/HSC board exams with 5 schools within 200 m",
+   "139 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-005",
+    "segment_ids": [
+     "s01203",
+     "s04339",
+     "s05370",
+     "s05616",
+     "s05673"
+    ],
+    "agencies": [
+     "aeml",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-02-02",
+      "2027-02-16"
+     ],
+     [
+      "2027-03-04",
+      "2027-04-18"
+     ]
+    ],
+    "savings_inr": 9068985,
+    "closure_days_saved": 7
+   }
   ]
  },
  "88608b0b29fffff": {
-  "score": 84,
-  "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 3305281,
-   "closure_days_saved": 37,
-   "simulated": true,
-   "stub": true
-  },
-  "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
- },
- "88608b0b3dfffff": {
-  "score": 15,
-  "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 1138329,
-   "closure_days_saved": 55,
-   "simulated": true,
-   "stub": true
-  },
-  "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
- },
- "88608b0b47fffff": {
-  "score": 11,
-  "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2746033,
-   "closure_days_saved": 13,
-   "simulated": true,
-   "stub": true
-  },
-  "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
-  ]
- },
- "88608b094dfffff": {
-  "score": 48,
-  "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2334185,
-   "closure_days_saved": 48,
-   "simulated": true,
-   "stub": true
-  },
-  "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
-  ]
- },
- "88608b0b21fffff": {
-  "score": 15,
-  "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 4524974,
-   "closure_days_saved": 3,
-   "simulated": true,
-   "stub": true
-  },
-  "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
- },
- "88608b5491fffff": {
-  "score": 88,
-  "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 260298,
-   "closure_days_saved": 60,
-   "simulated": true,
-   "stub": true
-  },
-  "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
-  ]
- },
- "88608b54abfffff": {
   "score": 7,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2001060,
-   "closure_days_saved": 8,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 86,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 915528,
+   "monsoon_open_m": 22,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 19.4,
+    "risk": 4.8
+   },
+   "risk_raw": 22.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
+ },
+ "88608b0b3dfffff": {
+  "score": 11,
+  "metrics": {
+   "simulated": true,
+   "planned_digs": 1,
+   "trench_m": 204,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 959920,
+   "monsoon_open_m": 100,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 20.9,
+    "risk": 14.3
+   },
+   "risk_raw": 100.0
+  },
+  "reasons": [
+   "100 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
+ },
+ "88608b0b47fffff": {
+  "score": 15,
+  "metrics": {
+   "simulated": true,
+   "planned_digs": 5,
+   "trench_m": 876,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 307380,
+   "monsoon_open_m": 72,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 5.2,
+    "risk": 46.0
+   },
+   "risk_raw": 472.0
+  },
+  "reasons": [
+   "BMC Sewerage / storm drains dig on Street 5 is 1 known line in the way: Adani power 1.2 m (2026)",
+   "Lane off Avenue 5 is dug during the SSC/HSC board exams with 3 schools within 200 m",
+   "72 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
+ },
+ "88608b094dfffff": {
+  "score": 9,
+  "metrics": {
+   "simulated": true,
+   "planned_digs": 3,
+   "trench_m": 836,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 24,
+   "people_days": 501696,
+   "monsoon_open_m": 20,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 25.7,
+    "risk": 3.2
+   },
+   "risk_raw": 20.0
+  },
+  "reasons": [
+   "Ram Bhau Barve Marg is dug during the SSC/HSC board exams with 3 schools within 200 m",
+   "24 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
+ },
+ "88608b0b21fffff": {
+  "score": 0,
+  "metrics": {
+   "simulated": true,
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
+  },
+  "reasons": [
+   "No digs planned here this season"
+  ],
+  "clusters": []
+ },
+ "88608b5491fffff": {
+  "score": 25,
+  "metrics": {
+   "simulated": true,
+   "planned_digs": 2,
+   "trench_m": 520,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 279,
+   "people_days": 676137,
+   "monsoon_open_m": 280,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 53.4,
+    "risk": 28.6
+   },
+   "risk_raw": 280.0
+  },
+  "reasons": [
+   "Telecom fibre trench on Andheri-Kurla Road is open in May within 150 m of J B Nagar, Andheri-Kurla Road, a known waterlogging spot: spoil washes into the drains",
+   "280 m of trench likely still open when the rain arrives on 31 May",
+   "279 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
+ },
+ "88608b54abfffff": {
+  "score": 28,
+  "metrics": {
+   "simulated": true,
+   "planned_digs": 2,
+   "trench_m": 668,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 39,
+   "people_days": 351068,
+   "monsoon_open_m": 629,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 26.2,
+    "risk": 66.7
+   },
+   "risk_raw": 1029.0
+  },
+  "reasons": [
+   "Adani Electricity dig on Adi Sankaracharya Marg is 0 m from a mapped trunk water pipeline",
+   "629 m of trench likely still open when the rain arrives on 31 May",
+   "39 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b548bfffff": {
-  "score": 77,
+  "score": 91,
   "metrics": {
-   "planned_digs": 1,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2149527,
-   "closure_days_saved": 49,
    "simulated": true,
-   "stub": true
+   "planned_digs": 7,
+   "trench_m": 3102,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 15720065,
+   "closure_days_saved": 149,
+   "shop_days": 981,
+   "people_days": 6873640,
+   "monsoon_open_m": 2121,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 89.3,
+    "disruption": 94.5,
+    "risk": 88.9
+   },
+   "risk_raw": 2121.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
+   "Andheri-Kurla Road: dug 5 times in 112 days (BMC Hydraulic Engineer · Mahanagar Gas · MMRDA Metro utility diversion · Telecom fibre). Merging saves ₹2.07 cr and 197 closure days",
+   "2121 m of trench likely still open when the rain arrives on 31 May",
+   "MMRDA Metro utility diversion trench on Andheri-Kurla Road is open in May within 150 m of Marol Naka, Andheri-Kurla Road, a known waterlogging spot: spoil washes into the drains",
+   "BMC Hydraulic Engineer trench on Andheri-Kurla Road is open in May within 150 m of Marol Naka, Andheri-Kurla Road, a known waterlogging spot: spoil washes into the drains"
+  ],
+  "clusters": [
+   {
+    "id": "C-003",
+    "segment_ids": [
+     "s00897",
+     "s00997",
+     "s02298",
+     "s02299",
+     "s03173",
+     "s03953",
+     "s06175"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "mgl",
+     "mmrda",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-20",
+      "2027-05-20"
+     ],
+     [
+      "2027-03-01",
+      "2027-05-15"
+     ],
+     [
+      "2027-03-21",
+      "2027-06-20"
+     ],
+     [
+      "2027-04-20",
+      "2027-05-30"
+     ],
+     [
+      "2027-05-11",
+      "2027-05-20"
+     ]
+    ],
+    "savings_inr": 20727934,
+    "closure_days_saved": 197
+   }
   ]
  },
  "88608b54b9fffff": {
-  "score": 82,
+  "score": 41,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 1373767,
-   "closure_days_saved": 19,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 1682,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 4028491,
+   "monsoon_open_m": 1221,
+   "redig_new_road_m": 387,
+   "strike_risk_digs": 2,
+   "overdue_digs": 1,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 41.8,
+    "risk": 95.2
+   },
+   "risk_raw": 2808.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
-  ]
+   "Cross Road C was concreted Mar 2026; Telecom fibre digs it up 7 months later",
+   "1221 m of trench likely still open when the rain arrives on 31 May",
+   "Trench on Cross Road C is 19 days past its deadline, 0 schools within 200 m",
+   "MMRDA Metro utility diversion dig on Krantiveer Lakhuji Salve Marg is 1 known line in the way: Adani power 1.2 m (2026)"
+  ],
+  "clusters": []
  },
  "88608b54d3fffff": {
-  "score": 44,
+  "score": 0,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 3327378,
-   "closure_days_saved": 60,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b5499fffff": {
-  "score": 14,
+  "score": 73,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 854810,
-   "closure_days_saved": 44,
    "simulated": true,
-   "stub": true
+   "planned_digs": 6,
+   "trench_m": 1981,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 4157624,
+   "closure_days_saved": 6,
+   "shop_days": 56,
+   "people_days": 2628214,
+   "monsoon_open_m": 572,
+   "redig_new_road_m": 473,
+   "strike_risk_digs": 5,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 64.3,
+    "disruption": 59.6,
+    "risk": 98.4
+   },
+   "risk_raw": 3045.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
+   "Marol Pipeline Road: dug 2 times in 53 days (BMC Hydraulic Engineer · Telecom fibre). Merging saves ₹54.4 lakh and 2 closure days",
+   "Lane off Marol Pipeline Road was concreted Mar 2026; Adani Electricity digs it up 12 months later",
+   "Telecom fibre dig on Marol Pipeline Road is 6 m from a mapped trunk water pipeline",
+   "Adani Electricity dig on Lane off Marol Pipeline Road is 0 m from a mapped trunk water pipeline"
+  ],
+  "clusters": [
+   {
+    "id": "C-009",
+    "segment_ids": [
+     "s00819",
+     "s00950",
+     "s00972",
+     "s03232"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-02-17",
+      "2027-03-01"
+     ],
+     [
+      "2027-04-10",
+      "2027-06-15"
+     ]
+    ],
+    "savings_inr": 5435551,
+    "closure_days_saved": 2
+   },
+   {
+    "id": "C-015",
+    "segment_ids": [
+     "s00465",
+     "s03133",
+     "s03431",
+     "s03718",
+     "s06295",
+     "s06296"
+    ],
+    "agencies": [
+     "aeml",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-02-23",
+      "2027-03-27"
+     ],
+     [
+      "2027-03-23",
+      "2027-04-04"
+     ]
+    ],
+    "savings_inr": 2108877,
+    "closure_days_saved": 7
+   }
   ]
  },
  "88608b54b3fffff": {
-  "score": 77,
+  "score": 73,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 2912556,
-   "closure_days_saved": 34,
    "simulated": true,
-   "stub": true
+   "planned_digs": 12,
+   "trench_m": 3013,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 4551057,
+   "closure_days_saved": 80,
+   "shop_days": 141,
+   "people_days": 8706984,
+   "monsoon_open_m": 605,
+   "redig_new_road_m": 229,
+   "strike_risk_digs": 0,
+   "overdue_digs": 1,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 67.9,
+    "disruption": 79.8,
+    "risk": 74.6
+   },
+   "risk_raw": 1234.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "Jijamata Road was concreted Apr 2026; Telecom fibre digs it up 7 months later",
+   "Trench on Jijamata Road is 4 days past its deadline, 1 schools within 200 m",
+   "Lane off Service Road: dug 2 times in 16 days (Mahanagar Gas). Merging saves ₹33.5 lakh and 22 closure days",
+   "Lane off MHB Colony Rd: dug 4 times in 124 days (Adani Electricity · Mahanagar Gas). Merging saves ₹30.4 lakh and 100 closure days"
+  ],
+  "clusters": [
+   {
+    "id": "C-011",
+    "segment_ids": [
+     "s01388",
+     "s01389",
+     "s01390",
+     "s01393",
+     "s01394",
+     "s01407",
+     "s03653",
+     "s03655",
+     "s03656"
+    ],
+    "agencies": [
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2026-12-26",
+      "2027-01-22"
+     ],
+     [
+      "2027-01-10",
+      "2027-02-12"
+     ]
+    ],
+    "savings_inr": 3349779,
+    "closure_days_saved": 22
+   },
+   {
+    "id": "C-013",
+    "segment_ids": [
+     "s00964",
+     "s01395",
+     "s01397",
+     "s01398",
+     "s01402",
+     "s01411",
+     "s01412",
+     "s01414",
+     "s01425",
+     "s01426",
+     "s01427",
+     "s01430",
+     "s05972",
+     "s05973",
+     "s05974"
+    ],
+    "agencies": [
+     "aeml",
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2026-12-08",
+      "2027-01-09"
+     ],
+     [
+      "2027-03-27",
+      "2027-05-05"
+     ],
+     [
+      "2027-04-05",
+      "2027-05-12"
+     ],
+     [
+      "2027-04-10",
+      "2027-05-17"
+     ]
+    ],
+    "savings_inr": 3036599,
+    "closure_days_saved": 100
+   },
+   {
+    "id": "C-022",
+    "segment_ids": [
+     "s00560",
+     "s01520",
+     "s03657",
+     "s03658",
+     "s05263",
+     "s05983"
+    ],
+    "agencies": [
+     "aeml"
+    ],
+    "windows": [
+     [
+      "2027-04-25",
+      "2027-06-04"
+     ],
+     [
+      "2027-05-05",
+      "2027-06-24"
+     ]
+    ],
+    "savings_inr": 0,
+    "closure_days_saved": 32
+   }
   ]
  },
  "88608b0969fffff": {
-  "score": 13,
+  "score": 61,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 106133,
-   "closure_days_saved": 54,
    "simulated": true,
-   "stub": true
+   "planned_digs": 8,
+   "trench_m": 3402,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 940303,
+   "closure_days_saved": 23,
+   "shop_days": 1444,
+   "people_days": 3674298,
+   "monsoon_open_m": 1019,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 1,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 21.4,
+    "disruption": 89.0,
+    "risk": 84.1
+   },
+   "risk_raw": 1819.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "1019 m of trench likely still open when the rain arrives on 31 May",
+   "Trench on Sahar Road is 20 days past its deadline, 0 schools within 200 m",
+   "Adani Electricity dig on Sahar Road is 1 known line in the way: BMC water 1.5 m (2026)",
+   "Andheri-Kurla Road is dug during the SSC/HSC board exams with 2 schools within 200 m"
+  ],
+  "clusters": [
+   {
+    "id": "C-021",
+    "segment_ids": [
+     "s01879",
+     "s01880",
+     "s01886",
+     "s03416",
+     "s03418",
+     "s05467"
+    ],
+    "agencies": [
+     "mgl",
+     "mmrda"
+    ],
+    "windows": [
+     [
+      "2027-03-09",
+      "2027-05-20"
+     ],
+     [
+      "2027-03-29",
+      "2027-05-02"
+     ]
+    ],
+    "savings_inr": 940303,
+    "closure_days_saved": 23
+   }
   ]
  },
  "88608b5493fffff": {
-  "score": 18,
+  "score": 1,
   "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 3856573,
-   "closure_days_saved": 45,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 18,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 2,
+   "people_days": 18680,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 4.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "2 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b0949fffff": {
-  "score": 27,
+  "score": 16,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 4514521,
-   "closure_days_saved": 49,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 1020,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 1056391,
+   "monsoon_open_m": 283,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 21.6,
+    "risk": 31.7
+   },
+   "risk_raw": 283.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
-  ]
+   "283 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b54dbfffff": {
-  "score": 60,
+  "score": 0,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 2703686,
-   "closure_days_saved": 54,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b5487fffff": {
-  "score": 40,
+  "score": 23,
   "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 3898257,
-   "closure_days_saved": 36,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 490,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 622416,
+   "monsoon_open_m": 490,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 16.4,
+    "risk": 61.9
+   },
+   "risk_raw": 890.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "BMC Hydraulic Engineer dig on Cross Road C is 6 m from a mapped trunk water pipeline",
+   "490 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b54bbfffff": {
-  "score": 48,
+  "score": 29,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2726416,
-   "closure_days_saved": 11,
    "simulated": true,
-   "stub": true
+   "planned_digs": 4,
+   "trench_m": 1158,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 102,
+   "people_days": 1439813,
+   "monsoon_open_m": 7,
+   "redig_new_road_m": 20,
+   "strike_risk_digs": 0,
+   "overdue_digs": 1,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 54.1,
+    "risk": 42.9
+   },
+   "risk_raw": 427.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "Jijamata Road was concreted Apr 2026; Telecom fibre digs it up 7 months later",
+   "Trench on Jijamata Road is 4 days past its deadline, 1 schools within 200 m",
+   "102 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b5481fffff": {
-  "score": 50,
+  "score": 77,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 2854969,
-   "closure_days_saved": 17,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 1557,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 4065611,
+   "closure_days_saved": 66,
+   "shop_days": 1556,
+   "people_days": 3599471,
+   "monsoon_open_m": 1474,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 60.7,
+    "disruption": 89.6,
+    "risk": 85.7
+   },
+   "risk_raw": 1874.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
+   "1474 m of trench likely still open when the rain arrives on 31 May",
+   "Military Road: dug 2 times in 15 days (BMC Hydraulic Engineer · BMC Roads). Merging saves ₹40.7 lakh and 66 closure days",
+   "BMC Sewerage / storm drains dig on Krishnalal Marva Marg is 0 m from a mapped trunk water pipeline",
+   "1,556 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-010",
+    "segment_ids": [
+     "s01001",
+     "s02849",
+     "s02852",
+     "s03281",
+     "s04488",
+     "s04798",
+     "s04920",
+     "s05529",
+     "s06103",
+     "s06137",
+     "s06143",
+     "s06145"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "bmc_rd"
+    ],
+    "windows": [
+     [
+      "2027-03-28",
+      "2027-06-16"
+     ],
+     [
+      "2027-04-11",
+      "2027-07-09"
+     ]
+    ],
+    "savings_inr": 4065611,
+    "closure_days_saved": 66
+   }
   ]
  },
  "88608b549bfffff": {
-  "score": 76,
+  "score": 22,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 718173,
-   "closure_days_saved": 15,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 670,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 760448,
+   "monsoon_open_m": 296,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 18.7,
+    "risk": 55.6
+   },
+   "risk_raw": 696.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "Adani Electricity dig on V K Krishna Marg is 1 known line in the way: Telecom telecom 0.6 m (2026)",
+   "296 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b54b5fffff": {
-  "score": 67,
+  "score": 11,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 3993758,
-   "closure_days_saved": 41,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 399,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 1531198,
+   "monsoon_open_m": 60,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 26.1,
+    "risk": 9.5
+   },
+   "risk_raw": 60.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "60 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b0b25fffff": {
-  "score": 62,
+  "score": 0,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 780588,
-   "closure_days_saved": 18,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b5495fffff": {
-  "score": 93,
+  "score": 23,
   "metrics": {
-   "planned_digs": 1,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 4878441,
-   "closure_days_saved": 23,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 566,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 19,
+   "people_days": 490763,
+   "monsoon_open_m": 295,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 22.4,
+    "risk": 54.0
+   },
+   "risk_raw": 695.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
-  ]
+   "MMRDA Metro utility diversion dig on Krantiveer Lakhuji Salve Marg is 1 known line in the way: Adani power 1.2 m (2026)",
+   "295 m of trench likely still open when the rain arrives on 31 May",
+   "19 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b0965fffff": {
-  "score": 59,
+  "score": 10,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 2951200,
-   "closure_days_saved": 44,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 150,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 5,
+   "shop_days": 0,
+   "people_days": 574325,
+   "monsoon_open_m": 128,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 14.9,
+    "risk": 19.0
+   },
+   "risk_raw": 128.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "128 m of trench likely still open when the rain arrives on 31 May",
+   "Lane off Service Road: dug 2 times in 11 days (Adani Electricity). Merging saves ₹0.0 lakh and 32 closure days"
+  ],
+  "clusters": [
+   {
+    "id": "C-022",
+    "segment_ids": [
+     "s00560",
+     "s01520",
+     "s03657",
+     "s03658",
+     "s05263",
+     "s05983"
+    ],
+    "agencies": [
+     "aeml"
+    ],
+    "windows": [
+     [
+      "2027-04-25",
+      "2027-06-04"
+     ],
+     [
+      "2027-05-05",
+      "2027-06-24"
+     ]
+    ],
+    "savings_inr": 0,
+    "closure_days_saved": 32
+   }
   ]
  },
  "88608b0945fffff": {
-  "score": 44,
+  "score": 21,
   "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 1012134,
-   "closure_days_saved": 46,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 601,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 36,
+   "people_days": 1233277,
+   "monsoon_open_m": 282,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 41.4,
+    "risk": 30.2
+   },
+   "risk_raw": 282.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "Mahatma Gandhi Road is dug during the SSC/HSC board exams with 6 schools within 200 m",
+   "282 m of trench likely still open when the rain arrives on 31 May",
+   "36 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b54bdfffff": {
-  "score": 20,
+  "score": 0,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 1606762,
-   "closure_days_saved": 13,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b54d7fffff": {
-  "score": 40,
+  "score": 34,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 843274,
-   "closure_days_saved": 53,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 1071,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 501069,
+   "closure_days_saved": 1,
+   "shop_days": 0,
+   "people_days": 2018790,
+   "monsoon_open_m": 531,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 14.3,
+    "disruption": 30.6,
+    "risk": 63.5
+   },
+   "risk_raw": 931.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
+   "Telecom fibre dig on I A Project Road is 0 m from a mapped trunk water pipeline",
+   "531 m of trench likely still open when the rain arrives on 31 May",
+   "I A Project Road: dug 2 times in 29 days (Adani Electricity · Telecom fibre). Merging saves ₹21.1 lakh and 7 closure days"
+  ],
+  "clusters": [
+   {
+    "id": "C-015",
+    "segment_ids": [
+     "s00465",
+     "s03133",
+     "s03431",
+     "s03718",
+     "s06295",
+     "s06296"
+    ],
+    "agencies": [
+     "aeml",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-02-23",
+      "2027-03-27"
+     ],
+     [
+      "2027-03-23",
+      "2027-04-04"
+     ]
+    ],
+    "savings_inr": 2108877,
+    "closure_days_saved": 7
+   }
   ]
  },
  "88608b0b2dfffff": {
-  "score": 34,
+  "score": 0,
   "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2535604,
-   "closure_days_saved": 0,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b5483fffff": {
-  "score": 40,
+  "score": 28,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 4641911,
-   "closure_days_saved": 18,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 508,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 552241,
+   "monsoon_open_m": 351,
+   "redig_new_road_m": 157,
+   "strike_risk_digs": 1,
+   "overdue_digs": 1,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 13.4,
+    "risk": 79.4
+   },
+   "risk_raw": 1308.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "Cross Road C was concreted Mar 2026; Telecom fibre digs it up 7 months later",
+   "Trench on Cross Road C is 19 days past its deadline, 0 schools within 200 m",
+   "BMC Hydraulic Engineer dig on Cross Road C is 6 m from a mapped trunk water pipeline",
+   "351 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b549dfffff": {
-  "score": 86,
+  "score": 52,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 860567,
-   "closure_days_saved": 55,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 1259,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2885734,
+   "closure_days_saved": 1,
+   "shop_days": 0,
+   "people_days": 2496023,
+   "monsoon_open_m": 647,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 2,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 42.9,
+    "disruption": 34.3,
+    "risk": 82.5
+   },
+   "risk_raw": 1447.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
+   "Marol Pipeline Road: dug 2 times in 53 days (BMC Hydraulic Engineer · Telecom fibre). Merging saves ₹54.4 lakh and 2 closure days",
+   "Telecom fibre dig on Marol Pipeline Road is 6 m from a mapped trunk water pipeline",
+   "BMC Hydraulic Engineer dig on Marol Pipeline Road is 4 m from a mapped trunk water pipeline",
+   "647 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": [
+   {
+    "id": "C-009",
+    "segment_ids": [
+     "s00819",
+     "s00950",
+     "s00972",
+     "s03232"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-02-17",
+      "2027-03-01"
+     ],
+     [
+      "2027-04-10",
+      "2027-06-15"
+     ]
+    ],
+    "savings_inr": 5435551,
+    "closure_days_saved": 2
+   }
   ]
  },
  "88608b54b7fffff": {
-  "score": 65,
+  "score": 22,
   "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2858048,
-   "closure_days_saved": 11,
    "simulated": true,
-   "stub": true
+   "planned_digs": 4,
+   "trench_m": 879,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 5,
+   "people_days": 1170269,
+   "monsoon_open_m": 149,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 26.1,
+    "risk": 47.6
+   },
+   "risk_raw": 549.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "Mahanagar Gas dig on RR Thakur Rd is 1 known line in the way: Adani power 1.2 m (2026)",
+   "149 m of trench likely still open when the rain arrives on 31 May",
+   "5 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b54d1fffff": {
-  "score": 66,
+  "score": 46,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 3361377,
-   "closure_days_saved": 31,
    "simulated": true,
-   "stub": true
+   "planned_digs": 4,
+   "trench_m": 659,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 1231747,
+   "closure_days_saved": 0,
+   "shop_days": 50,
+   "people_days": 2179565,
+   "monsoon_open_m": 588,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 25.0,
+    "disruption": 54.6,
+    "risk": 65.1
+   },
+   "risk_raw": 988.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
+   "90 Feet Road: dug 2 times in 50 days (BMC Roads · Mahanagar Gas). Merging saves ₹5.87 cr and 20 closure days",
+   "Mahanagar Gas dig on 90 Feet Road is 2 known lines in the way: Telecom telecom 0.6 m (2026), Adani power 1.2 m (2026)",
+   "588 m of trench likely still open when the rain arrives on 31 May",
+   "90 Feet Road is dug during the SSC/HSC board exams with 3 schools within 200 m"
+  ],
+  "clusters": [
+   {
+    "id": "C-002",
+    "segment_ids": [
+     "s00446",
+     "s00471",
+     "s02205",
+     "s02232",
+     "s02250",
+     "s02261",
+     "s02268",
+     "s02273",
+     "s02277",
+     "s02279",
+     "s03148",
+     "s03607",
+     "s03965",
+     "s04242",
+     "s04270",
+     "s04271",
+     "s04272",
+     "s04274",
+     "s04275",
+     "s04276",
+     "s04277",
+     "s04278",
+     "s04279",
+     "s04280",
+     "s04281",
+     "s04282",
+     "s04283",
+     "s04285",
+     "s04349",
+     "s05069",
+     "s05122",
+     "s05123",
+     "s05260",
+     "s05261",
+     "s05262",
+     "s05310",
+     "s05311",
+     "s05323",
+     "s05324",
+     "s05325"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2027-02-12",
+      "2027-04-14"
+     ],
+     [
+      "2027-04-02",
+      "2027-05-02"
+     ]
+    ],
+    "savings_inr": 58654621,
+    "closure_days_saved": 20
+   }
   ]
  },
  "88608b4659fffff": {
-  "score": 24,
+  "score": 41,
   "metrics": {
-   "planned_digs": 1,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 714549,
-   "closure_days_saved": 15,
    "simulated": true,
-   "stub": true
+   "planned_digs": 5,
+   "trench_m": 1281,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 22,
+   "people_days": 5639233,
+   "monsoon_open_m": 554,
+   "redig_new_road_m": 392,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 56.5,
+    "risk": 81.0
+   },
+   "risk_raw": 1346.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "Service Road was concreted Jan 2026; Adani Electricity digs it up 9 months later",
+   "Mahanagar Gas dig on RR Thakur Rd is 1 known line in the way: Adani power 1.2 m (2026)",
+   "554 m of trench likely still open when the rain arrives on 31 May",
+   "22 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b096dfffff": {
-  "score": 82,
+  "score": 35,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 4383656,
-   "closure_days_saved": 24,
    "simulated": true,
-   "stub": true
+   "planned_digs": 7,
+   "trench_m": 1466,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 7,
+   "shop_days": 9,
+   "people_days": 3246646,
+   "monsoon_open_m": 235,
+   "redig_new_road_m": 521,
+   "strike_risk_digs": 0,
+   "overdue_digs": 1,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 45.6,
+    "risk": 71.4
+   },
+   "risk_raw": 1156.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "Jijamata Road was concreted Apr 2026; Telecom fibre digs it up 7 months later",
+   "Trench on Jijamata Road is 4 days past its deadline, 1 schools within 200 m",
+   "Lane off Parsi Panchayat Road is dug during the SSC/HSC board exams with 1 school within 200 m",
+   "235 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": [
+   {
+    "id": "C-022",
+    "segment_ids": [
+     "s00560",
+     "s01520",
+     "s03657",
+     "s03658",
+     "s05263",
+     "s05983"
+    ],
+    "agencies": [
+     "aeml"
+    ],
+    "windows": [
+     [
+      "2027-04-25",
+      "2027-06-04"
+     ],
+     [
+      "2027-05-05",
+      "2027-06-24"
+     ]
+    ],
+    "savings_inr": 0,
+    "closure_days_saved": 32
+   }
   ]
  },
  "88608b0b27fffff": {
-  "score": 43,
+  "score": 14,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2561715,
-   "closure_days_saved": 36,
    "simulated": true,
-   "stub": true
+   "planned_digs": 5,
+   "trench_m": 1347,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 1,
+   "people_days": 520358,
+   "monsoon_open_m": 305,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 13.9,
+    "risk": 33.3
+   },
+   "risk_raw": 305.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "Ram Bhau Barve Marg is dug during the SSC/HSC board exams with 3 schools within 200 m",
+   "305 m of trench likely still open when the rain arrives on 31 May",
+   "1 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b5497fffff": {
-  "score": 83,
+  "score": 5,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 1743051,
-   "closure_days_saved": 40,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 398,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 8,
+   "people_days": 109252,
+   "monsoon_open_m": 48,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 9.2,
+    "risk": 6.3
+   },
+   "risk_raw": 48.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "Telecom fibre trench on Andheri-Kurla Road is open in May within 150 m of J B Nagar, Andheri-Kurla Road, a known waterlogging spot: spoil washes into the drains",
+   "8 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b54b1fffff": {
-  "score": 89,
+  "score": 41,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2012134,
-   "closure_days_saved": 11,
    "simulated": true,
-   "stub": true
+   "planned_digs": 4,
+   "trench_m": 1178,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 1835320,
+   "closure_days_saved": 60,
+   "shop_days": 7,
+   "people_days": 2713169,
+   "monsoon_open_m": 691,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 32.1,
+    "disruption": 41.6,
+    "risk": 52.4
+   },
+   "risk_raw": 691.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
+   "Lane off MHB Colony Rd: dug 4 times in 124 days (Adani Electricity · Mahanagar Gas). Merging saves ₹30.4 lakh and 100 closure days",
+   "691 m of trench likely still open when the rain arrives on 31 May",
+   "7 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-013",
+    "segment_ids": [
+     "s00964",
+     "s01395",
+     "s01397",
+     "s01398",
+     "s01402",
+     "s01411",
+     "s01412",
+     "s01414",
+     "s01425",
+     "s01426",
+     "s01427",
+     "s01430",
+     "s05972",
+     "s05973",
+     "s05974"
+    ],
+    "agencies": [
+     "aeml",
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2026-12-08",
+      "2027-01-09"
+     ],
+     [
+      "2027-03-27",
+      "2027-05-05"
+     ],
+     [
+      "2027-04-05",
+      "2027-05-12"
+     ],
+     [
+      "2027-04-10",
+      "2027-05-17"
+     ]
+    ],
+    "savings_inr": 3036599,
+    "closure_days_saved": 100
+   }
   ]
  },
  "88608b5489fffff": {
-  "score": 25,
+  "score": 84,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 3779098,
-   "closure_days_saved": 44,
    "simulated": true,
-   "stub": true
+   "planned_digs": 6,
+   "trench_m": 2987,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 6532613,
+   "closure_days_saved": 46,
+   "shop_days": 587,
+   "people_days": 4584112,
+   "monsoon_open_m": 1166,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 4,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 75.0,
+    "disruption": 87.5,
+    "risk": 93.7
+   },
+   "risk_raw": 2766.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
+   "Saki Vihar Road: dug 3 times in 72 days (BMC Hydraulic Engineer · Telecom fibre). Merging saves ₹83.8 lakh and 47 closure days",
+   "1166 m of trench likely still open when the rain arrives on 31 May",
+   "BMC Hydraulic Engineer dig on Saki Vihar Road is 0 m from a mapped trunk water pipeline",
+   "Telecom fibre dig on Saki Vihar Road is 0 m from a mapped trunk water pipeline"
+  ],
+  "clusters": [
+   {
+    "id": "C-007",
+    "segment_ids": [
+     "s00500",
+     "s00510",
+     "s03165",
+     "s03176",
+     "s03188",
+     "s04004",
+     "s04407",
+     "s04408",
+     "s04629",
+     "s04723",
+     "s04727",
+     "s06146"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-10",
+      "2027-02-27"
+     ],
+     [
+      "2027-02-23",
+      "2027-03-06"
+     ],
+     [
+      "2027-03-22",
+      "2027-06-05"
+     ]
+    ],
+    "savings_inr": 8378379,
+    "closure_days_saved": 47
+   },
+   {
+    "id": "C-017",
+    "segment_ids": [
+     "s04402",
+     "s04403",
+     "s04405",
+     "s04406",
+     "s04409",
+     "s06079",
+     "s06081"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "bmc_swd"
+    ],
+    "windows": [
+     [
+      "2027-01-09",
+      "2027-02-26"
+     ],
+     [
+      "2027-04-05",
+      "2027-07-11"
+     ]
+    ],
+    "savings_inr": 1592729,
+    "closure_days_saved": 33
+   }
   ]
  },
  "88608b54d9fffff": {
-  "score": 42,
+  "score": 46,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2416798,
-   "closure_days_saved": 45,
    "simulated": true,
-   "stub": true
+   "planned_digs": 5,
+   "trench_m": 1259,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 469236,
+   "closure_days_saved": 0,
+   "shop_days": 45,
+   "people_days": 4861334,
+   "monsoon_open_m": 1199,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 10.7,
+    "disruption": 64.5,
+    "risk": 73.0
+   },
+   "risk_raw": 1199.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "90 Feet Road: dug 2 times in 50 days (BMC Roads · Mahanagar Gas). Merging saves ₹5.87 cr and 20 closure days",
+   "1199 m of trench likely still open when the rain arrives on 31 May",
+   "90 Feet Road is dug during the SSC/HSC board exams with 3 schools within 200 m",
+   "45 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-002",
+    "segment_ids": [
+     "s00446",
+     "s00471",
+     "s02205",
+     "s02232",
+     "s02250",
+     "s02261",
+     "s02268",
+     "s02273",
+     "s02277",
+     "s02279",
+     "s03148",
+     "s03607",
+     "s03965",
+     "s04242",
+     "s04270",
+     "s04271",
+     "s04272",
+     "s04274",
+     "s04275",
+     "s04276",
+     "s04277",
+     "s04278",
+     "s04279",
+     "s04280",
+     "s04281",
+     "s04282",
+     "s04283",
+     "s04285",
+     "s04349",
+     "s05069",
+     "s05122",
+     "s05123",
+     "s05260",
+     "s05261",
+     "s05262",
+     "s05310",
+     "s05311",
+     "s05323",
+     "s05324",
+     "s05325"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2027-02-12",
+      "2027-04-14"
+     ],
+     [
+      "2027-04-02",
+      "2027-05-02"
+     ]
+    ],
+    "savings_inr": 58654621,
+    "closure_days_saved": 20
+   }
   ]
  },
  "88608b0b67fffff": {
   "score": 14,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2219245,
-   "closure_days_saved": 50,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 349,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 440640,
+   "monsoon_open_m": 349,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 9.7,
+    "risk": 38.1
+   },
+   "risk_raw": 349.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "349 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b56bbfffff": {
-  "score": 59,
+  "score": 6,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 1249813,
-   "closure_days_saved": 58,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 84,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 377813,
+   "monsoon_open_m": 84,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 9.0,
+    "risk": 12.7
+   },
+   "risk_raw": 84.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "84 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b54c7fffff": {
-  "score": 14,
+  "score": 28,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2580434,
-   "closure_days_saved": 38,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 411,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 255633,
+   "closure_days_saved": 5,
+   "shop_days": 29,
+   "people_days": 1778351,
+   "monsoon_open_m": 409,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 7.1,
+    "disruption": 44.1,
+    "risk": 41.3
+   },
+   "risk_raw": 409.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
+   "409 m of trench likely still open when the rain arrives on 31 May",
+   "Lane off Raheja Vihar Road: dug 2 times in 87 days (BMC Roads · BMC Sewerage / storm drains). Merging saves ₹15.9 lakh and 33 closure days",
+   "29 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-017",
+    "segment_ids": [
+     "s04402",
+     "s04403",
+     "s04405",
+     "s04406",
+     "s04409",
+     "s06079",
+     "s06081"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "bmc_swd"
+    ],
+    "windows": [
+     [
+      "2027-01-09",
+      "2027-02-26"
+     ],
+     [
+      "2027-04-05",
+      "2027-07-11"
+     ]
+    ],
+    "savings_inr": 1592729,
+    "closure_days_saved": 33
+   }
   ]
  },
  "88608b0b45fffff": {
-  "score": 61,
+  "score": 44,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2550901,
-   "closure_days_saved": 44,
    "simulated": true,
-   "stub": true
+   "planned_digs": 5,
+   "trench_m": 1903,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3128935,
+   "closure_days_saved": 5,
+   "shop_days": 62,
+   "people_days": 2575640,
+   "monsoon_open_m": 105,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 50.0,
+    "disruption": 62.6,
+    "risk": 15.9
+   },
+   "risk_raw": 105.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "A H Wadia Marg: dug 3 times in 138 days (BMC Roads · Telecom fibre). Merging saves ₹85.6 lakh and 15 closure days",
+   "A H Wadia Marg is dug during the SSC/HSC board exams with 1 school within 200 m",
+   "105 m of trench likely still open when the rain arrives on 31 May",
+   "62 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-006",
+    "segment_ids": [
+     "s00684",
+     "s00686",
+     "s01058",
+     "s01060",
+     "s01072",
+     "s01081",
+     "s01082",
+     "s01087",
+     "s01533",
+     "s02380",
+     "s02381",
+     "s02419",
+     "s02424",
+     "s02426",
+     "s03531",
+     "s03540",
+     "s03952"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2026-12-23",
+      "2027-01-09"
+     ],
+     [
+      "2027-01-09",
+      "2027-03-11"
+     ],
+     [
+      "2027-05-09",
+      "2027-05-17"
+     ]
+    ],
+    "savings_inr": 8556017,
+    "closure_days_saved": 15
+   }
   ]
  },
  "88608b0b65fffff": {
-  "score": 69,
+  "score": 15,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 3672187,
-   "closure_days_saved": 5,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 73,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 144,
+   "people_days": 579384,
+   "monsoon_open_m": 5,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 48.2,
+    "risk": 1.6
+   },
+   "risk_raw": 5.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "144 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b0b69fffff": {
-  "score": 60,
+  "score": 46,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 2100238,
-   "closure_days_saved": 1,
    "simulated": true,
-   "stub": true
+   "planned_digs": 4,
+   "trench_m": 1783,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 3986841,
+   "closure_days_saved": 8,
+   "shop_days": 61,
+   "people_days": 3282437,
+   "monsoon_open_m": 72,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 57.1,
+    "disruption": 65.1,
+    "risk": 11.1
+   },
+   "risk_raw": 72.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
+   "A H Wadia Marg: dug 3 times in 138 days (BMC Roads · Telecom fibre). Merging saves ₹85.6 lakh and 15 closure days",
+   "A H Wadia Marg is dug during the SSC/HSC board exams with 1 school within 200 m",
+   "Brahman Wadi Road is dug during the SSC/HSC board exams with 1 school within 200 m",
+   "Lane off Mavla Maratha Road: dug 3 times in 44 days (Mahanagar Gas). Merging saves ₹19.7 lakh and 42 closure days"
+  ],
+  "clusters": [
+   {
+    "id": "C-006",
+    "segment_ids": [
+     "s00684",
+     "s00686",
+     "s01058",
+     "s01060",
+     "s01072",
+     "s01081",
+     "s01082",
+     "s01087",
+     "s01533",
+     "s02380",
+     "s02381",
+     "s02419",
+     "s02424",
+     "s02426",
+     "s03531",
+     "s03540",
+     "s03952"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2026-12-23",
+      "2027-01-09"
+     ],
+     [
+      "2027-01-09",
+      "2027-03-11"
+     ],
+     [
+      "2027-05-09",
+      "2027-05-17"
+     ]
+    ],
+    "savings_inr": 8556017,
+    "closure_days_saved": 15
+   },
+   {
+    "id": "C-016",
+    "segment_ids": [
+     "s01165",
+     "s01166",
+     "s01167",
+     "s01170",
+     "s01171",
+     "s02375",
+     "s02378",
+     "s03444",
+     "s06005",
+     "s06006"
+    ],
+    "agencies": [
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2027-02-03",
+      "2027-03-04"
+     ],
+     [
+      "2027-03-03",
+      "2027-03-23"
+     ],
+     [
+      "2027-03-18",
+      "2027-05-01"
+     ]
+    ],
+    "savings_inr": 1968494,
+    "closure_days_saved": 42
+   }
   ]
  },
  "88608b5485fffff": {
-  "score": 91,
+  "score": 18,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 2260822,
-   "closure_days_saved": 36,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 156,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 10,
+   "people_days": 85675,
+   "monsoon_open_m": 153,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 11.0,
+    "risk": 49.2
+   },
+   "risk_raw": 553.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
-  ]
+   "Adani Electricity dig on Adi Sankaracharya Marg is 0 m from a mapped trunk water pipeline",
+   "153 m of trench likely still open when the rain arrives on 31 May",
+   "10 shop-days of trench outside shopfronts"
+  ],
+  "clusters": []
  },
  "88608b54c5fffff": {
-  "score": 65,
+  "score": 9,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2333346,
-   "closure_days_saved": 11,
    "simulated": true,
-   "stub": true
+   "planned_digs": 1,
+   "trench_m": 222,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 332960,
+   "monsoon_open_m": 201,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 6.7,
+    "risk": 23.8
+   },
+   "risk_raw": 201.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "201 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b54d5fffff": {
-  "score": 86,
+  "score": 81,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 765396,
-   "closure_days_saved": 30,
    "simulated": true,
-   "stub": true
+   "planned_digs": 7,
+   "trench_m": 1743,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 7241544,
+   "closure_days_saved": 60,
+   "shop_days": 601,
+   "people_days": 4022906,
+   "monsoon_open_m": 894,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 78.6,
+    "disruption": 87.3,
+    "risk": 77.8
+   },
+   "risk_raw": 1294.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "Andheri-Kurla Road: dug 5 times in 112 days (BMC Hydraulic Engineer · Mahanagar Gas · MMRDA Metro utility diversion · Telecom fibre). Merging saves ₹2.07 cr and 197 closure days",
+   "Saki Vihar Road: dug 3 times in 72 days (BMC Hydraulic Engineer · Telecom fibre). Merging saves ₹83.8 lakh and 47 closure days",
+   "894 m of trench likely still open when the rain arrives on 31 May",
+   "MMRDA Metro utility diversion trench on Andheri-Kurla Road is open in May within 150 m of Marol Naka, Andheri-Kurla Road, a known waterlogging spot: spoil washes into the drains"
+  ],
+  "clusters": [
+   {
+    "id": "C-003",
+    "segment_ids": [
+     "s00897",
+     "s00997",
+     "s02298",
+     "s02299",
+     "s03173",
+     "s03953",
+     "s06175"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "mgl",
+     "mmrda",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-20",
+      "2027-05-20"
+     ],
+     [
+      "2027-03-01",
+      "2027-05-15"
+     ],
+     [
+      "2027-03-21",
+      "2027-06-20"
+     ],
+     [
+      "2027-04-20",
+      "2027-05-30"
+     ],
+     [
+      "2027-05-11",
+      "2027-05-20"
+     ]
+    ],
+    "savings_inr": 20727934,
+    "closure_days_saved": 197
+   },
+   {
+    "id": "C-007",
+    "segment_ids": [
+     "s00500",
+     "s00510",
+     "s03165",
+     "s03176",
+     "s03188",
+     "s04004",
+     "s04407",
+     "s04408",
+     "s04629",
+     "s04723",
+     "s04727",
+     "s06146"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-10",
+      "2027-02-27"
+     ],
+     [
+      "2027-02-23",
+      "2027-03-06"
+     ],
+     [
+      "2027-03-22",
+      "2027-06-05"
+     ]
+    ],
+    "savings_inr": 8378379,
+    "closure_days_saved": 47
+   }
   ]
  },
  "88608b5697fffff": {
-  "score": 47,
+  "score": 6,
   "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 1349096,
-   "closure_days_saved": 21,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 196,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 127558,
+   "closure_days_saved": 2,
+   "shop_days": 11,
+   "people_days": 183780,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 3.6,
+    "disruption": 13.7,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
+   "Lane off Mavla Maratha Road: dug 3 times in 44 days (Mahanagar Gas). Merging saves ₹19.7 lakh and 42 closure days",
+   "11 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-016",
+    "segment_ids": [
+     "s01165",
+     "s01166",
+     "s01167",
+     "s01170",
+     "s01171",
+     "s02375",
+     "s02378",
+     "s03444",
+     "s06005",
+     "s06006"
+    ],
+    "agencies": [
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2027-02-03",
+      "2027-03-04"
+     ],
+     [
+      "2027-03-03",
+      "2027-03-23"
+     ],
+     [
+      "2027-03-18",
+      "2027-05-01"
+     ]
+    ],
+    "savings_inr": 1968494,
+    "closure_days_saved": 42
+   }
   ]
  },
  "88608b56b7fffff": {
-  "score": 41,
+  "score": 16,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 4614544,
-   "closure_days_saved": 2,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 462,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 2110888,
+   "monsoon_open_m": 190,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 31.3,
+    "risk": 20.6
+   },
+   "risk_raw": 190.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "190 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b54c3fffff": {
-  "score": 45,
+  "score": 88,
   "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 972420,
-   "closure_days_saved": 49,
    "simulated": true,
-   "stub": true
+   "planned_digs": 9,
+   "trench_m": 2950,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 10470659,
+   "closure_days_saved": 5,
+   "shop_days": 344,
+   "people_days": 20470115,
+   "monsoon_open_m": 1225,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 4,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 82.1,
+    "disruption": 87.5,
+    "risk": 96.8
+   },
+   "risk_raw": 2825.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: 3 digs on the same road within 60 days"
+   "90 Feet Road: dug 2 times in 50 days (BMC Roads · Mahanagar Gas). Merging saves ₹5.87 cr and 20 closure days",
+   "Saki Vihar Road: dug 3 times in 72 days (BMC Hydraulic Engineer · Telecom fibre). Merging saves ₹83.8 lakh and 47 closure days",
+   "1225 m of trench likely still open when the rain arrives on 31 May",
+   "BMC Hydraulic Engineer dig on Saki Vihar Road is 0 m from a mapped trunk water pipeline"
+  ],
+  "clusters": [
+   {
+    "id": "C-002",
+    "segment_ids": [
+     "s00446",
+     "s00471",
+     "s02205",
+     "s02232",
+     "s02250",
+     "s02261",
+     "s02268",
+     "s02273",
+     "s02277",
+     "s02279",
+     "s03148",
+     "s03607",
+     "s03965",
+     "s04242",
+     "s04270",
+     "s04271",
+     "s04272",
+     "s04274",
+     "s04275",
+     "s04276",
+     "s04277",
+     "s04278",
+     "s04279",
+     "s04280",
+     "s04281",
+     "s04282",
+     "s04283",
+     "s04285",
+     "s04349",
+     "s05069",
+     "s05122",
+     "s05123",
+     "s05260",
+     "s05261",
+     "s05262",
+     "s05310",
+     "s05311",
+     "s05323",
+     "s05324",
+     "s05325"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2027-02-12",
+      "2027-04-14"
+     ],
+     [
+      "2027-04-02",
+      "2027-05-02"
+     ]
+    ],
+    "savings_inr": 58654621,
+    "closure_days_saved": 20
+   },
+   {
+    "id": "C-007",
+    "segment_ids": [
+     "s00500",
+     "s00510",
+     "s03165",
+     "s03176",
+     "s03188",
+     "s04004",
+     "s04407",
+     "s04408",
+     "s04629",
+     "s04723",
+     "s04727",
+     "s06146"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-10",
+      "2027-02-27"
+     ],
+     [
+      "2027-02-23",
+      "2027-03-06"
+     ],
+     [
+      "2027-03-22",
+      "2027-06-05"
+     ]
+    ],
+    "savings_inr": 8378379,
+    "closure_days_saved": 47
+   }
   ]
  },
  "88608b0b41fffff": {
-  "score": 89,
+  "score": 28,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 3466571,
-   "closure_days_saved": 3,
    "simulated": true,
-   "stub": true
+   "planned_digs": 5,
+   "trench_m": 1553,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 2441907,
+   "monsoon_open_m": 821,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 33.6,
+    "risk": 60.3
+   },
+   "risk_raw": 821.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "821 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b54ebfffff": {
-  "score": 84,
+  "score": 0,
   "metrics": {
-   "planned_digs": 6,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 3708108,
-   "closure_days_saved": 48,
    "simulated": true,
-   "stub": true
+   "planned_digs": 0,
+   "trench_m": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 0,
+   "monsoon_open_m": 0,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 0.0,
+    "risk": 0.0
+   },
+   "risk_raw": 0.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: road concreted then re-dug"
-  ]
+   "No digs planned here this season"
+  ],
+  "clusters": []
  },
  "88608b0b61fffff": {
-  "score": 39,
+  "score": 94,
   "metrics": {
-   "planned_digs": 4,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 2416163,
-   "closure_days_saved": 28,
    "simulated": true,
-   "stub": true
+   "planned_digs": 8,
+   "trench_m": 2759,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 80241481,
+   "closure_days_saved": 113,
+   "shop_days": 489,
+   "people_days": 6076390,
+   "monsoon_open_m": 961,
+   "redig_new_road_m": 949,
+   "strike_risk_digs": 2,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 100.0,
+    "disruption": 87.3,
+    "risk": 92.1
+   },
+   "risk_raw": 2710.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
+   "LBS Marg: dug 6 times in 113 days (Adani Electricity · BMC Hydraulic Engineer · Mahanagar Gas · Telecom fibre). Merging saves ₹12.12 cr and 170 closure days",
+   "A H Wadia Marg: dug 3 times in 138 days (BMC Roads · Telecom fibre). Merging saves ₹85.6 lakh and 15 closure days",
+   "LBS Marg was concreted Mar 2026; Mahanagar Gas digs it up 10 months later",
+   "LBS Marg was concreted Mar 2026; Adani Electricity digs it up 11 months later"
+  ],
+  "clusters": [
+   {
+    "id": "C-001",
+    "segment_ids": [
+     "s00683",
+     "s01069",
+     "s02107",
+     "s02395",
+     "s02439",
+     "s03141",
+     "s03832",
+     "s03841",
+     "s03849",
+     "s03946",
+     "s05194",
+     "s05355",
+     "s06205",
+     "s06207"
+    ],
+    "agencies": [
+     "aeml",
+     "bmc_hyd",
+     "mgl",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-12",
+      "2027-02-19"
+     ],
+     [
+      "2027-02-25",
+      "2027-04-10"
+     ],
+     [
+      "2027-03-20",
+      "2027-04-05"
+     ],
+     [
+      "2027-04-15",
+      "2027-06-20"
+     ],
+     [
+      "2027-04-23",
+      "2027-06-16"
+     ],
+     [
+      "2027-05-04",
+      "2027-06-01"
+     ]
+    ],
+    "savings_inr": 121221989,
+    "closure_days_saved": 170
+   },
+   {
+    "id": "C-006",
+    "segment_ids": [
+     "s00684",
+     "s00686",
+     "s01058",
+     "s01060",
+     "s01072",
+     "s01081",
+     "s01082",
+     "s01087",
+     "s01533",
+     "s02380",
+     "s02381",
+     "s02419",
+     "s02424",
+     "s02426",
+     "s03531",
+     "s03540",
+     "s03952"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2026-12-23",
+      "2027-01-09"
+     ],
+     [
+      "2027-01-09",
+      "2027-03-11"
+     ],
+     [
+      "2027-05-09",
+      "2027-05-17"
+     ]
+    ],
+    "savings_inr": 8556017,
+    "closure_days_saved": 15
+   },
+   {
+    "id": "C-012",
+    "segment_ids": [
+     "s03102",
+     "s03106",
+     "s04115",
+     "s06216",
+     "s06218",
+     "s06220"
+    ],
+    "agencies": [
+     "mgl",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-31",
+      "2027-03-02"
+     ],
+     [
+      "2027-02-20",
+      "2027-03-07"
+     ]
+    ],
+    "savings_inr": 3147040,
+    "closure_days_saved": 10
+   }
   ]
  },
  "88608b54c1fffff": {
-  "score": 20,
+  "score": 27,
   "metrics": {
-   "planned_digs": 0,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 1328572,
-   "closure_days_saved": 19,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 568,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 2390766,
+   "monsoon_open_m": 415,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 32.8,
+    "risk": 58.7
+   },
+   "risk_raw": 815.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
+   "Mahanagar Gas dig on JMM ROAD is 1 known line in the way: Adani power 1.2 m (2026)",
+   "415 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b5693fffff": {
-  "score": 75,
+  "score": 88,
   "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 0,
-   "mergeable_savings_inr": 1884925,
-   "closure_days_saved": 53,
    "simulated": true,
-   "stub": true
+   "planned_digs": 13,
+   "trench_m": 5708,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 15651429,
+   "closure_days_saved": 250,
+   "shop_days": 550,
+   "people_days": 8704185,
+   "monsoon_open_m": 1285,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 2,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 85.7,
+    "disruption": 91.5,
+    "risk": 87.3
+   },
+   "risk_raw": 2085.0
   },
   "reasons": [
-   "STUB: 3 digs on the same road within 60 days",
-   "STUB: dig scheduled into monsoon ban"
+   "Bhiva Bapu Magre Marg: dug 6 times in 112 days (Adani Electricity · BMC Roads · Mahanagar Gas · Telecom fibre). Merging saves ₹1.27 cr and 178 closure days",
+   "1285 m of trench likely still open when the rain arrives on 31 May",
+   "BMC Hydraulic Engineer dig on Vasantarao Naik Marg is 10 m from a mapped trunk water pipeline",
+   "Mahanagar Gas dig on Vasantarao Naik Marg is 23 m from a mapped trunk water pipeline"
+  ],
+  "clusters": [
+   {
+    "id": "C-004",
+    "segment_ids": [
+     "s01157",
+     "s01159",
+     "s02572",
+     "s02573",
+     "s02575",
+     "s02585",
+     "s02924",
+     "s02927",
+     "s04514",
+     "s04516",
+     "s04548",
+     "s04549",
+     "s04551",
+     "s04552",
+     "s04553",
+     "s04554",
+     "s04557",
+     "s04558",
+     "s04561",
+     "s04815",
+     "s05861",
+     "s05863",
+     "s05864",
+     "s05866",
+     "s06001",
+     "s06003",
+     "s06010",
+     "s06011",
+     "s06012",
+     "s06013",
+     "s06014",
+     "s06015",
+     "s06256",
+     "s06258",
+     "s06260",
+     "s06261",
+     "s06268",
+     "s06270"
+    ],
+    "agencies": [
+     "aeml",
+     "bmc_rd",
+     "mgl",
+     "telecom"
+    ],
+    "windows": [
+     [
+      "2027-01-23",
+      "2027-02-27"
+     ],
+     [
+      "2027-01-31",
+      "2027-02-19"
+     ],
+     [
+      "2027-02-17",
+      "2027-04-01"
+     ],
+     [
+      "2027-02-20",
+      "2027-04-03"
+     ],
+     [
+      "2027-03-01",
+      "2027-04-26"
+     ],
+     [
+      "2027-05-14",
+      "2027-09-04"
+     ]
+    ],
+    "savings_inr": 12738768,
+    "closure_days_saved": 178
+   },
+   {
+    "id": "C-016",
+    "segment_ids": [
+     "s01165",
+     "s01166",
+     "s01167",
+     "s01170",
+     "s01171",
+     "s02375",
+     "s02378",
+     "s03444",
+     "s06005",
+     "s06006"
+    ],
+    "agencies": [
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2027-02-03",
+      "2027-03-04"
+     ],
+     [
+      "2027-03-03",
+      "2027-03-23"
+     ],
+     [
+      "2027-03-18",
+      "2027-05-01"
+     ]
+    ],
+    "savings_inr": 1968494,
+    "closure_days_saved": 42
+   },
+   {
+    "id": "C-020",
+    "segment_ids": [
+     "s00066",
+     "s03145",
+     "s04188",
+     "s04204",
+     "s04647",
+     "s04648",
+     "s04649",
+     "s04651",
+     "s04653",
+     "s04655",
+     "s05082",
+     "s05083",
+     "s05084",
+     "s05086",
+     "s05091",
+     "s05515",
+     "s05877",
+     "s05878",
+     "s05879",
+     "s05880",
+     "s05882",
+     "s05883",
+     "s05884",
+     "s05885",
+     "s05886",
+     "s05887",
+     "s05888"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2026-10-27",
+      "2026-12-08"
+     ],
+     [
+      "2027-02-10",
+      "2027-03-24"
+     ]
+    ],
+    "savings_inr": 1136489,
+    "closure_days_saved": 35
+   }
   ]
  },
  "88608b56b3fffff": {
-  "score": 20,
+  "score": 39,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 4180676,
-   "closure_days_saved": 59,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 439,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 1461872,
+   "closure_days_saved": 40,
+   "shop_days": 405,
+   "people_days": 1747742,
+   "monsoon_open_m": 235,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 28.6,
+    "disruption": 66.4,
+    "risk": 27.0
+   },
+   "risk_raw": 235.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
+   "Father Peter Periera Road is dug during the SSC/HSC board exams with 3 schools within 200 m",
+   "Father Peter Periera Road: dug 2 times in 65 days (BMC Hydraulic Engineer · BMC Roads). Merging saves ₹14.6 lakh and 40 closure days",
+   "235 m of trench likely still open when the rain arrives on 31 May",
+   "405 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-018",
+    "segment_ids": [
+     "s01112",
+     "s01114"
+    ],
+    "agencies": [
+     "bmc_hyd",
+     "bmc_rd"
+    ],
+    "windows": [
+     [
+      "2027-01-26",
+      "2027-04-18"
+     ],
+     [
+      "2027-03-31",
+      "2027-05-23"
+     ]
+    ],
+    "savings_inr": 1461872,
+    "closure_days_saved": 40
+   }
   ]
  },
  "88608b0b4dfffff": {
-  "score": 70,
+  "score": 14,
   "metrics": {
-   "planned_digs": 5,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 3485385,
-   "closure_days_saved": 53,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 389,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 459762,
+   "monsoon_open_m": 308,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 10.4,
+    "risk": 36.5
+   },
+   "risk_raw": 308.0
   },
   "reasons": [
-   "STUB: dig scheduled into monsoon ban",
-   "STUB: road concreted then re-dug"
-  ]
+   "308 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
  },
  "88608b0b6dfffff": {
-  "score": 36,
-  "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 1,
-   "mergeable_savings_inr": 3217752,
-   "closure_days_saved": 12,
-   "simulated": true,
-   "stub": true
-  },
-  "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: 3 digs on the same road within 60 days"
-  ]
- },
- "88608b548dfffff": {
   "score": 13,
   "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2851080,
-   "closure_days_saved": 59,
    "simulated": true,
-   "stub": true
+   "planned_digs": 2,
+   "trench_m": 255,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 0,
+   "people_days": 950353,
+   "monsoon_open_m": 200,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 20.1,
+    "risk": 22.2
+   },
+   "risk_raw": 200.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
+   "Brahman Wadi Road is dug during the SSC/HSC board exams with 1 school within 200 m",
+   "200 m of trench likely still open when the rain arrives on 31 May"
+  ],
+  "clusters": []
+ },
+ "88608b548dfffff": {
+  "score": 41,
+  "metrics": {
+   "simulated": true,
+   "planned_digs": 4,
+   "trench_m": 1186,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 667831,
+   "closure_days_saved": 13,
+   "shop_days": 225,
+   "people_days": 3024202,
+   "monsoon_open_m": 364,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 0,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 17.9,
+    "disruption": 72.3,
+    "risk": 39.7
+   },
+   "risk_raw": 364.0
+  },
+  "reasons": [
+   "Lane off Raheja Vihar Road: dug 2 times in 87 days (BMC Roads · BMC Sewerage / storm drains). Merging saves ₹15.9 lakh and 33 closure days",
+   "364 m of trench likely still open when the rain arrives on 31 May",
+   "225 shop-days of trench outside shopfronts"
+  ],
+  "clusters": [
+   {
+    "id": "C-017",
+    "segment_ids": [
+     "s04402",
+     "s04403",
+     "s04405",
+     "s04406",
+     "s04409",
+     "s06079",
+     "s06081"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "bmc_swd"
+    ],
+    "windows": [
+     [
+      "2027-01-09",
+      "2027-02-26"
+     ],
+     [
+      "2027-04-05",
+      "2027-07-11"
+     ]
+    ],
+    "savings_inr": 1592729,
+    "closure_days_saved": 33
+   }
   ]
  },
  "88608b54ddfffff": {
-  "score": 5,
+  "score": 87,
   "metrics": {
-   "planned_digs": 2,
-   "overlapping_clusters": 2,
-   "mergeable_savings_inr": 4923590,
-   "closure_days_saved": 37,
    "simulated": true,
-   "stub": true
+   "planned_digs": 3,
+   "trench_m": 3674,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 46765329,
+   "closure_days_saved": 15,
+   "shop_days": 456,
+   "people_days": 6537836,
+   "monsoon_open_m": 839,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 1,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 96.4,
+    "disruption": 86.8,
+    "risk": 76.2
+   },
+   "risk_raw": 1239.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
+   "90 Feet Road: dug 2 times in 50 days (BMC Roads · Mahanagar Gas). Merging saves ₹5.87 cr and 20 closure days",
+   "839 m of trench likely still open when the rain arrives on 31 May",
+   "Mahanagar Gas dig on 90 Feet Road is 2 known lines in the way: Telecom telecom 0.6 m (2026), Adani power 1.2 m (2026)",
+   "90 Feet Road is dug during the SSC/HSC board exams with 3 schools within 200 m"
+  ],
+  "clusters": [
+   {
+    "id": "C-002",
+    "segment_ids": [
+     "s00446",
+     "s00471",
+     "s02205",
+     "s02232",
+     "s02250",
+     "s02261",
+     "s02268",
+     "s02273",
+     "s02277",
+     "s02279",
+     "s03148",
+     "s03607",
+     "s03965",
+     "s04242",
+     "s04270",
+     "s04271",
+     "s04272",
+     "s04274",
+     "s04275",
+     "s04276",
+     "s04277",
+     "s04278",
+     "s04279",
+     "s04280",
+     "s04281",
+     "s04282",
+     "s04283",
+     "s04285",
+     "s04349",
+     "s05069",
+     "s05122",
+     "s05123",
+     "s05260",
+     "s05261",
+     "s05262",
+     "s05310",
+     "s05311",
+     "s05323",
+     "s05324",
+     "s05325"
+    ],
+    "agencies": [
+     "bmc_rd",
+     "mgl"
+    ],
+    "windows": [
+     [
+      "2027-02-12",
+      "2027-04-14"
+     ],
+     [
+      "2027-04-02",
+      "2027-05-02"
+     ]
+    ],
+    "savings_inr": 58654621,
+    "closure_days_saved": 20
+   }
   ]
  },
  "88608b54cbfffff": {
-  "score": 24,
+  "score": 55,
   "metrics": {
-   "planned_digs": 3,
-   "overlapping_clusters": 3,
-   "mergeable_savings_inr": 2895109,
-   "closure_days_saved": 21,
    "simulated": true,
-   "stub": true
+   "planned_digs": 6,
+   "trench_m": 2542,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 0,
+   "closure_days_saved": 0,
+   "shop_days": 166,
+   "people_days": 13225753,
+   "monsoon_open_m": 1566,
+   "redig_new_road_m": 0,
+   "strike_risk_digs": 4,
+   "overdue_digs": 0,
+   "poor_air_days_30d": 0,
+   "components": {
+    "waste": 0.0,
+    "disruption": 83.0,
+    "risk": 100.0
+   },
+   "risk_raw": 3166.0
   },
   "reasons": [
-   "STUB: road concreted then re-dug",
-   "STUB: dig scheduled into monsoon ban"
-  ]
+   "1566 m of trench likely still open when the rain arrives on 31 May",
+   "BMC Hydraulic Engineer dig on Lane off Sant Shitolebaba Maharaj Marg is 4 m from a mapped trunk water pipeline",
+   "Mahanagar Gas dig on P R Kadam Marg is 34 m from a mapped trunk water pipeline",
+   "Mahanagar Gas dig on JMM ROAD is 1 known line in the way: Adani power 1.2 m (2026)"
+  ],
+  "clusters": []
  }
 }
