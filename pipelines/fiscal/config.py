@@ -71,6 +71,17 @@ SMALL_FOOTPRINT_INFORMAL_M2 = 40
 # for all three wards (Mumbai Property Exchange, citing BMC). Modelled tax in each ward is scaled to match.
 # FY 2025-26 figures exist for K/E (₹719.23 cr) and H/E (₹577.78 cr) but not L, so FY25 is used for consistency.
 # A ward set to None gets the average scale factor of the others ("inferred").
-WARD_TAX_COLLECTION_CR = {"K/E": 568.56, "H/E": 526.64, "L": 260.62}
+# ---------------------------------------------------------------- population (dasymetric)
+# Ward totals: MCGM civic demographics table (portal.mcgm.gov.in, qlCivicDemographics; year not stated).
+# Slum shares: MCGM Census 2011 FAQ (K/E 572,818 of 823,885; H/E 388,923 of 557,239). L has no figure found,
+# so it uses the mean of the other two (inferred).
+# Slum residents are spread over informal floor area, everyone else over formal residential floor area.
+# Kontur Population was tried first and rejected: it saturates at ~31,000 people per hex in dense Mumbai.
+WARD_POPULATION = {"K/E": 861_762, "H/E": 582_857, "L": 943_703}
+WARD_SLUM_SHARE = {"K/E": 572_818 / 823_885, "H/E": 388_923 / 557_239, "L": None}
+POPULATION_SOURCE = ("MCGM civic demographics (ward totals) + Census 2011 slum shares, spread by "
+                     "informal vs formal residential floor area")
+
+WARD_TAX_COLLECTION_CR ={"K/E": 568.56, "H/E": 526.64, "L": 260.62}
 WARD_TAX_SOURCE = "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
 TAX_SOURCE ="Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."
