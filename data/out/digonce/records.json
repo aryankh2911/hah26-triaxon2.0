@@ -558,448 +558,448 @@
    {
     "tender": "E-322",
     "road": "Matang Rushi Nagar road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "30 Ft Mandala Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Janta Nagar gully No 1",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Janata Nagar Gully no. 2",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Janata Nagar gully No 3",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Janata Nagar gully No 4",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Janata Nagar gully No 5",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Indira Nagar cross road (Janta nagar cross road)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Janata Nagar Main Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Ramdeo Maurya Marg (GMLR to Taxi Stand Road)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Kamal Raman Nagar Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Shivam vidyalay road (Lallubhai compound)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Mhada Colony road (Natwar Parekh Compound)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road No. 14, Chikhalwadi School",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Agarwadi village Road",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "Agarwadi Village Road",
+    "length_m": 1237
    },
    {
     "tender": "E-322",
     "road": "Rafi Nagar road (From Rafi nagar school Junction to Baba Nagar road)",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (close)",
+    "osm_name": "rafiq nagar",
+    "length_m": 205
    },
    {
     "tender": "E-322",
     "road": "Nitu Mandke Road Bajiprabhu Deshpande Marg (From Ahilyabai Holkar road to Shivaji 57",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Nagar road No 10) Shivaji Nagar Road No 10",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Shivaji Nagar Road No 8",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road No.12&13 Plot no.37,Eidgah Maidan",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Mirza Galib Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Lallubhai Compound to Sathe Nagar Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Mandala Village Road",
-    "status": "street network not fetched yet",
-    "osm_name": null,
+    "status": "ambiguous (several streets share this name)",
+    "osm_name": "Mandala Village road",
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Gavanpada Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Rane Chawl Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Indiranagar Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road between R1 & R2 Vishnu Nagar",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "V N Purav Marg to Govandi Police Station Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Deonar Colony Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Patilwadi Market Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Ganeshwadi Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Sathe Nagar Road Bajiprabhu Deshpande Marg to Ramdev Mourya Marg Road between plot 73",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "74 Ekta Nagar Road No 1",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Ekta Nagar Road No 2",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Ekta Nagar Road No 3",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Ekta Nagar Cross Road (between 1&3)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "PMGP Internal Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Janta Nagar Road no.6",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Janta Nagar Cross Road between 5 &6 Extension Of Baji Prabhu Deshpande Marg From Road No 10 to Road 82",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Indira Nagar Road No 2 Mandala",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "G block Deonar Colony",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "H block Deonar Colony",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "V.N.Purav Marg (SS)",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "V.N. Purav Marg",
+    "length_m": 6761
    },
    {
     "tender": "E-322",
     "road": "Premjyot Society Road (SS)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road Parreral to Govandi Bridge",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road from C.G.Road to Julianwadi, Sharadwadi",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road near Borbadevi",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road from Paylipada Entreance to Anand Nagar",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Vishnu Nagar road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "300 Tenaments Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Basera Soc. Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Maharashtra Nagar Road",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "Maharashtra Nagar Road",
+    "length_m": 1612
    },
    {
     "tender": "E-322",
     "road": "Savitribai Phule Marg",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "60' PMGP Road (SS)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "90' D P Road Shivajinagar (SS)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Deonar Village Road",
-    "status": "street network not fetched yet",
-    "osm_name": null,
+    "status": "ambiguous (several streets share this name)",
+    "osm_name": "Deonar Village Road",
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road from Shivaji nagar masjid to school",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Bharat Nagar Road (Mankhurd Station) Gautam Nagar Rd from Dr. Babasaheb ambedkar udyan to Shivshakti 102",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Shivaji Nagar Rd No 1",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Road Bet’n A & B Block Deonar Colony (From S.G.Patil to Nala)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Govandi Station Road a",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "MGR to Balaji",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "Internal Ganesh Kirti Mandal",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "E-322",
     "road": "C-Sector Karbala Maidan",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    }
@@ -1959,539 +1959,539 @@
    {
     "tender": "W-414",
     "road": "Jankalyan Charkop Road Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Bhoomi Park Road ( From Marina Enclave",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "Bhoomi Park Road",
+    "length_m": 2229
    },
    {
     "tender": "W-414",
     "road": "Marve Road from Mith Chowky to Malwani Composite cemetary",
-    "status": "street network not fetched yet",
-    "osm_name": null,
+    "status": "ambiguous (several streets share this name)",
+    "osm_name": "Malad Marve Road",
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Marve road side strips from Nazarine Appt",
-    "status": "street network not fetched yet",
-    "osm_name": null,
+    "status": "ambiguous (several streets share this name)",
+    "osm_name": "Malad Marve Road",
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "SV Road Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Himanshu Rai Road Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Mamletdarwadi Road no.1 Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Amarshi Rd Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Road from Bhindiwadi Naka to Shashikant Decorators, Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Mutumar nagar Road Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Jitendra Road, Malad (East)",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "Jitendra Rd",
+    "length_m": 640
    },
    {
     "tender": "W-414",
     "road": "Navjivan School Extension",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Pushpa Park Road Number 3 ,Malad( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Road from radha Kunj Building to Haji bapu Road,Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Khandwala Lane, Malad (East)",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "Khandwala Road",
+    "length_m": 487
    },
    {
     "tender": "W-414",
     "road": "Manchu bhai Road, Malad (East)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Raheja complex WEH to Rizvi Oak Bldg",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Parekh Nagar Road, Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Sai Mandir to Ambedakar Chowk",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Triveni Nagar Road, Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Shivaji Nagar road No. 1, Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Shivaji Nagar road no. 2 , Malad (East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Narmada Hall Road Malad (East)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Pimpri Pada road from Bhanushali Complex",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (close)",
+    "osm_name": "Pimpripada road",
+    "length_m": 691
    },
    {
     "tender": "W-414",
     "road": "Kurar Village road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Road opp. Jijamata School",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Road near Chitrawani Blg., Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Basuwala colony Road off G.G. Mahalkari road , Malad (E)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Santaji Dhanaji Road, Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Tanaji nagar road, Malad ( East )",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "Tanaji Nagar Road",
+    "length_m": 333
    },
    {
     "tender": "W-414",
     "road": "Khatu Shyam Mandir Road,Malad [E]",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "Khatu Shyam Mandir Marg",
+    "length_m": 818
    },
    {
     "tender": "W-414",
     "road": "Pal nagar road, Malad (E)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Saraf Nagar Road, Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Parekhnagar road T D Vora, Malad (East)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Bachchani Nagar Road, Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Seth Laxman Nagpurkar road, Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Vadaripada, near Rani sati school , Malad",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "(East) Aashirwad Hotel Road, Malad (East)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "BMC Colony Road, Dindoshi, Malad ( East )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Santoshi Mata road , Malad (E)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Meredia Compound & Sita Chawl road, Malad (East)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Raghavji Tank road & Humera park to Triveni nagar road , Malad ( East)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Dattamandir Road (Bottel neck Patche)",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (close)",
+    "osm_name": "Datta Mandir Road",
+    "length_m": 2210
    },
    {
     "tender": "W-414",
     "road": "Appapada Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Saibaba Park Road Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "D' monte Lane Malad (W)",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (exact)",
+    "osm_name": "D Monte Lane",
+    "length_m": 1101
    },
    {
     "tender": "W-414",
     "road": "Ambujwadi Road Malad W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Kalavidyalay Road Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "18.30M DP road from Lagoon Road to Abdul Hamid Road Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Abdul Hamid Road to Gaykwad Nalla. Mhada Colony Gate no 8",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Malvani Gaon Patharewadi to Pachkalshi Cemetary Road, Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Shweta Sheltar to Sidhivinayak & Roase Building Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Shankarrao Chavan Marg",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Road From Dheeraj Ganga Society to Rejoice School and Datta mandir road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-01 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-03 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-04 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-05 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-07 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-08 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-09 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-10 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-11 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-16 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-17 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-19 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-20 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "RSC-21 Road, MHADA Malvani",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Madh market Road , Malad (West)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Pannalal Ghosh Road Somwar Bazar marg , Malad (west)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Bhadran Nagar Internal Road Malad (West)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "BMC Colony Road, Malvani, Malad ( W )",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Nadiadwalla Colony No. 2 Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Patel wadi Road , Malad (West)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Bhaskar Bhpoi Marg",
-    "status": "street network not fetched yet",
-    "osm_name": null,
-    "length_m": null
+    "status": "located (close)",
+    "osm_name": "Bhaskar Bhopi Marg",
+    "length_m": 1389
    },
    {
     "tender": "W-414",
     "road": "Adarsh Dugdhalay Road Malad (W)",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    },
    {
     "tender": "W-414",
     "road": "Dharivali Road",
-    "status": "street network not fetched yet",
+    "status": "not located",
     "osm_name": null,
     "length_m": null
    }
