@@ -1,7 +1,7 @@
 {
  "88608b0b39fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 94251627,
+  "per_resident_inr": 1236,
   "items": [
    {
     "key": "fiscal",
@@ -20,20 +20,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹14,848/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 33973368,
+    "basis": "~2,288 night-shift workers × ₹14,848/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 14848,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b43fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 7254464,
+  "per_resident_inr": 258,
   "items": [
    {
     "key": "fiscal",
@@ -52,20 +52,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹3,878/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 3268732,
+    "basis": "~843 night-shift workers × ₹3,878/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 3878,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b57fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 75208230,
+  "per_resident_inr": 23998,
   "items": [
    {
     "key": "fiscal",
@@ -84,20 +84,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹16,767/yr per night-shift worker (needs real population for a total); 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 1576098,
+    "basis": "~94 night-shift workers × ₹16,767/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 16767,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b6bfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 2033393,
+  "per_resident_inr": 183,
   "items": [
    {
     "key": "fiscal",
@@ -116,20 +116,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹3,411/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 1139274,
+    "basis": "~334 night-shift workers × ₹3,411/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 3411,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b03fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 98128437,
+  "per_resident_inr": 1781,
   "items": [
    {
     "key": "fiscal",
@@ -148,20 +148,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹15,852/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 26187504,
+    "basis": "~1,652 night-shift workers × ₹15,852/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 15852,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b0dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 8939307,
+  "per_resident_inr": 711,
   "items": [
    {
     "key": "fiscal",
@@ -180,20 +180,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹11,894/yr per night-shift worker (needs real population for a total); 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 4483850,
+    "basis": "~377 night-shift workers × ₹11,894/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 11894,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b2bfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 33320463,
+  "per_resident_inr": 711,
   "items": [
    {
     "key": "fiscal",
@@ -212,20 +212,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹20,430/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 28724580,
+    "basis": "~1,406 night-shift workers × ₹20,430/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 20430,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b35fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 22199366,
+  "per_resident_inr": 441,
   "items": [
    {
     "key": "fiscal",
@@ -244,20 +244,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹13,161/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 19873110,
+    "basis": "~1,510 night-shift workers × ₹13,161/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 13161,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b07fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 14021098,
+  "per_resident_inr": 1126,
   "items": [
    {
     "key": "fiscal",
@@ -276,20 +276,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹21,012/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 7837476,
+    "basis": "~373 night-shift workers × ₹21,012/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 21012,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b09fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 5677463,
+  "per_resident_inr": 725,
   "items": [
    {
     "key": "fiscal",
@@ -308,20 +308,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹12,747/yr per night-shift worker (needs real population for a total); 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 2995545,
+    "basis": "~235 night-shift workers × ₹12,747/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 12747,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b1dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 20837382,
+  "per_resident_inr": 556,
   "items": [
    {
     "key": "fiscal",
@@ -340,20 +340,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹15,666/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 17624250,
+    "basis": "~1,125 night-shift workers × ₹15,666/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 15666,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b63fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 15368856,
+  "per_resident_inr": 355,
   "items": [
    {
     "key": "fiscal",
@@ -372,20 +372,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹9,710/yr per night-shift worker (needs real population for a total); 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 12593222,
+    "basis": "~1,297 night-shift workers × ₹9,710/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 9710,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b05fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 19827067,
+  "per_resident_inr": 889,
   "items": [
    {
     "key": "fiscal",
@@ -404,20 +404,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹18,850/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 12610984,
+    "basis": "~669 night-shift workers × ₹18,850/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 18850,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b23fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 24964351,
+  "per_resident_inr": 610,
   "items": [
    {
     "key": "fiscal",
@@ -436,20 +436,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹20,289/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 24914892,
+    "basis": "~1,228 night-shift workers × ₹20,289/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 20289,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b55fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 8165906,
+  "per_resident_inr": 1034,
   "items": [
    {
     "key": "fiscal",
@@ -468,20 +468,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹15,405/yr per night-shift worker (needs real population for a total); 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 3650985,
+    "basis": "~237 night-shift workers × ₹15,405/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 15405,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b01fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 24218057,
+  "per_resident_inr": 727,
   "items": [
    {
     "key": "fiscal",
@@ -500,20 +500,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹20,562/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 20562000,
+    "basis": "~1,000 night-shift workers × ₹20,562/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 20562,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b0bfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 7974199,
+  "per_resident_inr": 548,
   "items": [
    {
     "key": "fiscal",
@@ -532,20 +532,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹15,114/yr per night-shift worker (needs real population for a total); 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 6589704,
+    "basis": "~436 night-shift workers × ₹15,114/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 15114,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b29fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 16983526,
+  "per_resident_inr": 676,
   "items": [
    {
     "key": "fiscal",
@@ -564,20 +564,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹18,165/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 13678245,
+    "basis": "~753 night-shift workers × ₹18,165/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 18165,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b3dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 245890874,
+  "per_resident_inr": 5971,
   "items": [
    {
     "key": "fiscal",
@@ -596,20 +596,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹13,680/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 16894800,
+    "basis": "~1,235 night-shift workers × ₹13,680/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 13680,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b47fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 9573301,
+  "per_resident_inr": 732,
   "items": [
    {
     "key": "fiscal",
@@ -628,20 +628,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹17,416/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 6827268,
+    "basis": "~392 night-shift workers × ₹17,416/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 17416,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b094dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 12241745,
+  "per_resident_inr": 706,
   "items": [
    {
     "key": "fiscal",
@@ -660,20 +660,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹19,053/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 9907560,
+    "basis": "~520 night-shift workers × ₹19,053/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 19053,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b21fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 6683448,
+  "per_resident_inr": 1712,
   "items": [
    {
     "key": "fiscal",
@@ -692,20 +692,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹18,448/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 2158474,
+    "basis": "~117 night-shift workers × ₹18,448/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 18448,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5491fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 8049879,
+  "per_resident_inr": 391,
   "items": [
    {
     "key": "fiscal",
@@ -724,20 +724,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹12,604/yr per night-shift worker (needs real population for a total); 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 7789581,
+    "basis": "~618 night-shift workers × ₹12,604/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 12604,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54abfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 82464373,
+  "per_resident_inr": 17343,
   "items": [
    {
     "key": "fiscal",
@@ -756,20 +756,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹48,236/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 6897676,
+    "basis": "~143 night-shift workers × ₹48,236/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 48236,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b548bfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 46706362,
+  "per_resident_inr": 1292,
   "items": [
    {
     "key": "fiscal",
@@ -788,20 +788,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹39,267/yr per night-shift worker (needs real population for a total); 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 42604695,
+    "basis": "~1,085 night-shift workers × ₹39,267/yr each; 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 39267,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54b9fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 34201447,
+  "per_resident_inr": 1377,
   "items": [
    {
     "key": "fiscal",
@@ -820,20 +820,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹44,064/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 32827680,
+    "basis": "~745 night-shift workers × ₹44,064/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 44064,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54d3fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 8247150,
+  "per_resident_inr": 2025,
   "items": [
    {
     "key": "fiscal",
@@ -852,20 +852,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹40,326/yr per night-shift worker (needs real population for a total); 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 4919772,
+    "basis": "~122 night-shift workers × ₹40,326/yr each; 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 40326,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5499fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 41965644,
+  "per_resident_inr": 1200,
   "items": [
    {
     "key": "fiscal",
@@ -884,20 +884,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹39,190/yr per night-shift worker (needs real population for a total); 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 41110834,
+    "basis": "~1,049 night-shift workers × ₹39,190/yr each; 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 39190,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54b3fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 127996970,
+  "per_resident_inr": 2004,
   "items": [
    {
     "key": "fiscal",
@@ -916,20 +916,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹58,341/yr per night-shift worker (needs real population for a total); 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 111781356,
+    "basis": "~1,916 night-shift workers × ₹58,341/yr each; 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 58341,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0969fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 32424768,
+  "per_resident_inr": 1602,
   "items": [
    {
     "key": "fiscal",
@@ -948,20 +948,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹14,668/yr per night-shift worker (needs real population for a total); 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 8903779,
+    "basis": "~607 night-shift workers × ₹14,668/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 14668,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5493fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 100494036,
+  "per_resident_inr": 3316,
   "items": [
    {
     "key": "fiscal",
@@ -980,20 +980,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹13,714/yr per night-shift worker (needs real population for a total); 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 12466480,
+    "basis": "~909 night-shift workers × ₹13,714/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 13714,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0949fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 48437280,
+  "per_resident_inr": 2572,
   "items": [
    {
     "key": "fiscal",
@@ -1012,20 +1012,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹19,894/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 11240392,
+    "basis": "~565 night-shift workers × ₹19,894/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 19894,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54dbfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 18793713,
+  "per_resident_inr": 4421,
   "items": [
    {
     "key": "fiscal",
@@ -1044,20 +1044,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹32,829/yr per night-shift worker (needs real population for a total); 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 4202112,
+    "basis": "~128 night-shift workers × ₹32,829/yr each; 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 32829,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5487fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 17309752,
+  "per_resident_inr": 1739,
   "items": [
    {
     "key": "fiscal",
@@ -1076,20 +1076,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹44,854/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 13411495,
+    "basis": "~299 night-shift workers × ₹44,854/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 44854,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54bbfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 36472780,
+  "per_resident_inr": 1511,
   "items": [
    {
     "key": "fiscal",
@@ -1108,20 +1108,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹46,611/yr per night-shift worker (needs real population for a total); 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 33746364,
+    "basis": "~724 night-shift workers × ₹46,611/yr each; 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 46611,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5481fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 28690931,
+  "per_resident_inr": 1275,
   "items": [
    {
     "key": "fiscal",
@@ -1140,20 +1140,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹38,276/yr per night-shift worker (needs real population for a total); 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 25835962,
+    "basis": "~675 night-shift workers × ₹38,276/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 38276,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b549bfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 136375810,
+  "per_resident_inr": 5438,
   "items": [
    {
     "key": "fiscal",
@@ -1172,20 +1172,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹38,643/yr per night-shift worker (needs real population for a total); 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 29059536,
+    "basis": "~752 night-shift workers × ₹38,643/yr each; 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 38643,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54b5fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 48957542,
+  "per_resident_inr": 4945,
   "items": [
    {
     "key": "fiscal",
@@ -1204,20 +1204,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹48,390/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 14371830,
+    "basis": "~297 night-shift workers × ₹48,390/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 48390,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b25fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 6535050,
+  "per_resident_inr": 1323,
   "items": [
    {
     "key": "fiscal",
@@ -1236,20 +1236,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹38,882/yr per night-shift worker (needs real population for a total); 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 5754462,
+    "basis": "~148 night-shift workers × ₹38,882/yr each; 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 38882,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5495fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 31693671,
+  "per_resident_inr": 1406,
   "items": [
    {
     "key": "fiscal",
@@ -1268,20 +1268,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹39,668/yr per night-shift worker (needs real population for a total); 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 26815230,
+    "basis": "~676 night-shift workers × ₹39,668/yr each; 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 39668,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0965fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 25913156,
+  "per_resident_inr": 708,
   "items": [
    {
     "key": "fiscal",
@@ -1300,20 +1300,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹20,894/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 22961956,
+    "basis": "~1,099 night-shift workers × ₹20,894/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 20894,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0945fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 11273958,
+  "per_resident_inr": 556,
   "items": [
    {
     "key": "fiscal",
@@ -1332,20 +1332,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹16,878/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 10261824,
+    "basis": "~608 night-shift workers × ₹16,878/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 16878,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54bdfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 102774746,
+  "per_resident_inr": 6276,
   "items": [
    {
     "key": "fiscal",
@@ -1364,20 +1364,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹47,090/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 23120944,
+    "basis": "~491 night-shift workers × ₹47,090/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 47090,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54d7fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 82187242,
+  "per_resident_inr": 3843,
   "items": [
    {
     "key": "fiscal",
@@ -1396,20 +1396,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹36,184/yr per night-shift worker (needs real population for a total); 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 23230449,
+    "basis": "~642 night-shift workers × ₹36,184/yr each; 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 36184,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b2dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 5346642,
+  "per_resident_inr": 2128,
   "items": [
    {
     "key": "fiscal",
@@ -1428,20 +1428,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹37,480/yr per night-shift worker (needs real population for a total); 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 2811038,
+    "basis": "~75 night-shift workers × ₹37,480/yr each; 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 37480,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5483fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 55702539,
+  "per_resident_inr": 1378,
   "items": [
    {
     "key": "fiscal",
@@ -1460,20 +1460,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹42,094/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 51060628,
+    "basis": "~1,213 night-shift workers × ₹42,094/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 42094,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b549dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 12228647,
+  "per_resident_inr": 429,
   "items": [
    {
     "key": "fiscal",
@@ -1492,20 +1492,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹13,296/yr per night-shift worker (needs real population for a total); 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 11368080,
+    "basis": "~855 night-shift workers × ₹13,296/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 13296,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54b7fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 151949080,
+  "per_resident_inr": 2227,
   "items": [
    {
     "key": "fiscal",
@@ -1524,20 +1524,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹63,340/yr per night-shift worker (needs real population for a total); 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 129658004,
+    "basis": "~2,047 night-shift workers × ₹63,340/yr each; 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 63340,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54d1fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 53470929,
+  "per_resident_inr": 1499,
   "items": [
    {
     "key": "fiscal",
@@ -1556,20 +1556,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹28,203/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 30177210,
+    "basis": "~1,070 night-shift workers × ₹28,203/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 28203,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b4659fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 151557282,
+  "per_resident_inr": 2182,
   "items": [
    {
     "key": "fiscal",
@@ -1588,20 +1588,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹21,346/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 44486106,
+    "basis": "~2,084 night-shift workers × ₹21,346/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 21346,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b096dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 28600814,
+  "per_resident_inr": 657,
   "items": [
    {
     "key": "fiscal",
@@ -1620,20 +1620,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹18,543/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 24217158,
+    "basis": "~1,306 night-shift workers × ₹18,543/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 18543,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b27fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 9604803,
+  "per_resident_inr": 692,
   "items": [
    {
     "key": "fiscal",
@@ -1652,20 +1652,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹16,930/yr per night-shift worker (needs real population for a total); 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 7043088,
+    "basis": "~416 night-shift workers × ₹16,930/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 16930,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5497fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 8197668,
+  "per_resident_inr": 560,
   "items": [
    {
     "key": "fiscal",
@@ -1684,20 +1684,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹14,703/yr per night-shift worker (needs real population for a total); 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 6454617,
+    "basis": "~439 night-shift workers × ₹14,703/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 14703,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54b1fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 102351790,
+  "per_resident_inr": 2173,
   "items": [
    {
     "key": "fiscal",
@@ -1716,20 +1716,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹58,106/yr per night-shift worker (needs real population for a total); 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 82103072,
+    "basis": "~1,413 night-shift workers × ₹58,106/yr each; 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 58106,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5489fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 33551458,
+  "per_resident_inr": 1243,
   "items": [
    {
     "key": "fiscal",
@@ -1748,20 +1748,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹36,756/yr per night-shift worker (needs real population for a total); 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 29772360,
+    "basis": "~810 night-shift workers × ₹36,756/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 36756,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54d9fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 117071770,
+  "per_resident_inr": 2765,
   "items": [
    {
     "key": "fiscal",
@@ -1780,20 +1780,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹33,666/yr per night-shift worker (needs real population for a total); 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 42755820,
+    "basis": "~1,270 night-shift workers × ₹33,666/yr each; 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 33666,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b67fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 23191515,
+  "per_resident_inr": 1093,
   "items": [
    {
     "key": "fiscal",
@@ -1812,20 +1812,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹32,924/yr per night-shift worker (needs real population for a total); 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 20972270,
+    "basis": "~637 night-shift workers × ₹32,924/yr each; 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 32924,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b56bbfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 2276878,
+  "per_resident_inr": 229,
   "items": [
    {
     "key": "fiscal",
@@ -1844,20 +1844,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹3,435/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 1027065,
+    "basis": "~299 night-shift workers × ₹3,435/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 3435,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54c7fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 53741006,
+  "per_resident_inr": 1373,
   "items": [
    {
     "key": "fiscal",
@@ -1876,20 +1876,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹43,578/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 51160572,
+    "basis": "~1,174 night-shift workers × ₹43,578/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 43578,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b45fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 74164689,
+  "per_resident_inr": 1492,
   "items": [
    {
     "key": "fiscal",
@@ -1908,20 +1908,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹4,757/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 7096698,
+    "basis": "~1,492 night-shift workers × ₹4,757/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 4757,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b65fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 100436332,
+  "per_resident_inr": 4860,
   "items": [
    {
     "key": "fiscal",
@@ -1940,20 +1940,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹34,054/yr per night-shift worker (needs real population for a total); 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 21113790,
+    "basis": "~620 night-shift workers × ₹34,054/yr each; 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 34054,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b69fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 20947803,
+  "per_resident_inr": 490,
   "items": [
    {
     "key": "fiscal",
@@ -1972,20 +1972,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹3,822/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 4903626,
+    "basis": "~1,283 night-shift workers × ₹3,822/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 3822,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5485fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 30242314,
+  "per_resident_inr": 1472,
   "items": [
    {
     "key": "fiscal",
@@ -2004,20 +2004,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹45,424/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 27981492,
+    "basis": "~616 night-shift workers × ₹45,424/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 45424,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54c5fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 33351313,
+  "per_resident_inr": 3011,
   "items": [
    {
     "key": "fiscal",
@@ -2036,20 +2036,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹55,287/yr per night-shift worker (needs real population for a total); 14 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 18355284,
+    "basis": "~332 night-shift workers × ₹55,287/yr each; 14 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 55287,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54d5fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 20977911,
+  "per_resident_inr": 951,
   "items": [
    {
     "key": "fiscal",
@@ -2068,20 +2068,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹30,532/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 20212515,
+    "basis": "~662 night-shift workers × ₹30,532/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 30532,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5697fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 158717223,
+  "per_resident_inr": 13841,
   "items": [
    {
     "key": "fiscal",
@@ -2100,20 +2100,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹3,086/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 1061412,
+    "basis": "~344 night-shift workers × ₹3,086/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 3086,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b56b7fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 56629528,
+  "per_resident_inr": 1039,
   "items": [
    {
     "key": "fiscal",
@@ -2132,20 +2132,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹31,794/yr per night-shift worker (needs real population for a total); 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 52014984,
+    "basis": "~1,636 night-shift workers × ₹31,794/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 31794,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54c3fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 276755664,
+  "per_resident_inr": 2480,
   "items": [
    {
     "key": "fiscal",
@@ -2164,20 +2164,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹34,382/yr per night-shift worker (needs real population for a total); 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 115074880,
+    "basis": "~3,347 night-shift workers × ₹34,382/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 34382,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b41fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 96999658,
+  "per_resident_inr": 3888,
   "items": [
    {
     "key": "fiscal",
@@ -2196,20 +2196,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹5,342/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 3995442,
+    "basis": "~748 night-shift workers × ₹5,342/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 5342,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54ebfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 45935930,
+  "per_resident_inr": 4684,
   "items": [
    {
     "key": "fiscal",
@@ -2228,20 +2228,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹38,596/yr per night-shift worker (needs real population for a total); 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 11347371,
+    "basis": "~294 night-shift workers × ₹38,596/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 38596,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b61fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 187260091,
+  "per_resident_inr": 2464,
   "items": [
    {
     "key": "fiscal",
@@ -2260,20 +2260,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹3,334/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 7602660,
+    "basis": "~2,280 night-shift workers × ₹3,334/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 3334,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54c1fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 147154682,
+  "per_resident_inr": 2492,
   "items": [
    {
     "key": "fiscal",
@@ -2292,20 +2292,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹42,710/yr per night-shift worker (needs real population for a total); 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 75681234,
+    "basis": "~1,772 night-shift workers × ₹42,710/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 42710,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b5693fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 183482891,
+  "per_resident_inr": 9134,
   "items": [
    {
     "key": "fiscal",
@@ -2324,20 +2324,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹2,703/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 1629909,
+    "basis": "~603 night-shift workers × ₹2,703/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 2703,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b56b3fffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 51254250,
+  "per_resident_inr": 2251,
   "items": [
    {
     "key": "fiscal",
@@ -2356,20 +2356,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹27,490/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 18776012,
+    "basis": "~683 night-shift workers × ₹27,490/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 27490,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b4dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 140883551,
+  "per_resident_inr": 10526,
   "items": [
    {
     "key": "fiscal",
@@ -2388,20 +2388,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹4,738/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 1904877,
+    "basis": "~402 night-shift workers × ₹4,738/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 4738,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b0b6dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 78773495,
+  "per_resident_inr": 1941,
   "items": [
    {
     "key": "fiscal",
@@ -2420,20 +2420,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹2,913/yr per night-shift worker (needs real population for a total); 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 3548034,
+    "basis": "~1,218 night-shift workers × ₹2,913/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 2913,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b548dfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 35109553,
+  "per_resident_inr": 1253,
   "items": [
    {
     "key": "fiscal",
@@ -2452,20 +2452,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹37,864/yr per night-shift worker (needs real population for a total); 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 31844044,
+    "basis": "~841 night-shift workers × ₹37,864/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 37864,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54ddfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 117183097,
+  "per_resident_inr": 1779,
   "items": [
    {
     "key": "fiscal",
@@ -2484,20 +2484,20 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹28,983/yr per night-shift worker (needs real population for a total); 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 57270408,
+    "basis": "~1,976 night-shift workers × ₹28,983/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 28983,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
  },
  "88608b54cbfffff": {
-  "total_inr_per_year": null,
-  "per_resident_inr": null,
+  "total_inr_per_year": 259047038,
+  "per_resident_inr": 2613,
   "items": [
    {
     "key": "fiscal",
@@ -2516,13 +2516,13 @@
    {
     "key": "transit",
     "label": "⏱️ Night commute",
-    "inr_per_year": null,
-    "basis": "₹33,436/yr per night-shift worker (needs real population for a total); 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
+    "inr_per_year": 99440151,
+    "basis": "~2,974 night-shift workers × ₹33,436/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹60/h; 300 nights/yr",
     "simulated": false
    }
   ],
   "per_night_worker_inr_per_year": 33436,
-  "complete": false,
+  "complete": true,
   "simulated_items": [
    "dig"
   ]
