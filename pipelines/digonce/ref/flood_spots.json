@@ -1,10 +1,13 @@
 {
-  "_about": "Chronic waterlogging spots in wards K/E, H/E and L named in news reports about BMC's monsoon work. Points are approximate: snapped to the named road or taken from an OSM place in data/raw/digonce. Not an official BMC list (BMC counts 386-498 spots city-wide; its ward-wise list was not found online). Used only to flag digs that leave spoil near a drain that already floods.",
+  "_about": "Chronic waterlogging spots in the nine wards named in news reports about BMC's monsoon work. Points are approximate: snapped to the named road or taken from an OSM place in data/raw/digonce. Not an official BMC list (BMC counts 386-498 spots city-wide; its ward-wise list was not found online). Used only to flag digs that leave spoil near a drain that already floods.",
   "spots": [
     {
       "name": "Saki Naka junction",
       "ward": "L",
-      "lnglat": [72.88755, 19.10516],
+      "lnglat": [
+        72.88755,
+        19.10516
+      ],
       "precision": "OSM bus stop 'Saki Naka'; within ~100 m",
       "note": "Pre-monsoon showers in May 2025 flooded Saki Naka; locals blamed blocked drains. Saki Naka Metro station listed as awaiting a permanent fix.",
       "source": "https://www.freepressjournal.in/amp/mumbai/mumbai-bmcs-monsoon-remedial-measures-fail-to-hold-water"
@@ -12,7 +15,10 @@
     {
       "name": "Marol Naka, Andheri-Kurla Road",
       "ward": "K/E",
-      "lnglat": [72.87962, 19.10819],
+      "lnglat": [
+        72.87962,
+        19.10819
+      ],
       "precision": "snapped to Andheri-Kurla Road near Marol Naka metro; within ~200 m",
       "note": "Andheri-Kurla Road usually floods near Marol Naka and J B Nagar; BMC raised the road by about a foot.",
       "source": "https://dnaindia.com/mumbai/report-dna-rain-check-when-it-rains-it-s-a-flood-of-woes-2612305"
@@ -20,7 +26,10 @@
     {
       "name": "J B Nagar, Andheri-Kurla Road",
       "ward": "K/E",
-      "lnglat": [72.86572, 19.11246],
+      "lnglat": [
+        72.86572,
+        19.11246
+      ],
       "precision": "snapped to Andheri-Kurla Road from an OSM place named 'JB NAGAR'; within ~300 m",
       "note": "Same report as Marol Naka.",
       "source": "https://dnaindia.com/mumbai/report-dna-rain-check-when-it-rains-it-s-a-flood-of-woes-2612305"
@@ -28,7 +37,10 @@
     {
       "name": "LBS Road, Kurla (West)",
       "ward": "L",
-      "lnglat": [72.87459, 19.06505],
+      "lnglat": [
+        72.87459,
+        19.06505
+      ],
       "precision": "point on LBS Marg nearest Kurla station; the low-lying stretch could be anywhere within ~500 m",
       "note": "Listed among low-lying spots for BMC's proposed dewatering pumps.",
       "source": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-preparedness-bmc-proposes-110-crore-dewatering-pump-plan-to-tackle-flooding-at-key-waterlogging-hotspots"
@@ -36,10 +48,79 @@
     {
       "name": "Bail Bazar, Kurla",
       "ward": "L",
-      "lnglat": [72.88106, 19.08529],
+      "lnglat": [
+        72.88106,
+        19.08529
+      ],
       "precision": "OSM 'Bail Bazar Police Station'; within ~200 m",
       "note": "Listed by BMC among Kurla spots it says it has already addressed; kept because spoil in drains undoes that work.",
       "source": "https://www.freepressjournal.in/mumbai/mumbai-bmc-identifies-new-flooding-spots-promises-relief-by-2025"
+    },
+    {
+      "name": "Maharashtra Nagar subway, Mankhurd",
+      "ward": "M/E",
+      "lnglat": [
+        72.93871,
+        19.04839
+      ],
+      "precision": "OSM neighbourhood 'Maharashtra Nagar' via Nominatim; the subway is nearby, within ~500 m",
+      "note": "Chronic flooding at the Maharashtra Nagar subway; BMC plans a ₹14 crore mini pumping station.",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-preparedness-bmc-plans-14-crore-mini-pumping-station-to-tackle-chronic-flooding-at-maharashtra-nagar-subway-in-mankhurd"
+    },
+    {
+      "name": "Baiganwadi, Govandi",
+      "ward": "M/E",
+      "lnglat": [
+        72.92915,
+        19.06271
+      ],
+      "precision": "OSM place of worship in Baiganwadi via Nominatim; within ~400 m",
+      "note": "Residents flagged delayed desilting and flood risk in Baiganwadi.",
+      "source": "https://www.freepressjournal.in/mumbai/govandi-residents-flag-delayed-desilting-ahead-of-monsoon-warn-of-flood-health-risks"
+    },
+    {
+      "name": "Rafiq Nagar, Govandi",
+      "ward": "M/E",
+      "lnglat": [
+        72.92164,
+        19.06991
+      ],
+      "precision": "OSM street 'rafiq nagar' via Nominatim; within ~300 m",
+      "note": "Same report as Baiganwadi.",
+      "source": "https://www.freepressjournal.in/mumbai/govandi-residents-flag-delayed-desilting-ahead-of-monsoon-warn-of-flood-health-risks"
+    },
+    {
+      "name": "LBS Marg, Bhandup West",
+      "ward": "S",
+      "lnglat": [
+        72.938,
+        19.14903
+      ],
+      "precision": "a point on LBS Marg in Bhandup West (Nominatim); the report doesn't pin the spot more exactly, within ~1 km",
+      "note": "Heavy rain opened a large cave-in on LBS Marg in Bhandup (Jul 2026).",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-mayhem-massive-road-cave-in-opens-giant-crater-on-lbs-marg-in-bhandup-amid-heavy-rain-traffic-disrupted-video"
+    },
+    {
+      "name": "LBS Marg, Mulund",
+      "ward": "T",
+      "lnglat": [
+        72.94292,
+        19.17618
+      ],
+      "precision": "a point on LBS Marg in Mulund (Nominatim); within ~1 km",
+      "note": "Overnight showers caused waterlogging reported in Mulund.",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-rains-heavy-overnight-showers-lash-city-waterlogging-reported-in-andheri-malad-mulund-traffic-hit-at-subways-briefly-videos"
+    },
+    {
+      "name": "Malad subway",
+      "ward": "P/N",
+      "lnglat": [
+        72.84859,
+        19.18672
+      ],
+      "precision": "Malad station (Nominatim); the subway runs beside it, within ~300 m",
+      "note": "Traffic was hit at subways in Malad during overnight rain.",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-rains-heavy-overnight-showers-lash-city-waterlogging-reported-in-andheri-malad-mulund-traffic-hit-at-subways-briefly-videos"
     }
   ]
 }

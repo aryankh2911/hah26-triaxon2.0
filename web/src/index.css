@@ -119,35 +119,38 @@ body {
 .verdict-refuse > div { background: #080B12; display: inline-block; padding: 2px 8px; }
 .verdict-refuse > div + div { display: block; width: max-content; max-width: 100%; margin-top: 6px; }
 
-/* ---- Monsoon Descent intro ---- */
-.intro { position: fixed; inset: 0; z-index: 60; background: #0A1018; transition: opacity .9s ease, transform 1.2s cubic-bezier(.6,0,.2,1); }
-.intro.leaving { opacity: 0; transform: scale(1.25); pointer-events: none; }
-.intro canvas { display: block; }
-.intro::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+/* ---- 3D story (CityIntro): own prefix so it never collides with the cinematic intro ---- */
+.cityi { position: fixed; inset: 0; z-index: 60; background: #0A1018; transition: opacity .9s ease, transform 1.2s cubic-bezier(.6,0,.2,1); }
+.cityi.leaving { opacity: 0; transform: scale(1.25); pointer-events: none; }
+.cityi canvas { display: block; }
+.cityi::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background: linear-gradient(90deg, rgba(10,16,24,.9) 0%, rgba(10,16,24,.55) 32%, rgba(10,16,24,0) 60%); }
-.intro-copy, .intro-clock, .intro-skip { z-index: 2; }
-.intro-copy { position: absolute; left: clamp(24px, 6vw, 96px); bottom: clamp(32px, 9vh, 110px); max-width: 64ch; pointer-events: none; }
-.intro-line { font: 800 clamp(30px, 3.7vw, 58px)/1.02 var(--font-sans); letter-spacing: -0.015em; text-wrap: balance; color: #F2F2EC; }
-.intro-sub { margin-top: 14px; font-size: clamp(16px, 1.25vw, 20px); color: #A3B1C4; max-width: 56ch; }
-.intro-clock { position: absolute; top: clamp(20px, 5vh, 56px); left: clamp(24px, 6vw, 96px); font: 800 clamp(44px, 6.2vw, 104px)/0.9 var(--font-sans); letter-spacing: -0.02em; color: #F2F2EC; font-variant-numeric: tabular-nums; }
-.intro-clock small { display: block; font: 500 16px/1.3 var(--font-sans); color: #A3B1C4; margin-top: 10px; letter-spacing: 0; }
-.intro-clock.flood { color: #3FA7DC; }
-.intro-actions { margin-top: 24px; display: flex; gap: 12px; pointer-events: auto; }
-.intro-skip { position: absolute; top: 22px; right: 24px; background: none; border: 1px solid #263244; border-radius: 999px; padding: 6px 16px; color: #A3B1C4; font-size: 12px; letter-spacing: .12em; }
-.intro-skip:hover { color: #E6EDF6; border-color: #6B7A8F; }
+.ci-copy, .ci-clock, .ci-skip { z-index: 2; }
+.ci-copy { position: absolute; left: clamp(24px, 6vw, 96px); bottom: clamp(32px, 9vh, 110px); max-width: 64ch; pointer-events: none; }
+.ci-line { font: 800 clamp(30px, 3.7vw, 58px)/1.02 var(--font-sans); letter-spacing: -0.015em; text-wrap: balance; color: #F2F2EC; }
+.ci-sub { margin-top: 14px; font-size: clamp(16px, 1.25vw, 20px); color: #A3B1C4; max-width: 56ch; }
+.ci-clock { position: absolute; top: clamp(20px, 5vh, 56px); left: clamp(24px, 6vw, 96px); font: 800 clamp(44px, 6.2vw, 104px)/0.9 var(--font-sans); letter-spacing: -0.02em; color: #F2F2EC; font-variant-numeric: tabular-nums; }
+.ci-clock small { display: block; font: 500 16px/1.3 var(--font-sans); color: #A3B1C4; margin-top: 10px; letter-spacing: 0; }
+.ci-clock.flood { color: #3FA7DC; }
+.ci-actions { margin-top: 24px; display: flex; gap: 12px; pointer-events: auto; }
+.ci-skip { position: absolute; top: 22px; right: 24px; background: none; border: 1px solid #263244; border-radius: 999px; padding: 6px 16px; color: #A3B1C4; font-size: 12px; letter-spacing: .12em; }
+.ci-skip:hover { color: #E6EDF6; border-color: #6B7A8F; }
 .btn-primary { background: #F2F2EC; color: #080B12; border: 0; border-radius: 3px; padding: 12px 22px; font-weight: 800; font-size: 15px; letter-spacing: .04em; }
 .btn-primary:hover { background: #fff; }
 .btn-quiet { background: transparent; border: 1px solid #263244; border-radius: 3px; padding: 11px 18px; color: #E6EDF6; font-size: 14px; }
 .btn-quiet:hover { border-color: #6B7A8F; }
 .hazard-text { color: #F5C400; padding-bottom: .14em; background: repeating-linear-gradient(-45deg, #F5C400 0 9px, #10161a 9px 18px) left bottom / 100% .13em no-repeat; }
-.intro-bill { margin-top: 18px; padding-top: 14px; border-top: 1px solid #263244; animation: fade-up .6s .2s both; }
-.intro-bill-total { font-size: 17px; color: #E6EDF6; }
-.intro-bill-total b { color: #F2F2EC; font-weight: 800; }
-.intro-bill-items { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; color: #A3B1C4; }
-.intro-bill-items i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 7px; }
-.intro-bill-items b { color: #E6EDF6; margin-left: 4px; }
-.intro-acts { margin-top: 14px; display: flex; gap: 8px; }
-.intro-acts span { font: 700 11px/1 var(--font-sans); letter-spacing: .14em; text-transform: uppercase; color: #4A5A6E; border: 1px solid #263244; border-radius: 2px; padding: 5px 8px; transition: color .4s, border-color .4s; }
+.ci-bill { margin-top: 18px; padding-top: 14px; border-top: 1px solid #263244; animation: fade-up .6s .2s both; }
+.ci-bill-total { font-size: 17px; color: #E6EDF6; }
+.ci-bill-total b { color: #F2F2EC; font-weight: 800; }
+.ci-bill-items { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; color: #A3B1C4; }
+.ci-bill-items i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 7px; }
+.ci-bill-items b { color: #E6EDF6; margin-left: 4px; }
+.ci-acts { margin-top: 14px; display: flex; gap: 8px; }
+.ci-acts span { font: 700 11px/1 var(--font-sans); letter-spacing: .14em; text-transform: uppercase; color: #4A5A6E; border: 1px solid #263244; border-radius: 2px; padding: 5px 8px; transition: color .4s, border-color .4s; }
+.ci-acts button { font: 700 11px/1 var(--font-sans); letter-spacing: .14em; text-transform: uppercase; color: #4A5A6E; border: 1px solid #263244; border-radius: 2px; padding: 5px 8px; background: none; cursor: pointer; transition: color .4s, border-color .4s; }
+.ci-acts { pointer-events: auto; }
+.ci-hint { position: absolute; right: 24px; bottom: 22px; z-index: 2; font-size: 11px; letter-spacing: .1em; color: #4A5A6E; }
 /* station hover card */
 .net-popup .maplibregl-popup-content { background: #101722; border: 1px solid #263244; border-radius: 3px; padding: 7px 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.45); font-family: var(--font-sans); }
 .net-popup .maplibregl-popup-tip { display: none; }

@@ -35,7 +35,11 @@ export interface DemoActions {
   dim: (on: boolean) => void
   emphasis: (key: string | null) => void
   overlay: (o: Overlay) => void
+  /** dig-once beats (optional): open a clash receipt, merge it, show a dig tab, or reset */
+  dig?: (cmd: DigCmd) => void
 }
+
+export type DigCmd = { kind: 'clash'; id: string } | { kind: 'merge'; id: string } | { kind: 'tab'; tab: 'record' | 'clashes' } | { kind: 'reset' }
 
 export interface DemoFacts {
   /** worst hexagon at 00:30 from the real data, or null if it cannot be identified */
@@ -53,6 +57,14 @@ export interface DemoFacts {
   /** short area names, e.g. "Andheri East, Kurla, Govandi / Mankhurd" */
   areaList: string
   hasNetwork: boolean
+  /** dig-once story, when its detail files are loaded */
+  dig: null | {
+    reSpent: string
+    clashes: number
+    top: { id: string; road: string; times: number; days: number; saves: string; closureDays: number }
+    tenderRoads: number
+    tenders: number
+  }
 }
 
 class Aborted extends Error {}
@@ -98,13 +110,30 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
           title: 'Money', body: "Areas that earn too little property tax to pay for the roads they need.", ms: 2200,
           run: () => a.setUI({ layer: 'fiscal' }),
         },
-        {
+        ...(F.dig && a.dig ? [
+          {
+            title: `Disruption: ${F.dig.reSpent} re-spent`, body: `${F.dig.clashes} stretches dug two or more times within 90 days, by different agencies. Utility permits simulated on real roads; no ward publishes them.`, ms: 3600,
+            run: () => { a.setUI({ layer: 'dig' }); a.dig!({ kind: 'tab', tab: 'clashes' }) },
+          },
+          {
+            title: `${F.dig.top.road}: dug ${F.dig.top.times} times in ${F.dig.top.days} days`, body: 'Every agency opens the same road on its own permit, and each pays to resurface it.', ms: 3800,
+            run: () => a.dig!({ kind: 'clash', id: F.dig!.top.id }),
+          },
+          {
+            title: `Dig once: save ${F.dig.top.saves}`, body: `One shared trench, ${F.dig.top.closureDays} fewer days of closure, done before the monsoon.`, ms: 3600,
+            run: () => a.dig!({ kind: 'merge', id: F.dig!.top.id }),
+          },
+          {
+            title: `On record: ${F.dig.tenderRoads} roads in BMC tenders`, body: `BMC's own road-works tenders (${F.dig.tenders}) name every road due to be rebuilt in concrete. That's the list to check before anyone digs.`, ms: 3800,
+            run: () => { a.dig!({ kind: 'tab', tab: 'record' }); a.camera('fit') },
+          },
+        ] : [{
           title: 'Disruption', body: F.digIsPlaceholder ? 'Roadworks that clash. Placeholder data until the dig-once layer lands.' : 'Roadworks that clash and could be merged before the monsoon.', ms: 2200,
           run: () => a.setUI({ layer: 'dig' }),
-        },
+        }]),
         {
           title: "People's time · 11:00", body: F.middayMedian != null ? `At midday every job site is reachable. A typical trip takes ${Math.round(F.middayMedian)} minutes.` : 'At midday, the network works.', ms: 3200,
-          run: () => a.setUI({ layer: 'transit', time: '1100', net: { rail: true, bus: F.hasNetwork } }),
+          run: () => { a.dig?.({ kind: 'reset' }); a.setUI({ layer: 'transit', time: '1100', net: { rail: true, bus: F.hasNetwork } }) },
         },
         {
           title: 'Now the night shift: 00:30', body: F.hasNetwork ? `Same ${F.siteCount} job sites. Watch the buses thin out and the stations go dark.` : `Same city, same ${F.siteCount} job sites — hospitals, the airport, IT parks, BKC.`, ms: 2600,
@@ -170,6 +199,7 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
         a.emphasis(null)
         a.highlightWard(null)
         a.dim(false)
+        a.dig?.({ kind: 'reset' })
         a.setUI(snapshot)
         a.camera('fit')
         setCaption(null)

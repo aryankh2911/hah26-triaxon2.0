@@ -1,0 +1,618 @@
+tender,tender_date,ward,sr,road,source_url
+E-322,2024-01-24,L,1,Road from Nahar sales office to Vijay Fire Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,2,"Road behind Batra petrol pupm, sakinaka",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,3,Mohan Compound internal Road No. 1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,4,Mohan Compound internal Road No. 2,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,5,Mohan Compound internal Road No. 3,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,6,A. B. compound road No. 1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,7,A. B. compound road No. 2,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,8,Marwadi Chawl Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,9,Loyalka Compound Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,10,Subhash udyog road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,11,Jwala mukhi mandir marg Road from Tanaji Nagar (Samaj kalian Kendra) to Andheri kurla link 12,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,13,road (Nagori T-stall) MTNL Road (Except CC Portion near Bhullar Star Premises CHS),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,14,"Road near Shivaji Ground (Maidan), Kaju Pada",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,15,Shamshuddin Nagar Road (AKLR to Sun Sagar Darshan),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,16,Om welfare society,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,17,premier road (amar nagar municipal clinic to kohinoor mall),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,18,90 feet road to sarvovar hotel khadi no 3,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,19,raju badekar marg jai durga seva mandal to municipal utkal school,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,20,Raju badekar marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,21,Milind nagar kurla carshade road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,22,Church road (Dwarka hotel LBS to Holly cross church gate),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,23,A.H. Wadia Road (From Hotel Rolex to LBS Marg),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,24,Sonapur Lane ( LBS marg to MN road),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,25,Prajapati Road ( LBS to Kale Marg),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,26,A Block to B Block road( Sandesh nagar road to MN road),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,27,Malik Liyakay Road (from LBS to NM road),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,28,New mill road (Mehtab lane to Ramdas Chowk) Thakur Raghunath Singh road( from khan Abdul Majid marg to Kazi 29,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,33,nagar road) 32 New Mill Road (From new Ajinkyatara Pathpedi to LBS Road),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,34,B.K.C Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,35,"Pumping Station Road , Off L.B.S Road",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,36,"Shivshrushti L shape internal road, Kurla (East)",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,37,Swadeshi Mill road from Jesang society to Bholenath krida mandal,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,38,Swadeshi Mill road from Police station to Pumping station,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,L,39,Solaris Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,40,Matang Rushi Nagar road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,41,30 Ft Mandala Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,42,Janta Nagar gully No 1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,43,Janata Nagar Gully no. 2,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,44,Janata Nagar gully No 3,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,45,Janata Nagar gully No 4,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,46,Janata Nagar gully No 5,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,47,Indira Nagar cross road (Janta nagar cross road),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,48,Janata Nagar Main Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,49,Ramdeo Maurya Marg (GMLR to Taxi Stand Road),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,50,Kamal Raman Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,51,Shivam vidyalay road (Lallubhai compound),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,52,Mhada Colony road (Natwar Parekh Compound),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,53,"Road No. 14, Chikhalwadi School",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,54,Agarwadi village Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,55,Rafi Nagar road (From Rafi nagar school Junction to Baba Nagar road),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,56,Nitu Mandke Road Bajiprabhu Deshpande Marg (From Ahilyabai Holkar road to Shivaji 57,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,58,Nagar road No 10) Shivaji Nagar Road No 10,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,59,Shivaji Nagar Road No 8,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,60,"Road No.12&13 Plot no.37,Eidgah Maidan",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,61,Mirza Galib Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,62,Lallubhai Compound to Sathe Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,63,Mandala Village Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,64,Gavanpada Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,65,Rane Chawl Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,66,Indiranagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,67,Road between R1 & R2 Vishnu Nagar,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,68,V N Purav Marg to Govandi Police Station Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,69,Deonar Colony Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,70,Patilwadi Market Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,71,Ganeshwadi Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,72,Sathe Nagar Road Bajiprabhu Deshpande Marg to Ramdev Mourya Marg Road between plot 73,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,75,74 Ekta Nagar Road No 1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,76,Ekta Nagar Road No 2,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,77,Ekta Nagar Road No 3,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,78,Ekta Nagar Cross Road (between 1&3),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,79,PMGP Internal Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,80,Janta Nagar Road no.6,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,81,Janta Nagar Cross Road between 5 &6 Extension Of Baji Prabhu Deshpande Marg From Road No 10 to Road 82,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,83,Indira Nagar Road No 2 Mandala,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,84,G block Deonar Colony,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,85,H block Deonar Colony,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,86,V.N.Purav Marg (SS),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,87,Premjyot Society Road (SS),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,88,Road Parreral to Govandi Bridge,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,89,"Road from C.G.Road to Julianwadi, Sharadwadi",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,90,Road near Borbadevi,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,91,Road from Paylipada Entreance to Anand Nagar,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,92,Vishnu Nagar road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,93,300 Tenaments Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,94,Basera Soc. Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,95,Maharashtra Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,96,Savitribai Phule Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,97,60' PMGP Road (SS),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,98,90' D P Road Shivajinagar (SS),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,99,Deonar Village Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,100,Road from Shivaji nagar masjid to school,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,101,Bharat Nagar Road (Mankhurd Station) Gautam Nagar Rd from Dr. Babasaheb ambedkar udyan to Shivshakti 102,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,103,Shivaji Nagar Rd No 1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,104,Road Bet’n A & B Block Deonar Colony (From S.G.Patil to Nala),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,105,Govandi Station Road a,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,106,MGR to Balaji,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,107,Internal Ganesh Kirti Mandal,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/E,108,C-Sector Karbala Maidan,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,109,B-Block Fire Brigade Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,111,Garden) 110 Sahakar Nagar Road no. 5,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,112,Godrej Internal Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,113,Road No. 2,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,114,Road No. 3,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,115,Road No. 11 MDS road to Subhash Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,116,Road No. 11 MDS road to D.K. Sandu Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,117,Road No. 12,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,118,Road No. 13,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,119,Road No.14,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,120,Road No. 21,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,121,Gaothan Road No. 2,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,122,Gaothan Road No. 1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,123,Gaothan Road No. 3,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,124,Subhash Nagar Road / Ring Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,125,K. N. Gaikwad Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,126,Shivpuri Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,127,Road from Mangal Anand Hospital to Emarald Club,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,128,Road from R. C. Marg to Chembur Municipal Market,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,129,Road from V.N. Purav Marg to Chembur Municipal Market,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,130,Jai Kisan Mandai Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,131,Waman Wadi Internal Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,132,Waman Wadi Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,133,Mattubhai Annam Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,134,Marthoma Church Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,135,Kisan Kamble Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,136,M. S. Bldg. Internal Road from BJP Office to Bldg. No. 19,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,137,Marvali Village Road from R. C. Marg to Marvali Church,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,138,Lalwadi Road from V. N. Purav Marg to Dead End,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,146,145 Charai Village Road from R. C. Marg to Charai Gaon,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,147,Haji Malang Road from R. C. Marg to Dead End,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,148,Gregorious School Road from V. N. Purav Marg to Dead End,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,149,Union Park Internal Road from Trilok Kapoor Marg to Mahadev Mandir,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,150,Road from C. G. Road to M. S. Bldg. No. 24,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,151,Road from from RCF Gate No. 3 to Walia Compound Junction,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,152,Nanak Bhojwani Garden Road from BMC Toilet to Gurudwara,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,153,M. S. Bldg. Internal Road from Bldg. No. 25 to Bldg. No. 27,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,154,Tolaram Tower Road from R. C. Marg to Tolaram Tower Gate,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,155,D. B. Reality Internal Road from Fire Station to New BMC School,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,156,Sindhi Society Internal Road from Vivekanand Jr. College to Kala Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,157,Road from Mamtadeep Heights to Sai Arpan Bldg. (Mukund Nagar Road),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,158,Mahul Jetty Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,159,Ambapada Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,160,Shiv Srusti Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,161,Subhash Nagar Road from N. G. Acharya Marg to Road No. 11,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,M/W,162,M. S. Bldg. Internal Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,163,North Bombay School Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,164,Hirachand Desai Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,165,Jagdusha Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,166,Road from Golibar Road to Shilpa Bldg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,167,Sant Narsi Mehta Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,168,M.G. Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,169,Road Rd leading to Rly track from Kirol Fish Market,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,170,VPS Road No.17 (Veer Savarkar Marg),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,171,Ramabai Colony Road No. 1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,172,Railway Police Quarters DP Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,173,Jethabhai Lane,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,174,R N Narkar Marg (Carriageway with Sidestrip),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,175,Anandji Lane,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,176,M.P. Vaidya Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,177,Rajawadi Pipeline Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,178,Bhojraj Damji Patel Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,179,Off Rajawadi 7th Road (Fro,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,180,Vidya Bhavan off Lane,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,181,"Garodia Nagar, Plot No 73/74 to plot No 95",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,182,"Road from Plot No.22 to plot no.16, Garodia Nagar",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,183,Ramji Ashar Gulli,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,184,R.N.Gandhi Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,185,Road leading to Rupal Industries,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,186,"Jay Maharashtra Ganesh maidan MCGM school marg, Parsiwadi",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,N,187,Road behind Sarvoday Hospital,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,188,"Panch Kutir junction ( ACP Office ) to JVLR, Powai",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,189,"Randhir Vihar Road near open gym, Near Ashok Kedare chowk",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,190,"Crystal Tower to JVLR, near Rambaug Police station, Powai",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,191,"90 feet Road behind Fish Market and opposite fish Market, Shivram Park",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,192,"Trolly Line Road, Bhandup Post office to Culvert, Bhandup East",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,193,"JVLR to Hirapanna Market, Powai",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,194,"Sanman Sing Road, Bhandup West",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,195,"Samual Road from GMLR to Ashford Bldg. Nahur West Tembhipada Road, Gurunanak School to 605 last bus stop, Bhandup 196",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,198,"Bhandup West 197 Road from BEST Bus stop 605 to Buddha Vihar 1st step, Bhandup West",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,199,"Samarth Nagar Road, Quarry Road to MHADA office, Bhandup (W)",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,200,"Sai Nagar Road, veeer Savarkar Marg to Sai nagar, Bhandup East",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,201,"Murumkhada Road, LBS to dead end, Bhandup West",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,202,"Jaydeep Nagar Road, Nahur East",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,203,"Ashok Nagar Road, Bhandup East",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,204,Jolly Board Road Side strips,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,205,"Bhandup Village road, Bhandup West",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,206,Milind Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,207,Utkarsha Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,208,Paanch Mandir Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,209,"Quarry Road, Bhandup West",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,S,210,"Surya Nagar Road, Vikhroli West",https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,211,Kisan Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,212,K.V. Thakkar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,213,Porbandar Complex Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,214,Off SN Road (Om Sai Shraddha CHS),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,215,Off RHB Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,216,Maharashtra Seva Sangh,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,217,Nahurgaonthan Road (Internal),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,218,Nahurgaonthan Road (Internal),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,219,Ashok Nagar Police chowky Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,220,Ambika Nagr Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,221,Off MMM Road and Goshala Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,222,Laxman Pitkar Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,223,Pachlegaonkar Maharaj Road No.1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,224,Vidyapith Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,225,Shahid Mangal Pandey Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,226,BP Cross Road No. 3,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,227,BP Cross Road No. 4,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,228,Bakeram Tiwari Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,229,Old Agra Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,230,Old Agra Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,231,Redwood Teakwood Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,232,Yogi Hill Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,233,Off Veena Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,234,Model Town Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,235,Nalpada Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,236,BD Shinde Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,237,Panchsheel Nagar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,238,Rahul Nagar Road (Nr Shastri Nagar),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,239,New Rahul Nagar (Rachana Garden),https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,240,Salpadevi Pada Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,241,Marathoan Galaxy Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,242,off V.B.Phadake Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,243,Achutrao Patwardhan Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,244,Ganesh Dham Gully,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,245,Navghar Gully No. 1,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,246,Navghar Gully No. 2,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,247,Tata Colony Swapnil Society Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,248,Tata Colony Magestic Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,249,GVS Road 3,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,250,GVS Road 4,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,251,GVS Road 5,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,252,Sant Tukaram Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,253,Sant Dnyaneshar Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,254,Balaram Thakur Marg,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,255,Senroof Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,256,Nanepada Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,257,GGS Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,258,Fagunmal Motwani Gully,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,259,Dispensary Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,260,Jay Bhavani Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+E-322,2024-01-24,T,261,Trimurti narayan society Road,https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_8000061452_E322%20LIST%20OF%20ROADS.pdf
+W-421,2022-08-02,H/E,1,Side strip of Kalina Kurla Geeta Vihar Hotel,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,2,Side strip of CST Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,3,"Side strip of Road no. 01, Santacruz Railway Station TPS V",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,4,Vakola Pipeline Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,5,St Anthony Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,6,Mahalaxmi Mandir Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,7,Rajendra Kamble Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,8,Sant Mary's Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,9,Ramkrishana Paramhans Chetana College Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,10,Ramkrishana Paramhans New English School Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,11,Sant Dnyaneshwar Mandir Samaj Mandir Hall Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,12,Sant Dnyaneshwar Mandir J L Shirshekar Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,13,"Side strip of Road no. 07, Jawaharlal Nehru Road TPS III",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,14,"Road No. 06, TPS III",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,15,"Road No. 04, TPS III",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,16,"Road no. 11, TPS V",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,17,Side strip of Ram Mandir,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,18,Western Express Highway Khar Pipeline Road Service Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,19,Aaram Society Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,20,Military Camp Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,21,Side strips of Jawaharlal Nehru Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,22,Vijay Nagar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,23,Chhatrapati Shivaji Arihant Apartment Maharaj Road Extn,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,24,Parshiwadi Road Santacruz Chembur Link,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,25,Manipada Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,26,Ramkrishana Paramhans Shardadevi Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,27,"Road no. 08, TPS III",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,28,Takshila Marg Road from Nanasaheb Dharmadhikari Marg to,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,30,Abbasaheb Shinde Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,31,Sunder Nagar Road no. 01,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,32,Sunder Nagar Road no. 02,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,33,Sunder Nagar Road no. 03 Ramkrishana Paramhans,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,34,Ramanath Parkar Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,35,Khernagar Road no. 01,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,36,Khernagar Road no. 02,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,37,Khernagar Road no. 03,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,38,Khernagar Road no. 04,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,39,Khernagar Road no. 06,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,40,Khernagar Road no. 07,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,41,Khernagar Road no. 08 Ramkrishana Paramhans,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,42,Bhai Tambe Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/E,43,Road from Ganesh Mandir Ganesh Mandir,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,1,V.M. Bhargav Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,2,Sidestrip of Juhu Road SS of Kanubhai Desai,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,3,M.G. Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,4,"11th Road, Khar West including Madhu Park",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,5,"14th B Road, Khar(W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,6,Gurugangeshwar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,7,10th Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,8,Main Avenue Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,9,R K Mission Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,10,"S B Patil Road , Khar (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,11,30th Road 24th Road(St Theresa,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,12,Road),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,13,Krishna Bldg (Junction of 3rd road (Y Shape) PD Hinduja),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,14,Turner Road-R K Patkar Road Junction,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,15,Tiurner Road- Ambedkar Road Junction,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,16,2nd Hasnabad Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,17,Dr Peter Dias Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,18,SS of K C Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,19,St Peter Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,20,Slaughter House Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,21,"14th Road, Bandra (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,22,12th Road Side Strip of Dr Ambedkar,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,23,Turner road road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,24,Side Strip of Manuel Gonsalves Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,25,Side Strip C D Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,26,14th Road Khar,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,27,27th Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,28,28th Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,29,New Kantwadi Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,30,National Library Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,31,Jain Derasar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,32,"Road No 5, Rizvi complex",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,33,Pali Mala Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,34,16th Road Khar West,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,35,15th road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,36,10th Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,37,M G Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,38,"7th road, Khar",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,39,Talmiki Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,40,P M Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,41,R K Mission(South 17th Road (Santacruz) Avenue),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,42,Saibaba Marg St. Andrews Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,43,Perry Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,44,Anthony Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,45,St. John Road Extention,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,46,SS Waterfield Road Juhu Road Link Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,48,13th Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,49,Dattatray Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,50,Poddar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,51,5th Rd(Khar),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,52,John Baptista Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,53,Jari Mari Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,54,V M Bhargav Cross road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,55,1st Road(IPS),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,56,Dr Ambedkar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,57,West Avenue,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,58,Cyril Rd Exten,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,59,SS 33rd Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,60,St Martin road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,61,SS of RK Mission Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,62,16th Road Khar West,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,63,East Avenue,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,64,Centrel Avenue,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,H/W,65,SS Relief Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,1,Tarun Bharat Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,2,MIDC B X Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,3,Off Nehru Road Nehru road near MSDP,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,4,Dixit Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,5,Malviya Cross Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,6,Sant Mukta Bai Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,7,Chimat Pada Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,8,Parleshwar Road Prarthana Samaj Cross,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,9,Priyotama Bldg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,10,Dayaldas Main Road ( Part Nehru Road 1),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,11,Dayaldas Main Road ( Part Nehru Road 2),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,12,Parshiwadi Cemetry Road Lelewadi Road from,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,13,Vitthal Mandir to SRA,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,14,Nikolsawadi Circle Nicolaswadi Rd Side strip (Sarswati tower),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,15,N S Phadke Marg ( Side Western Exp Highway Strip),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,16,MIDC A Cross Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,17,Midc Road No. 11,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,18,N P Thakkar Road Veer Makrand Ghanekar,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,19,Nehru Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,20,Baji Prabhu Deshpande Shahaji Raje Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,21,Sahakar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,22,Jeevan Vikas Kendra Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,23,G. B. Indulakar Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,24,Nanda Patkar Marg Rammandir Road Vile,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,25,Chittaranjan road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,26,Tilak Mandir Road Vile Chittaranjan road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,27,Sant janabai X Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,28,Kanoji Angre Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,29,Sant Chokha Mela Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,30,Charatsingh Colony,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,31,off Military Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,32,Mongibai Road Vile Parle,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,33,MIDC Road no 7,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,34,Subhash cross Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,35,Sai Nagar Road Ramabai Chemburkar,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,36,Hanuman Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,37,Tilak Vidyalaya Road Captain Vinayak Gore,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,38,Tejpal Scheme Road no 2,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,39,Captain Vinayak Gore Tejpal Scheme Road no 3,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,40,Thanawala lane,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,41,Sahar Road Side Strip,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,42,Subhash Road Side Strip Play Ground Road Vile,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,44,Nariman cross Road N S Phadke Marg ( Subah,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,45,Wadarwada Road Galaxy Hotel),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,46,M.G.Road side strip Jiva Mahale Marg Side,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,47,N S Phadke Marg strip,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,48,Shahaji Raje Marg Side strip,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,49,Old Nagardas Rd Side strip,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,50,Sadbhakiti road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,51,RR Thakur Marg (Maharaj Jogeshwari Gumpha road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,52,Church Road (Main),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,53,MIDC road no 23 (Ext. C x MIDC Central Road Road),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,54,Rane Bunglow junction,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,55,Road from Mogaveera Mogaveera Bank Bank to Moonlight Dairy,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,56,Manjrekar wadi Road Subhash Nagar 13.40 m,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,57,Subhash Road D.P.Road Jogeshwari,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,58,Road from Infant School to Infant School Apna Ghar Society,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,59,Mahakali Caves Road Pimpleshwar Mahadev,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,60,Dattaram Waikar Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,61,R K Singh Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,62,Natwar Nagar Road no 5,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,63,Natwar nagar Road no 1 Guru Govind Singh Road (,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,64,Takshila Beat Chowky Roof Top Society),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,65,New Nagardas Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,66,Telly Gully Cross Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,67,Bima Nagar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,68,Kondivita Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,69,MIDC Road no 16,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,70,MIDC Road no 14,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,71,"Kadamwadi Road Azad Road,Verma Nagar",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,72,Road Gundavli,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,73,Amartaru Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,74,Mogra Service Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,75,Marol Maroshi Road Sarvodaya nagar,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,76,"Road,Guru Govind singh",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,77,Road Extension A N Tiwari Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,78,Gaonthan Road Marol,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,79,Lok Rounak Road Marol,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,80,S.R. Mahadik Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,81,Pimpleshwar Mahadev JVLR Shyam Talao Mandir Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,82,Jogeshwari Gunfa Road Jogeshwari station Side strip,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-421,2022-08-02,K/E,83,Shivneri Vasahat cross Shineri Vasahat Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000021473_020922.pdf
+W-414,2022-11-24,K/W,1,Behram Baug Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,2,A.P.Road (Side Strip) (12 mtr),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,3,Mata Ramabai Road ( Side strips ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,4,St. Louis Road ( Side strips 6.94 mtr)+(panel 1500 sq. mtr),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,5,Bhai Bhagat Road ( Side Strips 11.84 mtr + Partial full roads 1500 sq.mt. ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,6,S.V.Road (Side Strip) from Oshiwara to J.P.Road (Side Strips = 11.98 & Panel =,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,7,8400 sq. mtr.) S.V.Road (Side Strip) from J.P.Road to V.M.Road (Side Strips = 11.98 & Panel =,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,8,5600 sq. mtr.) Veera Desai Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,9,J.P.Road ( Side Strips),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,10,Jagganath Pedhe Marg ( Old Fersheries Road),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,11,Harminder Singh Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,12,Joy Murkharji Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,13,Ashok Chopra Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,14,Rajiv Gandhi Institute,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,15,Gulmohar Road (Ganesh Sai Mandir to Posha Nakhawa School),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,16,A.B.Nair Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,17,Rutumbara College Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,18,Gulmohar X Road No 12,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,19,N.S.Road No. 13 ( Side Strips ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,20,N.S.Road No. 04,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,21,N.S.Road No. 08,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,22,Aqsa Masjid road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,23,Maulana Asad Madani road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,24,JVLR to Monginis Factory (C.T.S no 650/3 ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,25,New Link Road to Hotel Orritel West (C.T.S no 650/3 ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,26,New Link Road to Monginese Factory (C.T.S no 650/3 ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,27,Cresent Tower to Garima Global Building (C.T.S no 650/3 ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,28,Transcon Developer to monginis Factory (C.T.S no 650/3 ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,29,Hotel Orritel West to Maurya House (C.T.S,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,30,Captain Samant Marg +Rajsarathi CHS,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,31,Sufi Sayyed Kalam Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,32,Dadabhai Road Andheri west J.P.Road to Bhavans College),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,33,Sab T.V.Lane ( Side strips ) ( 5.84 mtr ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,34,Fun Republic Road ( Side strips ) (10.84),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,35,Link Road in Andheri ( West ) K/West,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,36,Link Road in Andheri ( West ) K/West,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,37,Ceaser Road Side Strip,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,38,Madhukar rao sarpodar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,39,Shastri Nagar Road No. 02,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,40,P.L.Deshapande,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,41,Adarsh Nagar Road (From Balasaheb Devras Marg to H.P.Petrol Pump junction ),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,42,Kalinga & Vastu Lane,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,43,Apna Bazar Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,44,Lions Soul Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,45,V.P.Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,46,Baptista Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,47,DN Nagar School road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,K/W,48,Sheetaladevi road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,1,"Jawahar Nagar Road No. 4, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,2,"Jawahar Nagar Road No. 10, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,3,"Rajiv Gandhi Maidan Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,4,"Mhada Garden Road in front of Filmistan Studio, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,5,"Ayyappa Temple Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,6,"Chincholi Bunder Road Side Strips, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,7,"MG Road Extension, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,8,"Asmi Dream back side road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,9,"""Jagar"" Office Road, Unnat Nagar 4, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,10,"Road from Link Road to Kishorilal Ramuka (D-mart), Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,11,"Road from Link Road to Kishorilal Ramuka parallel, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,12,"Vishwakarma Road (Link road to husaini chowk), Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,13,"Road starting from Link Road (Near Shiv Mandir to Badi Masjid), Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,14,"Jawahar Nagar Road No. 12, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,15,"Jawahar Nagar Road No. 17, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,16,"CCI Colony Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,17,"Road infront of sunrise tower, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,18,"Gayaprasad Dhanuka Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,19,"Road starting from M.G.Road to Badi Masjid, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,20,Road starting from M.G.Road (Jain Mandir),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,21,"Shastri Nagar Road No.2, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,22,Road No.8 From Uaday Society To Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,23,Road Between Chwal No.62 to Chawl,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,24,Road Between Chwal No.60 to Chawl,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,25,"Kusum Masala Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,26,"Harimandir Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,27,"Manav Mandir Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,28,"Cinemax Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,29,"Chincholi Bunder Extension Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,30,"Jawahar Nagar Road No. 3, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,31,"Jawahar Nagar Road No. 16, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,32,"Jawahar Nagar Road No. 18, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,33,"Jawahar Nagar Road No. 19, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,34,"Mahakali Mandir Road, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,35,"Link Road Side Strips, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,36,"GMLR West Side Strip, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,37,"S.V. Road Set Back, Goregaon (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,38,"GMLR East Side Strip, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,39,"Murali Upadhyay Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,40,"PMP Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,41,"Ciba Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,42,"Dudh Sagar Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,43,"Dada Saheb Pendse Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,44,"Krishna Vakita Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,45,"Sai Road,Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,46,"Uswala Lane Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,47,"Gymkhana road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,48,"Sonawala Cross Road No.1, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,49,"Rangnath Housig Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,50,"Cement Godown Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,51,"Chiranjilal Murarka Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,52,"Padmawati Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,53,"Pandurang Wadi Cross Road 4, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,54,"Pandurang Wadi Cross Road 1, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,55,"Pandurang Wadi Cross Road 3, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,56,"Aba karmarkar Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,57,"Pankaj Shah Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,58,"Shreyas Colony Road No.2, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,59,"J.P.Road No.1, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,60,"Road below Mrunaltai Gore Bridge, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,61,"Walbhatt Road (remaining portion), Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,62,"Cama Estate Main Road, Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/S,63,"Aarey Subway Road (Pandhurang wadi Main Road), Goregaon (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,1,Jankalyan Charkop Road Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,2,Bhoomi Park Road ( From Marina Enclave,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,3,Marve Road from Mith Chowky to Malwani Composite cemetary,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,4,Marve road side strips from Nazarine Appt,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,5,SV Road Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,6,Himanshu Rai Road Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,7,Mamletdarwadi Road no.1 Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,8,Amarshi Rd Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,9,"Road from Bhindiwadi Naka to Shashikant Decorators, Malad (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,10,Mutumar nagar Road Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,11,"Jitendra Road, Malad (East)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,12,Navjivan School Extension,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,13,"Pushpa Park Road Number 3 ,Malad( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,14,"Road from radha Kunj Building to Haji bapu Road,Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,15,"Khandwala Lane, Malad (East)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,16,"Manchu bhai Road, Malad (East)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,17,Raheja complex WEH to Rizvi Oak Bldg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,18,"Parekh Nagar Road, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,19,Sai Mandir to Ambedakar Chowk,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,20,"Triveni Nagar Road, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,21,"Shivaji Nagar road No. 1, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,22,"Shivaji Nagar road no. 2 , Malad (East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,23,Narmada Hall Road Malad (East),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,24,Pimpri Pada road from Bhanushali Complex,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,25,Kurar Village road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,26,Road opp. Jijamata School,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,27,"Road near Chitrawani Blg., Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,28,"Basuwala colony Road off G.G. Mahalkari road , Malad (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,29,"Santaji Dhanaji Road, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,30,"Tanaji nagar road, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,31,"Khatu Shyam Mandir Road,Malad [E]",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,32,"Pal nagar road, Malad (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,33,"Saraf Nagar Road, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,34,"Parekhnagar road T D Vora, Malad (East)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,35,"Bachchani Nagar Road, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,36,"Seth Laxman Nagpurkar road, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,37,"Vadaripada, near Rani sati school , Malad",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,38,"(East) Aashirwad Hotel Road, Malad (East)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,39,"BMC Colony Road, Dindoshi, Malad ( East )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,40,"Santoshi Mata road , Malad (E)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,41,"Meredia Compound & Sita Chawl road, Malad (East)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,42,"Raghavji Tank road & Humera park to Triveni nagar road , Malad ( East)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,43,Dattamandir Road (Bottel neck Patche),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,44,Appapada Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,45,Saibaba Park Road Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,46,D' monte Lane Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,47,Ambujwadi Road Malad W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,48,Kalavidyalay Road Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,49,18.30M DP road from Lagoon Road to Abdul Hamid Road Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,50,Abdul Hamid Road to Gaykwad Nalla. Mhada Colony Gate no 8,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,51,"Malvani Gaon Patharewadi to Pachkalshi Cemetary Road, Malad (W)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,52,Shweta Sheltar to Sidhivinayak & Roase Building Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,53,Shankarrao Chavan Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,54,Road From Dheeraj Ganga Society to Rejoice School and Datta mandir road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,55,"RSC-01 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,56,"RSC-03 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,57,"RSC-04 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,58,"RSC-05 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,59,"RSC-07 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,60,"RSC-08 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,61,"RSC-09 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,62,"RSC-10 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,63,"RSC-11 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,64,"RSC-16 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,65,"RSC-17 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,66,"RSC-19 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,67,"RSC-20 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,68,"RSC-21 Road, MHADA Malvani",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,69,"Madh market Road , Malad (West)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,70,"Pannalal Ghosh Road Somwar Bazar marg , Malad (west)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,71,Bhadran Nagar Internal Road Malad (West),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,72,"BMC Colony Road, Malvani, Malad ( W )",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,73,Nadiadwalla Colony No. 2 Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,74,"Patel wadi Road , Malad (West)",https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,75,Bhaskar Bhpoi Marg,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,76,Adarsh Dugdhalay Road Malad (W),https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf
+W-414,2022-11-24,P/N,77,Dharivali Road,https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000026997_151222.pdf

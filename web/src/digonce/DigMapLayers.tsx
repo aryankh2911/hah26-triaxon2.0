@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef } from 'react'
 import type { GeoJSONSource, Map as MLMap, MapMouseEvent } from 'maplibre-gl'
 import type { Feature, FeatureCollection, MultiLineString, Point } from 'geojson'
-import type { DigWorld, Permit, Road } from './data'
+import type { DigWorld, LngLat, Permit, Road } from './data'
 import { openOn } from './data'
 
 export const TRENCH = {
@@ -11,7 +11,8 @@ export const TRENCH = {
   future: '#5A6B7C', done: '#3C4757', check: '#F5C400',
 }
 
-export interface DigHover { kind: 'permit' | 'road'; id: string; x: number; y: number }
+export interface DigHover { kind: 'permit' | 'road' | 'tender' | 'hex'; id: string; x: number; y: number }
+export const TENDER = '#E9DFC4'
 
 interface Props {
   map: MLMap | null
@@ -25,12 +26,14 @@ interface Props {
   checkRoads: Road[]
   /** hex id → column height in metres */
   heights: Record<string, number>
+  /** paths to fly to (On record panel) */
+  focus?: LngLat[][] | null
   onPickPermit: (p: Permit) => void
   onPickRoad: (r: Road) => void
   onHover: (h: DigHover | null) => void
 }
 
-const LAYERS = ['dig-hex-3d', 'dig-pipe', 'dig-sel', 'dig-trench-case', 'dig-trench', 'dig-flood-pulse', 'dig-flood', 'dig-roads', 'dig-check']
+const LAYERS = ['dig-hex-3d', 'dig-tender-case', 'dig-tender', 'dig-pipe', 'dig-sel', 'dig-trench-case', 'dig-trench', 'dig-flood-pulse', 'dig-flood', 'dig-roads', 'dig-check']
 
 export function DigMapLayers(p: Props) {
   const { map, w } = p
@@ -59,9 +62,15 @@ export function DigMapLayers(p: Props) {
       type: 'geojson',
       data: { type: 'FeatureCollection', features: w.ctx.filter((c) => c.kind === 'pipeline' && c.paths).map((c): Feature<MultiLineString> => ({ type: 'Feature', properties: {}, geometry: { type: 'MultiLineString', coordinates: c.paths! } })) },
     })
+    // flood spots: the ward records cover all nine wards; fall back to the analysis summary
+    const spots = w.records ? Object.values(w.records).flatMap((r) => r.flood_spots) : w.summary.flood_spots
     map.addSource('dig-flood', {
       type: 'geojson',
-      data: { type: 'FeatureCollection', features: w.summary.flood_spots.map((f): Feature<Point> => ({ type: 'Feature', properties: { name: f.name }, geometry: { type: 'Point', coordinates: f.lnglat } })) },
+      data: { type: 'FeatureCollection', features: spots.map((f): Feature<Point> => ({ type: 'Feature', properties: { name: f.name }, geometry: { type: 'Point', coordinates: f.lnglat } })) },
+    })
+    map.addSource('dig-tenders', {
+      type: 'geojson', promoteId: 'i',
+      data: { type: 'FeatureCollection', features: w.tenders.map((t, i): Feature<MultiLineString> => ({ type: 'Feature', properties: { i: String(i) }, geometry: { type: 'MultiLineString', coordinates: t.paths } })) },
     })
     const hidden = { visibility: 'none' as const }
     map.addLayer({
@@ -81,6 +90,15 @@ export function DigMapLayers(p: Props) {
         'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.2, 15, 5],
         'line-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 1, 0.75],
       },
+    })
+    // real: streets named in BMC road-works tenders (drawn under the simulated trenches)
+    map.addLayer({
+      id: 'dig-tender-case', type: 'line', source: 'dig-tenders', layout: { ...hidden, 'line-cap': 'round' },
+      paint: { 'line-color': TENDER, 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 5, 15, 16], 'line-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.35, 0.12], 'line-blur': 2 },
+    })
+    map.addLayer({
+      id: 'dig-tender', type: 'line', source: 'dig-tenders', layout: { ...hidden, 'line-cap': 'butt' },
+      paint: { 'line-color': TENDER, 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.4, 15, 4], 'line-dasharray': [1.6, 1.1], 'line-opacity': 0.9 },
     })
     map.addLayer({
       id: 'dig-pipe', type: 'line', source: 'dig-pipes', layout: hidden,
@@ -133,6 +151,20 @@ export function DigMapLayers(p: Props) {
     map.on('mousemove', 'dig-trench', move('dig-trenches', 'permit', 'id'))
     map.on('mouseleave', 'dig-trench', leave)
     map.on('mousemove', 'dig-roads', move('dig-roads', 'road', 'sid'))
+    map.on('mousemove', 'dig-tender-case', (e) => {
+      if (map.queryRenderedFeatures(e.point, { layers: ['dig-trench'] }).length) return
+      move('dig-tenders', 'tender', 'i')(e)
+    })
+    map.on('mouseleave', 'dig-tender-case', leave)
+    // hexagons: the real record for that place (new wards have no score, so this is all they show)
+    map.on('mousemove', 'dig-hex-3d', (e) => {
+      if (map.queryRenderedFeatures(e.point, { layers: ['dig-trench', 'dig-tender-case', 'dig-flood'] }).length) return
+      const id = (e.features?.[0] as { id?: string | number } | undefined)?.id
+      if (id == null) return
+      if (hoverId && hoverSrc !== 'hexes') clearHover()
+      cb.current.onHover({ kind: 'hex', id: String(id), x: e.point.x, y: e.point.y })
+    })
+    map.on('mouseleave', 'dig-hex-3d', leave)
     map.on('mouseleave', 'dig-roads', leave)
     map.on('click', 'dig-trench', (e) => {
       const id = e.features?.[0]?.properties?.id as string | undefined
@@ -216,14 +248,14 @@ export function DigMapLayers(p: Props) {
   useEffect(() => {
     if (!map || !p.on) return
     const c = w.clusters.find((x) => x.id === p.selCluster)
-    const paths = c ? c.members.flatMap((m) => w.byId.get(m)!.paths) : p.selPermit ? w.byId.get(p.selPermit)?.paths ?? [] : p.checkRoads.flatMap((r) => r.paths)
+    const paths = c ? c.members.flatMap((m) => w.byId.get(m)!.paths) : p.selPermit ? w.byId.get(p.selPermit)?.paths ?? [] : p.checkRoads.length ? p.checkRoads.flatMap((r) => r.paths) : p.focus ?? []
     const pts = paths.flat()
     if (!pts.length) return
     const xs = pts.map((q) => q[0]), ys = pts.map((q) => q[1])
     map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], {
       padding: { top: 140, bottom: 200, left: 120, right: 120 }, maxZoom: 15.2, pitch: 52, bearing: -14, duration: 1600,
     })
-  }, [map, p.on, p.selCluster, p.selPermit, p.checkRoads, w])
+  }, [map, p.on, p.selCluster, p.selPermit, p.checkRoads, p.focus, w])
 
   return null
 }
