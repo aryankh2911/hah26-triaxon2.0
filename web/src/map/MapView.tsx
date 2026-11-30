@@ -47,6 +47,7 @@ interface Props {
   onHover: (h: { h3: string; x: number; y: number } | null) => void
   onSelect: (h3: string | null) => void
   onBasemap: (online: boolean) => void
+  /** hands the map to add-on layers (dig-once) once its base layers exist */
 }
 
 /** room for the finding banner (top) and legend (bottom-left) */

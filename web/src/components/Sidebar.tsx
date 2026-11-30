@@ -15,9 +15,11 @@ interface Props {
   emphasis: string | null
   onLayer: (l: LayerId) => void
   onTime: (t: TimeKey) => void
+  /** replaces the transit summary (dig-once mode) */
+  slot?: React.ReactNode
 }
 
-export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }: Props) {
+export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime, slot }: Props) {
   const status = Object.fromEntries(data.status.map((s) => [s.key, s])) as Record<string, DataStatus>
   return (
     <aside className="w-[272px] shrink-0 border-r border-line bg-panel flex flex-col min-h-0">
@@ -43,6 +45,7 @@ export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }:
                       <span className={`whitespace-nowrap text-[12px] font-semibold tracking-[0.03em] uppercase ${active ? 'text-ink' : 'text-ink-2'}`}>{l.name}</span>
                       {st && !st.ok && <span className="ml-auto text-[9px] text-ink-3">NO DATA</span>}
                       {st?.ok && st.stub && <span className="ml-auto rounded-sm bg-warn/10 px-1 text-[9px] font-semibold tracking-wider text-warn">STUB</span>}
+                      {l.id === 'dig' && st?.ok && !st.stub && <span className="ml-auto rounded-sm border border-kerb/50 px-1 text-[9px] font-bold tracking-wider text-kerb">DIG ONCE</span>}
                     </span>
                     <span className="block text-[11px] leading-snug text-ink-3 mt-0.5">{l.tagline}</span>
                   </span>
@@ -52,7 +55,8 @@ export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }:
           </div>
         </Section>
 
-        <Section title="Departure time" hint={layer !== 'transit' ? "Applies to People's time" : undefined}>
+        {slot}
+        {!slot && <Section title="Departure time" hint={layer !== 'transit' ? "Applies to People's time" : undefined}>
           <div className={`grid grid-cols-3 rounded-[3px] border border-line bg-bg p-0.5 ${layer !== 'transit' ? 'opacity-60' : ''}`}>
             {TIMES.map((t) => (
               <button
@@ -68,9 +72,9 @@ export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }:
           <div className="mt-1.5 grid grid-cols-3 text-center text-[9.5px] text-ink-3">
             <span>early shift</span><span>midday</span><span>night shift</span>
           </div>
-        </Section>
+        </Section>}
 
-        <TransitSummary data={data} time={time} stats={stats} emphasis={emphasis} />
+        {!slot && <TransitSummary data={data} time={time} stats={stats} emphasis={emphasis} />}
 
         <Section title="Data feeds">
           <ul className="flex flex-col gap-1.5">

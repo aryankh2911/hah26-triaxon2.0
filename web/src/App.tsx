@@ -21,21 +21,76 @@ import { WhatIfPanel, type WhatIfSettings } from './components/WhatIfPanel'
 import { DemoCaptionBar, DemoOverlay } from './components/DemoOverlays'
 import { useLiveDemo, type DemoUI, type Overlay, type Panel } from './demo/useLiveDemo'
 import { areaName, siteShort } from './format'
+import { addDays, loadDigWorld } from './digonce/data'
+import type { DigWorld, Permit, Road } from './digonce/data'
+import { sameRoadStretch } from './digonce/logic'
+import { DigMapLayers } from './digonce/DigMapLayers'
+import type { DigHover } from './digonce/DigMapLayers'
+import { DigLegend, DigTooltip } from './digonce/DigOverlays'
+import { DigSummary } from './digonce/DigSummary'
+import { CheckPanel, ClashesPanel, MonsoonPanel, PeoplePanel, Receipt } from './digonce/DigPanels'
+import { SeasonTimeline } from './digonce/Timeline'
+import { MonsoonOverlay } from './digonce/Rain'
+import { MergeDesk } from './digonce/MergeDesk'
+import { StreetLab } from './digonce/StreetLab'
+import { AskPanel } from './digonce/AskPanel'
+import CityIntro from './intro/CityIntro'
+import type { CityHex, CitySite } from './intro/CityIntro'
+
+type DigTab = 'clashes' | 'check' | 'people' | 'monsoon'
+type Extra = null | 'ask' | DigTab
+const DIG_TABS: [DigTab, string][] = [['clashes', 'Clashes'], ['check', 'Before you sign'], ['people', 'Who pays'], ['monsoon', 'Monsoon']]
 
 export default function App() {
   const [data, setData] = useState<AppData | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
+  const [dig, setDig] = useState<DigWorld | null>(null)
+  const [digReady, setDigReady] = useState(false)
+  // Vedansh's cinematic intro opens the app; the 3D bill story plays on request (STORY button or #story)
+  const [intro, setIntro] = useState(() => location.hash === '#story')
   useEffect(() => {
     loadData().then(setData).catch((e) => setLoadError(String(e?.message ?? e)))
+    loadDigWorld().then(setDig).catch((e) => console.warn('[dig once] detail files unavailable:', e)).finally(() => setDigReady(true))
   }, [])
+  const intro3 = useMemo(() => {
+    if (!data?.areas || !dig) return null
+    const item = (h: string, k: 'fiscal' | 'transit') => dig.bill?.[h]?.items.find((i) => i.key === k)?.inr_per_year ?? 0
+    const hexes: CityHex[] = data.areas.features.map((f) => {
+      const h = f.properties.h3_id
+      const tm = data.transit?.[h]?.metrics as Record<string, unknown> | undefined
+      const sites = (tm?.sites ?? {}) as Record<string, { min_0030: number | null }>
+      return {
+        ward: f.properties.ward, served: tm?.stops_within_walk !== 0,
+        measured: Boolean(dig.bill?.[h]),
+        h3_id: h, ring: f.geometry.coordinates[0] as [number, number][],
+        fiscal: item(h, 'fiscal'), transit: item(h, 'transit'),
+        dig: Number((data.dig?.[h]?.metrics as Record<string, unknown> | undefined)?.mergeable_savings_inr ?? 0),
+        sites: Object.entries(sites).map(([name, v]) => ({ name, min0030: v?.min_0030 ?? null })),
+      }
+    })
+    const sites: CitySite[] = data.jobSites.map((j) => ({ name: j.name, lnglat: [j.lon, j.lat] }))
+    const totals = { fiscal: hexes.reduce((a, h) => a + h.fiscal, 0), dig: dig.summary.kpis.savings_inr, transit: hexes.reduce((a, h) => a + h.transit, 0) }
+    return { hexes, sites, totals }
+  }, [data, dig])
+  const reduced = useMemo(() => matchMedia('(prefers-reduced-motion: reduce)').matches, [])
+  const [goDig, setGoDig] = useState(() => (location.hash === '#dig' ? 1 : 0))
 
   if (loadError) return <Splash error={loadError} />
-  if (!data) return <Splash />
+  if (!data || !digReady) return <Splash />
   if (!data.areas) return <Splash error="areas.geojson is missing — run `npm run sync-data` from web/." />
-  return <Workspace data={data} />
+  return (
+    <>
+      <Workspace data={data} dig={dig} goDig={goDig} onIntro={dig ? () => setIntro(true) : undefined} />
+      {intro && dig && intro3 && (
+        <CityIntro dig={dig} hexes={intro3.hexes} sites={intro3.sites} totals={intro3.totals} reduced={reduced}
+          onEnter={() => { setIntro(false); sessionStorage.setItem('ib-intro-seen', '1') }}
+          onEnterDig={() => { setIntro(false); sessionStorage.setItem('ib-intro-seen', '1'); history.replaceState(null, '', '#dig'); setGoDig((n) => n + 1) }} />
+      )}
+    </>
+  )
 }
 
-function Workspace({ data }: { data: AppData }) {
+function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld | null; goDig: number; onIntro?: () => void }) {
   const [ui, setUIState] = useState<DemoUI>({
     layer: 'combined',
     time: '0030',
@@ -52,6 +107,16 @@ function Workspace({ data }: { data: AppData }) {
   const [overlay, setOverlay] = useState<Overlay>(null)
   const [hover, setHover] = useState<{ h3: string; x: number; y: number } | null>(null)
   const [basemapOnline, setBasemapOnline] = useState<boolean | null>(null)
+  // ---- dig once ------------------------------------------------------------------------------
+  const [map, setMap] = useState<MLMap | null>(null)
+  const [extra, setExtra] = useState<Extra>(null)
+  const [digDate, setDigDate] = useState(dig?.summary.as_of ?? '2026-11-30')
+  const [merged, setMerged] = useState<Set<string>>(new Set())
+  const [selCluster, setSelCluster] = useState<string | null>(null)
+  const [selPermit, setSelPermit] = useState<string | null>(null)
+  const [checkRoads, setCheckRoads] = useState<Road[]>([])
+  const [overlayTool, setOverlayTool] = useState<null | 'desk' | 'lab'>(null)
+  const [digHover, setDigHover] = useState<DigHover | null>(null)
 
   /** Single entry point for UI changes; keeps the What-If map preview consistent. */
   const setUI = useCallback((patch: Partial<DemoUI>) => {
@@ -65,6 +130,34 @@ function Workspace({ data }: { data: AppData }) {
     })
   }, [])
 
+  // "#dig" in the URL, or "See the digging" in the intro, opens the dig-once mode directly
+  useEffect(() => { if (goDig) setUI({ layer: 'dig' }) }, [goDig, setUI])
+  const digOn = ui.layer === 'dig' && Boolean(dig)
+  useEffect(() => {
+    if (digOn) setExtra((e) => (e === null || e === 'ask' ? 'clashes' : e))
+    else setExtra((e) => (e === 'ask' ? e : null))
+  }, [digOn])
+  const toggleMerge = useCallback((id: string) => setMerged((m) => { const n = new Set(m); if (n.has(id)) n.delete(id); else n.add(id); return n }), [])
+  const pickPermit = useCallback((pm: Permit) => {
+    setSelPermit(pm.id)
+    if (pm.cluster && extra !== 'people') { setSelCluster(pm.cluster); setExtra('clashes') }
+    else { setSelCluster(null); setExtra('people') }
+  }, [extra])
+  const pickRoad = useCallback((r: Road) => { if (dig) setCheckRoads(sameRoadStretch(dig, r)) }, [dig])
+  const heights = useMemo(() => {
+    const out: Record<string, number> = {}
+    if (!dig || !data.dig) return out
+    const cut: Record<string, number> = {}
+    for (const c of dig.clusters) if (merged.has(c.id)) for (const [h, f] of Object.entries(c.hex_shares)) cut[h] = (cut[h] ?? 0) + c.savings_inr * f
+    const k = selCluster || selPermit ? 0.12 : 1
+    for (const [h, r] of Object.entries(data.dig)) {
+      const waste = Math.max(0, Number((r.metrics as Record<string, unknown>).mergeable_savings_inr ?? 0) - (cut[h] ?? 0))
+      out[h] = Math.sqrt(waste) * 0.11 * k
+    }
+    return out
+  }, [dig, data.dig, merged, selCluster, selPermit])
+  const cluster = dig?.clusters.find((c) => c.id === selCluster) ?? null
+
   // 'fit' keeps the 3D tilt when the 3D view is on
   const view3dRef = useRef(false)
   const moveCamera = useCallback((kind: CameraCommand['kind'], target?: string, opts?: Partial<CameraCommand>) =>
@@ -77,6 +170,7 @@ function Workspace({ data }: { data: AppData }) {
   const [mapInst, setMapInst] = useState<MLMap | null>(null)
   const [introExtrude, setIntroExtrude] = useState<Record<string, number> | null>(null)
   const [introOpen, setIntroOpen] = useState(() => {
+    if (location.hash === '#dig' || location.hash === '#story' || location.hash === '#app') return false
     try { return sessionStorage.getItem('ib-intro-done') !== '1' } catch { return true }
   })
 
@@ -166,8 +260,9 @@ function Workspace({ data }: { data: AppData }) {
   view3dRef.current = ui.view3d
   const extrude = useMemo(() => {
     if (introExtrude) return introExtrude
+    if (digOn) return null // dig-once mode draws its own 3D columns
     return ui.view3d ? heightsFor(data, ui.layer, ui.time, overrides) : null
-  }, [introExtrude, ui.view3d, ui.layer, ui.time, data, overrides])
+  }, [introExtrude, digOn, ui.view3d, ui.layer, ui.time, data, overrides])
   const prev3d = useRef(ui.view3d)
   useEffect(() => {
     if (prev3d.current === ui.view3d) return
@@ -240,64 +335,103 @@ function Workspace({ data }: { data: AppData }) {
         wards={wardCodes}
         layer={ui.layer} time={ui.time} status={data.status} basemapOnline={basemapOnline}
         demoRunning={demo.running} onStartDemo={demo.start} onExitDemo={demo.exit}
-        onReplayIntro={replayIntro}
+        onReplayIntro={replayIntro} onStory={onIntro}
       />
       <div className="flex min-h-0 flex-1">
         <Sidebar
           data={data} layer={ui.layer} time={ui.time} stats={stats} emphasis={emphasis}
           onLayer={(layer: LayerId) => setUI({ layer })}
           onTime={(time: TimeKey) => setUI({ time, layer: 'transit' })}
+          slot={digOn && dig ? <DigSummary w={dig} merged={merged} onMergeAll={() => setMerged(new Set(dig.clusters.map((c) => c.id)))} onReset={() => setMerged(new Set())} /> : undefined}
         />
 
         <main className="relative min-w-0 flex-1 overflow-hidden bg-bg">
           <MapView
             data={data} colors={colors} selected={ui.selected} highlightWard={highlightWard}
             camera={camera} links={links} dimmed={dimmed} network={ui.net} time={ui.time}
-            extrude={extrude} onReady={setMapInst}
+            extrude={extrude} onReady={(m) => { setMapInst(m); setMap(m) }}
             onHover={setHover} onSelect={onSelect} onBasemap={setBasemapOnline}
           />
+          {dig && (
+            <DigMapLayers
+              map={map} w={dig} on={digOn} checking={digOn && extra === 'check'} date={digDate} merged={merged}
+              selCluster={selCluster} selPermit={selPermit} checkRoads={checkRoads} heights={heights}
+              onPickPermit={pickPermit} onPickRoad={pickRoad} onHover={setDigHover}
+            />
+          )}
+          {digOn && <MonsoonOverlay on={digDate > dig!.summary.cutoff} />}
           {ui.layer === 'transit'
             ? <FindingBanner data={data} time={ui.time} stats={stats[ui.time]} emphasis={emphasis} />
             : <LayerBadge layer={ui.layer} data={data} />}
-          <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} hexCount={layerHexCount} siteCount={stats['1100']?.sites ?? data.jobSites.length} network={data.network ? ui.net : null} data={data} />
-          <ResetButton onClick={() => { setHighlightWard(null); moveCamera('fit') }} />
-          <NetworkToggle available={Boolean(data.network)} value={ui.net} onChange={(net) => setUI({ net })} />
-          <ViewToggle view3d={ui.view3d} onChange={(view3d) => setUI({ view3d })} />
-          {!demo.running && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
+          {digOn ? <DigLegend checking={extra === 'check'} monsoon={digDate > dig!.summary.cutoff} /> : <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} hexCount={layerHexCount} siteCount={stats['1100']?.sites ?? data.jobSites.length} network={data.network ? ui.net : null} data={data} />}
+          <ResetButton onClick={() => { setHighlightWard(null); setSelCluster(null); setSelPermit(null); moveCamera('fit') }} />
+          {!digOn && <NetworkToggle available={Boolean(data.network)} value={ui.net} onChange={(net) => setUI({ net })} />}
+          {!digOn && <ViewToggle view3d={ui.view3d} onChange={(view3d) => setUI({ view3d })} />}
+          {!demo.running && !digOn && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
+          {digOn && dig && <DigTooltip w={dig} hover={digHover} />}
+          {digOn && dig && <SeasonTimeline w={dig} date={digDate} setDate={setDigDate} merged={merged} />}
           <DemoCaptionBar caption={demo.caption} />
         </main>
 
-        <aside className="flex w-[368px] shrink-0 flex-col border-l border-line bg-panel min-h-0">
+        <aside className={`flex shrink-0 flex-col border-l border-line bg-panel min-h-0 transition-[width] duration-300 ${digOn ? 'w-[404px]' : 'w-[368px]'}`}>
           <div className="flex shrink-0 border-b border-line">
             {([['why', 'Why is this red?'], ['whatif', 'What if?']] as [Panel, string][]).map(([p, label]) => (
               <button
                 key={p}
-                onClick={() => setPanel(p)}
+                onClick={() => { setExtra(null); setPanel(p) }}
                 className={`relative flex-1 py-2.5 text-[10.5px] font-semibold uppercase tracking-[0.14em] transition-colors ${
-                  ui.panel === p ? 'text-ink' : 'text-ink-3 hover:text-ink-2'}`}
+                  extra === null && ui.panel === p ? 'text-ink' : 'text-ink-3 hover:text-ink-2'}`}
               >
                 {label}
-                <span className={`absolute inset-x-6 bottom-0 h-[2px] transition-opacity ${p === 'why' ? 'bg-transit' : 'bg-accent'}`} style={{ opacity: ui.panel === p ? 1 : 0 }} />
+                <span className={`absolute inset-x-6 bottom-0 h-[2px] transition-opacity ${p === 'why' ? 'bg-transit' : 'bg-accent'}`} style={{ opacity: extra === null && ui.panel === p ? 1 : 0 }} />
               </button>
             ))}
+            <button
+              onClick={() => setExtra('ask')}
+              className={`relative px-4 py-2.5 text-[10.5px] font-semibold uppercase tracking-[0.14em] transition-colors ${extra === 'ask' ? 'text-ink' : 'text-ink-3 hover:text-ink-2'}`}
+            >
+              Ask
+              <span className="absolute inset-x-3 bottom-0 h-[2px] bg-kerb transition-opacity" style={{ opacity: extra === 'ask' ? 1 : 0 }} />
+            </button>
           </div>
-          <div className="scroll-thin min-h-0 flex-1 overflow-y-auto">
-            {ui.panel === 'why' ? (
-              <Inspector
-                data={data} layer={ui.layer} time={ui.time} selected={ui.selected} emphasis={emphasis}
-                onOpenWhatIf={() => setPanel('whatif')}
-              />
-            ) : (
-              <WhatIfPanel
-                data={data} selected={ui.selected} settings={ui.whatIf} result={simulation} emphasis={emphasis}
-                onSelect={(h3) => setUI({ selected: h3 })}
-                onSettings={(s: Partial<WhatIfSettings>) => setUI({ whatIf: s as WhatIfSettings })}
-              />
-            )}
+          {digOn && (
+            <div className="flex shrink-0 border-b border-line bg-bg/40" role="tablist" aria-label="Dig once">
+              {DIG_TABS.map(([t, label]) => (
+                <button key={t} role="tab" aria-selected={extra === t} onClick={() => { setExtra(t); if (t !== 'clashes') setSelCluster(null) }}
+                  className={`relative flex-1 py-2 text-[10.5px] font-semibold tracking-[0.06em] transition-colors ${extra === t ? 'text-ink' : 'text-ink-3 hover:text-ink-2'}`}>
+                  {label}
+                  <span className="absolute inset-x-3 bottom-0 h-[2px] bg-dig transition-opacity" style={{ opacity: extra === t ? 1 : 0 }} />
+                </button>
+              ))}
+            </div>
+          )}
+          <div className={`scroll-thin min-h-0 flex-1 ${extra === 'ask' ? 'overflow-hidden' : 'overflow-y-auto'}`}>
+            {extra === 'ask' ? <AskPanel />
+              : extra && dig ? (
+                extra === 'clashes' ? (cluster
+                  ? <Receipt w={dig} c={cluster} merged={merged.has(cluster.id)} onMerge={() => toggleMerge(cluster.id)} onBack={() => setSelCluster(null)} onDesk={() => setOverlayTool('desk')} onLab={() => setOverlayTool('lab')} />
+                  : <ClashesPanel w={dig} merged={merged} onSelect={(id) => { setSelCluster(id); setSelPermit(null); const c = dig.clusters.find((x) => x.id === id); if (c && digDate < c.windows[0][0]) setDigDate(addDays(c.windows[0][0], 7)) }} />)
+                : extra === 'check' ? <CheckPanel w={dig} roads={checkRoads} />
+                : extra === 'people' ? <PeoplePanel w={dig} permit={selPermit ? dig.byId.get(selPermit) ?? null : null} onPick={(pm) => { setSelPermit(pm.id); setSelCluster(null) }} />
+                : <MonsoonPanel w={dig} onPick={(pm) => { setSelPermit(pm.id); setSelCluster(null); setExtra('people') }} />
+              ) : ui.panel === 'why' ? (
+                <Inspector
+                  data={data} layer={ui.layer} time={ui.time} selected={ui.selected} emphasis={emphasis}
+                  onOpenWhatIf={() => setPanel('whatif')}
+                />
+              ) : (
+                <WhatIfPanel
+                  data={data} selected={ui.selected} settings={ui.whatIf} result={simulation} emphasis={emphasis}
+                  onSelect={(h3) => setUI({ selected: h3 })}
+                  onSettings={(s: Partial<WhatIfSettings>) => setUI({ whatIf: s as WhatIfSettings })}
+                />
+              )}
           </div>
         </aside>
       </div>
       <DemoOverlay overlay={overlay} wards={wardAreas} />
+      {dig && cluster && overlayTool === 'desk' && <MergeDesk w={dig} c={cluster} merged={merged.has(cluster.id)} onApply={() => toggleMerge(cluster.id)} onClose={() => setOverlayTool(null)} />}
+      {dig && cluster && overlayTool === 'lab' && <StreetLab w={dig} c={cluster} merged={merged.has(cluster.id)} onMerge={() => toggleMerge(cluster.id)} onClose={() => setOverlayTool(null)} />}
       {introOpen && (
         <Suspense fallback={<div className="intro-root intro-backdrop" />}>
           <CinematicIntro data={data} map={mapInst} facts={introFacts} onStage={onIntroStage} onDone={onIntroDone} />

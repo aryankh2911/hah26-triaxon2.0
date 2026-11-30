@@ -166,7 +166,8 @@ export function LayerBadge({ layer, data }: { layer: LayerId; data: AppData }) {
       : <Badge tone="muted">Neighbourhood types not computed yet (pipelines/insights)</Badge>
   }
   if (!st.ok) return <Badge tone="muted">{layerDef(layer).name} data not delivered yet</Badge>
-  if (layer === 'dig' && (st.stub || st.simulated)) return <Badge tone="warn">Placeholder data — dig-once layer (Ayush) not delivered yet</Badge>
+  if (layer === 'dig' && st.stub) return <Badge tone="warn">Placeholder data — dig-once layer (Ayush) not delivered yet</Badge>
+  if (layer === 'dig' && st.simulated) return <Badge tone="muted">Simulated permits on real OpenStreetMap roads</Badge>
   if (layer === 'combined' && st.stub) return <Badge tone="warn">Includes placeholder dig-once scores</Badge>
   return null
 }

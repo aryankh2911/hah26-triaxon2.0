@@ -1,4 +1,4 @@
-import { Clock, Film, Layers, Play, Square } from 'lucide-react'
+import { Box, Clock, Film, Layers, Play, Square } from 'lucide-react'
 import type { DataStatus, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
 import { layerDef } from '../layers/layers'
@@ -13,9 +13,11 @@ interface Props {
   onStartDemo: () => void
   onExitDemo: () => void
   onReplayIntro: () => void
+  /** the three-layer 3D story (dig once), optional */
+  onStory?: () => void
 }
 
-export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo, onReplayIntro }: Props) {
+export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo, onReplayIntro, onStory }: Props) {
   const def = layerDef(layer)
   const required = status.filter((s) => !s.optional)
   const loaded = required.filter((s) => s.ok).length
@@ -67,6 +69,15 @@ export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning,
       >
         <Film size={11} /> INTRO
       </button>
+      {onStory && !demoRunning && (
+        <button
+          onClick={onStory}
+          title="The bill in 3D: money, digging and the night commute"
+          className="flex items-center gap-1.5 rounded-sm border border-line px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.12em] text-ink-2 hover:text-ink hover:border-ink-3 transition-colors"
+        >
+          <Box size={11} /> 3D STORY
+        </button>
+      )}
       {demoRunning ? (
         <div className="flex items-center gap-2">
           <span className="flex items-center gap-1.5 rounded-sm border border-transit/50 bg-transit/10 px-2 py-1 text-[10px] font-semibold tracking-[0.14em] text-transit">
