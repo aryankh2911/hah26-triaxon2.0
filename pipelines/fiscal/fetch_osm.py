@@ -1,7 +1,7 @@
 """Download roads, buildings and informal-settlement polygons for the demo wards (OSM via osmnx).
 
 Outputs (data/raw/fiscal/, git-ignored): roads.gpkg, buildings.gpkg, informal.gpkg
-Run: .venv/Scripts/python pipelines/fiscal/fetch_osm.py [--refresh]
+Run: .venv/Scripts/python pipelines/fiscal/fetch_osm.py [--refresh] [--overpass <api url>]
 """
 import sys
 
@@ -17,6 +17,8 @@ def main():
     ox.settings.useragent = C.USER_AGENT
     ox.settings.cache_folder = str(C.RAW / "osmnx_cache")
     ox.settings.requests_timeout = 300
+    if "--overpass" in sys.argv:  # e.g. --overpass https://maps.mail.ru/osm/tools/overpass/api when the main server is overloaded
+        ox.settings.overpass_url = sys.argv[sys.argv.index("--overpass") + 1]
     area = gpd.read_file(C.WARDS_FILE).to_crs(4326).union_all().buffer(0.003)  # ~300 m buffer
 
     roads_f = C.RAW / "roads.gpkg"

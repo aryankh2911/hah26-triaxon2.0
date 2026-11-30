@@ -16,3 +16,25 @@ Jarimari,L,19.0900,72.8800,90000,secondary range,Kurla ₹0.90-1.20 L/m² (lower
 Saki Naka,L,19.1030,72.8880,120000,secondary range,Andheri-Kurla Road ₹1.08-1.58 L/m² (Bajaj Finserv)
 Asalpha,L,19.0950,72.8950,95000,estimate,no published figure found; near Kurla lower range
 Chandivali,L,19.1100,72.9000,130000,estimate,"no published figure found; newer towers, above Kurla range"
+Bhandup West,S,19.1440,72.9370,67500,secondary range,Bhandup ₹55k-80k/m² midpoint (Ghar.tv zone guide; same source as Kurla). Verify on IGR
+Kanjurmarg,S,19.1290,72.9310,80000,estimate,no published figure; between Bhandup and Vikhroli
+Vikhroli,S,19.1100,72.9280,85000,estimate,no published figure
+Powai (S ward part),S,19.1180,72.9060,160000,estimate,"no published figure; premium towers, well above Bhandup"
+Govandi,M/E,19.0560,72.9150,97500,secondary range,Chembur & Tilak Nagar zone ₹85k-110k/m² midpoint (Ghar.tv zone guide). Verify on IGR
+Deonar,M/E,19.0500,72.9050,90000,estimate,no published figure; Chembur zone edge
+Mankhurd,M/E,19.0480,72.9330,80000,estimate,no published figure found for Mankhurd
+Shivaji Nagar / Baiganwadi,M/E,19.0650,72.9250,75000,estimate,no published figure; mostly informal housing
+Trombay / Cheeta Camp,M/E,19.0200,72.9300,80000,estimate,no published figure
+Malad West,P/N,19.1870,72.8380,137000,secondary range,₹12686/sq ft = ₹1.37 L/m² (mumbaipropertyexchange.com 2025-26). Verify on IGR
+Malad East,P/N,19.1870,72.8560,126000,secondary range,₹11719/sq ft = ₹1.26 L/m² (mumbaipropertyexchange.com 2025-26)
+Malvani,P/N,19.1990,72.8180,100000,estimate,no published figure; below Malad West
+Marve / Madh,P/N,19.2050,72.7900,90000,estimate,no published figure; mostly villages and open land
+Mulund West,T,19.1720,72.9560,80000,secondary range,Mulund ₹65k-95k/m² midpoint (Ghar.tv zone guide; same source as other eastern wards). Verify on IGR
+Mulund East,T,19.1720,72.9650,75000,estimate,no published figure; slightly below Mulund West
+Nahur,T,19.1550,72.9470,75000,estimate,no published figure
+Kandivali West,R/S,19.2050,72.8410,166000,secondary range,₹15418/sq ft = ₹1.66 L/m² (mumbaipropertyexchange.com 2025-26). Verify on IGR
+Charkop,R/S,19.2100,72.8280,130000,estimate,no published figure; below Kandivali West
+Mahavir Nagar,R/S,19.2140,72.8460,150000,estimate,no published figure
+Borivali West,R/C,19.2310,72.8560,160000,estimate,"no figure on the same scale; set near Kandivali West (₹1.66 L/m²)"
+Borivali East,R/C,19.2300,72.8680,140000,estimate,no published figure; below Borivali West
+Gorai,R/C,19.2420,72.8170,90000,estimate,no published figure; mostly villages and open land
