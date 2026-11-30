@@ -163,15 +163,19 @@ def main():
             print(f"  hex {hi + 1}/{len(hexes)}  ({time.time() - t_start:.0f}s)")
     od = pd.DataFrame(rows)
     od.to_csv(C.INTERIM / "od_times.csv", index=False)
-    write_layer(od, hexes)
+    stops_near = {h.h3_id: len(hex_access[i]) for i, h in hexes.iterrows()}
+    write_layer(od, hexes, stops_near)
     print(f"done in {time.time() - t_start:.0f}s")
 
 
-def write_layer(od, hexes):
+def write_layer(od, hexes, stops_near=None):
     base = od[od.scenario == C.BASELINE].set_index(["h3_id", "site"]).transit_min
     out, per_hex = {}, []
     for hid, g in od.groupby("h3_id"):
         m = {"simulated": False, "model": "CSA on community GTFS; metro 2A/2B/7/9 headways draft"}
+        if stops_near is not None:
+            # 0 = no stop in the timetable data within walking distance: uninhabited land, or a gap in the feeds
+            m["stops_within_walk"] = int(stops_near.get(hid, 0))
         reasons = []
         for scen in ("early_0500", "late_0030"):
             s = g[g.scenario == scen].copy()
@@ -206,6 +210,9 @@ def write_layer(od, hexes):
                              "auto_fare_0030_inr": int(fare.get(site, 0))}
                       for site in g.site.unique()}
         reasons = [t for _, t in sorted(reasons, key=lambda x: -x[0])][:3] or ["Transit at 5am and 00:30 is close to midday levels"]
+        if m.get("stops_within_walk") == 0:
+            reasons = [f"No transit stop within {C.MAX_ACCESS_WALK_M / 1000:.1f} km in the timetable data, at any time "
+                       "(uninhabited land, or a gap in the bus feed)"]
         out[hid] = {"score": None, "metrics": m, "reasons": reasons}
         per_hex.append({"h3_id": hid, "raw": 0.4 * m["early_ratio"] + 0.3 * m["late_ratio"]
                         + 0.3 * (m["early_auto_only_sites"] + m["late_auto_only_sites"]) / 10})

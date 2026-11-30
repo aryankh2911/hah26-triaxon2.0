@@ -1,0 +1,1374 @@
+{
+ "model": {
+  "method": "k-means on standardised features (scikit-learn), k chosen by silhouette score",
+  "features": [
+   "job sites unreachable at 00:30",
+   "05:00 slowdown vs midday",
+   "00:30 slowdown vs midday",
+   "typical midday trip",
+   "job sites within an hour at midday",
+   "transit stops within walking distance"
+  ],
+  "k": 4,
+  "silhouette": 0.45,
+  "silhouette_by_k": {
+   "3": 0.426,
+   "4": 0.45,
+   "5": 0.378,
+   "6": 0.314,
+   "7": 0.278
+  },
+  "hexes_typed": 314,
+  "random_state": 42,
+  "generated": "2026-11-30",
+  "note": "Hexes with no transit stop within 1.2 km are not typed. Money is context only, not a feature."
+ },
+ "clusters": [
+  {
+   "id": 0,
+   "name": "Connected round the clock",
+   "description": "Most job sites stay reachable after midnight: only 20% of night trips have no transit.",
+   "hexes": 86,
+   "centre": {
+    "night_unreach_pct": 19.6,
+    "early_ratio": 1.28,
+    "late_ratio": 1.94,
+    "midday_median_min": 40.3,
+    "midday_within60_pct": 89.6,
+    "stops_within_walk_median": 64
+   },
+   "distinguishing": [
+    "00:30 slowdown vs midday (low)",
+    "job sites unreachable at 00:30 (low)",
+    "typical midday trip (low)"
+   ],
+   "money": {
+    "mean_fiscal_score": 50.1,
+    "hexes_with_fiscal_data": 75
+   }
+  },
+  {
+   "id": 1,
+   "name": "Fine by day, stranded at night",
+   "description": "63% of job sites are within an hour at midday, but 74% can't be reached at 00:30.",
+   "hexes": 131,
+   "centre": {
+    "night_unreach_pct": 73.8,
+    "early_ratio": 1.2,
+    "late_ratio": 3.38,
+    "midday_median_min": 54.9,
+    "midday_within60_pct": 63.0,
+    "stops_within_walk_median": 63
+   },
+   "distinguishing": [],
+   "money": {
+    "mean_fiscal_score": 61.2,
+    "hexes_with_fiscal_data": 4
+   }
+  },
+  {
+   "id": 2,
+   "name": "Far from jobs, dark at night",
+   "description": "Only 18% of job sites are within an hour even at midday; 88% are unreachable at 00:30.",
+   "hexes": 71,
+   "centre": {
+    "night_unreach_pct": 87.8,
+    "early_ratio": 1.11,
+    "late_ratio": 3.7,
+    "midday_median_min": 75.2,
+    "midday_within60_pct": 17.8,
+    "stops_within_walk_median": 11
+   },
+   "distinguishing": [
+    "job sites within an hour at midday (low)",
+    "typical midday trip (high)",
+    "transit stops within walking distance (low)"
+   ],
+   "money": {
+    "mean_fiscal_score": null,
+    "hexes_with_fiscal_data": 0
+   }
+  },
+  {
+   "id": 3,
+   "name": "Slow mornings, cut off at night",
+   "description": "05:00 trips take 1.6× as long as at midday, and 89% of night trips have no transit.",
+   "hexes": 26,
+   "centre": {
+    "night_unreach_pct": 89.4,
+    "early_ratio": 1.57,
+    "late_ratio": 3.73,
+    "midday_median_min": 65.0,
+    "midday_within60_pct": 40.3,
+    "stops_within_walk_median": 11
+   },
+   "distinguishing": [
+    "05:00 slowdown vs midday (high)",
+    "transit stops within walking distance (low)",
+    "job sites unreachable at 00:30 (high)"
+   ],
+   "money": {
+    "mean_fiscal_score": null,
+    "hexes_with_fiscal_data": 0
+   }
+  }
+ ],
+ "hexes": {
+  "88608b0945fffff": {
+   "cluster": 0,
+   "typicality": 0.52
+  },
+  "88608b0949fffff": {
+   "cluster": 0,
+   "typicality": 0.62
+  },
+  "88608b094dfffff": {
+   "cluster": 0,
+   "typicality": 0.6
+  },
+  "88608b0965fffff": {
+   "cluster": 0,
+   "typicality": 0.63
+  },
+  "88608b0969fffff": {
+   "cluster": 0,
+   "typicality": 0.6
+  },
+  "88608b096dfffff": {
+   "cluster": 0,
+   "typicality": 0.63
+  },
+  "88608b0b01fffff": {
+   "cluster": 0,
+   "typicality": 0.56
+  },
+  "88608b0b03fffff": {
+   "cluster": 0,
+   "typicality": 0.61
+  },
+  "88608b0b05fffff": {
+   "cluster": 0,
+   "typicality": 0.58
+  },
+  "88608b0b07fffff": {
+   "cluster": 0,
+   "typicality": 0.6
+  },
+  "88608b0b09fffff": {
+   "cluster": 0,
+   "typicality": 0.67
+  },
+  "88608b0b0bfffff": {
+   "cluster": 0,
+   "typicality": 0.65
+  },
+  "88608b0b0dfffff": {
+   "cluster": 0,
+   "typicality": 0.64
+  },
+  "88608b0b1dfffff": {
+   "cluster": 0,
+   "typicality": 0.62
+  },
+  "88608b0b21fffff": {
+   "cluster": 0,
+   "typicality": 0.45
+  },
+  "88608b0b23fffff": {
+   "cluster": 0,
+   "typicality": 0.59
+  },
+  "88608b0b25fffff": {
+   "cluster": 0,
+   "typicality": 0.06
+  },
+  "88608b0b27fffff": {
+   "cluster": 0,
+   "typicality": 0.65
+  },
+  "88608b0b29fffff": {
+   "cluster": 0,
+   "typicality": 0.58
+  },
+  "88608b0b2bfffff": {
+   "cluster": 0,
+   "typicality": 0.64
+  },
+  "88608b0b2dfffff": {
+   "cluster": 0,
+   "typicality": 0.02
+  },
+  "88608b0b35fffff": {
+   "cluster": 0,
+   "typicality": 0.59
+  },
+  "88608b0b39fffff": {
+   "cluster": 0,
+   "typicality": 0.64
+  },
+  "88608b0b3dfffff": {
+   "cluster": 0,
+   "typicality": 0.65
+  },
+  "88608b0b41fffff": {
+   "cluster": 0,
+   "typicality": 0.63
+  },
+  "88608b0b43fffff": {
+   "cluster": 0,
+   "typicality": 0.6
+  },
+  "88608b0b45fffff": {
+   "cluster": 0,
+   "typicality": 0.54
+  },
+  "88608b0b47fffff": {
+   "cluster": 0,
+   "typicality": 0.65
+  },
+  "88608b0b4dfffff": {
+   "cluster": 0,
+   "typicality": 0.58
+  },
+  "88608b0b55fffff": {
+   "cluster": 0,
+   "typicality": 0.63
+  },
+  "88608b0b57fffff": {
+   "cluster": 0,
+   "typicality": 0.67
+  },
+  "88608b0b61fffff": {
+   "cluster": 0,
+   "typicality": 0.57
+  },
+  "88608b0b63fffff": {
+   "cluster": 0,
+   "typicality": 0.64
+  },
+  "88608b0b65fffff": {
+   "cluster": 0,
+   "typicality": 0.48
+  },
+  "88608b0b67fffff": {
+   "cluster": 0,
+   "typicality": 0.53
+  },
+  "88608b0b69fffff": {
+   "cluster": 0,
+   "typicality": 0.57
+  },
+  "88608b0b6bfffff": {
+   "cluster": 0,
+   "typicality": 0.58
+  },
+  "88608b0b6dfffff": {
+   "cluster": 0,
+   "typicality": 0.6
+  },
+  "88608b1827fffff": {
+   "cluster": 3,
+   "typicality": 0.35
+  },
+  "88608b1905fffff": {
+   "cluster": 2,
+   "typicality": 0.62
+  },
+  "88608b1913fffff": {
+   "cluster": 2,
+   "typicality": 0.38
+  },
+  "88608b1917fffff": {
+   "cluster": 2,
+   "typicality": 0.37
+  },
+  "88608b191bfffff": {
+   "cluster": 3,
+   "typicality": 0.34
+  },
+  "88608b1921fffff": {
+   "cluster": 2,
+   "typicality": 0.34
+  },
+  "88608b1923fffff": {
+   "cluster": 1,
+   "typicality": 0.34
+  },
+  "88608b1925fffff": {
+   "cluster": 2,
+   "typicality": 0.38
+  },
+  "88608b1927fffff": {
+   "cluster": 1,
+   "typicality": 0.39
+  },
+  "88608b1929fffff": {
+   "cluster": 2,
+   "typicality": 0.05
+  },
+  "88608b192bfffff": {
+   "cluster": 2,
+   "typicality": 0.38
+  },
+  "88608b192dfffff": {
+   "cluster": 2,
+   "typicality": 0.62
+  },
+  "88608b1931fffff": {
+   "cluster": 2,
+   "typicality": 0.41
+  },
+  "88608b1933fffff": {
+   "cluster": 2,
+   "typicality": 0.46
+  },
+  "88608b1935fffff": {
+   "cluster": 1,
+   "typicality": 0.4
+  },
+  "88608b1937fffff": {
+   "cluster": 1,
+   "typicality": 0.43
+  },
+  "88608b193dfffff": {
+   "cluster": 2,
+   "typicality": 0.39
+  },
+  "88608b19adfffff": {
+   "cluster": 0,
+   "typicality": 0.56
+  },
+  "88608b19c5fffff": {
+   "cluster": 3,
+   "typicality": 0.01
+  },
+  "88608b19cdfffff": {
+   "cluster": 3,
+   "typicality": 0.37
+  },
+  "88608b19e1fffff": {
+   "cluster": 1,
+   "typicality": 0.37
+  },
+  "88608b19e5fffff": {
+   "cluster": 2,
+   "typicality": 0.11
+  },
+  "88608b19e7fffff": {
+   "cluster": 0,
+   "typicality": 0.14
+  },
+  "88608b19e9fffff": {
+   "cluster": 3,
+   "typicality": 0.32
+  },
+  "88608b19ebfffff": {
+   "cluster": 1,
+   "typicality": 0.38
+  },
+  "88608b19edfffff": {
+   "cluster": 2,
+   "typicality": 0.53
+  },
+  "88608b42dbfffff": {
+   "cluster": 3,
+   "typicality": -0.07
+  },
+  "88608b4401fffff": {
+   "cluster": 1,
+   "typicality": 0.28
+  },
+  "88608b4403fffff": {
+   "cluster": 1,
+   "typicality": 0.2
+  },
+  "88608b4405fffff": {
+   "cluster": 1,
+   "typicality": 0.26
+  },
+  "88608b4407fffff": {
+   "cluster": 2,
+   "typicality": 0.05
+  },
+  "88608b4409fffff": {
+   "cluster": 1,
+   "typicality": 0.48
+  },
+  "88608b440bfffff": {
+   "cluster": 1,
+   "typicality": 0.46
+  },
+  "88608b440dfffff": {
+   "cluster": 1,
+   "typicality": 0.43
+  },
+  "88608b4411fffff": {
+   "cluster": 2,
+   "typicality": 0.57
+  },
+  "88608b4413fffff": {
+   "cluster": 2,
+   "typicality": 0.59
+  },
+  "88608b4415fffff": {
+   "cluster": 2,
+   "typicality": 0.49
+  },
+  "88608b4417fffff": {
+   "cluster": 2,
+   "typicality": 0.5
+  },
+  "88608b4419fffff": {
+   "cluster": 2,
+   "typicality": 0.23
+  },
+  "88608b441bfffff": {
+   "cluster": 2,
+   "typicality": 0.47
+  },
+  "88608b441dfffff": {
+   "cluster": 2,
+   "typicality": 0.28
+  },
+  "88608b4421fffff": {
+   "cluster": 1,
+   "typicality": 0.17
+  },
+  "88608b4423fffff": {
+   "cluster": 2,
+   "typicality": 0.47
+  },
+  "88608b4425fffff": {
+   "cluster": 3,
+   "typicality": -0.06
+  },
+  "88608b4427fffff": {
+   "cluster": 2,
+   "typicality": 0.58
+  },
+  "88608b4429fffff": {
+   "cluster": 1,
+   "typicality": 0.46
+  },
+  "88608b442bfffff": {
+   "cluster": 1,
+   "typicality": 0.33
+  },
+  "88608b442dfffff": {
+   "cluster": 1,
+   "typicality": 0.3
+  },
+  "88608b4431fffff": {
+   "cluster": 3,
+   "typicality": 0.27
+  },
+  "88608b4435fffff": {
+   "cluster": 2,
+   "typicality": 0.61
+  },
+  "88608b4439fffff": {
+   "cluster": 2,
+   "typicality": 0.45
+  },
+  "88608b443bfffff": {
+   "cluster": 2,
+   "typicality": 0.51
+  },
+  "88608b443dfffff": {
+   "cluster": 2,
+   "typicality": 0.43
+  },
+  "88608b4441fffff": {
+   "cluster": 1,
+   "typicality": 0.52
+  },
+  "88608b4443fffff": {
+   "cluster": 1,
+   "typicality": 0.5
+  },
+  "88608b4445fffff": {
+   "cluster": 1,
+   "typicality": 0.52
+  },
+  "88608b4447fffff": {
+   "cluster": 1,
+   "typicality": 0.5
+  },
+  "88608b4449fffff": {
+   "cluster": 1,
+   "typicality": 0.33
+  },
+  "88608b444bfffff": {
+   "cluster": 1,
+   "typicality": 0.35
+  },
+  "88608b444dfffff": {
+   "cluster": 1,
+   "typicality": 0.54
+  },
+  "88608b4451fffff": {
+   "cluster": 1,
+   "typicality": 0.5
+  },
+  "88608b4453fffff": {
+   "cluster": 1,
+   "typicality": 0.28
+  },
+  "88608b4455fffff": {
+   "cluster": 1,
+   "typicality": 0.48
+  },
+  "88608b4457fffff": {
+   "cluster": 1,
+   "typicality": 0.5
+  },
+  "88608b4459fffff": {
+   "cluster": 1,
+   "typicality": 0.43
+  },
+  "88608b445bfffff": {
+   "cluster": 1,
+   "typicality": 0.37
+  },
+  "88608b445dfffff": {
+   "cluster": 1,
+   "typicality": 0.49
+  },
+  "88608b4461fffff": {
+   "cluster": 1,
+   "typicality": 0.6
+  },
+  "88608b4463fffff": {
+   "cluster": 1,
+   "typicality": 0.49
+  },
+  "88608b4465fffff": {
+   "cluster": 1,
+   "typicality": 0.49
+  },
+  "88608b4467fffff": {
+   "cluster": 1,
+   "typicality": 0.59
+  },
+  "88608b4469fffff": {
+   "cluster": 1,
+   "typicality": 0.55
+  },
+  "88608b446bfffff": {
+   "cluster": 1,
+   "typicality": 0.52
+  },
+  "88608b446dfffff": {
+   "cluster": 1,
+   "typicality": 0.63
+  },
+  "88608b44c5fffff": {
+   "cluster": 2,
+   "typicality": 0.54
+  },
+  "88608b44cdfffff": {
+   "cluster": 2,
+   "typicality": 0.61
+  },
+  "88608b4559fffff": {
+   "cluster": 1,
+   "typicality": 0.57
+  },
+  "88608b455bfffff": {
+   "cluster": 1,
+   "typicality": 0.49
+  },
+  "88608b4621fffff": {
+   "cluster": 1,
+   "typicality": 0.39
+  },
+  "88608b4623fffff": {
+   "cluster": 0,
+   "typicality": 0.48
+  },
+  "88608b4625fffff": {
+   "cluster": 1,
+   "typicality": 0.59
+  },
+  "88608b4627fffff": {
+   "cluster": 1,
+   "typicality": 0.62
+  },
+  "88608b4629fffff": {
+   "cluster": 1,
+   "typicality": 0.56
+  },
+  "88608b462bfffff": {
+   "cluster": 1,
+   "typicality": 0.47
+  },
+  "88608b462dfffff": {
+   "cluster": 1,
+   "typicality": 0.54
+  },
+  "88608b4633fffff": {
+   "cluster": 1,
+   "typicality": 0.48
+  },
+  "88608b4635fffff": {
+   "cluster": 1,
+   "typicality": 0.37
+  },
+  "88608b4637fffff": {
+   "cluster": 1,
+   "typicality": 0.47
+  },
+  "88608b463dfffff": {
+   "cluster": 1,
+   "typicality": 0.28
+  },
+  "88608b4659fffff": {
+   "cluster": 0,
+   "typicality": 0.64
+  },
+  "88608b4661fffff": {
+   "cluster": 1,
+   "typicality": 0.58
+  },
+  "88608b4665fffff": {
+   "cluster": 1,
+   "typicality": 0.37
+  },
+  "88608b4667fffff": {
+   "cluster": 1,
+   "typicality": 0.51
+  },
+  "88608b4669fffff": {
+   "cluster": 1,
+   "typicality": 0.53
+  },
+  "88608b466dfffff": {
+   "cluster": 1,
+   "typicality": 0.47
+  },
+  "88608b4681fffff": {
+   "cluster": 2,
+   "typicality": 0.54
+  },
+  "88608b4683fffff": {
+   "cluster": 2,
+   "typicality": 0.53
+  },
+  "88608b4685fffff": {
+   "cluster": 2,
+   "typicality": 0.61
+  },
+  "88608b4687fffff": {
+   "cluster": 2,
+   "typicality": 0.59
+  },
+  "88608b468bfffff": {
+   "cluster": 2,
+   "typicality": 0.5
+  },
+  "88608b469dfffff": {
+   "cluster": 2,
+   "typicality": 0.54
+  },
+  "88608b46a1fffff": {
+   "cluster": 2,
+   "typicality": 0.61
+  },
+  "88608b46a5fffff": {
+   "cluster": 2,
+   "typicality": 0.4
+  },
+  "88608b46a7fffff": {
+   "cluster": 2,
+   "typicality": 0.34
+  },
+  "88608b46a9fffff": {
+   "cluster": 2,
+   "typicality": 0.58
+  },
+  "88608b46abfffff": {
+   "cluster": 2,
+   "typicality": 0.51
+  },
+  "88608b46adfffff": {
+   "cluster": 2,
+   "typicality": 0.36
+  },
+  "88608b46d5fffff": {
+   "cluster": 2,
+   "typicality": 0.48
+  },
+  "88608b46d7fffff": {
+   "cluster": 2,
+   "typicality": 0.5
+  },
+  "88608b46e1fffff": {
+   "cluster": 2,
+   "typicality": 0.61
+  },
+  "88608b46e3fffff": {
+   "cluster": 2,
+   "typicality": 0.54
+  },
+  "88608b46e5fffff": {
+   "cluster": 2,
+   "typicality": 0.35
+  },
+  "88608b46e7fffff": {
+   "cluster": 2,
+   "typicality": 0.15
+  },
+  "88608b4701fffff": {
+   "cluster": 2,
+   "typicality": 0.6
+  },
+  "88608b4703fffff": {
+   "cluster": 1,
+   "typicality": 0.56
+  },
+  "88608b4707fffff": {
+   "cluster": 2,
+   "typicality": 0.6
+  },
+  "88608b4709fffff": {
+   "cluster": 2,
+   "typicality": 0.6
+  },
+  "88608b470bfffff": {
+   "cluster": 1,
+   "typicality": 0.5
+  },
+  "88608b4711fffff": {
+   "cluster": 1,
+   "typicality": 0.61
+  },
+  "88608b4713fffff": {
+   "cluster": 1,
+   "typicality": 0.53
+  },
+  "88608b4715fffff": {
+   "cluster": 1,
+   "typicality": 0.53
+  },
+  "88608b4717fffff": {
+   "cluster": 1,
+   "typicality": 0.61
+  },
+  "88608b4719fffff": {
+   "cluster": 1,
+   "typicality": 0.59
+  },
+  "88608b471bfffff": {
+   "cluster": 1,
+   "typicality": 0.59
+  },
+  "88608b471dfffff": {
+   "cluster": 1,
+   "typicality": 0.61
+  },
+  "88608b4723fffff": {
+   "cluster": 2,
+   "typicality": 0.46
+  },
+  "88608b4731fffff": {
+   "cluster": 1,
+   "typicality": 0.61
+  },
+  "88608b4733fffff": {
+   "cluster": 1,
+   "typicality": 0.49
+  },
+  "88608b4735fffff": {
+   "cluster": 1,
+   "typicality": 0.52
+  },
+  "88608b4739fffff": {
+   "cluster": 1,
+   "typicality": 0.12
+  },
+  "88608b473bfffff": {
+   "cluster": 1,
+   "typicality": 0.62
+  },
+  "88608b473dfffff": {
+   "cluster": 2,
+   "typicality": 0.46
+  },
+  "88608b4751fffff": {
+   "cluster": 2,
+   "typicality": 0.23
+  },
+  "88608b4753fffff": {
+   "cluster": 1,
+   "typicality": 0.5
+  },
+  "88608b4755fffff": {
+   "cluster": 2,
+   "typicality": 0.29
+  },
+  "88608b4757fffff": {
+   "cluster": 1,
+   "typicality": 0.49
+  },
+  "88608b4759fffff": {
+   "cluster": 2,
+   "typicality": 0.6
+  },
+  "88608b475bfffff": {
+   "cluster": 1,
+   "typicality": 0.14
+  },
+  "88608b475dfffff": {
+   "cluster": 2,
+   "typicality": 0.61
+  },
+  "88608b5401fffff": {
+   "cluster": 3,
+   "typicality": 0.15
+  },
+  "88608b5403fffff": {
+   "cluster": 1,
+   "typicality": 0.63
+  },
+  "88608b5405fffff": {
+   "cluster": 3,
+   "typicality": 0.13
+  },
+  "88608b5407fffff": {
+   "cluster": 1,
+   "typicality": 0.62
+  },
+  "88608b540bfffff": {
+   "cluster": 0,
+   "typicality": 0.56
+  },
+  "88608b540dfffff": {
+   "cluster": 3,
+   "typicality": 0.1
+  },
+  "88608b5411fffff": {
+   "cluster": 1,
+   "typicality": 0.55
+  },
+  "88608b5413fffff": {
+   "cluster": 1,
+   "typicality": 0.56
+  },
+  "88608b5415fffff": {
+   "cluster": 1,
+   "typicality": 0.51
+  },
+  "88608b5417fffff": {
+   "cluster": 1,
+   "typicality": 0.22
+  },
+  "88608b541bfffff": {
+   "cluster": 1,
+   "typicality": 0.3
+  },
+  "88608b541dfffff": {
+   "cluster": 0,
+   "typicality": 0.63
+  },
+  "88608b5421fffff": {
+   "cluster": 1,
+   "typicality": 0.62
+  },
+  "88608b5423fffff": {
+   "cluster": 0,
+   "typicality": 0.56
+  },
+  "88608b5425fffff": {
+   "cluster": 1,
+   "typicality": 0.58
+  },
+  "88608b5427fffff": {
+   "cluster": 1,
+   "typicality": 0.61
+  },
+  "88608b5429fffff": {
+   "cluster": 3,
+   "typicality": 0.46
+  },
+  "88608b542bfffff": {
+   "cluster": 1,
+   "typicality": 0.59
+  },
+  "88608b542dfffff": {
+   "cluster": 3,
+   "typicality": -0.01
+  },
+  "88608b5431fffff": {
+   "cluster": 1,
+   "typicality": 0.57
+  },
+  "88608b5433fffff": {
+   "cluster": 1,
+   "typicality": 0.44
+  },
+  "88608b5435fffff": {
+   "cluster": 1,
+   "typicality": 0.37
+  },
+  "88608b5437fffff": {
+   "cluster": 3,
+   "typicality": 0.08
+  },
+  "88608b5439fffff": {
+   "cluster": 0,
+   "typicality": 0.62
+  },
+  "88608b543bfffff": {
+   "cluster": 1,
+   "typicality": -0.01
+  },
+  "88608b543dfffff": {
+   "cluster": 1,
+   "typicality": 0.52
+  },
+  "88608b5463fffff": {
+   "cluster": 3,
+   "typicality": 0.44
+  },
+  "88608b5467fffff": {
+   "cluster": 2,
+   "typicality": 0.12
+  },
+  "88608b5481fffff": {
+   "cluster": 0,
+   "typicality": 0.51
+  },
+  "88608b5483fffff": {
+   "cluster": 0,
+   "typicality": 0.41
+  },
+  "88608b5485fffff": {
+   "cluster": 0,
+   "typicality": 0.54
+  },
+  "88608b5487fffff": {
+   "cluster": 0,
+   "typicality": 0.42
+  },
+  "88608b5489fffff": {
+   "cluster": 0,
+   "typicality": 0.6
+  },
+  "88608b548bfffff": {
+   "cluster": 0,
+   "typicality": 0.55
+  },
+  "88608b548dfffff": {
+   "cluster": 0,
+   "typicality": 0.65
+  },
+  "88608b5491fffff": {
+   "cluster": 0,
+   "typicality": 0.67
+  },
+  "88608b5493fffff": {
+   "cluster": 0,
+   "typicality": 0.63
+  },
+  "88608b5495fffff": {
+   "cluster": 0,
+   "typicality": 0.51
+  },
+  "88608b5497fffff": {
+   "cluster": 0,
+   "typicality": 0.62
+  },
+  "88608b5499fffff": {
+   "cluster": 0,
+   "typicality": 0.32
+  },
+  "88608b549bfffff": {
+   "cluster": 0,
+   "typicality": 0.31
+  },
+  "88608b549dfffff": {
+   "cluster": 0,
+   "typicality": 0.66
+  },
+  "88608b54a9fffff": {
+   "cluster": 1,
+   "typicality": 0.4
+  },
+  "88608b54abfffff": {
+   "cluster": 0,
+   "typicality": 0.46
+  },
+  "88608b54adfffff": {
+   "cluster": 0,
+   "typicality": 0.49
+  },
+  "88608b54b1fffff": {
+   "cluster": 1,
+   "typicality": 0.29
+  },
+  "88608b54b3fffff": {
+   "cluster": 1,
+   "typicality": 0.29
+  },
+  "88608b54b5fffff": {
+   "cluster": 0,
+   "typicality": 0.48
+  },
+  "88608b54b7fffff": {
+   "cluster": 1,
+   "typicality": 0.27
+  },
+  "88608b54b9fffff": {
+   "cluster": 0,
+   "typicality": 0.37
+  },
+  "88608b54bbfffff": {
+   "cluster": 0,
+   "typicality": 0.33
+  },
+  "88608b54bdfffff": {
+   "cluster": 0,
+   "typicality": 0.42
+  },
+  "88608b54c1fffff": {
+   "cluster": 0,
+   "typicality": 0.43
+  },
+  "88608b54c3fffff": {
+   "cluster": 0,
+   "typicality": 0.65
+  },
+  "88608b54c5fffff": {
+   "cluster": 1,
+   "typicality": 0.58
+  },
+  "88608b54c7fffff": {
+   "cluster": 0,
+   "typicality": 0.49
+  },
+  "88608b54cbfffff": {
+   "cluster": 0,
+   "typicality": 0.62
+  },
+  "88608b54d1fffff": {
+   "cluster": 0,
+   "typicality": 0.48
+  },
+  "88608b54d3fffff": {
+   "cluster": 0,
+   "typicality": 0.09
+  },
+  "88608b54d5fffff": {
+   "cluster": 0,
+   "typicality": 0.62
+  },
+  "88608b54d7fffff": {
+   "cluster": 0,
+   "typicality": 0.55
+  },
+  "88608b54d9fffff": {
+   "cluster": 0,
+   "typicality": 0.32
+  },
+  "88608b54dbfffff": {
+   "cluster": 0,
+   "typicality": 0.3
+  },
+  "88608b54ddfffff": {
+   "cluster": 0,
+   "typicality": 0.51
+  },
+  "88608b54e1fffff": {
+   "cluster": 1,
+   "typicality": 0.3
+  },
+  "88608b54e3fffff": {
+   "cluster": 0,
+   "typicality": 0.49
+  },
+  "88608b54e5fffff": {
+   "cluster": 1,
+   "typicality": 0.2
+  },
+  "88608b54e7fffff": {
+   "cluster": 0,
+   "typicality": 0.52
+  },
+  "88608b54e9fffff": {
+   "cluster": 0,
+   "typicality": 0.47
+  },
+  "88608b54ebfffff": {
+   "cluster": 0,
+   "typicality": 0.52
+  },
+  "88608b54edfffff": {
+   "cluster": 1,
+   "typicality": 0.08
+  },
+  "88608b5501fffff": {
+   "cluster": 1,
+   "typicality": 0.27
+  },
+  "88608b5503fffff": {
+   "cluster": 1,
+   "typicality": 0.58
+  },
+  "88608b5509fffff": {
+   "cluster": 3,
+   "typicality": 0.3
+  },
+  "88608b550bfffff": {
+   "cluster": 1,
+   "typicality": 0.6
+  },
+  "88608b5511fffff": {
+   "cluster": 1,
+   "typicality": 0.6
+  },
+  "88608b5513fffff": {
+   "cluster": 1,
+   "typicality": 0.59
+  },
+  "88608b5515fffff": {
+   "cluster": 1,
+   "typicality": 0.47
+  },
+  "88608b5517fffff": {
+   "cluster": 1,
+   "typicality": 0.57
+  },
+  "88608b5519fffff": {
+   "cluster": 1,
+   "typicality": 0.66
+  },
+  "88608b551bfffff": {
+   "cluster": 1,
+   "typicality": 0.57
+  },
+  "88608b551dfffff": {
+   "cluster": 1,
+   "typicality": 0.41
+  },
+  "88608b5533fffff": {
+   "cluster": 1,
+   "typicality": 0.41
+  },
+  "88608b5539fffff": {
+   "cluster": 1,
+   "typicality": 0.53
+  },
+  "88608b553bfffff": {
+   "cluster": 1,
+   "typicality": 0.57
+  },
+  "88608b5551fffff": {
+   "cluster": 3,
+   "typicality": 0.37
+  },
+  "88608b5553fffff": {
+   "cluster": 1,
+   "typicality": 0.54
+  },
+  "88608b5555fffff": {
+   "cluster": 3,
+   "typicality": 0.36
+  },
+  "88608b5557fffff": {
+   "cluster": 3,
+   "typicality": 0.18
+  },
+  "88608b5559fffff": {
+   "cluster": 3,
+   "typicality": 0.38
+  },
+  "88608b555bfffff": {
+   "cluster": 3,
+   "typicality": 0.38
+  },
+  "88608b555dfffff": {
+   "cluster": 3,
+   "typicality": 0.28
+  },
+  "88608b558dfffff": {
+   "cluster": 2,
+   "typicality": 0.52
+  },
+  "88608b5591fffff": {
+   "cluster": 1,
+   "typicality": 0.09
+  },
+  "88608b5595fffff": {
+   "cluster": 3,
+   "typicality": 0.36
+  },
+  "88608b5597fffff": {
+   "cluster": 1,
+   "typicality": 0.32
+  },
+  "88608b55b3fffff": {
+   "cluster": 2,
+   "typicality": 0.48
+  },
+  "88608b55bbfffff": {
+   "cluster": 2,
+   "typicality": 0.52
+  },
+  "88608b55c1fffff": {
+   "cluster": 1,
+   "typicality": 0.63
+  },
+  "88608b55c3fffff": {
+   "cluster": 2,
+   "typicality": 0.48
+  },
+  "88608b55c5fffff": {
+   "cluster": 1,
+   "typicality": 0.51
+  },
+  "88608b55c7fffff": {
+   "cluster": 2,
+   "typicality": 0.18
+  },
+  "88608b55c9fffff": {
+   "cluster": 1,
+   "typicality": 0.59
+  },
+  "88608b55cbfffff": {
+   "cluster": 1,
+   "typicality": 0.61
+  },
+  "88608b55cdfffff": {
+   "cluster": 1,
+   "typicality": 0.45
+  },
+  "88608b55d3fffff": {
+   "cluster": 3,
+   "typicality": -0.06
+  },
+  "88608b55d9fffff": {
+   "cluster": 2,
+   "typicality": 0.43
+  },
+  "88608b55dbfffff": {
+   "cluster": 3,
+   "typicality": -0.11
+  },
+  "88608b55ddfffff": {
+   "cluster": 2,
+   "typicality": 0.51
+  },
+  "88608b55e1fffff": {
+   "cluster": 2,
+   "typicality": 0.23
+  },
+  "88608b55e3fffff": {
+   "cluster": 2,
+   "typicality": 0.57
+  },
+  "88608b55e5fffff": {
+   "cluster": 2,
+   "typicality": 0.17
+  },
+  "88608b55e7fffff": {
+   "cluster": 2,
+   "typicality": 0.25
+  },
+  "88608b55e9fffff": {
+   "cluster": 1,
+   "typicality": 0.43
+  },
+  "88608b55ebfffff": {
+   "cluster": 2,
+   "typicality": 0.23
+  },
+  "88608b55edfffff": {
+   "cluster": 1,
+   "typicality": 0.6
+  },
+  "88608b5619fffff": {
+   "cluster": 3,
+   "typicality": -0.05
+  },
+  "88608b5653fffff": {
+   "cluster": 2,
+   "typicality": 0.33
+  },
+  "88608b5657fffff": {
+   "cluster": 2,
+   "typicality": 0.22
+  },
+  "88608b5689fffff": {
+   "cluster": 1,
+   "typicality": 0.51
+  },
+  "88608b5693fffff": {
+   "cluster": 0,
+   "typicality": 0.55
+  },
+  "88608b5697fffff": {
+   "cluster": 0,
+   "typicality": 0.61
+  },
+  "88608b56b3fffff": {
+   "cluster": 0,
+   "typicality": 0.61
+  },
+  "88608b56b7fffff": {
+   "cluster": 0,
+   "typicality": 0.49
+  },
+  "88608b56bbfffff": {
+   "cluster": 0,
+   "typicality": 0.4
+  },
+  "88608b56c1fffff": {
+   "cluster": 1,
+   "typicality": 0.46
+  },
+  "88608b56c3fffff": {
+   "cluster": 1,
+   "typicality": 0.49
+  },
+  "88608b56c5fffff": {
+   "cluster": 1,
+   "typicality": 0.29
+  },
+  "88608b56c7fffff": {
+   "cluster": 1,
+   "typicality": 0.59
+  },
+  "88608b56c9fffff": {
+   "cluster": 1,
+   "typicality": 0.37
+  },
+  "88608b56cbfffff": {
+   "cluster": 1,
+   "typicality": 0.41
+  },
+  "88608b56cdfffff": {
+   "cluster": 1,
+   "typicality": 0.39
+  },
+  "88608b56d5fffff": {
+   "cluster": 1,
+   "typicality": 0.37
+  },
+  "88608b56d9fffff": {
+   "cluster": 1,
+   "typicality": 0.43
+  },
+  "88608b56dbfffff": {
+   "cluster": 1,
+   "typicality": 0.45
+  },
+  "88608b56ddfffff": {
+   "cluster": 1,
+   "typicality": 0.39
+  },
+  "88608b56ebfffff": {
+   "cluster": 1,
+   "typicality": 0.11
+  }
+ }
+}
