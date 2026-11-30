@@ -1,0 +1,1108 @@
+{
+ "88608b0b39fffff": {
+  "score": 34,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1671241,
+   "road_upkeep_inr_per_ha": 403445,
+   "lane_km": 29.6,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b43fffff": {
+  "score": 53,
+  "metrics": {
+   "tax_yield_inr_per_ha": 632952,
+   "road_upkeep_inr_per_ha": 575435,
+   "lane_km": 19.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b57fffff": {
+  "score": 52,
+  "metrics": {
+   "tax_yield_inr_per_ha": 795056,
+   "road_upkeep_inr_per_ha": 319684,
+   "lane_km": 20.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b6bfffff": {
+  "score": 82,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1381645,
+   "road_upkeep_inr_per_ha": 279451,
+   "lane_km": 17.0,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b03fffff": {
+  "score": 64,
+  "metrics": {
+   "tax_yield_inr_per_ha": 845775,
+   "road_upkeep_inr_per_ha": 383060,
+   "lane_km": 29.7,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b0dfffff": {
+  "score": 92,
+  "metrics": {
+   "tax_yield_inr_per_ha": 730070,
+   "road_upkeep_inr_per_ha": 158655,
+   "lane_km": 8.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b0b2bfffff": {
+  "score": 56,
+  "metrics": {
+   "tax_yield_inr_per_ha": 611493,
+   "road_upkeep_inr_per_ha": 169403,
+   "lane_km": 7.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b0b35fffff": {
+  "score": 32,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1424554,
+   "road_upkeep_inr_per_ha": 623481,
+   "lane_km": 13.1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b0b07fffff": {
+  "score": 23,
+  "metrics": {
+   "tax_yield_inr_per_ha": 605493,
+   "road_upkeep_inr_per_ha": 246413,
+   "lane_km": 8.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b0b09fffff": {
+  "score": 79,
+  "metrics": {
+   "tax_yield_inr_per_ha": 948490,
+   "road_upkeep_inr_per_ha": 711878,
+   "lane_km": 13.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b1dfffff": {
+  "score": 70,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1084977,
+   "road_upkeep_inr_per_ha": 195325,
+   "lane_km": 23.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b63fffff": {
+  "score": 85,
+  "metrics": {
+   "tax_yield_inr_per_ha": 385506,
+   "road_upkeep_inr_per_ha": 813536,
+   "lane_km": 13.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b0b05fffff": {
+  "score": 53,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1299668,
+   "road_upkeep_inr_per_ha": 590785,
+   "lane_km": 16.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b23fffff": {
+  "score": 92,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1561463,
+   "road_upkeep_inr_per_ha": 220116,
+   "lane_km": 21.1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b0b55fffff": {
+  "score": 87,
+  "metrics": {
+   "tax_yield_inr_per_ha": 763399,
+   "road_upkeep_inr_per_ha": 216970,
+   "lane_km": 10.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b0b01fffff": {
+  "score": 5,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1564336,
+   "road_upkeep_inr_per_ha": 854639,
+   "lane_km": 9.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b0bfffff": {
+  "score": 69,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1963919,
+   "road_upkeep_inr_per_ha": 211579,
+   "lane_km": 26.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b29fffff": {
+  "score": 24,
+  "metrics": {
+   "tax_yield_inr_per_ha": 834154,
+   "road_upkeep_inr_per_ha": 899550,
+   "lane_km": 6.5,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b3dfffff": {
+  "score": 81,
+  "metrics": {
+   "tax_yield_inr_per_ha": 729804,
+   "road_upkeep_inr_per_ha": 612340,
+   "lane_km": 2.5,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b47fffff": {
+  "score": 35,
+  "metrics": {
+   "tax_yield_inr_per_ha": 171477,
+   "road_upkeep_inr_per_ha": 352572,
+   "lane_km": 26.6,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b094dfffff": {
+  "score": 67,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1761324,
+   "road_upkeep_inr_per_ha": 172574,
+   "lane_km": 29.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b21fffff": {
+  "score": 21,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1433597,
+   "road_upkeep_inr_per_ha": 598369,
+   "lane_km": 28.5,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b5491fffff": {
+  "score": 72,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1879624,
+   "road_upkeep_inr_per_ha": 736059,
+   "lane_km": 13.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b54abfffff": {
+  "score": 44,
+  "metrics": {
+   "tax_yield_inr_per_ha": 886747,
+   "road_upkeep_inr_per_ha": 804314,
+   "lane_km": 20.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b548bfffff": {
+  "score": 20,
+  "metrics": {
+   "tax_yield_inr_per_ha": 569895,
+   "road_upkeep_inr_per_ha": 335612,
+   "lane_km": 3.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b54b9fffff": {
+  "score": 80,
+  "metrics": {
+   "tax_yield_inr_per_ha": 511829,
+   "road_upkeep_inr_per_ha": 107540,
+   "lane_km": 4.0,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b54d3fffff": {
+  "score": 34,
+  "metrics": {
+   "tax_yield_inr_per_ha": 191348,
+   "road_upkeep_inr_per_ha": 132938,
+   "lane_km": 26.1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b5499fffff": {
+  "score": 40,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1452948,
+   "road_upkeep_inr_per_ha": 608993,
+   "lane_km": 8.0,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b54b3fffff": {
+  "score": 36,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1695466,
+   "road_upkeep_inr_per_ha": 595948,
+   "lane_km": 24.6,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0969fffff": {
+  "score": 17,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1431986,
+   "road_upkeep_inr_per_ha": 551989,
+   "lane_km": 11.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b5493fffff": {
+  "score": 11,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1462147,
+   "road_upkeep_inr_per_ha": 785197,
+   "lane_km": 29.6,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0949fffff": {
+  "score": 56,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1577174,
+   "road_upkeep_inr_per_ha": 455784,
+   "lane_km": 24.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b54dbfffff": {
+  "score": 29,
+  "metrics": {
+   "tax_yield_inr_per_ha": 448896,
+   "road_upkeep_inr_per_ha": 662336,
+   "lane_km": 14.6,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b5487fffff": {
+  "score": 40,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1020201,
+   "road_upkeep_inr_per_ha": 361941,
+   "lane_km": 26.5,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b54bbfffff": {
+  "score": 75,
+  "metrics": {
+   "tax_yield_inr_per_ha": 255329,
+   "road_upkeep_inr_per_ha": 153045,
+   "lane_km": 20.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b5481fffff": {
+  "score": 16,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1992732,
+   "road_upkeep_inr_per_ha": 890170,
+   "lane_km": 25.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b549bfffff": {
+  "score": 67,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1059481,
+   "road_upkeep_inr_per_ha": 324130,
+   "lane_km": 26.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b54b5fffff": {
+  "score": 53,
+  "metrics": {
+   "tax_yield_inr_per_ha": 54520,
+   "road_upkeep_inr_per_ha": 509386,
+   "lane_km": 9.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b25fffff": {
+  "score": 59,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1510858,
+   "road_upkeep_inr_per_ha": 865990,
+   "lane_km": 29.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b5495fffff": {
+  "score": 24,
+  "metrics": {
+   "tax_yield_inr_per_ha": 448244,
+   "road_upkeep_inr_per_ha": 411120,
+   "lane_km": 8.1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0965fffff": {
+  "score": 45,
+  "metrics": {
+   "tax_yield_inr_per_ha": 169884,
+   "road_upkeep_inr_per_ha": 152578,
+   "lane_km": 18.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0945fffff": {
+  "score": 12,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1114993,
+   "road_upkeep_inr_per_ha": 184002,
+   "lane_km": 25.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b54bdfffff": {
+  "score": 91,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1857365,
+   "road_upkeep_inr_per_ha": 346629,
+   "lane_km": 13.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b54d7fffff": {
+  "score": 79,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1296797,
+   "road_upkeep_inr_per_ha": 141672,
+   "lane_km": 19.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b2dfffff": {
+  "score": 38,
+  "metrics": {
+   "tax_yield_inr_per_ha": 478362,
+   "road_upkeep_inr_per_ha": 802258,
+   "lane_km": 22.1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b5483fffff": {
+  "score": 55,
+  "metrics": {
+   "tax_yield_inr_per_ha": 324471,
+   "road_upkeep_inr_per_ha": 804318,
+   "lane_km": 20.1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b549dfffff": {
+  "score": 14,
+  "metrics": {
+   "tax_yield_inr_per_ha": 69535,
+   "road_upkeep_inr_per_ha": 580547,
+   "lane_km": 19.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b54b7fffff": {
+  "score": 14,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1177501,
+   "road_upkeep_inr_per_ha": 323508,
+   "lane_km": 16.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b54d1fffff": {
+  "score": 13,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1893963,
+   "road_upkeep_inr_per_ha": 356150,
+   "lane_km": 12.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b4659fffff": {
+  "score": 74,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1525430,
+   "road_upkeep_inr_per_ha": 417212,
+   "lane_km": 19.1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b096dfffff": {
+  "score": 90,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1763591,
+   "road_upkeep_inr_per_ha": 681542,
+   "lane_km": 10.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b27fffff": {
+  "score": 22,
+  "metrics": {
+   "tax_yield_inr_per_ha": 604625,
+   "road_upkeep_inr_per_ha": 221035,
+   "lane_km": 26.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b5497fffff": {
+  "score": 39,
+  "metrics": {
+   "tax_yield_inr_per_ha": 640885,
+   "road_upkeep_inr_per_ha": 734210,
+   "lane_km": 7.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b54b1fffff": {
+  "score": 92,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1380093,
+   "road_upkeep_inr_per_ha": 376807,
+   "lane_km": 16.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b5489fffff": {
+  "score": 16,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1380190,
+   "road_upkeep_inr_per_ha": 544151,
+   "lane_km": 25.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b54d9fffff": {
+  "score": 47,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1667154,
+   "road_upkeep_inr_per_ha": 237174,
+   "lane_km": 19.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b67fffff": {
+  "score": 61,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1206957,
+   "road_upkeep_inr_per_ha": 839945,
+   "lane_km": 14.0,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b56bbfffff": {
+  "score": 14,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1902008,
+   "road_upkeep_inr_per_ha": 824586,
+   "lane_km": 27.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b54c7fffff": {
+  "score": 52,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1271611,
+   "road_upkeep_inr_per_ha": 679364,
+   "lane_km": 6.1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b45fffff": {
+  "score": 44,
+  "metrics": {
+   "tax_yield_inr_per_ha": 814729,
+   "road_upkeep_inr_per_ha": 141832,
+   "lane_km": 27.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b0b65fffff": {
+  "score": 90,
+  "metrics": {
+   "tax_yield_inr_per_ha": 265573,
+   "road_upkeep_inr_per_ha": 470858,
+   "lane_km": 23.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b69fffff": {
+  "score": 35,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1863209,
+   "road_upkeep_inr_per_ha": 270395,
+   "lane_km": 29.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b5485fffff": {
+  "score": 8,
+  "metrics": {
+   "tax_yield_inr_per_ha": 426146,
+   "road_upkeep_inr_per_ha": 872343,
+   "lane_km": 27.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b54c5fffff": {
+  "score": 39,
+  "metrics": {
+   "tax_yield_inr_per_ha": 383862,
+   "road_upkeep_inr_per_ha": 835343,
+   "lane_km": 5.0,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b54d5fffff": {
+  "score": 33,
+  "metrics": {
+   "tax_yield_inr_per_ha": 468534,
+   "road_upkeep_inr_per_ha": 582662,
+   "lane_km": 11.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b5697fffff": {
+  "score": 8,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1434189,
+   "road_upkeep_inr_per_ha": 302511,
+   "lane_km": 13.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b56b7fffff": {
+  "score": 40,
+  "metrics": {
+   "tax_yield_inr_per_ha": 786406,
+   "road_upkeep_inr_per_ha": 772642,
+   "lane_km": 16.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b54c3fffff": {
+  "score": 8,
+  "metrics": {
+   "tax_yield_inr_per_ha": 291889,
+   "road_upkeep_inr_per_ha": 373903,
+   "lane_km": 7.0,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b41fffff": {
+  "score": 18,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1301100,
+   "road_upkeep_inr_per_ha": 555673,
+   "lane_km": 11.7,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b54ebfffff": {
+  "score": 82,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1122531,
+   "road_upkeep_inr_per_ha": 221263,
+   "lane_km": 12.8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b61fffff": {
+  "score": 37,
+  "metrics": {
+   "tax_yield_inr_per_ha": 143085,
+   "road_upkeep_inr_per_ha": 843215,
+   "lane_km": 14.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b54c1fffff": {
+  "score": 51,
+  "metrics": {
+   "tax_yield_inr_per_ha": 954496,
+   "road_upkeep_inr_per_ha": 173372,
+   "lane_km": 28.6,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b5693fffff": {
+  "score": 89,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1828416,
+   "road_upkeep_inr_per_ha": 230679,
+   "lane_km": 22.2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: dense road network, low-value land"
+  ]
+ },
+ "88608b56b3fffff": {
+  "score": 90,
+  "metrics": {
+   "tax_yield_inr_per_ha": 906462,
+   "road_upkeep_inr_per_ha": 442027,
+   "lane_km": 13.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: high road upkeep vs revenue",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b4dfffff": {
+  "score": 29,
+  "metrics": {
+   "tax_yield_inr_per_ha": 931739,
+   "road_upkeep_inr_per_ha": 797229,
+   "lane_km": 28.3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: low property-tax yield per hectare"
+  ]
+ },
+ "88608b0b6dfffff": {
+  "score": 83,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1243500,
+   "road_upkeep_inr_per_ha": 415568,
+   "lane_km": 13.4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: low property-tax yield per hectare",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b548dfffff": {
+  "score": 41,
+  "metrics": {
+   "tax_yield_inr_per_ha": 490785,
+   "road_upkeep_inr_per_ha": 550770,
+   "lane_km": 24.0,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b54ddfffff": {
+  "score": 64,
+  "metrics": {
+   "tax_yield_inr_per_ha": 976492,
+   "road_upkeep_inr_per_ha": 563638,
+   "lane_km": 20.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ },
+ "88608b54cbfffff": {
+  "score": 26,
+  "metrics": {
+   "tax_yield_inr_per_ha": 1431710,
+   "road_upkeep_inr_per_ha": 188914,
+   "lane_km": 9.9,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dense road network, low-value land",
+   "STUB: high road upkeep vs revenue"
+  ]
+ }
+}
