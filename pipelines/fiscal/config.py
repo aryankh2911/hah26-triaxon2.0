@@ -67,10 +67,10 @@ BUILDINGS_SOURCE = "open_buildings"  # or "osm"
 FOOTPRINT_LEVELS = [(40, 1), (120, 2), (400, 4), (1500, 6), (float("inf"), 4)]
 # Tiny footprints in Mumbai are overwhelmingly slum structures → treated as informal (untaxed).
 SMALL_FOOTPRINT_INFORMAL_M2 = 40
-# BMC's actual property-tax collection per ward, ₹ crore, FY 2025-26 (TechStory, citing BMC).
-# Modelled tax in each ward is scaled to match. A ward set to None gets the average scale factor
-# of the wards that have figures (marked "inferred").
-# L ward: no published figure found yet — fill it in when you find one.
-WARD_TAX_COLLECTION_CR = {"K/E": 719.23, "H/E": 577.78, "L": None}
-WARD_TAX_SOURCE = "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+# BMC's actual property-tax collection per ward, ₹ crore, FY 2024-25: the latest year with published figures
+# for all three wards (Mumbai Property Exchange, citing BMC). Modelled tax in each ward is scaled to match.
+# FY 2025-26 figures exist for K/E (₹719.23 cr) and H/E (₹577.78 cr) but not L, so FY25 is used for consistency.
+# A ward set to None gets the average scale factor of the others ("inferred").
+WARD_TAX_COLLECTION_CR = {"K/E": 568.56, "H/E": 526.64, "L": 260.62}
+WARD_TAX_SOURCE = "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
 TAX_SOURCE ="Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY."

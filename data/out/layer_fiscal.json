@@ -1,6 +1,6 @@
 {
  "88608b0b39fffff": {
-  "score": 85,
+  "score": 75,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -8,10 +8,10 @@
    "calibration": "ward collection",
    "lane_km": 20.53,
    "road_upkeep_inr_per_ha": 296539,
-   "tax_yield_inr_per_ha": 1748319,
-   "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 5732735,
-   "tax_per_lane_km_vs_median": 0.54,
+   "tax_yield_inr_per_ha": 1593573,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 5225323,
+   "tax_per_lane_km_vs_median": 0.65,
    "building_floor_area_m2": 450785,
    "building_coverage": 0.306,
    "informal_floor_share": 0.534,
@@ -21,17 +21,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹57L property tax per lane-km of road it needs, 0.5× the demo-area median",
-   "Roads alone cost ≈ 17% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
    "≈53% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b43fffff": {
-  "score": 54,
+  "score": 41,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -39,10 +39,10 @@
    "calibration": "ward collection",
    "lane_km": 15.57,
    "road_upkeep_inr_per_ha": 272818,
-   "tax_yield_inr_per_ha": 2298025,
-   "upkeep_to_tax_ratio": 0.12,
-   "tax_inr_per_lane_km": 9942671,
-   "tax_per_lane_km_vs_median": 0.93,
+   "tax_yield_inr_per_ha": 2094624,
+   "upkeep_to_tax_ratio": 0.13,
+   "tax_inr_per_lane_km": 9062633,
+   "tax_per_lane_km_vs_median": 1.13,
    "building_floor_area_m2": 239043,
    "building_coverage": 0.113,
    "informal_floor_share": 0.335,
@@ -52,17 +52,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹99L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 12% of its property tax (16 lane-km, mostly primary); water, sewers and drains come on top",
+   "Earns ≈ ₹91L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 13% of its property tax (16 lane-km, mostly primary); water, sewers and drains come on top",
    "≈34% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b57fffff": {
-  "score": 86,
+  "score": 81,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -70,10 +70,10 @@
    "calibration": "ward collection",
    "lane_km": 22.0,
    "road_upkeep_inr_per_ha": 515514,
-   "tax_yield_inr_per_ha": 1732859,
-   "upkeep_to_tax_ratio": 0.3,
-   "tax_inr_per_lane_km": 5303507,
-   "tax_per_lane_km_vs_median": 0.5,
+   "tax_yield_inr_per_ha": 1579481,
+   "upkeep_to_tax_ratio": 0.33,
+   "tax_inr_per_lane_km": 4834087,
+   "tax_per_lane_km_vs_median": 0.6,
    "building_floor_area_m2": 117709,
    "building_coverage": 0.05,
    "informal_floor_share": 0.005,
@@ -83,17 +83,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹53L property tax per lane-km of road it needs, 0.5× the demo-area median",
-   "Roads alone cost ≈ 30% of its property tax (22 lane-km, mostly motorway); water, sewers and drains come on top",
+   "Earns ≈ ₹48L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 33% of its property tax (22 lane-km, mostly motorway); water, sewers and drains come on top",
    "Only 5% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b0b6bfffff": {
-  "score": 34,
+  "score": 20,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -101,10 +101,10 @@
    "calibration": "ward collection",
    "lane_km": 23.12,
    "road_upkeep_inr_per_ha": 386710,
-   "tax_yield_inr_per_ha": 4701910,
-   "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 13695118,
-   "tax_per_lane_km_vs_median": 1.28,
+   "tax_yield_inr_per_ha": 4285738,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 12482947,
+   "tax_per_lane_km_vs_median": 1.55,
    "building_floor_area_m2": 308920,
    "building_coverage": 0.135,
    "informal_floor_share": 0.033,
@@ -114,16 +114,16 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹137L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "Roads alone cost ≈ 8% of its property tax (23 lane-km, mostly primary); water, sewers and drains come on top"
+   "Earns ≈ ₹125L property tax per lane-km of road it needs, 1.6× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (23 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
  "88608b0b03fffff": {
-  "score": 82,
+  "score": 67,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -131,10 +131,10 @@
    "calibration": "ward collection",
    "lane_km": 35.63,
    "road_upkeep_inr_per_ha": 599875,
-   "tax_yield_inr_per_ha": 3499730,
-   "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 6612592,
-   "tax_per_lane_km_vs_median": 0.62,
+   "tax_yield_inr_per_ha": 3189965,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 6027303,
+   "tax_per_lane_km_vs_median": 0.75,
    "building_floor_area_m2": 498958,
    "building_coverage": 0.271,
    "informal_floor_share": 0.308,
@@ -144,17 +144,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹66L property tax per lane-km of road it needs, 0.6× the demo-area median",
-   "Roads alone cost ≈ 17% of its property tax (36 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹60L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (36 lane-km, mostly residential); water, sewers and drains come on top",
    "≈31% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b0dfffff": {
-  "score": 5,
+  "score": 4,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -162,10 +162,10 @@
    "calibration": "ward collection",
    "lane_km": 22.15,
    "road_upkeep_inr_per_ha": 376649,
-   "tax_yield_inr_per_ha": 14430943,
+   "tax_yield_inr_per_ha": 13153643,
    "upkeep_to_tax_ratio": 0.03,
-   "tax_inr_per_lane_km": 43870137,
-   "tax_per_lane_km_vs_median": 4.11,
+   "tax_inr_per_lane_km": 39987138,
+   "tax_per_lane_km_vs_median": 4.98,
    "building_floor_area_m2": 556028,
    "building_coverage": 0.212,
    "informal_floor_share": 0.003,
@@ -175,16 +175,16 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹439L property tax per lane-km of road it needs, 4.1× the demo-area median",
+   "Earns ≈ ₹400L property tax per lane-km of road it needs, 5.0× the demo-area median",
    "Roads alone cost ≈ 3% of its property tax (22 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
  "88608b0b2bfffff": {
-  "score": 42,
+  "score": 30,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -192,10 +192,10 @@
    "calibration": "ward collection",
    "lane_km": 20.89,
    "road_upkeep_inr_per_ha": 257608,
-   "tax_yield_inr_per_ha": 3721803,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 11996450,
-   "tax_per_lane_km_vs_median": 1.12,
+   "tax_yield_inr_per_ha": 3392381,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 10934630,
+   "tax_per_lane_km_vs_median": 1.36,
    "building_floor_area_m2": 560940,
    "building_coverage": 0.276,
    "informal_floor_share": 0.207,
@@ -205,17 +205,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹120L property tax per lane-km of road it needs, 1.1× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹109L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b35fffff": {
-  "score": 56,
+  "score": 43,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -223,10 +223,10 @@
    "calibration": "ward collection",
    "lane_km": 18.58,
    "road_upkeep_inr_per_ha": 279524,
-   "tax_yield_inr_per_ha": 2740055,
-   "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 9923206,
-   "tax_per_lane_km_vs_median": 0.93,
+   "tax_yield_inr_per_ha": 2497530,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 9044891,
+   "tax_per_lane_km_vs_median": 1.13,
    "building_floor_area_m2": 476046,
    "building_coverage": 0.249,
    "informal_floor_share": 0.29,
@@ -236,17 +236,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹99L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 10% of its property tax (19 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹90L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (19 lane-km, mostly residential); water, sewers and drains come on top",
    "≈29% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b07fffff": {
-  "score": 66,
+  "score": 54,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -254,10 +254,10 @@
    "calibration": "ward collection",
    "lane_km": 24.45,
    "road_upkeep_inr_per_ha": 464291,
-   "tax_yield_inr_per_ha": 3160351,
-   "upkeep_to_tax_ratio": 0.15,
-   "tax_inr_per_lane_km": 8702903,
-   "tax_per_lane_km_vs_median": 0.82,
+   "tax_yield_inr_per_ha": 2880625,
+   "upkeep_to_tax_ratio": 0.16,
+   "tax_inr_per_lane_km": 7932599,
+   "tax_per_lane_km_vs_median": 0.99,
    "building_floor_area_m2": 295689,
    "building_coverage": 0.135,
    "informal_floor_share": 0.064,
@@ -267,12 +267,12 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 15% of its property tax (24 lane-km, mostly trunk); water, sewers and drains come on top"
+   "Earns ≈ ₹79L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 16% of its property tax (24 lane-km, mostly trunk); water, sewers and drains come on top"
   ]
  },
  "88608b0b09fffff": {
@@ -284,10 +284,10 @@
    "calibration": "ward collection",
    "lane_km": 14.76,
    "road_upkeep_inr_per_ha": 259690,
-   "tax_yield_inr_per_ha": 6302672,
-   "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 28764273,
-   "tax_per_lane_km_vs_median": 2.7,
+   "tax_yield_inr_per_ha": 5744815,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 26218313,
+   "tax_per_lane_km_vs_median": 3.26,
    "building_floor_area_m2": 213697,
    "building_coverage": 0.087,
    "informal_floor_share": 0.071,
@@ -297,16 +297,16 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹288L property tax per lane-km of road it needs, 2.7× the demo-area median",
-   "Roads alone cost ≈ 4% of its property tax (15 lane-km, mostly primary); water, sewers and drains come on top"
+   "Earns ≈ ₹262L property tax per lane-km of road it needs, 3.3× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (15 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
  "88608b0b1dfffff": {
-  "score": 58,
+  "score": 48,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -314,10 +314,10 @@
    "calibration": "ward collection",
    "lane_km": 33.44,
    "road_upkeep_inr_per_ha": 532844,
-   "tax_yield_inr_per_ha": 4696349,
-   "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 9454724,
-   "tax_per_lane_km_vs_median": 0.89,
+   "tax_yield_inr_per_ha": 4280669,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 8617875,
+   "tax_per_lane_km_vs_median": 1.07,
    "building_floor_area_m2": 503733,
    "building_coverage": 0.268,
    "informal_floor_share": 0.173,
@@ -327,17 +327,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹95L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 11% of its property tax (33 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹86L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (33 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b63fffff": {
-  "score": 27,
+  "score": 15,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -345,10 +345,10 @@
    "calibration": "ward collection",
    "lane_km": 27.3,
    "road_upkeep_inr_per_ha": 527854,
-   "tax_yield_inr_per_ha": 6042987,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 14907987,
-   "tax_per_lane_km_vs_median": 1.4,
+   "tax_yield_inr_per_ha": 5508115,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 13588463,
+   "tax_per_lane_km_vs_median": 1.69,
    "building_floor_area_m2": 624629,
    "building_coverage": 0.294,
    "informal_floor_share": 0.15,
@@ -358,17 +358,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹149L property tax per lane-km of road it needs, 1.4× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (27 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Earns ≈ ₹136L property tax per lane-km of road it needs, 1.7× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (27 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b05fffff": {
-  "score": 70,
+  "score": 56,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -376,10 +376,10 @@
    "calibration": "ward collection",
    "lane_km": 28.02,
    "road_upkeep_inr_per_ha": 636510,
-   "tax_yield_inr_per_ha": 3604316,
-   "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 8660182,
-   "tax_per_lane_km_vs_median": 0.81,
+   "tax_yield_inr_per_ha": 3285293,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 7893659,
+   "tax_per_lane_km_vs_median": 0.98,
    "building_floor_area_m2": 406878,
    "building_coverage": 0.186,
    "informal_floor_share": 0.094,
@@ -389,17 +389,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 18% of its property tax (28 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Earns ≈ ₹79L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (28 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b23fffff": {
-  "score": 16,
+  "score": 13,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -407,10 +407,10 @@
    "calibration": "ward collection",
    "lane_km": 2.06,
    "road_upkeep_inr_per_ha": 16331,
-   "tax_yield_inr_per_ha": 602143,
+   "tax_yield_inr_per_ha": 548847,
    "upkeep_to_tax_ratio": 0.03,
-   "tax_inr_per_lane_km": 19675709,
-   "tax_per_lane_km_vs_median": 1.84,
+   "tax_inr_per_lane_km": 17934188,
+   "tax_per_lane_km_vs_median": 2.23,
    "building_floor_area_m2": 206118,
    "building_coverage": 0.182,
    "informal_floor_share": 0.648,
@@ -420,17 +420,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹197L property tax per lane-km of road it needs, 1.8× the demo-area median",
+   "Earns ≈ ₹179L property tax per lane-km of road it needs, 2.2× the demo-area median",
    "Roads alone cost ≈ 3% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
    "≈65% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b55fffff": {
-  "score": 35,
+  "score": 22,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -438,10 +438,10 @@
    "calibration": "ward collection",
    "lane_km": 5.52,
    "road_upkeep_inr_per_ha": 101580,
-   "tax_yield_inr_per_ha": 1122212,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 13681649,
-   "tax_per_lane_km_vs_median": 1.28,
+   "tax_yield_inr_per_ha": 1022884,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 12470669,
+   "tax_per_lane_km_vs_median": 1.55,
    "building_floor_area_m2": 95190,
    "building_coverage": 0.057,
    "informal_floor_share": 0.219,
@@ -451,16 +451,16 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹137L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (6 lane-km, mostly primary); water, sewers and drains come on top"
+   "Earns ≈ ₹125L property tax per lane-km of road it needs, 1.6× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (6 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
  "88608b0b01fffff": {
-  "score": 33,
+  "score": 19,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -468,10 +468,10 @@
    "calibration": "ward collection",
    "lane_km": 13.6,
    "road_upkeep_inr_per_ha": 162862,
-   "tax_yield_inr_per_ha": 2789679,
+   "tax_yield_inr_per_ha": 2542761,
    "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 13812987,
-   "tax_per_lane_km_vs_median": 1.29,
+   "tax_inr_per_lane_km": 12590383,
+   "tax_per_lane_km_vs_median": 1.57,
    "building_floor_area_m2": 296937,
    "building_coverage": 0.172,
    "informal_floor_share": 0.315,
@@ -481,17 +481,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹138L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Earns ≈ ₹126L property tax per lane-km of road it needs, 1.6× the demo-area median",
    "Roads alone cost ≈ 6% of its property tax (14 lane-km, mostly tertiary); water, sewers and drains come on top",
    "≈32% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b0bfffff": {
-  "score": 37,
+  "score": 23,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -499,10 +499,10 @@
    "calibration": "ward collection",
    "lane_km": 26.17,
    "road_upkeep_inr_per_ha": 386091,
-   "tax_yield_inr_per_ha": 5248836,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 13505417,
-   "tax_per_lane_km_vs_median": 1.27,
+   "tax_yield_inr_per_ha": 4784255,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 12310036,
+   "tax_per_lane_km_vs_median": 1.53,
    "building_floor_area_m2": 465970,
    "building_coverage": 0.195,
    "informal_floor_share": 0.008,
@@ -512,17 +512,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹135L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (26 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Earns ≈ ₹123L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (26 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b29fffff": {
-  "score": 13,
+  "score": 10,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -530,10 +530,10 @@
    "calibration": "ward collection",
    "lane_km": 12.32,
    "road_upkeep_inr_per_ha": 171596,
-   "tax_yield_inr_per_ha": 4125343,
-   "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 22546560,
-   "tax_per_lane_km_vs_median": 2.11,
+   "tax_yield_inr_per_ha": 3760204,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 20550937,
+   "tax_per_lane_km_vs_median": 2.56,
    "building_floor_area_m2": 489684,
    "building_coverage": 0.262,
    "informal_floor_share": 0.08,
@@ -543,17 +543,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹225L property tax per lane-km of road it needs, 2.1× the demo-area median",
-   "Roads alone cost ≈ 4% of its property tax (12 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹206L property tax per lane-km of road it needs, 2.6× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (12 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b3dfffff": {
-  "score": 92,
+  "score": 87,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -561,10 +561,10 @@
    "calibration": "ward collection",
    "lane_km": 52.83,
    "road_upkeep_inr_per_ha": 1058629,
-   "tax_yield_inr_per_ha": 3204635,
-   "upkeep_to_tax_ratio": 0.33,
-   "tax_inr_per_lane_km": 4082940,
-   "tax_per_lane_km_vs_median": 0.38,
+   "tax_yield_inr_per_ha": 2920989,
+   "upkeep_to_tax_ratio": 0.36,
+   "tax_inr_per_lane_km": 3721554,
+   "tax_per_lane_km_vs_median": 0.46,
    "building_floor_area_m2": 517606,
    "building_coverage": 0.269,
    "informal_floor_share": 0.189,
@@ -574,12 +574,12 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹41L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 33% of its property tax (53 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Earns ≈ ₹37L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 36% of its property tax (53 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -592,10 +592,10 @@
    "calibration": "ward collection",
    "lane_km": 13.53,
    "road_upkeep_inr_per_ha": 215692,
-   "tax_yield_inr_per_ha": 10031893,
+   "tax_yield_inr_per_ha": 9143958,
    "upkeep_to_tax_ratio": 0.02,
-   "tax_inr_per_lane_km": 49954055,
-   "tax_per_lane_km_vs_median": 4.68,
+   "tax_inr_per_lane_km": 45532562,
+   "tax_per_lane_km_vs_median": 5.67,
    "building_floor_area_m2": 382982,
    "building_coverage": 0.157,
    "informal_floor_share": 0.05,
@@ -605,16 +605,16 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹500L property tax per lane-km of road it needs, 4.7× the demo-area median",
+   "Earns ≈ ₹455L property tax per lane-km of road it needs, 5.7× the demo-area median",
    "Roads alone cost ≈ 2% of its property tax (14 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
  "88608b094dfffff": {
-  "score": 44,
+  "score": 38,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -622,10 +622,10 @@
    "calibration": "ward collection",
    "lane_km": 35.4,
    "road_upkeep_inr_per_ha": 568625,
-   "tax_yield_inr_per_ha": 6214166,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 11816396,
-   "tax_per_lane_km_vs_median": 1.11,
+   "tax_yield_inr_per_ha": 4912373,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 9341004,
+   "tax_per_lane_km_vs_median": 1.16,
    "building_floor_area_m2": 693679,
    "building_coverage": 0.293,
    "informal_floor_share": 0.019,
@@ -635,17 +635,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹118L property tax per lane-km of road it needs, 1.1× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (35 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹93L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (35 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b21fffff": {
-  "score": 11,
+  "score": 14,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -653,10 +653,10 @@
    "calibration": "ward collection",
    "lane_km": 2.98,
    "road_upkeep_inr_per_ha": 43377,
-   "tax_yield_inr_per_ha": 1004142,
-   "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 22685257,
-   "tax_per_lane_km_vs_median": 2.13,
+   "tax_yield_inr_per_ha": 793786,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 17932970,
+   "tax_per_lane_km_vs_median": 2.23,
    "building_floor_area_m2": 130078,
    "building_coverage": 0.067,
    "informal_floor_share": 0.045,
@@ -666,17 +666,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹227L property tax per lane-km of road it needs, 2.1× the demo-area median",
-   "Roads alone cost ≈ 4% of its property tax (3 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹179L property tax per lane-km of road it needs, 2.2× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (3 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5491fffff": {
-  "score": 47,
+  "score": 39,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -684,10 +684,10 @@
    "calibration": "ward collection",
    "lane_km": 24.44,
    "road_upkeep_inr_per_ha": 387277,
-   "tax_yield_inr_per_ha": 4222859,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 11631654,
-   "tax_per_lane_km_vs_median": 1.09,
+   "tax_yield_inr_per_ha": 3338221,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 9194963,
+   "tax_per_lane_km_vs_median": 1.14,
    "building_floor_area_m2": 559471,
    "building_coverage": 0.254,
    "informal_floor_share": 0.081,
@@ -697,17 +697,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹116L property tax per lane-km of road it needs, 1.1× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (24 lane-km, mostly primary); water, sewers and drains come on top",
+   "Earns ≈ ₹92L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (24 lane-km, mostly primary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54abfffff": {
-  "score": 99,
+  "score": 94,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -715,10 +715,10 @@
    "calibration": "ward collection",
    "lane_km": 13.86,
    "road_upkeep_inr_per_ha": 256259,
-   "tax_yield_inr_per_ha": 710182,
-   "upkeep_to_tax_ratio": 0.36,
-   "tax_inr_per_lane_km": 3449442,
-   "tax_per_lane_km_vs_median": 0.32,
+   "tax_yield_inr_per_ha": 561407,
+   "upkeep_to_tax_ratio": 0.46,
+   "tax_inr_per_lane_km": 2726825,
+   "tax_per_lane_km_vs_median": 0.34,
    "building_floor_area_m2": 95003,
    "building_coverage": 0.051,
    "informal_floor_share": 0.169,
@@ -728,12 +728,12 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹34L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 36% of its property tax (14 lane-km, mostly secondary); water, sewers and drains come on top"
+   "Earns ≈ ₹27L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 46% of its property tax (14 lane-km, mostly secondary); water, sewers and drains come on top"
   ]
  },
  "88608b548bfffff": {
@@ -745,10 +745,10 @@
    "calibration": "ward collection",
    "lane_km": 23.98,
    "road_upkeep_inr_per_ha": 376911,
-   "tax_yield_inr_per_ha": 3581736,
-   "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 10060800,
-   "tax_per_lane_km_vs_median": 0.94,
+   "tax_yield_inr_per_ha": 2831405,
+   "upkeep_to_tax_ratio": 0.13,
+   "tax_inr_per_lane_km": 7953184,
+   "tax_per_lane_km_vs_median": 0.99,
    "building_floor_area_m2": 632182,
    "building_coverage": 0.315,
    "informal_floor_share": 0.19,
@@ -758,17 +758,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹101L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 11% of its property tax (24 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹80L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 13% of its property tax (24 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54b9fffff": {
-  "score": 19,
+  "score": 16,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -776,10 +776,10 @@
    "calibration": "ward collection",
    "lane_km": 14.15,
    "road_upkeep_inr_per_ha": 212129,
-   "tax_yield_inr_per_ha": 3580800,
-   "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 17033151,
-   "tax_per_lane_km_vs_median": 1.6,
+   "tax_yield_inr_per_ha": 2830666,
+   "upkeep_to_tax_ratio": 0.07,
+   "tax_inr_per_lane_km": 13464912,
+   "tax_per_lane_km_vs_median": 1.68,
    "building_floor_area_m2": 618737,
    "building_coverage": 0.263,
    "informal_floor_share": 0.102,
@@ -789,12 +789,12 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹170L property tax per lane-km of road it needs, 1.6× the demo-area median",
-   "Roads alone cost ≈ 6% of its property tax (14 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹135L property tax per lane-km of road it needs, 1.7× the demo-area median",
+   "Roads alone cost ≈ 7% of its property tax (14 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -807,10 +807,10 @@
    "calibration": "ward collection",
    "lane_km": 1.54,
    "road_upkeep_inr_per_ha": 22646,
-   "tax_yield_inr_per_ha": 1381962,
+   "tax_yield_inr_per_ha": 1092457,
    "upkeep_to_tax_ratio": 0.02,
-   "tax_inr_per_lane_km": 60598864,
-   "tax_per_lane_km_vs_median": 5.68,
+   "tax_inr_per_lane_km": 47904134,
+   "tax_per_lane_km_vs_median": 5.96,
    "building_floor_area_m2": 186215,
    "building_coverage": 0.114,
    "informal_floor_share": 0.009,
@@ -820,16 +820,16 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹606L property tax per lane-km of road it needs, 5.7× the demo-area median",
+   "Earns ≈ ₹479L property tax per lane-km of road it needs, 6.0× the demo-area median",
    "Roads alone cost ≈ 2% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
  "88608b5499fffff": {
-  "score": 52,
+  "score": 49,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -837,10 +837,10 @@
    "calibration": "ward collection",
    "lane_km": 24.96,
    "road_upkeep_inr_per_ha": 424249,
-   "tax_yield_inr_per_ha": 3777157,
-   "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 10188580,
-   "tax_per_lane_km_vs_median": 0.95,
+   "tax_yield_inr_per_ha": 2985888,
+   "upkeep_to_tax_ratio": 0.14,
+   "tax_inr_per_lane_km": 8054195,
+   "tax_per_lane_km_vs_median": 1.0,
    "building_floor_area_m2": 474351,
    "building_coverage": 0.246,
    "informal_floor_share": 0.291,
@@ -850,17 +850,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹102L property tax per lane-km of road it needs, 1.0× the demo-area median",
-   "Roads alone cost ≈ 11% of its property tax (25 lane-km, mostly primary); water, sewers and drains come on top",
+   "Earns ≈ ₹81L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 14% of its property tax (25 lane-km, mostly primary); water, sewers and drains come on top",
    "≈29% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54b3fffff": {
-  "score": 61,
+  "score": 58,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -868,10 +868,10 @@
    "calibration": "ward collection",
    "lane_km": 17.37,
    "road_upkeep_inr_per_ha": 206770,
-   "tax_yield_inr_per_ha": 2372813,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 9194960,
-   "tax_per_lane_km_vs_median": 0.86,
+   "tax_yield_inr_per_ha": 1875738,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 7268727,
+   "tax_per_lane_km_vs_median": 0.9,
    "building_floor_area_m2": 632841,
    "building_coverage": 0.354,
    "informal_floor_share": 0.419,
@@ -881,17 +881,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹92L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹73L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
    "≈42% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0969fffff": {
-  "score": 59,
+  "score": 57,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -899,10 +899,10 @@
    "calibration": "ward collection",
    "lane_km": 34.62,
    "road_upkeep_inr_per_ha": 503712,
-   "tax_yield_inr_per_ha": 4787903,
-   "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 9308209,
-   "tax_per_lane_km_vs_median": 0.87,
+   "tax_yield_inr_per_ha": 3784895,
+   "upkeep_to_tax_ratio": 0.13,
+   "tax_inr_per_lane_km": 7358252,
+   "tax_per_lane_km_vs_median": 0.92,
    "building_floor_area_m2": 559702,
    "building_coverage": 0.255,
    "informal_floor_share": 0.08,
@@ -912,17 +912,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹93L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 11% of its property tax (35 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹74L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 13% of its property tax (35 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5493fffff": {
-  "score": 73,
+  "score": 68,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -930,10 +930,10 @@
    "calibration": "ward collection",
    "lane_km": 39.22,
    "road_upkeep_inr_per_ha": 785756,
-   "tax_yield_inr_per_ha": 4340446,
-   "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 7448927,
-   "tax_per_lane_km_vs_median": 0.7,
+   "tax_yield_inr_per_ha": 3431175,
+   "upkeep_to_tax_ratio": 0.23,
+   "tax_inr_per_lane_km": 5888467,
+   "tax_per_lane_km_vs_median": 0.73,
    "building_floor_area_m2": 544490,
    "building_coverage": 0.248,
    "informal_floor_share": 0.185,
@@ -943,17 +943,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹74L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 18% of its property tax (39 lane-km, mostly motorway); water, sewers and drains come on top",
+   "Earns ≈ ₹59L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 23% of its property tax (39 lane-km, mostly motorway); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0949fffff": {
-  "score": 65,
+  "score": 62,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -961,10 +961,10 @@
    "calibration": "ward collection",
    "lane_km": 33.97,
    "road_upkeep_inr_per_ha": 609271,
-   "tax_yield_inr_per_ha": 4515270,
-   "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 8946728,
-   "tax_per_lane_km_vs_median": 0.84,
+   "tax_yield_inr_per_ha": 3569375,
+   "upkeep_to_tax_ratio": 0.17,
+   "tax_inr_per_lane_km": 7072496,
+   "tax_per_lane_km_vs_median": 0.88,
    "building_floor_area_m2": 533577,
    "building_coverage": 0.254,
    "informal_floor_share": 0.073,
@@ -974,17 +974,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹89L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 13% of its property tax (34 lane-km, mostly motorway); water, sewers and drains come on top",
+   "Earns ≈ ₹71L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 17% of its property tax (34 lane-km, mostly motorway); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54dbfffff": {
-  "score": 94,
+  "score": 92,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -992,10 +992,10 @@
    "calibration": "ward collection",
    "lane_km": 2.43,
    "road_upkeep_inr_per_ha": 21616,
-   "tax_yield_inr_per_ha": 143218,
-   "upkeep_to_tax_ratio": 0.15,
-   "tax_inr_per_lane_km": 3975201,
-   "tax_per_lane_km_vs_median": 0.37,
+   "tax_yield_inr_per_ha": 113216,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 3142445,
+   "tax_per_lane_km_vs_median": 0.39,
    "building_floor_area_m2": 51479,
    "building_coverage": 0.033,
    "informal_floor_share": 0.322,
@@ -1005,17 +1005,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹40L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 15% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹31L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (2 lane-km, mostly residential); water, sewers and drains come on top",
    "Only 3% of this area is built up, so the estimate is uncertain"
   ]
  },
  "88608b5487fffff": {
-  "score": 32,
+  "score": 29,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1023,10 +1023,10 @@
    "calibration": "ward collection",
    "lane_km": 11.25,
    "road_upkeep_inr_per_ha": 167225,
-   "tax_yield_inr_per_ha": 2335238,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 13975505,
-   "tax_per_lane_km_vs_median": 1.31,
+   "tax_yield_inr_per_ha": 1846034,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 11047805,
+   "tax_per_lane_km_vs_median": 1.38,
    "building_floor_area_m2": 378065,
    "building_coverage": 0.156,
    "informal_floor_share": 0.026,
@@ -1036,17 +1036,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹140L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (11 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹110L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (11 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54bbfffff": {
-  "score": 28,
+  "score": 24,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1054,10 +1054,10 @@
    "calibration": "ward collection",
    "lane_km": 17.06,
    "road_upkeep_inr_per_ha": 223657,
-   "tax_yield_inr_per_ha": 3764922,
-   "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 14856499,
-   "tax_per_lane_km_vs_median": 1.39,
+   "tax_yield_inr_per_ha": 2976216,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 11744242,
+   "tax_per_lane_km_vs_median": 1.46,
    "building_floor_area_m2": 625709,
    "building_coverage": 0.284,
    "informal_floor_share": 0.091,
@@ -1067,17 +1067,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹149L property tax per lane-km of road it needs, 1.4× the demo-area median",
-   "Roads alone cost ≈ 6% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹117L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5481fffff": {
-  "score": 30,
+  "score": 28,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1085,10 +1085,10 @@
    "calibration": "ward collection",
    "lane_km": 17.84,
    "road_upkeep_inr_per_ha": 241563,
-   "tax_yield_inr_per_ha": 3708877,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 14002921,
-   "tax_per_lane_km_vs_median": 1.31,
+   "tax_yield_inr_per_ha": 2931912,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 11069478,
+   "tax_per_lane_km_vs_median": 1.38,
    "building_floor_area_m2": 593554,
    "building_coverage": 0.235,
    "informal_floor_share": 0.087,
@@ -1098,17 +1098,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹140L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (18 lane-km, mostly tertiary); water, sewers and drains come on top",
+   "Earns ≈ ₹111L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (18 lane-km, mostly tertiary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b549bfffff": {
-  "score": 90,
+  "score": 89,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1116,10 +1116,10 @@
    "calibration": "ward collection",
    "lane_km": 23.68,
    "road_upkeep_inr_per_ha": 378145,
-   "tax_yield_inr_per_ha": 1572253,
-   "upkeep_to_tax_ratio": 0.24,
-   "tax_inr_per_lane_km": 4469232,
-   "tax_per_lane_km_vs_median": 0.42,
+   "tax_yield_inr_per_ha": 1242885,
+   "upkeep_to_tax_ratio": 0.3,
+   "tax_inr_per_lane_km": 3532982,
+   "tax_per_lane_km_vs_median": 0.44,
    "building_floor_area_m2": 288619,
    "building_coverage": 0.171,
    "informal_floor_share": 0.346,
@@ -1129,17 +1129,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹45L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 24% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹35L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 30% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
    "≈35% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54b5fffff": {
-  "score": 76,
+  "score": 70,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1147,10 +1147,10 @@
    "calibration": "ward collection",
    "lane_km": 13.28,
    "road_upkeep_inr_per_ha": 239776,
-   "tax_yield_inr_per_ha": 1430330,
-   "upkeep_to_tax_ratio": 0.17,
-   "tax_inr_per_lane_km": 7249706,
-   "tax_per_lane_km_vs_median": 0.68,
+   "tax_yield_inr_per_ha": 1130693,
+   "upkeep_to_tax_ratio": 0.21,
+   "tax_inr_per_lane_km": 5730980,
+   "tax_per_lane_km_vs_median": 0.71,
    "building_floor_area_m2": 252077,
    "building_coverage": 0.117,
    "informal_floor_share": 0.094,
@@ -1160,17 +1160,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹72L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 17% of its property tax (13 lane-km, mostly primary); water, sewers and drains come on top",
+   "Earns ≈ ₹57L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 21% of its property tax (13 lane-km, mostly primary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b25fffff": {
-  "score": 4,
+  "score": 5,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1178,10 +1178,10 @@
    "calibration": "ward collection",
    "lane_km": 1.59,
    "road_upkeep_inr_per_ha": 20767,
-   "tax_yield_inr_per_ha": 1113467,
+   "tax_yield_inr_per_ha": 880209,
    "upkeep_to_tax_ratio": 0.02,
-   "tax_inr_per_lane_km": 47013400,
-   "tax_per_lane_km_vs_median": 4.41,
+   "tax_inr_per_lane_km": 37164660,
+   "tax_per_lane_km_vs_median": 4.63,
    "building_floor_area_m2": 148272,
    "building_coverage": 0.137,
    "informal_floor_share": 0.096,
@@ -1191,11 +1191,11 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹470L property tax per lane-km of road it needs, 4.4× the demo-area median",
+   "Earns ≈ ₹372L property tax per lane-km of road it needs, 4.6× the demo-area median",
    "Roads alone cost ≈ 2% of its property tax (2 lane-km, mostly tertiary); water, sewers and drains come on top"
   ]
  },
@@ -1208,10 +1208,10 @@
    "calibration": "ward collection",
    "lane_km": 16.28,
    "road_upkeep_inr_per_ha": 243340,
-   "tax_yield_inr_per_ha": 6600155,
-   "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 27301791,
-   "tax_per_lane_km_vs_median": 2.56,
+   "tax_yield_inr_per_ha": 5217502,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 21582395,
+   "tax_per_lane_km_vs_median": 2.69,
    "building_floor_area_m2": 749395,
    "building_coverage": 0.301,
    "informal_floor_share": 0.054,
@@ -1221,16 +1221,16 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹273L property tax per lane-km of road it needs, 2.6× the demo-area median",
-   "Roads alone cost ≈ 4% of its property tax (16 lane-km, mostly secondary); water, sewers and drains come on top"
+   "Earns ≈ ₹216L property tax per lane-km of road it needs, 2.7× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (16 lane-km, mostly secondary); water, sewers and drains come on top"
   ]
  },
  "88608b0965fffff": {
-  "score": 49,
+  "score": 46,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1238,10 +1238,10 @@
    "calibration": "ward collection",
    "lane_km": 16.95,
    "road_upkeep_inr_per_ha": 224344,
-   "tax_yield_inr_per_ha": 2808584,
-   "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 11149813,
-   "tax_per_lane_km_vs_median": 1.05,
+   "tax_yield_inr_per_ha": 2220219,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 8814062,
+   "tax_per_lane_km_vs_median": 1.1,
    "building_floor_area_m2": 526710,
    "building_coverage": 0.266,
    "informal_floor_share": 0.254,
@@ -1251,17 +1251,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹111L property tax per lane-km of road it needs, 1.0× the demo-area median",
-   "Roads alone cost ≈ 8% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹88L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (17 lane-km, mostly residential); water, sewers and drains come on top",
    "≈25% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0945fffff": {
-  "score": 48,
+  "score": 42,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1269,10 +1269,10 @@
    "calibration": "ward collection",
    "lane_km": 26.7,
    "road_upkeep_inr_per_ha": 334463,
-   "tax_yield_inr_per_ha": 4547578,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 11461570,
-   "tax_per_lane_km_vs_median": 1.07,
+   "tax_yield_inr_per_ha": 3594915,
+   "upkeep_to_tax_ratio": 0.09,
+   "tax_inr_per_lane_km": 9060510,
+   "tax_per_lane_km_vs_median": 1.13,
    "building_floor_area_m2": 546744,
    "building_coverage": 0.268,
    "informal_floor_share": 0.086,
@@ -1282,17 +1282,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹115L property tax per lane-km of road it needs, 1.1× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (27 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹91L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 9% of its property tax (27 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54bdfffff": {
-  "score": 91,
+  "score": 90,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1300,10 +1300,10 @@
    "calibration": "ward collection",
    "lane_km": 17.05,
    "road_upkeep_inr_per_ha": 311409,
-   "tax_yield_inr_per_ha": 1107238,
-   "upkeep_to_tax_ratio": 0.28,
-   "tax_inr_per_lane_km": 4373180,
-   "tax_per_lane_km_vs_median": 0.41,
+   "tax_yield_inr_per_ha": 875285,
+   "upkeep_to_tax_ratio": 0.36,
+   "tax_inr_per_lane_km": 3457052,
+   "tax_per_lane_km_vs_median": 0.43,
    "building_floor_area_m2": 234783,
    "building_coverage": 0.124,
    "informal_floor_share": 0.257,
@@ -1313,17 +1313,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹44L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 28% of its property tax (17 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹35L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 36% of its property tax (17 lane-km, mostly secondary); water, sewers and drains come on top",
    "≈26% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54d7fffff": {
-  "score": 81,
+  "score": 73,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1331,10 +1331,10 @@
    "calibration": "ward collection",
    "lane_km": 21.55,
    "road_upkeep_inr_per_ha": 382326,
-   "tax_yield_inr_per_ha": 2160653,
-   "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 6752469,
-   "tax_per_lane_km_vs_median": 0.63,
+   "tax_yield_inr_per_ha": 1708022,
+   "upkeep_to_tax_ratio": 0.22,
+   "tax_inr_per_lane_km": 5337908,
+   "tax_per_lane_km_vs_median": 0.66,
    "building_floor_area_m2": 357584,
    "building_coverage": 0.193,
    "informal_floor_share": 0.206,
@@ -1344,12 +1344,12 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹68L property tax per lane-km of road it needs, 0.6× the demo-area median",
-   "Roads alone cost ≈ 18% of its property tax (22 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹53L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 22% of its property tax (22 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
@@ -1362,7 +1362,7 @@
    "calibration": "ward collection",
    "lane_km": 0.0,
    "road_upkeep_inr_per_ha": 0,
-   "tax_yield_inr_per_ha": 934134,
+   "tax_yield_inr_per_ha": 738444,
    "upkeep_to_tax_ratio": 0.0,
    "tax_inr_per_lane_km": null,
    "tax_per_lane_km_vs_median": null,
@@ -1375,7 +1375,7 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
@@ -1384,7 +1384,7 @@
   ]
  },
  "88608b5483fffff": {
-  "score": 23,
+  "score": 18,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1392,10 +1392,10 @@
    "calibration": "ward collection",
    "lane_km": 13.52,
    "road_upkeep_inr_per_ha": 142722,
-   "tax_yield_inr_per_ha": 3301423,
-   "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 16446632,
-   "tax_per_lane_km_vs_median": 1.54,
+   "tax_yield_inr_per_ha": 2609814,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 13001261,
+   "tax_per_lane_km_vs_median": 1.62,
    "building_floor_area_m2": 646699,
    "building_coverage": 0.313,
    "informal_floor_share": 0.217,
@@ -1405,17 +1405,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹164L property tax per lane-km of road it needs, 1.5× the demo-area median",
-   "Roads alone cost ≈ 4% of its property tax (14 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹130L property tax per lane-km of road it needs, 1.6× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (14 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b549dfffff": {
-  "score": 38,
+  "score": 33,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1423,10 +1423,10 @@
    "calibration": "ward collection",
    "lane_km": 19.66,
    "road_upkeep_inr_per_ha": 288230,
-   "tax_yield_inr_per_ha": 3708890,
-   "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 12701607,
-   "tax_per_lane_km_vs_median": 1.19,
+   "tax_yield_inr_per_ha": 2931922,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 10040773,
+   "tax_per_lane_km_vs_median": 1.25,
    "building_floor_area_m2": 510407,
    "building_coverage": 0.258,
    "informal_floor_share": 0.186,
@@ -1436,17 +1436,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹127L property tax per lane-km of road it needs, 1.2× the demo-area median",
-   "Roads alone cost ≈ 8% of its property tax (20 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹100L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (20 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54b7fffff": {
-  "score": 72,
+  "score": 63,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1454,10 +1454,10 @@
    "calibration": "ward collection",
    "lane_km": 15.94,
    "road_upkeep_inr_per_ha": 231487,
-   "tax_yield_inr_per_ha": 2042363,
-   "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 8621570,
-   "tax_per_lane_km_vs_median": 0.81,
+   "tax_yield_inr_per_ha": 1614512,
+   "upkeep_to_tax_ratio": 0.14,
+   "tax_inr_per_lane_km": 6815455,
+   "tax_per_lane_km_vs_median": 0.85,
    "building_floor_area_m2": 609429,
    "building_coverage": 0.326,
    "informal_floor_share": 0.478,
@@ -1467,17 +1467,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹86L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 11% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹68L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 14% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
    "≈48% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54d1fffff": {
-  "score": 78,
+  "score": 71,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1485,10 +1485,10 @@
    "calibration": "ward collection",
    "lane_km": 8.16,
    "road_upkeep_inr_per_ha": 119437,
-   "tax_yield_inr_per_ha": 857441,
-   "upkeep_to_tax_ratio": 0.14,
-   "tax_inr_per_lane_km": 7073771,
-   "tax_per_lane_km_vs_median": 0.66,
+   "tax_yield_inr_per_ha": 677818,
+   "upkeep_to_tax_ratio": 0.18,
+   "tax_inr_per_lane_km": 5591902,
+   "tax_per_lane_km_vs_median": 0.7,
    "building_floor_area_m2": 322457,
    "building_coverage": 0.202,
    "informal_floor_share": 0.47,
@@ -1498,17 +1498,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹71L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 14% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹56L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 18% of its property tax (8 lane-km, mostly residential); water, sewers and drains come on top",
    "≈47% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b4659fffff": {
-  "score": 87,
+  "score": 86,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1516,10 +1516,10 @@
    "calibration": "ward collection",
    "lane_km": 25.55,
    "road_upkeep_inr_per_ha": 436166,
-   "tax_yield_inr_per_ha": 1859349,
-   "upkeep_to_tax_ratio": 0.23,
-   "tax_inr_per_lane_km": 4897971,
-   "tax_per_lane_km_vs_median": 0.46,
+   "tax_yield_inr_per_ha": 1469838,
+   "upkeep_to_tax_ratio": 0.3,
+   "tax_inr_per_lane_km": 3871905,
+   "tax_per_lane_km_vs_median": 0.48,
    "building_floor_area_m2": 588878,
    "building_coverage": 0.326,
    "informal_floor_share": 0.51,
@@ -1529,17 +1529,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.5× the demo-area median",
-   "Roads alone cost ≈ 23% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹39L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 30% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
    "≈51% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b096dfffff": {
-  "score": 41,
+  "score": 34,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1547,10 +1547,10 @@
    "calibration": "ward collection",
    "lane_km": 28.88,
    "road_upkeep_inr_per_ha": 507885,
-   "tax_yield_inr_per_ha": 5187011,
-   "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 12087266,
-   "tax_per_lane_km_vs_median": 1.13,
+   "tax_yield_inr_per_ha": 4100395,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 9555130,
+   "tax_per_lane_km_vs_median": 1.19,
    "building_floor_area_m2": 620668,
    "building_coverage": 0.298,
    "informal_floor_share": 0.266,
@@ -1560,17 +1560,17 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹121L property tax per lane-km of road it needs, 1.1× the demo-area median",
-   "Roads alone cost ≈ 10% of its property tax (29 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Earns ≈ ₹96L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (29 lane-km, mostly trunk); water, sewers and drains come on top",
    "≈27% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b27fffff": {
-  "score": 10,
+  "score": 11,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1578,10 +1578,10 @@
    "calibration": "ward collection",
    "lane_km": 18.1,
    "road_upkeep_inr_per_ha": 397938,
-   "tax_yield_inr_per_ha": 6280211,
-   "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 23356090,
-   "tax_per_lane_km_vs_median": 2.19,
+   "tax_yield_inr_per_ha": 4964583,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 18463271,
+   "tax_per_lane_km_vs_median": 2.3,
    "building_floor_area_m2": 497125,
    "building_coverage": 0.237,
    "informal_floor_share": 0.052,
@@ -1591,12 +1591,12 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹234L property tax per lane-km of road it needs, 2.2× the demo-area median",
-   "Roads alone cost ≈ 6% of its property tax (18 lane-km, mostly motorway); water, sewers and drains come on top"
+   "Earns ≈ ₹185L property tax per lane-km of road it needs, 2.3× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (18 lane-km, mostly motorway); water, sewers and drains come on top"
   ]
  },
  "88608b5497fffff": {
@@ -1608,10 +1608,10 @@
    "calibration": "ward collection",
    "lane_km": 16.02,
    "road_upkeep_inr_per_ha": 224499,
-   "tax_yield_inr_per_ha": 8083212,
-   "upkeep_to_tax_ratio": 0.03,
-   "tax_inr_per_lane_km": 33959781,
-   "tax_per_lane_km_vs_median": 3.18,
+   "tax_yield_inr_per_ha": 6389877,
+   "upkeep_to_tax_ratio": 0.04,
+   "tax_inr_per_lane_km": 26845617,
+   "tax_per_lane_km_vs_median": 3.34,
    "building_floor_area_m2": 699666,
    "building_coverage": 0.283,
    "informal_floor_share": 0.015,
@@ -1621,16 +1621,16 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹340L property tax per lane-km of road it needs, 3.2× the demo-area median",
-   "Roads alone cost ≈ 3% of its property tax (16 lane-km, mostly secondary); water, sewers and drains come on top"
+   "Earns ≈ ₹268L property tax per lane-km of road it needs, 3.3× the demo-area median",
+   "Roads alone cost ≈ 4% of its property tax (16 lane-km, mostly secondary); water, sewers and drains come on top"
   ]
  },
  "88608b54b1fffff": {
-  "score": 63,
+  "score": 59,
   "metrics": {
    "simulated": false,
    "estimate": true,
@@ -1638,10 +1638,10 @@
    "calibration": "ward collection",
    "lane_km": 20.84,
    "road_upkeep_inr_per_ha": 274022,
-   "tax_yield_inr_per_ha": 2803737,
-   "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 9056807,
-   "tax_per_lane_km_vs_median": 0.85,
+   "tax_yield_inr_per_ha": 2216388,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 7159515,
+   "tax_per_lane_km_vs_median": 0.89,
    "building_floor_area_m2": 641060,
    "building_coverage": 0.307,
    "informal_floor_share": 0.274,
@@ -1651,28 +1651,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹91L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 10% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹72L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
    "≈27% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b5489fffff": {
-  "score": 15,
+  "score": 27,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 17.72,
    "road_upkeep_inr_per_ha": 293951,
-   "tax_yield_inr_per_ha": 5319387,
-   "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 20216951,
-   "tax_per_lane_km_vs_median": 1.89,
+   "tax_yield_inr_per_ha": 3030273,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 11516908,
+   "tax_per_lane_km_vs_median": 1.43,
    "building_floor_area_m2": 749489,
    "building_coverage": 0.299,
    "informal_floor_share": 0.084,
@@ -1682,27 +1682,27 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹202L property tax per lane-km of road it needs, 1.9× the demo-area median",
-   "Roads alone cost ≈ 6% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top"
+   "Earns ≈ ₹115L property tax per lane-km of road it needs, 1.4× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
  "88608b54d9fffff": {
-  "score": 77,
+  "score": 84,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 18.26,
    "road_upkeep_inr_per_ha": 245818,
-   "tax_yield_inr_per_ha": 1950034,
-   "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 7192055,
-   "tax_per_lane_km_vs_median": 0.67,
+   "tax_yield_inr_per_ha": 1110868,
+   "upkeep_to_tax_ratio": 0.22,
+   "tax_inr_per_lane_km": 4097069,
+   "tax_per_lane_km_vs_median": 0.51,
    "building_floor_area_m2": 659984,
    "building_coverage": 0.389,
    "informal_floor_share": 0.333,
@@ -1712,28 +1712,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹72L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 13% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹41L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 22% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
    "≈33% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b67fffff": {
-  "score": 24,
+  "score": 44,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 8.96,
    "road_upkeep_inr_per_ha": 121169,
-   "tax_yield_inr_per_ha": 2087801,
-   "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 15690432,
-   "tax_per_lane_km_vs_median": 1.47,
+   "tax_yield_inr_per_ha": 1189349,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 8938304,
+   "tax_per_lane_km_vs_median": 1.11,
    "building_floor_area_m2": 361478,
    "building_coverage": 0.179,
    "informal_floor_share": 0.278,
@@ -1743,28 +1743,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹157L property tax per lane-km of road it needs, 1.5× the demo-area median",
-   "Roads alone cost ≈ 6% of its property tax (9 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹89L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (9 lane-km, mostly secondary); water, sewers and drains come on top",
    "≈28% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b56bbfffff": {
-  "score": 18,
+  "score": 32,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 6.25,
    "road_upkeep_inr_per_ha": 72831,
-   "tax_yield_inr_per_ha": 1652162,
-   "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 17799435,
-   "tax_per_lane_km_vs_median": 1.67,
+   "tax_yield_inr_per_ha": 941180,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 10139731,
+   "tax_per_lane_km_vs_median": 1.26,
    "building_floor_area_m2": 317568,
    "building_coverage": 0.148,
    "informal_floor_share": 0.019,
@@ -1774,28 +1774,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹178L property tax per lane-km of road it needs, 1.7× the demo-area median",
-   "Roads alone cost ≈ 4% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹101L property tax per lane-km of road it needs, 1.3× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (6 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54c7fffff": {
-  "score": 22,
+  "score": 37,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 21.04,
    "road_upkeep_inr_per_ha": 222736,
-   "tax_yield_inr_per_ha": 5185978,
-   "upkeep_to_tax_ratio": 0.04,
-   "tax_inr_per_lane_km": 16604120,
-   "tax_per_lane_km_vs_median": 1.56,
+   "tax_yield_inr_per_ha": 2954275,
+   "upkeep_to_tax_ratio": 0.08,
+   "tax_inr_per_lane_km": 9458801,
+   "tax_per_lane_km_vs_median": 1.18,
    "building_floor_area_m2": 799473,
    "building_coverage": 0.333,
    "informal_floor_share": 0.211,
@@ -1805,27 +1805,27 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹166L property tax per lane-km of road it needs, 1.6× the demo-area median",
-   "Roads alone cost ≈ 4% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top"
+   "Earns ≈ ₹95L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 8% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top"
   ]
  },
  "88608b0b45fffff": {
-  "score": 80,
+  "score": 85,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 15.92,
    "road_upkeep_inr_per_ha": 221254,
-   "tax_yield_inr_per_ha": 1651552,
-   "upkeep_to_tax_ratio": 0.13,
-   "tax_inr_per_lane_km": 6990079,
-   "tax_per_lane_km_vs_median": 0.66,
+   "tax_yield_inr_per_ha": 940832,
+   "upkeep_to_tax_ratio": 0.24,
+   "tax_inr_per_lane_km": 3982010,
+   "tax_per_lane_km_vs_median": 0.5,
    "building_floor_area_m2": 590471,
    "building_coverage": 0.344,
    "informal_floor_share": 0.52,
@@ -1835,28 +1835,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹70L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 13% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹40L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 24% of its property tax (16 lane-km, mostly residential); water, sewers and drains come on top",
    "≈52% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b65fffff": {
-  "score": 75,
+  "score": 82,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 19.91,
    "road_upkeep_inr_per_ha": 323382,
-   "tax_yield_inr_per_ha": 2197764,
-   "upkeep_to_tax_ratio": 0.15,
-   "tax_inr_per_lane_km": 7434138,
-   "tax_per_lane_km_vs_median": 0.7,
+   "tax_yield_inr_per_ha": 1251991,
+   "upkeep_to_tax_ratio": 0.26,
+   "tax_inr_per_lane_km": 4234975,
+   "tax_per_lane_km_vs_median": 0.53,
    "building_floor_area_m2": 505310,
    "building_coverage": 0.236,
    "informal_floor_share": 0.113,
@@ -1866,28 +1866,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹74L property tax per lane-km of road it needs, 0.7× the demo-area median",
-   "Roads alone cost ≈ 15% of its property tax (20 lane-km, mostly primary); water, sewers and drains come on top",
+   "Earns ≈ ₹42L property tax per lane-km of road it needs, 0.5× the demo-area median",
+   "Roads alone cost ≈ 26% of its property tax (20 lane-km, mostly primary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b69fffff": {
-  "score": 39,
+  "score": 61,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 15.07,
    "road_upkeep_inr_per_ha": 165828,
-   "tax_yield_inr_per_ha": 2791358,
-   "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 12479794,
-   "tax_per_lane_km_vs_median": 1.17,
+   "tax_yield_inr_per_ha": 1590141,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 7109313,
+   "tax_per_lane_km_vs_median": 0.88,
    "building_floor_area_m2": 707356,
    "building_coverage": 0.38,
    "informal_floor_share": 0.297,
@@ -1897,28 +1897,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹125L property tax per lane-km of road it needs, 1.2× the demo-area median",
-   "Roads alone cost ≈ 6% of its property tax (15 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹71L property tax per lane-km of road it needs, 0.9× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (15 lane-km, mostly residential); water, sewers and drains come on top",
    "≈30% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b5485fffff": {
-  "score": 20,
+  "score": 35,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 9.51,
    "road_upkeep_inr_per_ha": 130394,
-   "tax_yield_inr_per_ha": 2349599,
-   "upkeep_to_tax_ratio": 0.06,
-   "tax_inr_per_lane_km": 16636345,
-   "tax_per_lane_km_vs_median": 1.56,
+   "tax_yield_inr_per_ha": 1338486,
+   "upkeep_to_tax_ratio": 0.1,
+   "tax_inr_per_lane_km": 9477159,
+   "tax_per_lane_km_vs_median": 1.18,
    "building_floor_area_m2": 407591,
    "building_coverage": 0.202,
    "informal_floor_share": 0.2,
@@ -1928,28 +1928,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹166L property tax per lane-km of road it needs, 1.6× the demo-area median",
-   "Roads alone cost ≈ 6% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹95L property tax per lane-km of road it needs, 1.2× the demo-area median",
+   "Roads alone cost ≈ 10% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54c5fffff": {
-  "score": 43,
+  "score": 65,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 10.07,
    "road_upkeep_inr_per_ha": 117181,
-   "tax_yield_inr_per_ha": 1778507,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 11896666,
-   "tax_per_lane_km_vs_median": 1.12,
+   "tax_yield_inr_per_ha": 1013154,
+   "upkeep_to_tax_ratio": 0.12,
+   "tax_inr_per_lane_km": 6777125,
+   "tax_per_lane_km_vs_median": 0.84,
    "building_floor_area_m2": 303903,
    "building_coverage": 0.13,
    "informal_floor_share": 0.069,
@@ -1959,28 +1959,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹119L property tax per lane-km of road it needs, 1.1× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹68L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 12% of its property tax (10 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54d5fffff": {
-  "score": 25,
+  "score": 47,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 17.99,
    "road_upkeep_inr_per_ha": 342830,
-   "tax_yield_inr_per_ha": 4044526,
-   "upkeep_to_tax_ratio": 0.08,
-   "tax_inr_per_lane_km": 15143045,
-   "tax_per_lane_km_vs_median": 1.42,
+   "tax_yield_inr_per_ha": 2304028,
+   "upkeep_to_tax_ratio": 0.15,
+   "tax_inr_per_lane_km": 8626476,
+   "tax_per_lane_km_vs_median": 1.07,
    "building_floor_area_m2": 670509,
    "building_coverage": 0.307,
    "informal_floor_share": 0.042,
@@ -1990,28 +1990,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹151L property tax per lane-km of road it needs, 1.4× the demo-area median",
-   "Roads alone cost ≈ 8% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top",
+   "Earns ≈ ₹86L property tax per lane-km of road it needs, 1.1× the demo-area median",
+   "Roads alone cost ≈ 15% of its property tax (18 lane-km, mostly primary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b5697fffff": {
-  "score": 97,
+  "score": 99,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 26.26,
    "road_upkeep_inr_per_ha": 428459,
-   "tax_yield_inr_per_ha": 1424502,
-   "upkeep_to_tax_ratio": 0.3,
-   "tax_inr_per_lane_km": 3655331,
-   "tax_per_lane_km_vs_median": 0.34,
+   "tax_yield_inr_per_ha": 811490,
+   "upkeep_to_tax_ratio": 0.53,
+   "tax_inr_per_lane_km": 2082317,
+   "tax_per_lane_km_vs_median": 0.26,
    "building_floor_area_m2": 287861,
    "building_coverage": 0.137,
    "informal_floor_share": 0.1,
@@ -2021,28 +2021,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹37L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 30% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹21L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 53% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b56b7fffff": {
-  "score": 14,
+  "score": 25,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 11.94,
    "road_upkeep_inr_per_ha": 102834,
-   "tax_yield_inr_per_ha": 3642928,
-   "upkeep_to_tax_ratio": 0.03,
-   "tax_inr_per_lane_km": 20551236,
-   "tax_per_lane_km_vs_median": 1.93,
+   "tax_yield_inr_per_ha": 2075252,
+   "upkeep_to_tax_ratio": 0.05,
+   "tax_inr_per_lane_km": 11707339,
+   "tax_per_lane_km_vs_median": 1.46,
    "building_floor_area_m2": 746974,
    "building_coverage": 0.452,
    "informal_floor_share": 0.472,
@@ -2052,28 +2052,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹206L property tax per lane-km of road it needs, 1.9× the demo-area median",
-   "Roads alone cost ≈ 3% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹117L property tax per lane-km of road it needs, 1.5× the demo-area median",
+   "Roads alone cost ≈ 5% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
    "≈47% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54c3fffff": {
-  "score": 96,
+  "score": 97,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 27.7,
    "road_upkeep_inr_per_ha": 386368,
-   "tax_yield_inr_per_ha": 1611426,
-   "upkeep_to_tax_ratio": 0.24,
-   "tax_inr_per_lane_km": 3919569,
-   "tax_per_lane_km_vs_median": 0.37,
+   "tax_yield_inr_per_ha": 917974,
+   "upkeep_to_tax_ratio": 0.42,
+   "tax_inr_per_lane_km": 2232845,
+   "tax_per_lane_km_vs_median": 0.28,
    "building_floor_area_m2": 1044660,
    "building_coverage": 0.576,
    "informal_floor_share": 0.734,
@@ -2083,28 +2083,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹39L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 24% of its property tax (28 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹22L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 42% of its property tax (28 lane-km, mostly residential); water, sewers and drains come on top",
    "≈73% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b0b41fffff": {
-  "score": 71,
+  "score": 80,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 28.84,
    "road_upkeep_inr_per_ha": 517779,
-   "tax_yield_inr_per_ha": 3704820,
-   "upkeep_to_tax_ratio": 0.14,
-   "tax_inr_per_lane_km": 8654120,
-   "tax_per_lane_km_vs_median": 0.81,
+   "tax_yield_inr_per_ha": 2110510,
+   "upkeep_to_tax_ratio": 0.25,
+   "tax_inr_per_lane_km": 4929957,
+   "tax_per_lane_km_vs_median": 0.61,
    "building_floor_area_m2": 500554,
    "building_coverage": 0.226,
    "informal_floor_share": 0.194,
@@ -2114,28 +2114,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 14% of its property tax (29 lane-km, mostly secondary); water, sewers and drains come on top",
+   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 25% of its property tax (29 lane-km, mostly secondary); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54ebfffff": {
-  "score": 57,
+  "score": 72,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 12.12,
    "road_upkeep_inr_per_ha": 175908,
-   "tax_yield_inr_per_ha": 1733214,
-   "upkeep_to_tax_ratio": 0.1,
-   "tax_inr_per_lane_km": 9631434,
-   "tax_per_lane_km_vs_median": 0.9,
+   "tax_yield_inr_per_ha": 987353,
+   "upkeep_to_tax_ratio": 0.18,
+   "tax_inr_per_lane_km": 5486699,
+   "tax_per_lane_km_vs_median": 0.68,
    "building_floor_area_m2": 288987,
    "building_coverage": 0.122,
    "informal_floor_share": 0.044,
@@ -2145,28 +2145,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹96L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 10% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹55L property tax per lane-km of road it needs, 0.7× the demo-area median",
+   "Roads alone cost ≈ 18% of its property tax (12 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b61fffff": {
-  "score": 84,
+  "score": 91,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 37.67,
    "road_upkeep_inr_per_ha": 674650,
-   "tax_yield_inr_per_ha": 3268323,
-   "upkeep_to_tax_ratio": 0.21,
-   "tax_inr_per_lane_km": 5844631,
-   "tax_per_lane_km_vs_median": 0.55,
+   "tax_yield_inr_per_ha": 1861852,
+   "upkeep_to_tax_ratio": 0.36,
+   "tax_inr_per_lane_km": 3329487,
+   "tax_per_lane_km_vs_median": 0.41,
    "building_floor_area_m2": 881038,
    "building_coverage": 0.393,
    "informal_floor_share": 0.566,
@@ -2176,28 +2176,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹58L property tax per lane-km of road it needs, 0.5× the demo-area median",
-   "Roads alone cost ≈ 21% of its property tax (38 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹33L property tax per lane-km of road it needs, 0.4× the demo-area median",
+   "Roads alone cost ≈ 36% of its property tax (38 lane-km, mostly residential); water, sewers and drains come on top",
    "≈57% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b54c1fffff": {
-  "score": 68,
+  "score": 78,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 22.63,
    "road_upkeep_inr_per_ha": 269043,
-   "tax_yield_inr_per_ha": 2909424,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 8662885,
-   "tax_per_lane_km_vs_median": 0.81,
+   "tax_yield_inr_per_ha": 1657400,
+   "upkeep_to_tax_ratio": 0.16,
+   "tax_inr_per_lane_km": 4934950,
+   "tax_per_lane_km_vs_median": 0.61,
    "building_floor_area_m2": 811229,
    "building_coverage": 0.346,
    "informal_floor_share": 0.412,
@@ -2207,28 +2207,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (23 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 16% of its property tax (23 lane-km, mostly residential); water, sewers and drains come on top",
    "≈41% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b5693fffff": {
-  "score": 89,
+  "score": 95,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 33.82,
    "road_upkeep_inr_per_ha": 428973,
-   "tax_yield_inr_per_ha": 2390925,
-   "upkeep_to_tax_ratio": 0.18,
-   "tax_inr_per_lane_km": 4762864,
-   "tax_per_lane_km_vs_median": 0.45,
+   "tax_yield_inr_per_ha": 1362028,
+   "upkeep_to_tax_ratio": 0.31,
+   "tax_inr_per_lane_km": 2713241,
+   "tax_per_lane_km_vs_median": 0.34,
    "building_floor_area_m2": 485947,
    "building_coverage": 0.25,
    "informal_floor_share": 0.115,
@@ -2238,28 +2238,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹48L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 18% of its property tax (34 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹27L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 31% of its property tax (34 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b56b3fffff": {
-  "score": 46,
+  "score": 66,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 20.94,
    "road_upkeep_inr_per_ha": 324950,
-   "tax_yield_inr_per_ha": 3646885,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 11731835,
-   "tax_per_lane_km_vs_median": 1.1,
+   "tax_yield_inr_per_ha": 2077506,
+   "upkeep_to_tax_ratio": 0.16,
+   "tax_inr_per_lane_km": 6683227,
+   "tax_per_lane_km_vs_median": 0.83,
    "building_floor_area_m2": 687461,
    "building_coverage": 0.313,
    "informal_floor_share": 0.055,
@@ -2269,27 +2269,27 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹117L property tax per lane-km of road it needs, 1.1× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (21 lane-km, mostly primary); water, sewers and drains come on top"
+   "Earns ≈ ₹67L property tax per lane-km of road it needs, 0.8× the demo-area median",
+   "Roads alone cost ≈ 16% of its property tax (21 lane-km, mostly primary); water, sewers and drains come on top"
   ]
  },
  "88608b0b4dfffff": {
-  "score": 95,
+  "score": 96,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 23.48,
    "road_upkeep_inr_per_ha": 463342,
-   "tax_yield_inr_per_ha": 1385128,
-   "upkeep_to_tax_ratio": 0.33,
-   "tax_inr_per_lane_km": 3974273,
-   "tax_per_lane_km_vs_median": 0.37,
+   "tax_yield_inr_per_ha": 789060,
+   "upkeep_to_tax_ratio": 0.59,
+   "tax_inr_per_lane_km": 2264008,
+   "tax_per_lane_km_vs_median": 0.28,
    "building_floor_area_m2": 276642,
    "building_coverage": 0.137,
    "informal_floor_share": 0.19,
@@ -2299,28 +2299,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹40L property tax per lane-km of road it needs, 0.4× the demo-area median",
-   "Roads alone cost ≈ 33% of its property tax (23 lane-km, mostly trunk); water, sewers and drains come on top",
+   "Earns ≈ ₹23L property tax per lane-km of road it needs, 0.3× the demo-area median",
+   "Roads alone cost ≈ 59% of its property tax (23 lane-km, mostly trunk); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b0b6dfffff": {
-  "score": 62,
+  "score": 76,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 25.56,
    "road_upkeep_inr_per_ha": 374785,
-   "tax_yield_inr_per_ha": 3475331,
-   "upkeep_to_tax_ratio": 0.11,
-   "tax_inr_per_lane_km": 9158680,
-   "tax_per_lane_km_vs_median": 0.86,
+   "tax_yield_inr_per_ha": 1979777,
+   "upkeep_to_tax_ratio": 0.19,
+   "tax_inr_per_lane_km": 5217388,
+   "tax_per_lane_km_vs_median": 0.65,
    "building_floor_area_m2": 742550,
    "building_coverage": 0.371,
    "informal_floor_share": 0.255,
@@ -2330,28 +2330,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹92L property tax per lane-km of road it needs, 0.9× the demo-area median",
-   "Roads alone cost ≈ 11% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹52L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 19% of its property tax (26 lane-km, mostly residential); water, sewers and drains come on top",
    "≈25% of floor space is informal housing that pays little or no property tax"
   ]
  },
  "88608b548dfffff": {
-  "score": 29,
+  "score": 52,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 21.14,
    "road_upkeep_inr_per_ha": 287803,
-   "tax_yield_inr_per_ha": 4416634,
-   "upkeep_to_tax_ratio": 0.07,
-   "tax_inr_per_lane_km": 14069627,
-   "tax_per_lane_km_vs_median": 1.32,
+   "tax_yield_inr_per_ha": 2516005,
+   "upkeep_to_tax_ratio": 0.11,
+   "tax_inr_per_lane_km": 8014987,
+   "tax_per_lane_km_vs_median": 1.0,
    "building_floor_area_m2": 693196,
    "building_coverage": 0.307,
    "informal_floor_share": 0.112,
@@ -2361,28 +2361,28 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹141L property tax per lane-km of road it needs, 1.3× the demo-area median",
-   "Roads alone cost ≈ 7% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹80L property tax per lane-km of road it needs, 1.0× the demo-area median",
+   "Roads alone cost ≈ 11% of its property tax (21 lane-km, mostly residential); water, sewers and drains come on top",
    "Almost no commercial floor space to broaden the tax base"
   ]
  },
  "88608b54ddfffff": {
-  "score": 67,
+  "score": 77,
   "metrics": {
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 17.82,
    "road_upkeep_inr_per_ha": 199921,
-   "tax_yield_inr_per_ha": 2297878,
-   "upkeep_to_tax_ratio": 0.09,
-   "tax_inr_per_lane_km": 8687168,
-   "tax_per_lane_km_vs_median": 0.81,
+   "tax_yield_inr_per_ha": 1309022,
+   "upkeep_to_tax_ratio": 0.15,
+   "tax_inr_per_lane_km": 4948783,
+   "tax_per_lane_km_vs_median": 0.62,
    "building_floor_area_m2": 774836,
    "building_coverage": 0.479,
    "informal_floor_share": 0.541,
@@ -2392,12 +2392,12 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹87L property tax per lane-km of road it needs, 0.8× the demo-area median",
-   "Roads alone cost ≈ 9% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹49L property tax per lane-km of road it needs, 0.6× the demo-area median",
+   "Roads alone cost ≈ 15% of its property tax (18 lane-km, mostly residential); water, sewers and drains come on top",
    "≈54% of floor space is informal housing that pays little or no property tax"
   ]
  },
@@ -2407,13 +2407,13 @@
    "simulated": false,
    "estimate": true,
    "tax_calibrated": true,
-   "calibration": "inferred from other wards",
+   "calibration": "ward collection",
    "lane_km": 24.27,
    "road_upkeep_inr_per_ha": 344096,
-   "tax_yield_inr_per_ha": 997572,
-   "upkeep_to_tax_ratio": 0.34,
-   "tax_inr_per_lane_km": 2769300,
-   "tax_per_lane_km_vs_median": 0.26,
+   "tax_yield_inr_per_ha": 568282,
+   "upkeep_to_tax_ratio": 0.61,
+   "tax_inr_per_lane_km": 1577575,
+   "tax_per_lane_km_vs_median": 0.2,
    "building_floor_area_m2": 905004,
    "building_coverage": 0.526,
    "informal_floor_share": 0.759,
@@ -2423,12 +2423,12 @@
    "sources": {
     "upkeep": "BMC concretisation contract ₹6,080 cr / 397 km (freepressjournal.in, 2023) ≈ ₹15.3 cr/road-km, annualised over 25 yrs; minor-road scaling assumed",
     "tax": "Placeholder effective rates on capital value; Ready Reckoner rates in property_rates.csv. VERIFY.",
-    "calibration": "BMC FY2025-26 ward collections via techstory.in: K/E ₹719.23 cr, H/E ₹577.78 cr; L inferred"
+    "calibration": "BMC FY2024-25 ward collections (mumbaipropertyexchange.com): K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr"
    }
   },
   "reasons": [
-   "Earns ≈ ₹28L property tax per lane-km of road it needs, 0.3× the demo-area median",
-   "Roads alone cost ≈ 34% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
+   "Earns ≈ ₹16L property tax per lane-km of road it needs, 0.2× the demo-area median",
+   "Roads alone cost ≈ 61% of its property tax (24 lane-km, mostly residential); water, sewers and drains come on top",
    "≈76% of floor space is informal housing that pays little or no property tax"
   ]
  }

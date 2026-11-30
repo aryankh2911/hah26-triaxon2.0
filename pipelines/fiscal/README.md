@@ -24,23 +24,26 @@ python score.py                  # → data/out/hidden_cost_score.json  (optiona
    are untaxed → 24% of floor area overall.
 4. **Property tax** = floor area × 0.75 carpet factor × Ready Reckoner rate of the nearest locality × use multiplier
    × effective rate × (1 − 10% for the ≤500 sq ft exemption on residential).
-5. **Calibration**: each ward's modelled total is scaled to BMC's actual FY2025-26 collection. Actual ÷ modelled came out at
-   0.68 (K/E) and 0.76 (H/E), so the raw model was only ~1.4× high. L has no published figure, so it uses the average factor.
+5. **Calibration**: each ward's modelled total is scaled to BMC's actual FY2024-25 collection (the latest year published
+   for all three wards). Actual ÷ modelled: **0.54 (K/E), 0.69 (H/E), 0.41 (L)**. Kurla collects far less than its property
+   values imply, which reflects informal housing, exemptions and ₹364 cr of unpaid dues.
 6. **Score** = percentile of *property tax earned per lane-km of road* (lower → higher score). The score is now
    independent of mapping completeness (correlation 0.07, was −0.52 with OSM-only buildings).
 7. **Hidden Cost Score** (`score.py`): re-ranks each layer to 0–100, takes a weighted mean (equal by default), and lists
    each layer's top reason, biggest contributor first. `stub_layers` shows which inputs are still fake.
 
 ## Findings (calibrated, still estimates)
-- L ward (Kurla) earns least per lane-km: median score 62 vs 50 (K/E) and 40 (H/E).
+- L ward (Kurla) earns least per lane-km: median score 76 vs 48 (K/E) and 27 (H/E).
+- Kurla collects only 0.41× of what its property values imply (K/E 0.54×, H/E 0.69×).
 - Worst hex: ≈76% informal floor space, earns 0.3× the area median per lane-km, and roads alone cost ≈34% of its tax.
 - Best hexes (BKC-type commercial): earn 5–6× the median; roads cost ~2% of tax.
 
 ## Sources
 | Figure | Value | Source |
 |---|---|---|
-| Ward collections FY26 | K/E ₹719.23 cr, H/E ₹577.78 cr (city ₹7,610.90 cr) | [TechStory, citing BMC](https://techstory.in/brihanmumbai-municipal-corporation-crosses-%E2%82%B97610-cr-in-fy26-property-tax-collection/) |
-| Ward collections FY25 (cross-check) | K/E ₹568.56 cr, H/E ₹526.64 cr | [Mumbai Property Exchange](https://www.mumbaipropertyexchange.com/news-and-articles/bmc-considers-property-tax-hike-as-collection-soars-in-fy-2024-25/1477) |
+| Ward collections FY25 (used) | K/E ₹568.56 cr, H/E ₹526.64 cr, L ₹260.62 cr | [Mumbai Property Exchange](https://www.mumbaipropertyexchange.com/news-and-articles/bmc-considers-property-tax-hike-as-collection-soars-in-fy-2024-25/1477) |
+| Ward collections FY26 (no L figure) | K/E ₹719.23 cr, H/E ₹577.78 cr (city ₹7,610.90 cr) | [TechStory, citing BMC](https://techstory.in/brihanmumbai-municipal-corporation-crosses-%E2%82%B97610-cr-in-fy26-property-tax-collection/) |
+| L ward unpaid dues | ₹364.52 cr | [Free Press Journal](https://www.freepressjournal.in/mumbai/mumbai-bmc-imposes-property-tax-on-commercial-units-in-slum-areas-opposition-slams-move-amid-5000-crore-in-unpaid-dues) |
 | Road concretisation | ₹6,080 cr for 397 km (incl. GST) ≈ ₹15.3 cr/km | [Free Press Journal](https://www.freepressjournal.in/amp/mumbai/mumbai-bmcs-ambitious-400-km-road-concretisation-program) |
 | ≤500 sq ft exemption | ~14.98 lakh units, ~₹400 cr/yr loss | [Free Press Journal](https://www.freepressjournal.in/mumbai/bmc-clears-proposal-to-raise-property-tax-exemption-limit-to-700-sq-ft) |
 | Ready Reckoner ranges | Andheri E ₹1.14–2.44 L/m², Bandra E ₹1.11–2.90 L/m², Kurla ₹0.90–1.20 L/m² | [Bajaj Finserv](https://www.bajajfinservmarkets.in/resources/stamp-duty/ready-reckoner-rate), [Ghar.tv](https://www.ghar.tv/blog/mumbai-rrr-2025-26-official-ready-reckoner-rates-for-all-zones-property-buyers-guide/artid4638) |
@@ -48,7 +51,7 @@ python score.py                  # → data/out/hidden_cost_score.json  (optiona
 | Building footprints | Google Open Buildings v3 (CC BY 4.0 / ODbL) | [sites.research.google/open-buildings](https://sites.research.google/open-buildings/) |
 
 ## Still open
-- [ ] **L ward collection**: no published figure found; it uses the average of the other two wards' calibration factors.
+- [ ] Switch calibration to FY26 once L ward's FY26 figure is published.
 - [ ] Ready Reckoner: values are from secondary sites (ranges); 6 localities are estimates. Spot-check on the IGR portal.
 - [ ] Effective tax rates and the 10% exemption share are derived assumptions, not BMC-published rates.
 - [ ] Slum-cluster data is from 2017 and its licence isn't stated: credit it, don't redistribute.
