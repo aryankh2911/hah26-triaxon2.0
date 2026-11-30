@@ -1,0 +1,1029 @@
+{
+ "88608b0b39fffff": {
+  "informal_floor_m2": 240908,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 49250608,
+   "mid": 67719586,
+   "high": 86188564
+  },
+  "fiscal_shortfall_inr_per_year": 57674272,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 24.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹6.77 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b43fffff": {
+  "informal_floor_m2": 80162,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 28471437,
+   "mid": 39148227,
+   "high": 49825016
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 8.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹3.91 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b57fffff": {
+  "informal_floor_m2": 565,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 205471,
+   "mid": 282522,
+   "high": 359574
+  },
+  "fiscal_shortfall_inr_per_year": 70411088,
+  "shortfall_closed_share_mid": 0.004,
+  "headline": "Redeveloping 0.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.03 cr/yr, closing 0% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b6bfffff": {
+  "informal_floor_m2": 10285,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 3976767,
+   "mid": 5468054,
+   "high": 6959342
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 1.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.55 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b03fffff": {
+  "informal_floor_m2": 153697,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 38239980,
+   "mid": 52579973,
+   "high": 66919965
+  },
+  "fiscal_shortfall_inr_per_year": 71519671,
+  "shortfall_closed_share_mid": 0.735,
+  "headline": "Redeveloping 15.4 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹5.26 cr/yr, closing 74% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b0dfffff": {
+  "informal_floor_m2": 1480,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 945743,
+   "mid": 1300397,
+   "high": 1655051
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 0.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.13 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b2bfffff": {
+  "informal_floor_m2": 115859,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 23781345,
+   "mid": 32699350,
+   "high": 41617354
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 11.6 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹3.27 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b35fffff": {
+  "informal_floor_m2": 138065,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 27466730,
+   "mid": 37766753,
+   "high": 48066777
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 13.8 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹3.78 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b07fffff": {
+  "informal_floor_m2": 18899,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 5296733,
+   "mid": 7283008,
+   "high": 9269283
+  },
+  "fiscal_shortfall_inr_per_year": 2493704,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 1.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.73 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b09fffff": {
+  "informal_floor_m2": 15127,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 11788810,
+   "mid": 16209614,
+   "high": 20630418
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 1.5 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.62 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b1dfffff": {
+  "informal_floor_m2": 87310,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 24168069,
+   "mid": 33231095,
+   "high": 42294121
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 8.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹3.32 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b63fffff": {
+  "informal_floor_m2": 93384,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 26082803,
+   "mid": 35863855,
+   "high": 45644906
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 9.3 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹3.59 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b05fffff": {
+  "informal_floor_m2": 38303,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 9195601,
+   "mid": 12643951,
+   "high": 16092302
+  },
+  "fiscal_shortfall_inr_per_year": 3948915,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 3.8 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.26 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b23fffff": {
+  "informal_floor_m2": 133498,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 27167608,
+   "mid": 37355461,
+   "high": 47543314
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 13.3 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹3.74 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b55fffff": {
+  "informal_floor_m2": 20814,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 7710695,
+   "mid": 10602206,
+   "high": 13493717
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 2.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.06 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b01fffff": {
+  "informal_floor_m2": 93571,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 31510334,
+   "mid": 43326710,
+   "high": 55143085
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 9.4 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹4.33 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b0bfffff": {
+  "informal_floor_m2": 3770,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 1051224,
+   "mid": 1445433,
+   "high": 1839642
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 0.4 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.14 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b29fffff": {
+  "informal_floor_m2": 39388,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 8859242,
+   "mid": 12181458,
+   "high": 15503674
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 3.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.22 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b3dfffff": {
+  "informal_floor_m2": 97990,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 18366609,
+   "mid": 25254088,
+   "high": 32141567
+  },
+  "fiscal_shortfall_inr_per_year": 227857745,
+  "shortfall_closed_share_mid": 0.111,
+  "headline": "Redeveloping 9.8 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.53 cr/yr, closing 11% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b47fffff": {
+  "informal_floor_m2": 19046,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 12892956,
+   "mid": 17727814,
+   "high": 22562672
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 1.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.77 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b094dfffff": {
+  "informal_floor_m2": 13073,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 2540391,
+   "mid": 3493038,
+   "high": 4445684
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 1.3 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.35 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b21fffff": {
+  "informal_floor_m2": 5895,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 1014882,
+   "mid": 1395463,
+   "high": 1776044
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 0.6 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.14 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5491fffff": {
+  "informal_floor_m2": 45471,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 7952643,
+   "mid": 10934885,
+   "high": 13917126
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 4.5 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.09 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54abfffff": {
+  "informal_floor_m2": 16022,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 3067612,
+   "mid": 4217966,
+   "high": 5368320
+  },
+  "fiscal_shortfall_inr_per_year": 73565637,
+  "shortfall_closed_share_mid": 0.057,
+  "headline": "Redeveloping 1.6 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.42 cr/yr, closing 6% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b548bfffff": {
+  "informal_floor_m2": 120270,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 17919532,
+   "mid": 24639357,
+   "high": 31359181
+  },
+  "fiscal_shortfall_inr_per_year": 1952140,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 12.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.46 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54b9fffff": {
+  "informal_floor_m2": 63108,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 8658297,
+   "mid": 11905158,
+   "high": 15152020
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 6.3 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.19 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54d3fffff": {
+  "informal_floor_m2": 1731,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 276224,
+   "mid": 379808,
+   "high": 483392
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 0.2 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.04 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5499fffff": {
+  "informal_floor_m2": 138098,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 33027067,
+   "mid": 45412217,
+   "high": 57797367
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 13.8 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹4.54 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54b3fffff": {
+  "informal_floor_m2": 265196,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 36426724,
+   "mid": 50086745,
+   "high": 63746767
+  },
+  "fiscal_shortfall_inr_per_year": 13303058,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 26.5 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹5.01 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0969fffff": {
+  "informal_floor_m2": 45054,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 8920002,
+   "mid": 12265003,
+   "high": 15610003
+  },
+  "fiscal_shortfall_inr_per_year": 23414856,
+  "shortfall_closed_share_mid": 0.524,
+  "headline": "Redeveloping 4.5 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.23 cr/yr, closing 52% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5493fffff": {
+  "informal_floor_m2": 100536,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 20920518,
+   "mid": 28765713,
+   "high": 36610907
+  },
+  "fiscal_shortfall_inr_per_year": 84170983,
+  "shortfall_closed_share_mid": 0.342,
+  "headline": "Redeveloping 10.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.88 cr/yr, closing 34% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0949fffff": {
+  "informal_floor_m2": 39056,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 7589588,
+   "mid": 10435684,
+   "high": 13281780
+  },
+  "fiscal_shortfall_inr_per_year": 32682367,
+  "shortfall_closed_share_mid": 0.319,
+  "headline": "Redeveloping 3.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.04 cr/yr, closing 32% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54dbfffff": {
+  "informal_floor_m2": 16600,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 1451623,
+   "mid": 1995981,
+   "high": 2540339
+  },
+  "fiscal_shortfall_inr_per_year": 11887915,
+  "shortfall_closed_share_mid": 0.168,
+  "headline": "Redeveloping 1.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.20 cr/yr, closing 17% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5487fffff": {
+  "informal_floor_m2": 9945,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 1343361,
+   "mid": 1847121,
+   "high": 2350881
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 1.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.18 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54bbfffff": {
+  "informal_floor_m2": 57017,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 8034653,
+   "mid": 11047648,
+   "high": 14060642
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 5.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.10 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5481fffff": {
+  "informal_floor_m2": 51630,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 7524744,
+   "mid": 10346523,
+   "high": 13168301
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 5.2 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.03 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b549bfffff": {
+  "informal_floor_m2": 99772,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 17682035,
+   "mid": 24312799,
+   "high": 30943562
+  },
+  "fiscal_shortfall_inr_per_year": 106598101,
+  "shortfall_closed_share_mid": 0.228,
+  "headline": "Redeveloping 10.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.43 cr/yr, closing 23% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54b5fffff": {
+  "informal_floor_m2": 23743,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 3165961,
+   "mid": 4353197,
+   "high": 5540432
+  },
+  "fiscal_shortfall_inr_per_year": 30591954,
+  "shortfall_closed_share_mid": 0.142,
+  "headline": "Redeveloping 2.4 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.44 cr/yr, closing 14% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b25fffff": {
+  "informal_floor_m2": 14240,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 2518719,
+   "mid": 3463239,
+   "high": 4407759
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 1.4 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.35 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5495fffff": {
+  "informal_floor_m2": 40491,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 8025394,
+   "mid": 11034917,
+   "high": 14044440
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 4.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.10 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0965fffff": {
+  "informal_floor_m2": 133605,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 20311787,
+   "mid": 27928707,
+   "high": 35545628
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 13.4 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.79 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0945fffff": {
+  "informal_floor_m2": 47225,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 9149293,
+   "mid": 12580278,
+   "high": 16011263
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 4.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.26 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54bdfffff": {
+  "informal_floor_m2": 60325,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 8151135,
+   "mid": 11207810,
+   "high": 14264485
+  },
+  "fiscal_shortfall_inr_per_year": 78047040,
+  "shortfall_closed_share_mid": 0.144,
+  "headline": "Redeveloping 6.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.12 cr/yr, closing 14% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54d7fffff": {
+  "informal_floor_m2": 73836,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 11972363,
+   "mid": 16461999,
+   "high": 20951636
+  },
+  "fiscal_shortfall_inr_per_year": 58113519,
+  "shortfall_closed_share_mid": 0.283,
+  "headline": "Redeveloping 7.4 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.65 cr/yr, closing 28% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b2dfffff": {
+  "informal_floor_m2": 258,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 44804,
+   "mid": 61606,
+   "high": 78407
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 0.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.01 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5483fffff": {
+  "informal_floor_m2": 140066,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 19433474,
+   "mid": 26721027,
+   "high": 34008580
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 14.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.67 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b549dfffff": {
+  "informal_floor_m2": 95070,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 18075253,
+   "mid": 24853473,
+   "high": 31631693
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 9.5 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.49 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54b7fffff": {
+  "informal_floor_m2": 291234,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 39784401,
+   "mid": 54703551,
+   "high": 69622702
+  },
+  "fiscal_shortfall_inr_per_year": 19433028,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 29.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹5.47 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54d1fffff": {
+  "informal_floor_m2": 151700,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 16222943,
+   "mid": 22306547,
+   "high": 28390151
+  },
+  "fiscal_shortfall_inr_per_year": 19932342,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 15.2 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.23 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b4659fffff": {
+  "informal_floor_m2": 300334,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 41182346,
+   "mid": 56625726,
+   "high": 72069105
+  },
+  "fiscal_shortfall_inr_per_year": 106356627,
+  "shortfall_closed_share_mid": 0.532,
+  "headline": "Redeveloping 30.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹5.66 cr/yr, closing 53% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b096dfffff": {
+  "informal_floor_m2": 165327,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 40080001,
+   "mid": 55110001,
+   "high": 70140001
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 16.5 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹5.51 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b27fffff": {
+  "informal_floor_m2": 25986,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 7373411,
+   "mid": 10138440,
+   "high": 12903469
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 2.6 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.01 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5497fffff": {
+  "informal_floor_m2": 10185,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 2541502,
+   "mid": 3494566,
+   "high": 4447629
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 1.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.35 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54b1fffff": {
+  "informal_floor_m2": 175880,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 22564286,
+   "mid": 31025894,
+   "high": 39487501
+  },
+  "fiscal_shortfall_inr_per_year": 18236584,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 17.6 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹3.10 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5489fffff": {
+  "informal_floor_m2": 62801,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 7466717,
+   "mid": 10266736,
+   "high": 13066755
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 6.3 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.03 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54d9fffff": {
+  "informal_floor_m2": 219602,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 14925801,
+   "mid": 20522976,
+   "high": 26120152
+  },
+  "fiscal_shortfall_inr_per_year": 71899152,
+  "shortfall_closed_share_mid": 0.285,
+  "headline": "Redeveloping 22.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.05 cr/yr, closing 28% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b67fffff": {
+  "informal_floor_m2": 100665,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 12366425,
+   "mid": 17003834,
+   "high": 21641243
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 10.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.70 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b56bbfffff": {
+  "informal_floor_m2": 6175,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 503089,
+   "mid": 691748,
+   "high": 880406
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 0.6 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.07 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54c7fffff": {
+  "informal_floor_m2": 168508,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 21260545,
+   "mid": 29233249,
+   "high": 37205953
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 16.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.92 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b45fffff": {
+  "informal_floor_m2": 306836,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 27425189,
+   "mid": 37709636,
+   "high": 47994082
+  },
+  "fiscal_shortfall_inr_per_year": 64517090,
+  "shortfall_closed_share_mid": 0.584,
+  "headline": "Redeveloping 30.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹3.77 cr/yr, closing 58% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b65fffff": {
+  "informal_floor_m2": 57210,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 4306872,
+   "mid": 5921948,
+   "high": 7537025
+  },
+  "fiscal_shortfall_inr_per_year": 75650355,
+  "shortfall_closed_share_mid": 0.078,
+  "headline": "Redeveloping 5.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.59 cr/yr, closing 8% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b69fffff": {
+  "informal_floor_m2": 210208,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 18117754,
+   "mid": 24911912,
+   "high": 31706069
+  },
+  "fiscal_shortfall_inr_per_year": 13943939,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 21.0 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.49 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5485fffff": {
+  "informal_floor_m2": 81420,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 9000980,
+   "mid": 12376347,
+   "high": 15751715
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 8.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.24 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54c5fffff": {
+  "informal_floor_m2": 20946,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 2021337,
+   "mid": 2779338,
+   "high": 3537340
+  },
+  "fiscal_shortfall_inr_per_year": 12662683,
+  "shortfall_closed_share_mid": 0.219,
+  "headline": "Redeveloping 2.1 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.28 cr/yr, closing 22% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54d5fffff": {
+  "informal_floor_m2": 28385,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 2743971,
+   "mid": 3772959,
+   "high": 4801948
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 2.8 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.38 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5697fffff": {
+  "informal_floor_m2": 28657,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 2417963,
+   "mid": 3324699,
+   "high": 4231435
+  },
+  "fiscal_shortfall_inr_per_year": 156306715,
+  "shortfall_closed_share_mid": 0.021,
+  "headline": "Redeveloping 2.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.33 cr/yr, closing 2% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b56b7fffff": {
+  "informal_floor_m2": 352724,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 50035361,
+   "mid": 68798621,
+   "high": 87561882
+  },
+  "fiscal_shortfall_inr_per_year": 0,
+  "shortfall_closed_share_mid": null,
+  "headline": "Redeveloping 35.3 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹6.88 cr/yr",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54c3fffff": {
+  "informal_floor_m2": 766383,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 68122821,
+   "mid": 93668879,
+   "high": 119214936
+  },
+  "fiscal_shortfall_inr_per_year": 160708364,
+  "shortfall_closed_share_mid": 0.583,
+  "headline": "Redeveloping 76.6 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹9.37 cr/yr, closing 58% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b41fffff": {
+  "informal_floor_m2": 97248,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 13712481,
+   "mid": 18854661,
+   "high": 23996842
+  },
+  "fiscal_shortfall_inr_per_year": 89537645,
+  "shortfall_closed_share_mid": 0.211,
+  "headline": "Redeveloping 9.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.89 cr/yr, closing 21% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54ebfffff": {
+  "informal_floor_m2": 12619,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 1214876,
+   "mid": 1670455,
+   "high": 2126033
+  },
+  "fiscal_shortfall_inr_per_year": 30880451,
+  "shortfall_closed_share_mid": 0.054,
+  "headline": "Redeveloping 1.3 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.17 cr/yr, closing 5% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b61fffff": {
+  "informal_floor_m2": 498501,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 65370454,
+   "mid": 89884374,
+   "high": 114398294
+  },
+  "fiscal_shortfall_inr_per_year": 177241268,
+  "shortfall_closed_share_mid": 0.507,
+  "headline": "Redeveloping 49.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹8.99 cr/yr, closing 51% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54c1fffff": {
+  "informal_floor_m2": 333885,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 31243522,
+   "mid": 42959843,
+   "high": 54676164
+  },
+  "fiscal_shortfall_inr_per_year": 70144876,
+  "shortfall_closed_share_mid": 0.612,
+  "headline": "Redeveloping 33.4 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹4.30 cr/yr, closing 61% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b5693fffff": {
+  "informal_floor_m2": 55961,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 4777315,
+   "mid": 6568809,
+   "high": 8360302
+  },
+  "fiscal_shortfall_inr_per_year": 179968057,
+  "shortfall_closed_share_mid": 0.036,
+  "headline": "Redeveloping 5.6 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.66 cr/yr, closing 4% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b56b3fffff": {
+  "informal_floor_m2": 37542,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 3233929,
+   "mid": 4446652,
+   "high": 5659376
+  },
+  "fiscal_shortfall_inr_per_year": 28297562,
+  "shortfall_closed_share_mid": 0.157,
+  "headline": "Redeveloping 3.8 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.44 cr/yr, closing 16% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b4dfffff": {
+  "informal_floor_m2": 52517,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 4982849,
+   "mid": 6851418,
+   "high": 8719986
+  },
+  "fiscal_shortfall_inr_per_year": 135493289,
+  "shortfall_closed_share_mid": 0.051,
+  "headline": "Redeveloping 5.3 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹0.69 cr/yr, closing 5% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b0b6dfffff": {
+  "informal_floor_m2": 189024,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 18218545,
+   "mid": 25050500,
+   "high": 31882454
+  },
+  "fiscal_shortfall_inr_per_year": 72007709,
+  "shortfall_closed_share_mid": 0.348,
+  "headline": "Redeveloping 18.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹2.51 cr/yr, closing 35% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b548dfffff": {
+  "informal_floor_m2": 77382,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 8518301,
+   "mid": 11712664,
+   "high": 14907026
+  },
+  "fiscal_shortfall_inr_per_year": 414429,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 7.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹1.17 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54ddfffff": {
+  "informal_floor_m2": 418802,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 41490177,
+   "mid": 57048994,
+   "high": 72607810
+  },
+  "fiscal_shortfall_inr_per_year": 54989099,
+  "shortfall_closed_share_mid": 1.0,
+  "headline": "Redeveloping 41.9 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹5.70 cr/yr, closing 100% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ },
+ "88608b54cbfffff": {
+  "informal_floor_m2": 687316,
+  "rehab_tax_inr_per_year": 0,
+  "sale_tax_inr_per_year": {
+   "low": 48354962,
+   "mid": 66488073,
+   "high": 84621184
+  },
+  "fiscal_shortfall_inr_per_year": 156711778,
+  "shortfall_closed_share_mid": 0.424,
+  "headline": "Redeveloping 68.7 ha of informal floor space: rehab flats add ₹0 (300 sq ft, tax-exempt); the developer's sale flats add ≈₹6.65 cr/yr, closing 42% of this hex's fiscal shortfall",
+  "source": "Rehab tenements 300 sq ft (exempt under the ≤500 sq ft rule); sale incentive FSI 40-70% of rehab FSI (DCPR 2034 Reg 33(10)). Tax per m² from this hex's calibrated formal floor space."
+ }
+}
