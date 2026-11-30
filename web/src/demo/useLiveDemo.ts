@@ -1,0 +1,181 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import type { LayerId, TimeKey, WardCode } from '../types'
+import type { CameraCommand } from '../map/MapView'
+import type { WhatIfSettings } from '../components/WhatIfPanel'
+
+export type Panel = 'why' | 'whatif'
+export type Overlay = 'title' | 'closing' | null
+
+export interface DemoCaption {
+  step: number
+  total: number
+  title: string
+  body?: string
+  ms: number
+}
+
+/** The pieces of UI state the demo is allowed to drive. */
+export interface DemoUI {
+  layer: LayerId
+  time: TimeKey
+  selected: string | null
+  panel: Panel
+  whatIf: WhatIfSettings
+}
+
+export interface DemoActions {
+  getUI: () => DemoUI
+  setUI: (ui: Partial<DemoUI>) => void
+  camera: (kind: CameraCommand['kind'], target?: string) => void
+  highlightWard: (w: WardCode | null) => void
+  dim: (on: boolean) => void
+  emphasis: (key: string | null) => void
+  overlay: (o: Overlay) => void
+}
+
+export interface DemoFacts {
+  /** worst hexagon at 00:30 from the real data, or null if it cannot be identified */
+  worstHex: string | null
+  worstWard: WardCode | null
+  worstArea: string | null
+  worstNear: string | null
+  worstUnreachable: number | null
+  worstTotal: number | null
+  unreachablePct0030: number | null
+  middayMedian: number | null
+  digIsPlaceholder: boolean
+}
+
+class Aborted extends Error {}
+
+const sleep = (ms: number, signal: AbortSignal) =>
+  new Promise<void>((resolve, reject) => {
+    if (signal.aborted) return reject(new Aborted())
+    const t = setTimeout(resolve, ms)
+    signal.addEventListener('abort', () => { clearTimeout(t); reject(new Aborted()) }, { once: true })
+  })
+
+export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
+  const [running, setRunning] = useState(false)
+  const [caption, setCaption] = useState<DemoCaption | null>(null)
+  const ctrl = useRef<AbortController | null>(null)
+  const act = useRef(actions)
+  act.current = actions
+  const f = useRef(facts)
+  f.current = facts
+
+  const exit = useCallback(() => ctrl.current?.abort(), [])
+
+  const start = useCallback(() => {
+    if (ctrl.current) return // already running: ignore repeated clicks
+    const c = new AbortController()
+    ctrl.current = c
+    const a = act.current
+    const snapshot = a.getUI()
+    setRunning(true)
+
+    const run = async (signal: AbortSignal) => {
+      const F = f.current
+      const steps: { title: string; body?: string; ms: number; run: () => void }[] = [
+        {
+          title: 'The Invisible Bill', ms: 3500,
+          run: () => { a.overlay('title'); a.setUI({ layer: 'combined', selected: null, panel: 'why' }); a.camera('fit') },
+        },
+        {
+          title: 'One map. Three hidden costs.', body: '79 neighbourhoods across K-East, H-East and L, scored by the team pipelines.', ms: 2800,
+          run: () => a.overlay(null),
+        },
+        {
+          title: 'Money', body: "Areas that earn too little property tax to pay for the roads they need.", ms: 2200,
+          run: () => a.setUI({ layer: 'fiscal' }),
+        },
+        {
+          title: 'Disruption', body: F.digIsPlaceholder ? 'Roadworks that clash. Placeholder data until the dig-once layer lands.' : 'Roadworks that clash and could be merged before the monsoon.', ms: 2200,
+          run: () => a.setUI({ layer: 'dig' }),
+        },
+        {
+          title: "People's time · 11:00", body: F.middayMedian != null ? `At midday every job site is reachable. A typical trip takes ${Math.round(F.middayMedian)} minutes.` : 'At midday, the network works.', ms: 3200,
+          run: () => a.setUI({ layer: 'transit', time: '1100' }),
+        },
+        {
+          title: 'Now the night shift: 00:30', body: 'Same city, same 20 job sites — hospitals, the airport, SEEPZ, BKC.', ms: 2600,
+          run: () => a.setUI({ layer: 'transit', time: '0030' }),
+        },
+        {
+          title: F.unreachablePct0030 != null ? `${Math.round(F.unreachablePct0030)}% of trips unreachable within 3 hours` : 'Trips become unreachable',
+          body: 'No bus, train or metro gets these workers there. The alternative is a paid auto-rickshaw.', ms: 4000,
+          run: () => a.emphasis('unreachable'),
+        },
+        {
+          title: F.worstArea ? `Worst hit: ${F.worstArea}` : 'Worst-hit area', body: F.worstNear ? `Around ${F.worstNear}, in ward ${F.worstWard}.` : undefined, ms: 3000,
+          run: () => { a.emphasis(null); if (F.worstWard) { a.highlightWard(F.worstWard); a.dim(true); a.camera('ward', F.worstWard) } },
+        },
+        {
+          title: F.worstUnreachable != null ? `${F.worstUnreachable} of ${F.worstTotal} job sites unreachable` : 'Most job sites unreachable',
+          body: 'From the worst-served hexagons after midnight.', ms: 3500,
+          run: () => a.emphasis('worst'),
+        },
+        {
+          title: 'Why is this red?', body: 'The inspector explains the score in plain language, from this hexagon\'s own data.', ms: 3600,
+          run: () => {
+            a.emphasis(null)
+            a.dim(false)
+            if (F.worstHex) { a.setUI({ selected: F.worstHex, panel: 'why' }); a.camera('hex', F.worstHex) }
+          },
+        },
+        {
+          title: 'The reason behind the score', ms: 4200,
+          run: () => a.emphasis('reason'),
+        },
+        {
+          title: 'What if we fixed this?', body: 'Hypothetical: a night bus every 30 minutes. Demonstration model, labelled assumptions.', ms: 5200,
+          run: () => {
+            a.emphasis('whatif')
+            a.highlightWard(null)
+            a.setUI({ panel: 'whatif', whatIf: { interventionId: 'night-bus', param: 30, scope: 'hex', preview: true } })
+          },
+        },
+        {
+          title: 'All hidden costs', ms: 5200,
+          run: () => {
+            a.emphasis(null)
+            a.setUI({ layer: 'combined', selected: null, panel: 'why' })
+            a.camera('fit')
+            a.overlay('closing')
+          },
+        },
+      ]
+      for (let i = 0; i < steps.length; i++) {
+        const s = steps[i]
+        s.run()
+        setCaption({ step: i + 1, total: steps.length, title: s.title, body: s.body, ms: s.ms })
+        await sleep(s.ms, signal)
+      }
+    }
+
+    run(c.signal)
+      .catch((e) => { if (!(e instanceof Aborted)) console.error(e) })
+      .finally(() => {
+        ctrl.current = null
+        a.overlay(null)
+        a.emphasis(null)
+        a.highlightWard(null)
+        a.dim(false)
+        a.setUI(snapshot)
+        a.camera('fit')
+        setCaption(null)
+        setRunning(false)
+      })
+  }, [])
+
+  useEffect(() => {
+    if (!running) return
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') exit() }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [running, exit])
+
+  useEffect(() => () => ctrl.current?.abort(), [])
+
+  return { running, caption, start, exit }
+}
