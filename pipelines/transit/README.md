@@ -9,7 +9,12 @@ cd pipelines/transit
 python fetch_feeds.py      # downloads 3 community GTFS feeds into data/raw/transit/feeds/
 python build_network.py    # merges them into one day's timetable (+ fills metro headways)
 python travel_time.py      # writes data/out/layer_transit.json + data/interim/transit/preview.html
+python export_network_map.py   # writes data/out/transit_network.geojson (lines, stations, bus segments for the map)
 ```
+`transit_network.geojson` is an extra map file, not part of the scoring contract: rail and metro lines from the feeds'
+`shapes.txt` in their official colours, every rail/metro station, and bus stop-to-stop segments around the study wards.
+Stations and bus segments carry `dep_0500`, `dep_1100`, `dep_0030`: departures per hour in 04:30–05:30, 10:30–11:30
+and 00:00–01:00 (both directions). Near the study wards at 00:30, 92 of 203 stations and 43% of bus segments have any service.
 `fetch_osm.py` is a backup only (OSM route relations); the GTFS feeds replaced it.
 
 ## How it works
@@ -57,6 +62,7 @@ L 10%). Figures below exclude the 87 hexes with no stop within walking distance.
 - [x] Travel time per hex → job sites at 05:00, 11:00, 00:30 with auto fallback
 - [x] Score + reasons → `layer_transit.json`
 - [ ] Verify metro headways and `approx` job-site coordinates
-- [ ] Validate 10–15 trips by hand against m-Indicator / Google Maps; put the table here
+- [ ] Validate 15 trips by hand against m-Indicator / Google Maps: sheet ready at `validation/night_trip_checks.csv`
+  (`make_validation_sheet.py`, fixed seed; fill in the `checked_*` columns, set "Depart at" in Google Maps first)
 - [ ] Optional: worker population per hex (Kontur) to turn "hexes" into "workers stranded"
 - [ ] Check the 87 `stops_within_walk == 0` hexes (national-park ones are expected) against BEST routes (Madh/Marve/Erangal)
