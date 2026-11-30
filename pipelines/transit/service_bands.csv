@@ -1,0 +1,16 @@
+rule_id,route_regex,start,end,headway_min,status,source_note
+metro2a,^2A ,00:00,08:00,10,draft,feed has only first/last trips; headways need verifying (MMMOCL)
+metro2a,^2A ,08:00,11:00,8,draft,
+metro2a,^2A ,11:00,17:00,10,draft,
+metro2a,^2A ,17:00,21:00,8,draft,
+metro2a,^2A ,21:00,26:00,10,draft,
+metro7_9,^7/9 ,00:00,08:00,10,draft,through service Gundavali-Kashigaon
+metro7_9,^7/9 ,08:00,11:00,8,draft,
+metro7_9,^7/9 ,11:00,17:00,10,draft,
+metro7_9,^7/9 ,17:00,21:00,8,draft,
+metro7_9,^7/9 ,21:00,26:00,10,draft,
+metro7,^7 ,00:00,08:00,20,draft,short-working Dahisar-Gundavali on top of 7/9 through trains
+metro7,^7 ,08:00,21:00,16,draft,
+metro7,^7 ,21:00,26:00,20,draft,
+metro9,^9 ,00:00,26:00,20,draft,Phase 1 only
+metro2b,^2B ,00:00,26:00,12,draft,Phase 1 only
