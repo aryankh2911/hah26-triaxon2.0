@@ -1,0 +1,1187 @@
+{
+ "88608b0b39fffff": {
+  "score": 63,
+  "metrics": {
+   "early_ratio": 2.87,
+   "late_ratio": 2.74,
+   "auto_only_sites_0500": 3,
+   "median_auto_fare_0500_inr": 332,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b43fffff": {
+  "score": 57,
+  "metrics": {
+   "early_ratio": 1.09,
+   "late_ratio": 2.49,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 237,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b57fffff": {
+  "score": 68,
+  "metrics": {
+   "early_ratio": 2.93,
+   "late_ratio": 1.25,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 91,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b6bfffff": {
+  "score": 72,
+  "metrics": {
+   "early_ratio": 2.82,
+   "late_ratio": 1.03,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 249,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b03fffff": {
+  "score": 14,
+  "metrics": {
+   "early_ratio": 1.94,
+   "late_ratio": 2.94,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 359,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b0dfffff": {
+  "score": 88,
+  "metrics": {
+   "early_ratio": 1.16,
+   "late_ratio": 1.66,
+   "auto_only_sites_0500": 8,
+   "median_auto_fare_0500_inr": 234,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b2bfffff": {
+  "score": 74,
+  "metrics": {
+   "early_ratio": 1.07,
+   "late_ratio": 1.14,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 156,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b35fffff": {
+  "score": 60,
+  "metrics": {
+   "early_ratio": 2.96,
+   "late_ratio": 2.52,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 267,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b07fffff": {
+  "score": 8,
+  "metrics": {
+   "early_ratio": 1.09,
+   "late_ratio": 2.59,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 223,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b09fffff": {
+  "score": 23,
+  "metrics": {
+   "early_ratio": 1.49,
+   "late_ratio": 1.82,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 127,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b1dfffff": {
+  "score": 83,
+  "metrics": {
+   "early_ratio": 2.74,
+   "late_ratio": 2.24,
+   "auto_only_sites_0500": 3,
+   "median_auto_fare_0500_inr": 294,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b63fffff": {
+  "score": 34,
+  "metrics": {
+   "early_ratio": 1.92,
+   "late_ratio": 1.51,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 381,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b05fffff": {
+  "score": 41,
+  "metrics": {
+   "early_ratio": 2.36,
+   "late_ratio": 1.32,
+   "auto_only_sites_0500": 7,
+   "median_auto_fare_0500_inr": 216,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b23fffff": {
+  "score": 86,
+  "metrics": {
+   "early_ratio": 2.92,
+   "late_ratio": 2.38,
+   "auto_only_sites_0500": 7,
+   "median_auto_fare_0500_inr": 194,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b55fffff": {
+  "score": 66,
+  "metrics": {
+   "early_ratio": 1.21,
+   "late_ratio": 1.76,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 334,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b01fffff": {
+  "score": 7,
+  "metrics": {
+   "early_ratio": 2.96,
+   "late_ratio": 2.32,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 44,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b0bfffff": {
+  "score": 82,
+  "metrics": {
+   "early_ratio": 2.49,
+   "late_ratio": 2.67,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 157,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b29fffff": {
+  "score": 33,
+  "metrics": {
+   "early_ratio": 2.27,
+   "late_ratio": 2.24,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 361,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b3dfffff": {
+  "score": 44,
+  "metrics": {
+   "early_ratio": 2.58,
+   "late_ratio": 1.07,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 107,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b47fffff": {
+  "score": 46,
+  "metrics": {
+   "early_ratio": 2.49,
+   "late_ratio": 1.35,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 316,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b094dfffff": {
+  "score": 26,
+  "metrics": {
+   "early_ratio": 1.51,
+   "late_ratio": 2.65,
+   "auto_only_sites_0500": 7,
+   "median_auto_fare_0500_inr": 191,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b21fffff": {
+  "score": 19,
+  "metrics": {
+   "early_ratio": 1.94,
+   "late_ratio": 1.15,
+   "auto_only_sites_0500": 3,
+   "median_auto_fare_0500_inr": 386,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b5491fffff": {
+  "score": 76,
+  "metrics": {
+   "early_ratio": 1.73,
+   "late_ratio": 2.58,
+   "auto_only_sites_0500": 0,
+   "median_auto_fare_0500_inr": 175,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b54abfffff": {
+  "score": 63,
+  "metrics": {
+   "early_ratio": 1.74,
+   "late_ratio": 2.5,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 339,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b548bfffff": {
+  "score": 18,
+  "metrics": {
+   "early_ratio": 2.35,
+   "late_ratio": 1.94,
+   "auto_only_sites_0500": 8,
+   "median_auto_fare_0500_inr": 207,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b54b9fffff": {
+  "score": 87,
+  "metrics": {
+   "early_ratio": 1.13,
+   "late_ratio": 2.65,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 372,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b54d3fffff": {
+  "score": 22,
+  "metrics": {
+   "early_ratio": 1.09,
+   "late_ratio": 1.07,
+   "auto_only_sites_0500": 7,
+   "median_auto_fare_0500_inr": 99,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b5499fffff": {
+  "score": 73,
+  "metrics": {
+   "early_ratio": 1.27,
+   "late_ratio": 1.91,
+   "auto_only_sites_0500": 8,
+   "median_auto_fare_0500_inr": 254,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b54b3fffff": {
+  "score": 58,
+  "metrics": {
+   "early_ratio": 2.31,
+   "late_ratio": 2.67,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 183,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0969fffff": {
+  "score": 32,
+  "metrics": {
+   "early_ratio": 1.89,
+   "late_ratio": 2.9,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 90,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b5493fffff": {
+  "score": 74,
+  "metrics": {
+   "early_ratio": 2.8,
+   "late_ratio": 2.29,
+   "auto_only_sites_0500": 0,
+   "median_auto_fare_0500_inr": 243,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0949fffff": {
+  "score": 20,
+  "metrics": {
+   "early_ratio": 2.9,
+   "late_ratio": 2.65,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 379,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b54dbfffff": {
+  "score": 11,
+  "metrics": {
+   "early_ratio": 2.57,
+   "late_ratio": 1.49,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 329,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b5487fffff": {
+  "score": 75,
+  "metrics": {
+   "early_ratio": 1.41,
+   "late_ratio": 1.43,
+   "auto_only_sites_0500": 3,
+   "median_auto_fare_0500_inr": 208,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b54bbfffff": {
+  "score": 40,
+  "metrics": {
+   "early_ratio": 2.72,
+   "late_ratio": 1.29,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 316,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b5481fffff": {
+  "score": 19,
+  "metrics": {
+   "early_ratio": 2.32,
+   "late_ratio": 1.05,
+   "auto_only_sites_0500": 0,
+   "median_auto_fare_0500_inr": 223,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b549bfffff": {
+  "score": 7,
+  "metrics": {
+   "early_ratio": 1.35,
+   "late_ratio": 1.1,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 309,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b54b5fffff": {
+  "score": 65,
+  "metrics": {
+   "early_ratio": 1.9,
+   "late_ratio": 1.72,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 271,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b25fffff": {
+  "score": 83,
+  "metrics": {
+   "early_ratio": 1.09,
+   "late_ratio": 2.57,
+   "auto_only_sites_0500": 8,
+   "median_auto_fare_0500_inr": 194,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b5495fffff": {
+  "score": 12,
+  "metrics": {
+   "early_ratio": 3.0,
+   "late_ratio": 2.69,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 391,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0965fffff": {
+  "score": 61,
+  "metrics": {
+   "early_ratio": 1.15,
+   "late_ratio": 1.16,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 73,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0945fffff": {
+  "score": 84,
+  "metrics": {
+   "early_ratio": 2.27,
+   "late_ratio": 2.1,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 235,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b54bdfffff": {
+  "score": 63,
+  "metrics": {
+   "early_ratio": 2.01,
+   "late_ratio": 1.86,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 375,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b54d7fffff": {
+  "score": 60,
+  "metrics": {
+   "early_ratio": 1.9,
+   "late_ratio": 1.46,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 272,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b2dfffff": {
+  "score": 17,
+  "metrics": {
+   "early_ratio": 1.63,
+   "late_ratio": 1.63,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 231,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b5483fffff": {
+  "score": 13,
+  "metrics": {
+   "early_ratio": 1.18,
+   "late_ratio": 1.17,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 89,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b549dfffff": {
+  "score": 21,
+  "metrics": {
+   "early_ratio": 2.11,
+   "late_ratio": 2.17,
+   "auto_only_sites_0500": 8,
+   "median_auto_fare_0500_inr": 327,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b54b7fffff": {
+  "score": 57,
+  "metrics": {
+   "early_ratio": 1.71,
+   "late_ratio": 2.33,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 66,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b54d1fffff": {
+  "score": 50,
+  "metrics": {
+   "early_ratio": 1.21,
+   "late_ratio": 2.01,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 376,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b4659fffff": {
+  "score": 18,
+  "metrics": {
+   "early_ratio": 1.7,
+   "late_ratio": 2.11,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 182,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b096dfffff": {
+  "score": 59,
+  "metrics": {
+   "early_ratio": 2.69,
+   "late_ratio": 2.95,
+   "auto_only_sites_0500": 8,
+   "median_auto_fare_0500_inr": 53,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b27fffff": {
+  "score": 8,
+  "metrics": {
+   "early_ratio": 1.36,
+   "late_ratio": 2.41,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 213,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b5497fffff": {
+  "score": 28,
+  "metrics": {
+   "early_ratio": 2.74,
+   "late_ratio": 2.13,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 75,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b54b1fffff": {
+  "score": 16,
+  "metrics": {
+   "early_ratio": 2.49,
+   "late_ratio": 1.43,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 272,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b5489fffff": {
+  "score": 52,
+  "metrics": {
+   "early_ratio": 1.62,
+   "late_ratio": 1.65,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 66,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b54d9fffff": {
+  "score": 84,
+  "metrics": {
+   "early_ratio": 1.1,
+   "late_ratio": 1.16,
+   "auto_only_sites_0500": 7,
+   "median_auto_fare_0500_inr": 378,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b67fffff": {
+  "score": 82,
+  "metrics": {
+   "early_ratio": 1.88,
+   "late_ratio": 1.55,
+   "auto_only_sites_0500": 8,
+   "median_auto_fare_0500_inr": 98,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b56bbfffff": {
+  "score": 19,
+  "metrics": {
+   "early_ratio": 1.57,
+   "late_ratio": 2.36,
+   "auto_only_sites_0500": 7,
+   "median_auto_fare_0500_inr": 309,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b54c7fffff": {
+  "score": 10,
+  "metrics": {
+   "early_ratio": 1.44,
+   "late_ratio": 2.97,
+   "auto_only_sites_0500": 0,
+   "median_auto_fare_0500_inr": 43,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b45fffff": {
+  "score": 32,
+  "metrics": {
+   "early_ratio": 2.53,
+   "late_ratio": 2.53,
+   "auto_only_sites_0500": 4,
+   "median_auto_fare_0500_inr": 207,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b65fffff": {
+  "score": 68,
+  "metrics": {
+   "early_ratio": 2.49,
+   "late_ratio": 1.35,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 312,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b69fffff": {
+  "score": 69,
+  "metrics": {
+   "early_ratio": 2.12,
+   "late_ratio": 2.34,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 76,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b5485fffff": {
+  "score": 60,
+  "metrics": {
+   "early_ratio": 1.04,
+   "late_ratio": 2.84,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 334,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b54c5fffff": {
+  "score": 95,
+  "metrics": {
+   "early_ratio": 2.28,
+   "late_ratio": 1.58,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 50,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b54d5fffff": {
+  "score": 84,
+  "metrics": {
+   "early_ratio": 1.92,
+   "late_ratio": 2.38,
+   "auto_only_sites_0500": 5,
+   "median_auto_fare_0500_inr": 85,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b5697fffff": {
+  "score": 36,
+  "metrics": {
+   "early_ratio": 1.87,
+   "late_ratio": 1.8,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 242,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b56b7fffff": {
+  "score": 33,
+  "metrics": {
+   "early_ratio": 1.67,
+   "late_ratio": 1.34,
+   "auto_only_sites_0500": 8,
+   "median_auto_fare_0500_inr": 364,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b54c3fffff": {
+  "score": 49,
+  "metrics": {
+   "early_ratio": 1.7,
+   "late_ratio": 2.92,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 160,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b0b41fffff": {
+  "score": 37,
+  "metrics": {
+   "early_ratio": 1.39,
+   "late_ratio": 2.2,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 130,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b54ebfffff": {
+  "score": 64,
+  "metrics": {
+   "early_ratio": 2.51,
+   "late_ratio": 2.52,
+   "auto_only_sites_0500": 7,
+   "median_auto_fare_0500_inr": 388,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b61fffff": {
+  "score": 85,
+  "metrics": {
+   "early_ratio": 1.63,
+   "late_ratio": 1.88,
+   "auto_only_sites_0500": 7,
+   "median_auto_fare_0500_inr": 266,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b54c1fffff": {
+  "score": 40,
+  "metrics": {
+   "early_ratio": 2.18,
+   "late_ratio": 1.7,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 198,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ },
+ "88608b5693fffff": {
+  "score": 9,
+  "metrics": {
+   "early_ratio": 1.11,
+   "late_ratio": 2.66,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 370,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b56b3fffff": {
+  "score": 64,
+  "metrics": {
+   "early_ratio": 2.16,
+   "late_ratio": 2.91,
+   "auto_only_sites_0500": 0,
+   "median_auto_fare_0500_inr": 270,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b0b4dfffff": {
+  "score": 46,
+  "metrics": {
+   "early_ratio": 2.21,
+   "late_ratio": 2.0,
+   "auto_only_sites_0500": 0,
+   "median_auto_fare_0500_inr": 270,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b0b6dfffff": {
+  "score": 15,
+  "metrics": {
+   "early_ratio": 2.01,
+   "late_ratio": 1.35,
+   "auto_only_sites_0500": 3,
+   "median_auto_fare_0500_inr": 264,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: no transit within 1.2 km before 05:30",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b548dfffff": {
+  "score": 51,
+  "metrics": {
+   "early_ratio": 1.75,
+   "late_ratio": 1.57,
+   "auto_only_sites_0500": 6,
+   "median_auto_fare_0500_inr": 213,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: 5am commute to hospital 2.4x longer than at 11am"
+  ]
+ },
+ "88608b54ddfffff": {
+  "score": 85,
+  "metrics": {
+   "early_ratio": 2.29,
+   "late_ratio": 1.13,
+   "auto_only_sites_0500": 1,
+   "median_auto_fare_0500_inr": 325,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: ₹180 auto instead of ₹10 train",
+   "STUB: no transit within 1.2 km before 05:30"
+  ]
+ },
+ "88608b54cbfffff": {
+  "score": 41,
+  "metrics": {
+   "early_ratio": 1.5,
+   "late_ratio": 2.7,
+   "auto_only_sites_0500": 2,
+   "median_auto_fare_0500_inr": 210,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 5am commute to hospital 2.4x longer than at 11am",
+   "STUB: ₹180 auto instead of ₹10 train"
+  ]
+ }
+}

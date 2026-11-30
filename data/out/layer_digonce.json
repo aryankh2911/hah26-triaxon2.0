@@ -1,0 +1,1187 @@
+{
+ "88608b0b39fffff": {
+  "score": 16,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2603987,
+   "closure_days_saved": 14,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b43fffff": {
+  "score": 8,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3985732,
+   "closure_days_saved": 39,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b57fffff": {
+  "score": 58,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3221044,
+   "closure_days_saved": 31,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b6bfffff": {
+  "score": 23,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 894119,
+   "closure_days_saved": 49,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b03fffff": {
+  "score": 27,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 421262,
+   "closure_days_saved": 35,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b0dfffff": {
+  "score": 63,
+  "metrics": {
+   "planned_digs": 1,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 4455457,
+   "closure_days_saved": 35,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b2bfffff": {
+  "score": 61,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 4595883,
+   "closure_days_saved": 28,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b35fffff": {
+  "score": 62,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2326256,
+   "closure_days_saved": 49,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b07fffff": {
+  "score": 85,
+  "metrics": {
+   "planned_digs": 1,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 3689918,
+   "closure_days_saved": 4,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b09fffff": {
+  "score": 35,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 2681918,
+   "closure_days_saved": 57,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b1dfffff": {
+  "score": 22,
+  "metrics": {
+   "planned_digs": 1,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3213132,
+   "closure_days_saved": 44,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b63fffff": {
+  "score": 13,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2775634,
+   "closure_days_saved": 34,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b05fffff": {
+  "score": 12,
+  "metrics": {
+   "planned_digs": 1,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 3267168,
+   "closure_days_saved": 57,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b23fffff": {
+  "score": 78,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 49459,
+   "closure_days_saved": 60,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b55fffff": {
+  "score": 54,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 4514921,
+   "closure_days_saved": 47,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b01fffff": {
+  "score": 67,
+  "metrics": {
+   "planned_digs": 1,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 3656057,
+   "closure_days_saved": 31,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b0bfffff": {
+  "score": 48,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 1384495,
+   "closure_days_saved": 53,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b29fffff": {
+  "score": 84,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 3305281,
+   "closure_days_saved": 37,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b3dfffff": {
+  "score": 15,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 1138329,
+   "closure_days_saved": 55,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b47fffff": {
+  "score": 11,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2746033,
+   "closure_days_saved": 13,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b094dfffff": {
+  "score": 48,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2334185,
+   "closure_days_saved": 48,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b21fffff": {
+  "score": 15,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 4524974,
+   "closure_days_saved": 3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b5491fffff": {
+  "score": 88,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 260298,
+   "closure_days_saved": 60,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b54abfffff": {
+  "score": 7,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2001060,
+   "closure_days_saved": 8,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b548bfffff": {
+  "score": 77,
+  "metrics": {
+   "planned_digs": 1,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2149527,
+   "closure_days_saved": 49,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b54b9fffff": {
+  "score": 82,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 1373767,
+   "closure_days_saved": 19,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b54d3fffff": {
+  "score": 44,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 3327378,
+   "closure_days_saved": 60,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b5499fffff": {
+  "score": 14,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 854810,
+   "closure_days_saved": 44,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b54b3fffff": {
+  "score": 77,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 2912556,
+   "closure_days_saved": 34,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0969fffff": {
+  "score": 13,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 106133,
+   "closure_days_saved": 54,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b5493fffff": {
+  "score": 18,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 3856573,
+   "closure_days_saved": 45,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0949fffff": {
+  "score": 27,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 4514521,
+   "closure_days_saved": 49,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b54dbfffff": {
+  "score": 60,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 2703686,
+   "closure_days_saved": 54,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b5487fffff": {
+  "score": 40,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3898257,
+   "closure_days_saved": 36,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54bbfffff": {
+  "score": 48,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2726416,
+   "closure_days_saved": 11,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b5481fffff": {
+  "score": 50,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 2854969,
+   "closure_days_saved": 17,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b549bfffff": {
+  "score": 76,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 718173,
+   "closure_days_saved": 15,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54b5fffff": {
+  "score": 67,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3993758,
+   "closure_days_saved": 41,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b25fffff": {
+  "score": 62,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 780588,
+   "closure_days_saved": 18,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b5495fffff": {
+  "score": 93,
+  "metrics": {
+   "planned_digs": 1,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 4878441,
+   "closure_days_saved": 23,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0965fffff": {
+  "score": 59,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 2951200,
+   "closure_days_saved": 44,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0945fffff": {
+  "score": 44,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 1012134,
+   "closure_days_saved": 46,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54bdfffff": {
+  "score": 20,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 1606762,
+   "closure_days_saved": 13,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54d7fffff": {
+  "score": 40,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 843274,
+   "closure_days_saved": 53,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b2dfffff": {
+  "score": 34,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2535604,
+   "closure_days_saved": 0,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b5483fffff": {
+  "score": 40,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 4641911,
+   "closure_days_saved": 18,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b549dfffff": {
+  "score": 86,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 860567,
+   "closure_days_saved": 55,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54b7fffff": {
+  "score": 65,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2858048,
+   "closure_days_saved": 11,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54d1fffff": {
+  "score": 66,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 3361377,
+   "closure_days_saved": 31,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b4659fffff": {
+  "score": 24,
+  "metrics": {
+   "planned_digs": 1,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 714549,
+   "closure_days_saved": 15,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b096dfffff": {
+  "score": 82,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 4383656,
+   "closure_days_saved": 24,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b27fffff": {
+  "score": 43,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2561715,
+   "closure_days_saved": 36,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b5497fffff": {
+  "score": 83,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 1743051,
+   "closure_days_saved": 40,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54b1fffff": {
+  "score": 89,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2012134,
+   "closure_days_saved": 11,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b5489fffff": {
+  "score": 25,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 3779098,
+   "closure_days_saved": 44,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54d9fffff": {
+  "score": 42,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2416798,
+   "closure_days_saved": 45,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b67fffff": {
+  "score": 14,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2219245,
+   "closure_days_saved": 50,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b56bbfffff": {
+  "score": 59,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 1249813,
+   "closure_days_saved": 58,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b54c7fffff": {
+  "score": 14,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2580434,
+   "closure_days_saved": 38,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b45fffff": {
+  "score": 61,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2550901,
+   "closure_days_saved": 44,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b65fffff": {
+  "score": 69,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 3672187,
+   "closure_days_saved": 5,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b69fffff": {
+  "score": 60,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 2100238,
+   "closure_days_saved": 1,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b5485fffff": {
+  "score": 91,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 2260822,
+   "closure_days_saved": 36,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b54c5fffff": {
+  "score": 65,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2333346,
+   "closure_days_saved": 11,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54d5fffff": {
+  "score": 86,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 765396,
+   "closure_days_saved": 30,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b5697fffff": {
+  "score": 47,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 1349096,
+   "closure_days_saved": 21,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b56b7fffff": {
+  "score": 41,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 4614544,
+   "closure_days_saved": 2,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b54c3fffff": {
+  "score": 45,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 972420,
+   "closure_days_saved": 49,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b0b41fffff": {
+  "score": 89,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 3466571,
+   "closure_days_saved": 3,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54ebfffff": {
+  "score": 84,
+  "metrics": {
+   "planned_digs": 6,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 3708108,
+   "closure_days_saved": 48,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b61fffff": {
+  "score": 39,
+  "metrics": {
+   "planned_digs": 4,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 2416163,
+   "closure_days_saved": 28,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54c1fffff": {
+  "score": 20,
+  "metrics": {
+   "planned_digs": 0,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 1328572,
+   "closure_days_saved": 19,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b5693fffff": {
+  "score": 75,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 0,
+   "mergeable_savings_inr": 1884925,
+   "closure_days_saved": 53,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: 3 digs on the same road within 60 days",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b56b3fffff": {
+  "score": 20,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 4180676,
+   "closure_days_saved": 59,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b0b4dfffff": {
+  "score": 70,
+  "metrics": {
+   "planned_digs": 5,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 3485385,
+   "closure_days_saved": 53,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: dig scheduled into monsoon ban",
+   "STUB: road concreted then re-dug"
+  ]
+ },
+ "88608b0b6dfffff": {
+  "score": 36,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 1,
+   "mergeable_savings_inr": 3217752,
+   "closure_days_saved": 12,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: 3 digs on the same road within 60 days"
+  ]
+ },
+ "88608b548dfffff": {
+  "score": 13,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2851080,
+   "closure_days_saved": 59,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54ddfffff": {
+  "score": 5,
+  "metrics": {
+   "planned_digs": 2,
+   "overlapping_clusters": 2,
+   "mergeable_savings_inr": 4923590,
+   "closure_days_saved": 37,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ },
+ "88608b54cbfffff": {
+  "score": 24,
+  "metrics": {
+   "planned_digs": 3,
+   "overlapping_clusters": 3,
+   "mergeable_savings_inr": 2895109,
+   "closure_days_saved": 21,
+   "simulated": true,
+   "stub": true
+  },
+  "reasons": [
+   "STUB: road concreted then re-dug",
+   "STUB: dig scheduled into monsoon ban"
+  ]
+ }
+}
