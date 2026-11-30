@@ -1,4 +1,5 @@
 // Shared types. Mirrors the team data contract in CLAUDE.md.
+import type { BillFile } from './components/bill-receipt/types'
 import type { Feature, FeatureCollection, Geometry, MultiPolygon, Polygon } from 'geojson'
 
 export type LayerId = 'combined' | 'fiscal' | 'dig' | 'transit' | 'types'
@@ -91,6 +92,8 @@ export interface AppData {
   typologies: TypologyFile | null
   /** optional: AI ward briefings, numbers verified against facts (pipelines/insights/ward_briefings.py) */
   briefings: BriefingFile | null
+  /** optional: Aryan's itemised ₹ per year per hexagon (pipelines/fiscal/bill.py) */
+  bill: BillFile | null
   status: DataStatus[]
   /** h3_id → ward / label / population / centroid, built from areas.geojson */
   hexIndex: Record<string, HexInfo>

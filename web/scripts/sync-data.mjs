@@ -20,6 +20,7 @@ const files = [
   ['data/out/transit_network.geojson', 'transit_network.geojson'],
   ['data/out/typologies.json', 'typologies.json'],
   ['data/out/ward_briefings.json', 'ward_briefings.json'],
+  ['data/out/invisible_bill.json', 'invisible_bill.json'],
 ]
 
 let missing = 0

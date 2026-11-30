@@ -3,6 +3,7 @@ import { ArrowRight, CircleSlash, MapPin, MousePointerClick, Sparkles } from 'lu
 import type { AppData, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
 import { LAYERS, layerDef, scoreFor, typeColor } from '../layers/layers'
+import { InvisibleBillReceipt } from './bill-receipt'
 import { CATEGORY_META, GOOD_TRIP_MIN, explainTransit, hexAccess, nearLabel } from '../transit/accessibility'
 import { areaName, inr, mins } from '../format'
 
@@ -85,6 +86,17 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
               )
             })}
           </div>
+        </Block>
+      )}
+
+      {/* Aryan's Invisible Bill: ₹ per year, printed as a receipt */}
+      {data.bill?.[selected] && (
+        <Block title="The Invisible Bill" right={<span className="text-[10px] text-ink-3">₹ per year</span>}>
+          <InvisibleBillReceipt
+            bill={data.bill[selected]}
+            subject={{ h3_id: selected, area: areaName(info.wardLabel), ward: info.ward,
+                       population: info.population, reasons: combined?.reasons.filter((r) => !r.includes('STUB')) }}
+          />
         </Block>
       )}
 

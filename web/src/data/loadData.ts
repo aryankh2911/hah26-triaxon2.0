@@ -144,5 +144,6 @@ export async function loadData(): Promise<AppData> {
     }
   })
 
-  return { areas, wards, combined, fiscal, dig, transit, jobSites, network, typologies, briefings, status, hexIndex }
+  const bill = await fetchFile('invisible_bill.json').then((t) => JSON.parse(t)).catch(() => null)
+  return { areas, wards, combined, fiscal, dig, transit, jobSites, network, typologies, briefings, bill, status, hexIndex }
 }
