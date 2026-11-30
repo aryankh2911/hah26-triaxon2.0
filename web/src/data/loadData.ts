@@ -5,7 +5,9 @@ import type {
   LayerFile, TransitMetrics, WardCollection,
 } from '../types'
 import { parseJobSites } from './jobSites'
-import { haversineKm, polygonCentroid } from './geo'
+import { haversineKm, pointInGeometry, polygonCentroid } from './geo'
+import { cellToBoundary } from 'h3-js'
+import type { AreaFeature } from '../types'
 
 const BASE = `${import.meta.env.BASE_URL}data/`
 
@@ -87,6 +89,35 @@ export async function loadData(): Promise<AppData> {
   const hexIndex: Record<string, HexInfo> = {}
   const wardLabels: Record<string, string> = {}
   wards?.features.forEach((w) => { if (w.properties?.label) wardLabels[w.properties.ward] = w.properties.label })
+
+  // Hexes that a layer already covers but areas.geojson doesn't yet (e.g. a newly added ward whose
+  // population/fiscal run is pending). Geometry comes from the H3 id itself, the ward from the ward
+  // polygons, so nothing is invented; these hexes show "no data" on layers that don't cover them.
+  const derivedIds = new Set<string>()
+  if (areas) {
+    const known = new Set(areas.features.map((f) => f.properties.h3_id))
+    for (const file of [transit, combined, fiscal, dig] as (Record<string, unknown> | null)[]) {
+      Object.keys(file ?? {}).forEach((h) => { if (!known.has(h)) derivedIds.add(h) })
+    }
+    for (const h of derivedIds) {
+      let ring: [number, number][]
+      try {
+        ring = cellToBoundary(h, true) as [number, number][]
+      } catch {
+        continue // not a valid H3 id
+      }
+      const c = polygonCentroid(ring)
+      const w = wards?.features.find((wf) => pointInGeometry(c, wf.geometry))
+      if (!w) continue // outside the study wards: don't draw it
+      const f: AreaFeature = {
+        type: 'Feature',
+        properties: { h3_id: h, ward: w.properties.ward, label: w.properties.label },
+        geometry: { type: 'Polygon', coordinates: [ring] },
+      }
+      areas.features.push(f)
+    }
+  }
+
   areas?.features.forEach((f) => {
     const p = f.properties
     const centroid = polygonCentroid(f.geometry.coordinates[0] as [number, number][])
@@ -102,6 +133,7 @@ export async function loadData(): Promise<AppData> {
       population: typeof p.population === 'number' ? p.population : null,
       centroid,
       nearest,
+      derived: derivedIds.has(p.h3_id),
     }
   })
 

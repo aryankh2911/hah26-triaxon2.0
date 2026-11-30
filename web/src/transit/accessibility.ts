@@ -8,21 +8,24 @@ export const WINDOW_MIN = 180
 /** Threshold for the map's accessibility measure: job sites reachable within an hour. */
 export const GOOD_TRIP_MIN = 60
 
-export type AccessCategory = 'good' | 'moderate' | 'poor' | 'severe' | 'nodata'
+export type AccessCategory = 'good' | 'moderate' | 'poor' | 'severe' | 'unserved' | 'nodata'
 
 export const CATEGORY_META: Record<AccessCategory, { label: string; color: string; range: string }> = {
-  good: { label: 'Good', color: '#43C98B', range: '16–20 sites < 60 min' },
-  moderate: { label: 'Moderate', color: '#E8C547', range: '12–15 sites' },
-  poor: { label: 'Poor', color: '#F08A45', range: '8–11 sites' },
-  severe: { label: 'Severe', color: '#EF5350', range: '0–7 sites' },
+  good: { label: 'Good', color: '#43C98B', range: '≥ 80% of sites' },
+  moderate: { label: 'Moderate', color: '#E8C547', range: '60–79%' },
+  poor: { label: 'Poor', color: '#F08A45', range: '40–59%' },
+  severe: { label: 'Severe', color: '#EF5350', range: '< 40%' },
+  unserved: { label: 'No stop nearby', color: '#6B5E8A', range: 'no stop ≤ 1.2 km, any hour' },
   nodata: { label: 'No data', color: '#3A4556', range: 'not in transit output' },
 }
 
-export function categoryFor(within60: number | null): AccessCategory {
-  if (within60 == null) return 'nodata'
-  if (within60 >= 16) return 'good'
-  if (within60 >= 12) return 'moderate'
-  if (within60 >= 8) return 'poor'
+/** Share of job sites reachable within 60 min (for 20 sites: 16 / 12 / 8, as before). */
+export function categoryFor(within60: number | null, total: number): AccessCategory {
+  if (within60 == null || !total) return 'nodata'
+  const share = within60 / total
+  if (share >= 0.8) return 'good'
+  if (share >= 0.6) return 'moderate'
+  if (share >= 0.4) return 'poor'
   return 'severe'
 }
 
@@ -46,6 +49,8 @@ export interface HexAccess {
   medianMin: number | null
   middayMedianMin: number | null
   category: AccessCategory
+  /** no job site reachable even at 11:00: no stop within walking distance (uninhabited land or a feed gap) */
+  unserved: boolean
   sites: SiteAccess[]
 }
 
@@ -66,6 +71,7 @@ export function accessFromSites(sites: Record<string, SiteTimes> | undefined, t:
   }))
   const reached = list.filter((s) => s.min != null).map((s) => s.min as number)
   const within60 = reached.filter((m) => m <= GOOD_TRIP_MIN).length
+  const unserved = list.every((s) => s.midday == null)
   return {
     total: list.length,
     reachable: reached.length,
@@ -73,7 +79,8 @@ export function accessFromSites(sites: Record<string, SiteTimes> | undefined, t:
     within60,
     medianMin: median(reached),
     middayMedianMin: median(list.filter((s) => s.midday != null).map((s) => s.midday as number)),
-    category: categoryFor(within60),
+    category: unserved ? 'unserved' : categoryFor(within60, list.length),
+    unserved,
     sites: list,
   }
 }
@@ -85,6 +92,8 @@ export function hexAccess(transit: LayerFile<TransitMetrics> | null, h3: string,
 export interface NetworkStats {
   time: TimeKey
   hexes: number
+  /** hexes with no transit at any hour; shown on the map but left out of every figure here */
+  unservedHexes: number
   sites: number
   trips: number
   unreachableTrips: number
@@ -105,13 +114,15 @@ export function networkStats(
   if (!transit) return null
   let trips = 0, unreachable = 0
   const meds: number[] = [], midMeds: number[] = []
-  const counts: Record<AccessCategory, number> = { good: 0, moderate: 0, poor: 0, severe: 0, nodata: 0 }
+  const counts: Record<AccessCategory, number> = { good: 0, moderate: 0, poor: 0, severe: 0, unserved: 0, nodata: 0 }
+  let unservedHexes = 0
   let worst: NetworkStats['worst'] = null
   const siteNames = new Set<string>()
   const perHex: { h3: string; a: HexAccess; score: number | null }[] = []
   for (const [h3, rec] of Object.entries(transit)) {
     const a = accessFromSites(overrides?.[h3] ?? rec.metrics?.sites, t)
     if (!a) { counts.nodata++; continue }
+    if (a.unserved) { counts.unserved++; unservedHexes++; continue }
     Object.keys(rec.metrics?.sites ?? {}).forEach((n) => siteNames.add(n))
     trips += a.total
     unreachable += a.unreachable
@@ -130,6 +141,7 @@ export function networkStats(
   return {
     time: t,
     hexes: perHex.length,
+    unservedHexes,
     sites: siteNames.size,
     trips,
     unreachableTrips: unreachable,
@@ -164,6 +176,13 @@ const listNames = (ns: string[]) => ns.length <= 1 ? ns.join('') : `${ns.slice(0
 export function explainTransit(info: HexInfo | undefined, a: HexAccess, t: TimeKey): string[] {
   const where = info ? `This part of ${info.wardLabel}` : 'This neighbourhood'
   const out: string[] = []
+  if (a.unserved) {
+    return [
+      'The timetable data has no bus, train or metro stop within 1.2 km of this hexagon, at any hour.',
+      'That usually means nobody lives here (mangroves, creeks, forest), but it can also be a gap in the community bus feed, as in the Madh/Marve fishing villages, which BEST does serve.',
+      'It is left out of every headline figure until someone checks it on the ground.',
+    ]
+  }
   if (t === '0030') {
     if (a.unreachable === 0) {
       out.push(`${where} keeps a working public-transport link after midnight: all ${a.total} job sites can be reached within three hours of leaving at 00:30.`)
@@ -191,6 +210,6 @@ export function explainTransit(info: HexInfo | undefined, a: HexAccess, t: TimeK
     out.push(`At 11:00, the city's best-served hour, ${a.reachable} of ${a.total} job sites are reachable and ${a.within60} are within an hour.`)
     if (a.medianMin != null) out.push(`The typical trip takes ${fmtMin(a.medianMin)}. This is the baseline the 05:00 and 00:30 trips are compared against.`)
   }
-  if (a.within60 < 8 && t !== '1100') out.push(`Only ${a.within60} of ${a.total} job sites are within an hour by public transport, which is why this area is marked severe.`)
+  if (a.category === 'severe' && t !== '1100') out.push(`Only ${a.within60} of ${a.total} job sites are within an hour by public transport, which is why this area is marked severe.`)
   return out
 }

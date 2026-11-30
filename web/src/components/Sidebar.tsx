@@ -108,7 +108,7 @@ function TransitSummary({ data, time, stats, emphasis }: { data: AppData; time: 
   return (
     <Section title="Transit intelligence" hint={`${TIME_LABEL[time]} departure`}>
       <div className="grid grid-cols-2 gap-px overflow-hidden rounded-[3px] border border-line bg-line">
-        <Stat label="Hexes analysed" value={String(s.hexes)} />
+        <Stat label="Hexes analysed" value={String(s.hexes)} sub={s.unservedHexes ? `+${s.unservedHexes} with no stop nearby` : undefined} />
         <Stat label="Job sites" value={String(s.sites)} />
         <Stat
           label="Unreachable trips"

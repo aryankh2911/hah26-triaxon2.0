@@ -5,8 +5,8 @@ import { layerDef, legendFor, scoreFor } from '../layers/layers'
 import { CATEGORY_META, hexAccess, nearLabel, type NetworkStats } from '../transit/accessibility'
 import { areaName, pct, siteShort } from '../format'
 
-export function Legend({ layer, time, simulated }: { layer: LayerId; time: TimeKey; simulated: boolean }) {
-  const lg = legendFor(layer)
+export function Legend({ layer, time, simulated, hexCount, siteCount }: { layer: LayerId; time: TimeKey; simulated: boolean; hexCount: number; siteCount: number }) {
+  const lg = legendFor(layer, hexCount, siteCount)
   return (
     <div key={layer} className="anim-fade-up absolute left-4 bottom-4 z-10 w-[218px] rounded-[3px] border border-line bg-panel/92 backdrop-blur px-3 py-2.5">
       <div className="flex items-baseline justify-between">

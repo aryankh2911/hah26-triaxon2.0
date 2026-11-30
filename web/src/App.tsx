@@ -104,6 +104,8 @@ function Workspace({ data }: { data: AppData }) {
   }, [data, ui.layer, ui.selected, ui.time, overrides])
 
   // ---- demo -----------------------------------------------------------------
+  const wardCodes = useMemo(() => (data.wards?.features ?? []).map((f) => f.properties.ward), [data])
+  const wardAreas = useMemo(() => (data.wards?.features ?? []).map((f) => areaName(f.properties.label ?? f.properties.ward)), [data])
   const facts = useMemo(() => {
     const w = stats['0030']?.worst
     const info = w ? data.hexIndex[w.h3] : undefined
@@ -121,8 +123,11 @@ function Workspace({ data }: { data: AppData }) {
       unreachablePct0030: stats['0030']?.unreachablePct ?? null,
       middayMedian: stats['1100']?.medianOfMedians ?? null,
       digIsPlaceholder: Boolean(data.status.find((s) => s.key === 'dig')?.stub),
+      hexCount: Object.keys(data.hexIndex).length,
+      siteCount: stats['1100']?.sites ?? data.jobSites.length,
+      areaList: wardAreas.join(', '),
     }
-  }, [data, stats])
+  }, [data, stats, wardAreas])
 
   const demo = useLiveDemo({
     getUI: () => ui,
@@ -134,6 +139,9 @@ function Workspace({ data }: { data: AppData }) {
     overlay: setOverlay,
   }, facts)
 
+  const layerFile = ui.layer === 'combined' ? data.combined : data[ui.layer]
+  const layerHexCount = Object.keys(layerFile ?? data.hexIndex).length
+
   const onSelect = useCallback((h3: string | null) => {
     if (demo.running) return
     setUI({ selected: h3 })
@@ -144,6 +152,7 @@ function Workspace({ data }: { data: AppData }) {
   return (
     <div className="relative flex h-full min-w-[1180px] flex-col">
       <TopBar
+        wards={wardCodes}
         layer={ui.layer} time={ui.time} status={data.status} basemapOnline={basemapOnline}
         demoRunning={demo.running} onStartDemo={demo.start} onExitDemo={demo.exit}
       />
@@ -163,7 +172,7 @@ function Workspace({ data }: { data: AppData }) {
           {ui.layer === 'transit'
             ? <FindingBanner data={data} time={ui.time} stats={stats[ui.time]} emphasis={emphasis} />
             : <LayerBadge layer={ui.layer} data={data} />}
-          <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} />
+          <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} hexCount={layerHexCount} siteCount={stats['1100']?.sites ?? data.jobSites.length} />
           <ResetButton onClick={() => { setHighlightWard(null); moveCamera('fit') }} />
           {!demo.running && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
           <DemoCaptionBar caption={demo.caption} />
@@ -199,7 +208,7 @@ function Workspace({ data }: { data: AppData }) {
           </div>
         </aside>
       </div>
-      <DemoOverlay overlay={overlay} />
+      <DemoOverlay overlay={overlay} wards={wardAreas} />
     </div>
   )
 }

@@ -21,7 +21,7 @@ export function DemoCaptionBar({ caption }: { caption: DemoCaption | null }) {
   )
 }
 
-export function DemoOverlay({ overlay }: { overlay: Overlay }) {
+export function DemoOverlay({ overlay, wards }: { overlay: Overlay; wards: string[] }) {
   if (!overlay) return null
   if (overlay === 'title') {
     return (
@@ -32,7 +32,7 @@ export function DemoOverlay({ overlay }: { overlay: Overlay }) {
           <p className="mx-auto mt-4 max-w-[560px] text-[17px] leading-relaxed text-ink-2">
             “Cities don't fail because of what they spend.<br />They fail because of costs nobody sees.”
           </p>
-          <div className="mt-6 eyebrow">Mumbai · K-East · H-East · L</div>
+          <div className="mt-6 eyebrow">Mumbai · {wards.join(' · ')}</div>
         </div>
       </div>
     )

@@ -30,7 +30,7 @@ export function WhatIfPanel({ data, selected, settings, result, emphasis, onSele
     if (!data.transit) return []
     return Object.keys(data.transit)
       .map((h) => ({ h, a: accessFromSites(data.transit![h].metrics.sites, '0030'), info: data.hexIndex[h] }))
-      .filter((x) => x.info && x.a)
+      .filter((x) => x.info && x.a && !x.a.unserved)
       .sort((x, y) => (y.a!.unreachable - x.a!.unreachable) || (x.a!.within60 - y.a!.within60))
   }, [data])
 

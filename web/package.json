@@ -13,6 +13,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "h3-js": "^4.5.0",
     "lucide-react": "^1.84.0",
     "maplibre-gl": "^6.20.0",
     "react": "^19.3.1",
