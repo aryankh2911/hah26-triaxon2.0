@@ -37,6 +37,8 @@ interface Props {
   onHover: (h: { h3: string; x: number; y: number } | null) => void
   onSelect: (h3: string | null) => void
   onBasemap: (online: boolean) => void
+  /** hands the map to add-on layers (dig-once) once its base layers exist */
+  onMap?: (map: MLMap) => void
 }
 
 /** room for the finding banner (top) and legend (bottom-left) */
@@ -44,7 +46,7 @@ const FIT_PADDING = { top: 96, bottom: 40, left: 60, right: 60 }
 
 const LINK_COLORS = { fast: '#43C98B', slow: '#E8C547', none: '#EF5350' }
 
-export function MapView({ data, colors, selected, highlightWard, camera, links, dimmed, onHover, onSelect, onBasemap }: Props) {
+export function MapView({ data, colors, selected, highlightWard, camera, links, dimmed, onHover, onSelect, onBasemap, onMap }: Props) {
   const container = useRef<HTMLDivElement>(null)
   const mapRef = useRef<MLMap | null>(null)
   const [ready, setReady] = useState(false)
@@ -52,8 +54,8 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
   const anim = useRef<number | null>(null)
   const hoverId = useRef<string | null>(null)
   const wardMarkers = useRef<maplibregl.Marker[]>([])
-  const cb = useRef({ onHover, onSelect })
-  cb.current = { onHover, onSelect }
+  const cb = useRef({ onHover, onSelect, onMap })
+  cb.current = { onHover, onSelect, onMap }
 
   const wardsBounds = useRef<Bounds | null>(null)
 
@@ -199,6 +201,7 @@ export function MapView({ data, colors, selected, highlightWard, camera, links, 
         })
 
         setReady(true)
+        cb.current.onMap?.(map)
       })
     })()
     return () => {

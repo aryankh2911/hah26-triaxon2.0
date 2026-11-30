@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url'
 const here = dirname(fileURLToPath(import.meta.url))
 const repo = resolve(here, '..', '..')
 const dest = resolve(here, '..', 'public', 'data')
-mkdirSync(dest, { recursive: true })
+mkdirSync(join(dest, 'digonce'), { recursive: true })
 
 const files = [
   ['data/out/areas.geojson', 'areas.geojson'],
@@ -17,6 +17,13 @@ const files = [
   ['data/out/layer_transit.json', 'layer_transit.json'],
   ['data/ref/demo_wards.geojson', 'demo_wards.geojson'],
   ['pipelines/transit/job_sites.csv', 'job_sites.csv'],
+  ['data/out/invisible_bill.json', 'invisible_bill.json'],
+  // dig-once detail files (Ayush): permits, clash clusters, road segments, context, summary
+  ['data/out/digonce/permits.geojson', 'digonce/permits.geojson'],
+  ['data/out/digonce/clusters.json', 'digonce/clusters.json'],
+  ['data/out/digonce/roads.geojson', 'digonce/roads.geojson'],
+  ['data/out/digonce/context.geojson', 'digonce/context.geojson'],
+  ['data/out/digonce/summary.json', 'digonce/summary.json'],
 ]
 
 let missing = 0

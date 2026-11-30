@@ -15,9 +15,11 @@ interface Props {
   emphasis: string | null
   onLayer: (l: LayerId) => void
   onTime: (t: TimeKey) => void
+  /** replaces the transit summary (dig-once mode) */
+  slot?: React.ReactNode
 }
 
-export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }: Props) {
+export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime, slot }: Props) {
   const status = Object.fromEntries(data.status.map((s) => [s.key, s])) as Record<string, DataStatus>
   return (
     <aside className="w-[272px] shrink-0 border-r border-line bg-panel flex flex-col min-h-0">
@@ -52,7 +54,8 @@ export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }:
           </div>
         </Section>
 
-        <Section title="Departure time" hint={layer !== 'transit' ? "Applies to People's time" : undefined}>
+        {slot}
+        {!slot && <Section title="Departure time" hint={layer !== 'transit' ? "Applies to People's time" : undefined}>
           <div className={`grid grid-cols-3 rounded-[3px] border border-line bg-bg p-0.5 ${layer !== 'transit' ? 'opacity-60' : ''}`}>
             {TIMES.map((t) => (
               <button
@@ -68,9 +71,9 @@ export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime }:
           <div className="mt-1.5 grid grid-cols-3 text-center text-[9.5px] text-ink-3">
             <span>early shift</span><span>midday</span><span>night shift</span>
           </div>
-        </Section>
+        </Section>}
 
-        <TransitSummary data={data} time={time} stats={stats} emphasis={emphasis} />
+        {!slot && <TransitSummary data={data} time={time} stats={stats} emphasis={emphasis} />}
 
         <Section title="Data feeds">
           <ul className="flex flex-col gap-1.5">

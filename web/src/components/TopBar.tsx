@@ -11,9 +11,10 @@ interface Props {
   demoRunning: boolean
   onStartDemo: () => void
   onExitDemo: () => void
+  onIntro?: () => void
 }
 
-export function TopBar({ layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo }: Props) {
+export function TopBar({ layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo, onIntro }: Props) {
   const def = layerDef(layer)
   const loaded = status.filter((s) => s.ok).length
   const stubs = status.filter((s) => s.ok && s.stub).length
@@ -57,6 +58,11 @@ export function TopBar({ layer, time, status, basemapOnline, demoRunning, onStar
       </Field>
       <Divider />
 
+      {onIntro && !demoRunning && (
+        <button onClick={onIntro} className="rounded-sm border border-line px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.14em] text-ink-2 hover:border-ink-3 hover:text-ink transition-colors">
+          INTRO
+        </button>
+      )}
       {demoRunning ? (
         <div className="flex items-center gap-2">
           <span className="flex items-center gap-1.5 rounded-sm border border-transit/50 bg-transit/10 px-2 py-1 text-[10px] font-semibold tracking-[0.14em] text-transit">
