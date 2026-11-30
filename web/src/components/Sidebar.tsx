@@ -45,6 +45,7 @@ export function Sidebar({ data, layer, time, stats, emphasis, onLayer, onTime, s
                       <span className={`whitespace-nowrap text-[12px] font-semibold tracking-[0.03em] uppercase ${active ? 'text-ink' : 'text-ink-2'}`}>{l.name}</span>
                       {st && !st.ok && <span className="ml-auto text-[9px] text-ink-3">NO DATA</span>}
                       {st?.ok && st.stub && <span className="ml-auto rounded-sm bg-warn/10 px-1 text-[9px] font-semibold tracking-wider text-warn">STUB</span>}
+                      {l.id === 'dig' && st?.ok && !st.stub && <span className="ml-auto rounded-sm border border-kerb/50 px-1 text-[9px] font-bold tracking-wider text-kerb">DIG ONCE</span>}
                     </span>
                     <span className="block text-[11px] leading-snug text-ink-3 mt-0.5">{l.tagline}</span>
                   </span>

@@ -66,22 +66,24 @@ export default function App() {
     return { hexes, sites, totals }
   }, [data, dig])
   const reduced = useMemo(() => matchMedia('(prefers-reduced-motion: reduce)').matches, [])
+  const [goDig, setGoDig] = useState(() => (location.hash === '#dig' ? 1 : 0))
 
   if (loadError) return <Splash error={loadError} />
   if (!data || !digReady) return <Splash />
   if (!data.areas) return <Splash error="areas.geojson is missing — run `npm run sync-data` from web/." />
   return (
     <>
-      <Workspace data={data} dig={dig} onIntro={dig ? () => setIntro(true) : undefined} />
+      <Workspace data={data} dig={dig} goDig={goDig} onIntro={dig ? () => setIntro(true) : undefined} />
       {intro && dig && intro3 && (
         <CityIntro dig={dig} hexes={intro3.hexes} sites={intro3.sites} totals={intro3.totals} reduced={reduced}
-          onEnter={() => { setIntro(false); sessionStorage.setItem('ib-intro-seen', '1') }} />
+          onEnter={() => { setIntro(false); sessionStorage.setItem('ib-intro-seen', '1') }}
+          onEnterDig={() => { setIntro(false); sessionStorage.setItem('ib-intro-seen', '1'); history.replaceState(null, '', '#dig'); setGoDig((n) => n + 1) }} />
       )}
     </>
   )
 }
 
-function Workspace({ data, dig, onIntro }: { data: AppData; dig: DigWorld | null; onIntro?: () => void }) {
+function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld | null; goDig: number; onIntro?: () => void }) {
   const [ui, setUIState] = useState<DemoUI>({
     layer: 'combined',
     time: '0030',
@@ -119,6 +121,8 @@ function Workspace({ data, dig, onIntro }: { data: AppData; dig: DigWorld | null
     })
   }, [])
 
+  // "#dig" in the URL, or "See the digging" in the intro, opens the dig-once mode directly
+  useEffect(() => { if (goDig) setUI({ layer: 'dig' }) }, [goDig, setUI])
   const digOn = ui.layer === 'dig' && Boolean(dig)
   useEffect(() => {
     if (digOn) setExtra((e) => (e === null || e === 'ask' ? 'clashes' : e))

@@ -372,11 +372,11 @@ function Director({ el }: { el: Ref }) {
 interface Props {
   dig: DigWorld; hexes: CityHex[]; sites: CitySite[]
   totals: { fiscal: number; dig: number; transit: number }
-  reduced: boolean; onEnter: () => void
+  reduced: boolean; onEnter: () => void; onEnterDig?: () => void
 }
 type Act = 'open' | 'money' | 'dig' | 'rain' | 'night' | 'bill'
 
-export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter }: Props) {
+export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter, onEnterDig }: Props) {
   const s: Scene = useMemo(() => ({ dig, hexes, sites }), [dig, hexes, sites])
   const S = dig.summary, K = S.kpis
   const cutDay = daysBetween(S.season_start, S.cutoff)
@@ -426,6 +426,7 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter 
   }, [reduced, dig, S, cutDay, seasonLen, run])
 
   const enter = () => { setLeaving(true); setTimeout(onEnter, 650) }
+  const enterDig = () => { setLeaving(true); setTimeout(onEnterDig ?? onEnter, 650) }
   const replay = () => { start.current = null; el.current = 0; money.current = 0; stack.current = 0; day.current = 0; water.current = 0; night.current = 0; arcP.current = 0; fade.current = 1; setRun((r) => r + 1) }
 
   const COPY: Record<Act, [React.ReactNode, string]> = {
@@ -488,6 +489,7 @@ export default function CityIntro({ dig, hexes, sites, totals, reduced, onEnter 
             </div>
             <div className="intro-actions">
               <button className="btn-primary" onClick={enter} autoFocus>Open the city's bill</button>
+              {onEnterDig && <button className="btn-quiet" onClick={enterDig}>See the digging</button>}
               <button className="btn-quiet" onClick={replay}>Replay</button>
             </div>
           </>
