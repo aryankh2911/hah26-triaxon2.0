@@ -130,6 +130,21 @@ def buildings_by_hex(hexes):
     return agg
 
 
+def estimate_population(df):
+    """Dasymetric: slum population over informal floor area, the rest over formal residential floor area."""
+    known = [v for v in C.WARD_SLUM_SHARE.values() if v is not None]
+    pop = pd.Series(0.0, index=df.index)
+    formal_res = (df.carpet_m2 - df.commercial_m2 - df.informal_m2).clip(lower=0)
+    for ward, total in C.WARD_POPULATION.items():
+        m = df.ward == ward
+        share = C.WARD_SLUM_SHARE.get(ward) or float(np.mean(known))
+        for part, weight in ((share, df.informal_m2), (1 - share, formal_res)):
+            w = weight[m]
+            if w.sum() > 0:
+                pop[m] += total * part * w / w.sum()
+    return pop.round()
+
+
 def main():
     hexes = hex_grid()
     bld = buildings_by_hex(hexes)
@@ -138,6 +153,7 @@ def main():
     num = ["lane_km", "upkeep_lakh", "n_buildings", "footprint_m2", "carpet_m2", "tax_inr", "commercial_m2", "informal_m2"]
     df[num] = df[num].fillna(0)
     df["ha"] = df.area_m2 / 10_000
+    df["population"] = estimate_population(df)
     # Calibrate: scale each ward's modelled tax so it sums to BMC's actual collection (if entered).
     # Wards without a figure get the mean scale factor of the wards that have one ("inferred").
     df["calibrated"] = False
@@ -163,6 +179,9 @@ def main():
     df["yield_per_lane_km"] = np.where(df.lane_km > 0, df.tax_lakh / df.lane_km.clip(lower=1e-6), np.nan)
     med = float(np.nanmedian(df.yield_per_lane_km))
     df["rel_to_median"] = df.yield_per_lane_km / med
+    # Per resident (only with real population). Small populations (<500) make the ratio meaningless.
+    df["tax_per_resident"] = np.where(df.population >= 500, df.tax_inr / df.population.clip(lower=1), np.nan)
+    pr_med = float(np.nanmedian(df.tax_per_resident)) if df.tax_per_resident.notna().any() else np.nan
     df["score"] = ((-df.yield_per_lane_km.fillna(med)).rank(pct=True) * 100).round().astype(int)
     C.INTERIM.mkdir(parents=True, exist_ok=True)
     df.to_csv(C.INTERIM / "fiscal_by_hex.csv")
@@ -181,6 +200,9 @@ def main():
         else:
             reasons.append("No mapped roads in this hex")
         informal_share = r.informal_m2 / r.carpet_m2 if r.carpet_m2 else 0
+        if not np.isnan(r.tax_per_resident) and r.calibrated and r.tax_per_resident < 0.5 * pr_med:
+            reasons.append(f"≈₹{r.tax_per_resident:,.0f} property tax per resident a year for {int(r.population):,} people, "
+                           f"{r.tax_per_resident / pr_med:.1f}× the area median")
         if r.coverage < LOW_COVERAGE:
             reasons.append(f"Only {r.coverage:.0%} of this area is built up, so the estimate is uncertain")
         elif informal_share >= 0.25:
@@ -196,6 +218,8 @@ def main():
                 "tax_yield_inr_per_ha": int(r.tax_inr / r.ha),
                 "upkeep_to_tax_ratio": round(float(r.ratio), 2),
                 "tax_inr_per_lane_km": None if np.isnan(r.yield_per_lane_km) else int(r.yield_per_lane_km * 1e5),
+                "population": None if np.isnan(r.population) else int(r.population),
+                "tax_inr_per_resident": None if np.isnan(r.tax_per_resident) else int(r.tax_per_resident),
                 "tax_per_lane_km_vs_median": None if np.isnan(r.rel_to_median) else round(float(r.rel_to_median), 2),
                 "building_floor_area_m2": int(r.carpet_m2),
                 "building_coverage": round(float(r.coverage), 3),
