@@ -95,4 +95,6 @@ export interface HexInfo {
   population: number | null
   centroid: [number, number]
   nearest: { name: string; km: number } | null
+  /** true when the hex comes from a layer file but is not yet in areas.geojson (geometry from its H3 id) */
+  derived: boolean
 }

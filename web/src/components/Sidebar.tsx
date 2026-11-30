@@ -3,7 +3,7 @@ import type { AppData, DataStatus, LayerId, TimeKey } from '../types'
 import { TIMES, TIME_LABEL } from '../types'
 import { LAYERS } from '../layers/layers'
 import type { NetworkStats } from '../transit/accessibility'
-import { areaName, pct } from '../format'
+import { areaName, pctShare } from '../format'
 
 const ICONS: Record<LayerId, typeof Layers> = { combined: Layers, fiscal: Banknote, dig: Construction, transit: Clock3 }
 
@@ -112,11 +112,11 @@ function TransitSummary({ data, time, stats, emphasis }: { data: AppData; time: 
   return (
     <Section title="Transit intelligence" hint={`${TIME_LABEL[time]} departure`}>
       <div className="grid grid-cols-2 gap-px overflow-hidden rounded-[3px] border border-line bg-line">
-        <Stat label="Hexes analysed" value={String(s.hexes)} />
+        <Stat label="Hexes analysed" value={String(s.hexes)} sub={s.unservedHexes ? `+${s.unservedHexes} with no stop nearby` : undefined} />
         <Stat label="Job sites" value={String(s.sites)} />
         <Stat
           label="Unreachable trips"
-          value={pct(s.unreachablePct)}
+          value={pctShare(s.unreachablePct)}
           sub={`${s.unreachableTrips.toLocaleString('en-IN')} of ${s.trips.toLocaleString('en-IN')} in 3 h`}
           tone={s.unreachablePct > 0 ? 'bad' : 'good'}
           emph={emphasis === 'unreachable'}
@@ -153,7 +153,7 @@ function TransitSummary({ data, time, stats, emphasis }: { data: AppData; time: 
               <div className="h-1.5 flex-1 rounded-full bg-bg overflow-hidden">
                 <div className="h-full rounded-full transition-all duration-500" style={{ width: `${Math.max(v > 0 ? 3 : 0, (v / maxPct) * 100)}%`, background: v > 0 ? '#EF5350' : '#43C98B' }} />
               </div>
-              <span className="w-9 text-right font-mono text-[10.5px] num" style={{ color: v > 0 ? '#EF5350' : '#43C98B' }}>{pct(v)}</span>
+              <span className="w-9 text-right font-mono text-[10.5px] num" style={{ color: v > 0 ? '#EF5350' : '#43C98B' }}>{pctShare(v)}</span>
             </div>
           )
         })}

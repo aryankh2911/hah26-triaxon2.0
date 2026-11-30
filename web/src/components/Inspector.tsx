@@ -4,7 +4,7 @@ import type { AppData, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
 import { LAYERS, layerDef, scoreFor } from '../layers/layers'
 import { CATEGORY_META, GOOD_TRIP_MIN, explainTransit, hexAccess, nearLabel } from '../transit/accessibility'
-import { areaName, inr, mins, siteShort } from '../format'
+import { areaName, inr, mins } from '../format'
 
 interface Props {
   data: AppData
@@ -49,6 +49,11 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
           {near && <span className="flex items-center gap-1"><MapPin size={11} className="text-ink-3" />{near}</span>}
           {info.population != null && <span className="num">≈ {info.population.toLocaleString('en-IN')} residents</span>}
         </div>
+        {info.derived && (
+          <p className="mt-2 rounded-[2px] border border-line bg-panel-2 px-2 py-1.5 text-[10.5px] leading-snug text-ink-3">
+            New ward: not yet in the team's hexagon grid. Population, Money and Disruption arrive when those pipelines are re-run.
+          </p>
+        )}
       </div>
 
       {/* hidden cost score */}
@@ -128,7 +133,7 @@ function TransitBlock({ data, selected, time }: { data: AppData; selected: strin
           <span className="ml-auto">weighted, 4× cap</span>
         </div>
       )}
-      {a.unreachable > 0 && (
+      {a.unreachable > 0 && a.reachable > 0 && (
         <p className="mt-1.5 text-[9.5px] leading-snug text-ink-3">* Median of the {a.reachable} reachable sites only. Stranded trips have no transit time, so they can't lower or raise it.</p>
       )}
 
@@ -138,7 +143,7 @@ function TransitBlock({ data, selected, time }: { data: AppData; selected: strin
           <ul className="flex flex-col">
             {unreachable.map((s) => (
               <li key={s.name} className="flex items-center justify-between border-b border-line-soft py-1 text-[11.5px]">
-                <span className="text-ink-2">{siteShort(s.name)}</span>
+                <span className="text-ink-2">{s.name}</span>
                 {time === '0030' && s.fare0030 != null
                   ? <span className="font-mono text-[10.5px] text-ink-3 num">auto ₹{s.fare0030}</span>
                   : <span className="font-mono text-[10.5px] text-ink-3">—</span>}
@@ -154,7 +159,7 @@ function TransitBlock({ data, selected, time }: { data: AppData; selected: strin
             const delta = s.min != null && s.midday != null ? s.min - s.midday : null
             return (
               <li key={s.name} className="flex items-center justify-between border-b border-line-soft py-1 text-[11.5px]">
-                <span className="text-ink-2">{siteShort(s.name)}</span>
+                <span className="text-ink-2">{s.name}</span>
                 <span className="font-mono text-[10.5px] num">
                   <span style={{ color: (s.min ?? 0) <= GOOD_TRIP_MIN ? '#E6EDF6' : '#E8C547' }}>{mins(s.min)}</span>
                   {time !== '1100' && delta != null && Math.abs(delta) >= 1 && (

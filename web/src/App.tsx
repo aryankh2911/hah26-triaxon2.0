@@ -183,7 +183,8 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
   const links = useMemo(() => {
     if (ui.layer !== 'transit' || !ui.selected) return null
     const info = data.hexIndex[ui.selected]
-    const a = accessFromSites(overrides?.[ui.selected] ?? data.transit?.[ui.selected]?.metrics?.sites, ui.time)
+    const m = data.transit?.[ui.selected]?.metrics
+    const a = accessFromSites(overrides?.[ui.selected] ?? m?.sites, ui.time, m?.stops_within_walk)
     if (!info || !a) return null
     const coords = Object.fromEntries(data.jobSites.map((s) => [s.name, s]))
     const sites: SiteLink[] = a.sites.filter((s) => coords[s.name]).map((s) => ({
@@ -194,6 +195,8 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
   }, [data, ui.layer, ui.selected, ui.time, overrides])
 
   // ---- demo -----------------------------------------------------------------
+  const wardCodes = useMemo(() => (data.wards?.features ?? []).map((f) => f.properties.ward), [data])
+  const wardAreas = useMemo(() => (data.wards?.features ?? []).map((f) => areaName(f.properties.label ?? f.properties.ward)), [data])
   const facts = useMemo(() => {
     const w = stats['0030']?.worst
     const info = w ? data.hexIndex[w.h3] : undefined
@@ -211,8 +214,11 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
       unreachablePct0030: stats['0030']?.unreachablePct ?? null,
       middayMedian: stats['1100']?.medianOfMedians ?? null,
       digIsPlaceholder: Boolean(data.status.find((s) => s.key === 'dig')?.stub),
+      hexCount: Object.keys(data.hexIndex).length,
+      siteCount: stats['1100']?.sites ?? data.jobSites.length,
+      areaList: wardAreas.join(', '),
     }
-  }, [data, stats])
+  }, [data, stats, wardAreas])
 
   const demo = useLiveDemo({
     getUI: () => ui,
@@ -224,6 +230,9 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
     overlay: setOverlay,
   }, facts)
 
+  const layerFile = ui.layer === 'combined' ? data.combined : data[ui.layer]
+  const layerHexCount = Object.keys(layerFile ?? data.hexIndex).length
+
   const onSelect = useCallback((h3: string | null) => {
     if (demo.running) return
     setUI({ selected: h3 })
@@ -234,6 +243,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
   return (
     <div className="relative flex h-full min-w-[1180px] flex-col">
       <TopBar
+        wards={wardCodes}
         layer={ui.layer} time={ui.time} status={data.status} basemapOnline={basemapOnline}
         demoRunning={demo.running} onStartDemo={demo.start} onExitDemo={demo.exit} onIntro={onIntro}
       />
@@ -262,7 +272,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
           {ui.layer === 'transit'
             ? <FindingBanner data={data} time={ui.time} stats={stats[ui.time]} emphasis={emphasis} />
             : <LayerBadge layer={ui.layer} data={data} />}
-          {digOn ? <DigLegend checking={extra === 'check'} monsoon={digDate > dig!.summary.cutoff} /> : <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} />}
+          {digOn ? <DigLegend checking={extra === 'check'} monsoon={digDate > dig!.summary.cutoff} /> : <Legend layer={ui.layer} time={ui.time} simulated={Boolean(overrides)} hexCount={layerHexCount} siteCount={stats['1100']?.sites ?? data.jobSites.length} />}
           <ResetButton onClick={() => { setHighlightWard(null); setSelCluster(null); setSelPermit(null); moveCamera('fit') }} />
           {!demo.running && !digOn && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
           {digOn && dig && <DigTooltip w={dig} hover={digHover} />}
@@ -326,7 +336,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
           </div>
         </aside>
       </div>
-      <DemoOverlay overlay={overlay} />
+      <DemoOverlay overlay={overlay} wards={wardAreas} />
       {dig && cluster && overlayTool === 'desk' && <MergeDesk w={dig} c={cluster} merged={merged.has(cluster.id)} onApply={() => toggleMerge(cluster.id)} onClose={() => setOverlayTool(null)} />}
       {dig && cluster && overlayTool === 'lab' && <StreetLab w={dig} c={cluster} merged={merged.has(cluster.id)} onMerge={() => toggleMerge(cluster.id)} onClose={() => setOverlayTool(null)} />}
     </div>

@@ -4,6 +4,7 @@ import { TIME_LABEL } from '../types'
 import { layerDef } from '../layers/layers'
 
 interface Props {
+  wards: string[]
   layer: LayerId
   time: TimeKey
   status: DataStatus[]
@@ -14,7 +15,7 @@ interface Props {
   onIntro?: () => void
 }
 
-export function TopBar({ layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo, onIntro }: Props) {
+export function TopBar({ wards, layer, time, status, basemapOnline, demoRunning, onStartDemo, onExitDemo, onIntro }: Props) {
   const def = layerDef(layer)
   const loaded = status.filter((s) => s.ok).length
   const stubs = status.filter((s) => s.ok && s.stub).length
@@ -31,7 +32,7 @@ export function TopBar({ layer, time, status, basemapOnline, demoRunning, onStar
 
       <Divider />
       <Field label="Wards">
-        <span className="font-mono text-[11px] text-ink-2">K/E · H/E · L</span>
+        <span className="font-mono text-[11px] text-ink-2" title={wards.join(', ')}>{wards.length <= 4 ? wards.join(' · ') : `${wards.length} BMC wards`}</span>
       </Field>
       <Field label="Layer">
         <span className="flex items-center gap-1.5 text-[12px] text-ink">

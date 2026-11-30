@@ -71,7 +71,8 @@ export function hexStyle(
   overrides?: Record<string, Record<string, SiteTimes>> | null,
 ): HexStyle {
   if (layer === 'transit') {
-    const a = accessFromSites(overrides?.[h3] ?? data.transit?.[h3]?.metrics?.sites, time)
+    const m = data.transit?.[h3]?.metrics
+    const a = accessFromSites(overrides?.[h3] ?? m?.sites, time, m?.stops_within_walk)
     const category: AccessCategory = a ? a.category : 'nodata'
     return { color: CATEGORY_META[category].color, value: a ? a.within60 : null, category }
   }
@@ -81,14 +82,14 @@ export function hexStyle(
 
 export interface LegendItem { color: string; label: string; sub?: string }
 
-export function legendFor(layer: LayerId): { title: string; items: LegendItem[]; note: string } {
+export function legendFor(layer: LayerId, hexCount: number, siteCount = 20): { title: string; items: LegendItem[]; note: string } {
   if (layer === 'transit') {
     return {
       title: 'Job sites reachable within 60 min',
-      items: (['good', 'moderate', 'poor', 'severe', 'nodata'] as AccessCategory[]).map((c) => ({
+      items: (['good', 'moderate', 'poor', 'severe', 'unserved', 'nodata'] as AccessCategory[]).map((c) => ({
         color: CATEGORY_META[c].color, label: CATEGORY_META[c].label, sub: CATEGORY_META[c].range,
       })),
-      note: 'Public transport only, door to door, out of 20 job sites.',
+      note: `Public transport only, door to door, out of ${siteCount} job sites.`,
     }
   }
   const def = layerDef(layer)
@@ -96,6 +97,6 @@ export function legendFor(layer: LayerId): { title: string; items: LegendItem[];
   return {
     title: layer === 'combined' ? 'Hidden Cost Score' : `${def.name} score`,
     items: [...def.ramp.map((c, i) => ({ color: c, label: bands[i] })).reverse(), { color: NODATA_COLOR, label: 'No data' }],
-    note: 'Percentile across the 79 hexes. Higher = bigger hidden cost.',
+    note: `Percentile across the ${hexCount} hexes. Higher = bigger hidden cost.`,
   }
 }

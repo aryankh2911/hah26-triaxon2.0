@@ -5,8 +5,8 @@ import { layerDef, legendFor, scoreFor } from '../layers/layers'
 import { CATEGORY_META, hexAccess, nearLabel, type NetworkStats } from '../transit/accessibility'
 import { areaName, pct, siteShort } from '../format'
 
-export function Legend({ layer, time, simulated }: { layer: LayerId; time: TimeKey; simulated: boolean }) {
-  const lg = legendFor(layer)
+export function Legend({ layer, time, simulated, hexCount, siteCount }: { layer: LayerId; time: TimeKey; simulated: boolean; hexCount: number; siteCount: number }) {
+  const lg = legendFor(layer, hexCount, siteCount)
   return (
     <div key={layer} className="anim-fade-up absolute left-4 bottom-4 z-10 w-[218px] rounded-[3px] border border-line bg-panel/92 backdrop-blur px-3 py-2.5">
       <div className="flex items-baseline justify-between">
@@ -90,7 +90,9 @@ export function FindingBanner({ data, time, stats, emphasis }: { data: AppData; 
   const worst = stats.worst
   const info = worst ? data.hexIndex[worst.h3] : undefined
   let headline: React.ReactNode, sub: React.ReactNode, tone: 'bad' | 'warn' | 'ok'
-  if (stats.unreachableTrips > 0) {
+  // a handful of unreachable trips (< 1%) doesn't change the story of that hour: keep the "slower" framing
+  const fewStranded = stats.unreachableTrips > 0 && stats.unreachablePct < 1
+  if (stats.unreachableTrips > 0 && !fewStranded) {
     tone = 'bad'
     headline = <><span className="num">{pct(stats.unreachablePct)}</span> of trips unreachable within 3 hours</>
     sub = worst && info ? (
@@ -103,8 +105,15 @@ export function FindingBanner({ data, time, stats, emphasis }: { data: AppData; 
   } else if (stats.medianOfMedians != null && stats.middayMedianOfMedians != null && time !== '1100') {
     tone = 'warn'
     const ratio = stats.medianOfMedians / stats.middayMedianOfMedians
-    headline = <>Every job site reachable — but trips take <span className="num">{ratio.toFixed(1)}×</span> longer than midday</>
-    sub = <span className="text-ink-2 num">Median trip {Math.round(stats.medianOfMedians)} min vs {Math.round(stats.middayMedianOfMedians)} min at 11:00 · slower, not impossible</span>
+    headline = <>{fewStranded ? 'Almost every' : 'Every'} job site reachable — but trips take <span className="num">{ratio.toFixed(1)}×</span> longer than midday</>
+    sub = (
+      <span className="text-ink-2 num">
+        Median trip {Math.round(stats.medianOfMedians)} min vs {Math.round(stats.middayMedianOfMedians)} min at 11:00
+        {fewStranded
+          ? ` · only ${stats.unreachableTrips} of ${stats.trips.toLocaleString('en-IN')} trips can't be made within 3 h`
+          : ' · slower, not impossible'}
+      </span>
+    )
   } else {
     tone = 'ok'
     headline = <>Midday baseline: all <span className="num">{stats.trips.toLocaleString('en-IN')}</span> trips possible</>

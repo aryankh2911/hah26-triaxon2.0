@@ -7,6 +7,8 @@ export function inr(n: number | null | undefined): string {
 }
 
 export const pct = (n: number, d = 0) => `${n.toFixed(d)}%`
+/** like pct, but a small non-zero share reads "<1%" instead of rounding to "0%" */
+export const pctShare = (n: number) => (n > 0 && n < 1 ? '<1%' : `${n.toFixed(0)}%`)
 export const mins = (n: number | null | undefined) => (n == null ? '—' : `${Math.round(n)} min`)
 export const shortH3 = (h: string) => h.replace(/f+$/, '').slice(-5)
 export const siteShort = (n: string) => n.replace(/\s*\(.*\)$/, '')

@@ -44,6 +44,10 @@ export interface DemoFacts {
   unreachablePct0030: number | null
   middayMedian: number | null
   digIsPlaceholder: boolean
+  hexCount: number
+  siteCount: number
+  /** short area names, e.g. "Andheri East, Kurla, Govandi / Mankhurd" */
+  areaList: string
 }
 
 class Aborted extends Error {}
@@ -82,7 +86,7 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
           run: () => { a.overlay('title'); a.setUI({ layer: 'combined', selected: null, panel: 'why' }); a.camera('fit') },
         },
         {
-          title: 'One map. Three hidden costs.', body: '79 neighbourhoods across K-East, H-East and L, scored by the team pipelines.', ms: 2800,
+          title: 'One map. Three hidden costs.', body: `${F.hexCount} neighbourhoods across ${F.areaList}, scored by the team pipelines.`, ms: 2800,
           run: () => a.overlay(null),
         },
         {
@@ -98,7 +102,7 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
           run: () => a.setUI({ layer: 'transit', time: '1100' }),
         },
         {
-          title: 'Now the night shift: 00:30', body: 'Same city, same 20 job sites — hospitals, the airport, SEEPZ, BKC.', ms: 2600,
+          title: 'Now the night shift: 00:30', body: `Same city, same ${F.siteCount} job sites — hospitals, the airport, IT parks, BKC.`, ms: 2600,
           run: () => a.setUI({ layer: 'transit', time: '0030' }),
         },
         {

@@ -34,3 +34,18 @@ export function geometryBounds(geoms: Geometry[]): Bounds | null {
   geoms.forEach((g) => { if ('coordinates' in g) visit(g.coordinates) })
   return Number.isFinite(minX) ? [[minX, minY], [maxX, maxY]] : null
 }
+
+function inRing(pt: [number, number], ring: number[][]): boolean {
+  let inside = false
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j]
+    if ((yi > pt[1]) !== (yj > pt[1]) && pt[0] < ((xj - xi) * (pt[1] - yi)) / (yj - yi) + xi) inside = !inside
+  }
+  return inside
+}
+
+/** Point-in-polygon for Polygon / MultiPolygon (holes respected). */
+export function pointInGeometry(pt: [number, number], g: Geometry): boolean {
+  const polys = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : []
+  return polys.some((rings) => rings.length > 0 && inRing(pt, rings[0]) && !rings.slice(1).some((h) => inRing(pt, h)))
+}
