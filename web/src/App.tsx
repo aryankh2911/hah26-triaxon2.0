@@ -393,7 +393,7 @@ function Workspace({ data, dig, goDig, onIntro }: { data: AppData; dig: DigWorld
           {!digOn && <ViewToggle view3d={ui.view3d} onChange={(view3d) => setUI({ view3d })} />}
           {!demo.running && !digOn && <HoverTooltip data={data} layer={ui.layer} time={ui.time} hover={hover} />}
           {digOn && dig && <DigTooltip w={dig} hover={digHover} layer={data.dig as Record<string, { score: number | null; reasons: string[] }> | null} />}
-          {digOn && dig && <SeasonTimeline w={dig} date={digDate} setDate={setDigDate} merged={merged} />}
+          {digOn && dig && !demo.running && <SeasonTimeline w={dig} date={digDate} setDate={setDigDate} merged={merged} />}
           <DemoCaptionBar caption={demo.caption} />
         </main>
 

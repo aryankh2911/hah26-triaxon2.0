@@ -125,7 +125,7 @@ export function useLiveDemo(actions: DemoActions, facts: DemoFacts) {
           },
           {
             title: `On record: ${F.dig.tenderRoads} roads in BMC tenders`, body: `BMC's own road-works tenders (${F.dig.tenders}) name every road due to be rebuilt in concrete. That's the list to check before anyone digs.`, ms: 3800,
-            run: () => a.dig!({ kind: 'tab', tab: 'record' }),
+            run: () => { a.dig!({ kind: 'tab', tab: 'record' }); a.camera('fit') },
           },
         ] : [{
           title: 'Disruption', body: F.digIsPlaceholder ? 'Roadworks that clash. Placeholder data until the dig-once layer lands.' : 'Roadworks that clash and could be merged before the monsoon.', ms: 2200,
