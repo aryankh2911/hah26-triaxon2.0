@@ -1,0 +1,304 @@
+{
+ "as_of": "2026-11-30",
+ "season_start": "2026-10-01",
+ "cutoff": "2027-05-31",
+ "freeze": "2027-02-22",
+ "days_to_cutoff": 182,
+ "simulated": true,
+ "kpis": {
+  "permits_this_season": 157,
+  "trench_km": 81.7,
+  "clusters": 22,
+  "digs_in_clusters": 60,
+  "savings_inr": 277021948,
+  "savings_low_inr": 263680017,
+  "savings_high_inr": 290363879,
+  "closure_days_saved": 1097,
+  "shop_days_saved": 2230,
+  "redig_new_road": 7,
+  "cross_cutoff_planned": 45,
+  "expected_open_on_cutoff": 61.3,
+  "expected_open_m_on_cutoff": 30696,
+  "after_freeze_starts": 92,
+  "strike_risk_digs": 26,
+  "overdue": 4,
+  "deemed_approvals": 43,
+  "settlement_watch": 80,
+  "shop_days": 11796,
+  "residents_near_digs": 1517428,
+  "schools_near_digs": 70,
+  "ambulance_routes": 82,
+  "drain_risk_digs": 9,
+  "exam_clash_digs": 16,
+  "spare_duct_digs": 40,
+  "spare_duct_future_digs": 33,
+  "spare_duct_savings_inr": 221736851,
+  "known_lines_digs": 22
+ },
+ "aqi": {
+  "H/E": {
+   "pm10_mean": 66.1,
+   "pm10_max_day": 99.1,
+   "days_over_limit": 0,
+   "days": 30,
+   "source": "Open-Meteo Air Quality (CAMS model), last 30 days",
+   "live": true
+  },
+  "K/E": {
+   "pm10_mean": 66.1,
+   "pm10_max_day": 99.1,
+   "days_over_limit": 0,
+   "days": 30,
+   "source": "Open-Meteo Air Quality (CAMS model), last 30 days",
+   "live": true
+  },
+  "L": {
+   "pm10_mean": 66.1,
+   "pm10_max_day": 99.1,
+   "days_over_limit": 0,
+   "days": 30,
+   "source": "Open-Meteo Air Quality (CAMS model), last 30 days",
+   "live": true
+  }
+ },
+ "wards": {
+  "H/E": "H-East (Bandra E / Santacruz E)",
+  "K/E": "K-East (Andheri E)",
+  "L": "L (Kurla)"
+ },
+ "agencies": {
+  "mgl": {
+   "name": "Mahanagar Gas (MGL)",
+   "utility": "gas",
+   "color": "#d28e05",
+   "depth_m": 1.0
+  },
+  "aeml": {
+   "name": "Adani Electricity (AEML)",
+   "utility": "power",
+   "color": "#e04f5f",
+   "depth_m": 1.2
+  },
+  "telecom": {
+   "name": "Telecom fibre (Jio / Airtel)",
+   "utility": "telecom",
+   "color": "#00a888",
+   "depth_m": 0.6
+  },
+  "bmc_hyd": {
+   "name": "BMC Hydraulic Engineer (water)",
+   "utility": "water",
+   "color": "#338ced",
+   "depth_m": 1.5
+  },
+  "bmc_swd": {
+   "name": "BMC Sewerage / storm drains",
+   "utility": "sewer",
+   "color": "#0aac23",
+   "depth_m": 2.2
+  },
+  "mmrda": {
+   "name": "MMRDA Metro utility diversion",
+   "utility": "metro",
+   "color": "#9887ef",
+   "depth_m": 2.5
+  },
+  "bmc_rd": {
+   "name": "BMC Roads (concretisation)",
+   "utility": "road",
+   "color": "#D6DCDF",
+   "depth_m": 0.45
+  }
+ },
+ "compat": {
+  "power|telecom": "full",
+  "gas|telecom": "full",
+  "telecom|water": "full",
+  "gas|water": "full",
+  "gas|power": "reinstate",
+  "power|water": "reinstate",
+  "sewer|water": "reinstate",
+  "sewer|telecom": "reinstate",
+  "gas|sewer": "reinstate",
+  "power|sewer": "reinstate",
+  "gas|metro": "reinstate",
+  "metro|power": "reinstate",
+  "metro|water": "reinstate",
+  "metro|telecom": "reinstate",
+  "metro|sewer": "reinstate"
+ },
+ "rates": {
+  "reinstate_inr_per_m": {
+   "cc": 32091,
+   "asphalt": 7011,
+   "footpath": 7011
+  },
+  "excavation_inr_per_m": 2500,
+  "merged_duration_factor": 1.15,
+  "overrun_median": 1.35,
+  "overrun_sigma": 0.4,
+  "redig_months": 12
+ },
+ "stories": [
+  "90 Feet Road: resurfaced under AE-138, then MGL digs it up",
+  "Andheri-Kurla Road: Metro diversion, water and gas in one spring",
+  "BKC Road: fibre and power cables 30 days apart",
+  "BMC tender AE-138 (real road list): resurfacing",
+  "LBS Marg, Kurla: concreted March 2026, then dug up by four agencies",
+  "Sahar Road: trench past its deadline next to a school"
+ ],
+ "sources": {
+  "trench_policy": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Relation%20Officer/Press%20Release/Comprehensive%20Trench%20Policy%20Guidelines%20dtd.18.05.2023.pdf",
+  "reinstatement_rates": "https://midday-re.vercel.app/mumbai/mumbai-news/article/mumbai-digging-roads-for-utility-could-cost-a-bomb-23288914",
+  "may31_cutoff": "https://www.freepressjournal.in/mumbai/mumbai-bmc-halts-new-road-digging-until-ongoing-works-are-completed-sets-may-31-deadline",
+  "no_dig_concrete_1yr": "https://www.freepressjournal.in/amp/mumbai/mumbai-news-bmc-disallows-any-digging-of-concrete-roads-for-a-year",
+  "roads_still_dug_531": "https://www.freepressjournal.in/amp/mumbai/mumbai-road-works-bmc-completes-56-of-concretisation-project-531-roads-still-dug-up-ahead-of-monsoon",
+  "mgl_deemed_approval": "https://www.freepressjournal.in/mumbai/bmc-grants-deemed-approval-for-mgl-pipelines-orders-24-hour-permit-processing-to-fast-track-png-expansion",
+  "l_ward_tender_ae138": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000025327_List%20of%20Roads.pdf",
+  "osm": "https://www.openstreetmap.org/copyright",
+  "open_meteo_aq": "https://open-meteo.com/en/docs/air-quality-api",
+  "exam_dates_2027": "https://www.freepressjournal.in/pune/maharashtra-board-announces-2027-timetable-hsc-exams-from-feb-8-to-march-9-ssc-from-feb-15-to-march-15",
+  "flood_spots": "pipelines/digonce/ref/flood_spots.json (news reports, approximate points)"
+ },
+ "population_source": "MCGM civic demographics (ward totals) + Census 2011 slum shares, spread by informal vs formal residential floor area",
+ "contractors": [
+  {
+   "name": "Mahalaxmi Engineers",
+   "past_digs": 13,
+   "late": 11,
+   "late_share": 0.85,
+   "median_overrun_d": 15,
+   "overdue_now": 0,
+   "this_season": 25
+  },
+  {
+   "name": "Konkan Civil Pvt Ltd",
+   "past_digs": 7,
+   "late": 5,
+   "late_share": 0.71,
+   "median_overrun_d": 13,
+   "overdue_now": 1,
+   "this_season": 16
+  },
+  {
+   "name": "Om Trenchless",
+   "past_digs": 12,
+   "late": 5,
+   "late_share": 0.42,
+   "median_overrun_d": 3,
+   "overdue_now": 0,
+   "this_season": 23
+  },
+  {
+   "name": "Coastal Cable Laying Co",
+   "past_digs": 10,
+   "late": 3,
+   "late_share": 0.3,
+   "median_overrun_d": 3,
+   "overdue_now": 1,
+   "this_season": 14
+  },
+  {
+   "name": "Vighnaharta Constructions",
+   "past_digs": 10,
+   "late": 3,
+   "late_share": 0.3,
+   "median_overrun_d": 0,
+   "overdue_now": 1,
+   "this_season": 17
+  },
+  {
+   "name": "Jai Bhavani Contractors",
+   "past_digs": 14,
+   "late": 3,
+   "late_share": 0.21,
+   "median_overrun_d": 1,
+   "overdue_now": 1,
+   "this_season": 20
+  },
+  {
+   "name": "Shree Infra Works",
+   "past_digs": 14,
+   "late": 3,
+   "late_share": 0.21,
+   "median_overrun_d": 5,
+   "overdue_now": 0,
+   "this_season": 26
+  },
+  {
+   "name": "Sai Utility Services",
+   "past_digs": 10,
+   "late": 2,
+   "late_share": 0.2,
+   "median_overrun_d": -2,
+   "overdue_now": 0,
+   "this_season": 16
+  }
+ ],
+ "flood_spots": [
+  {
+   "name": "Saki Naka junction",
+   "lnglat": [
+    72.88755,
+    19.10516
+   ],
+   "ward": "L",
+   "source": "https://www.freepressjournal.in/amp/mumbai/mumbai-bmcs-monsoon-remedial-measures-fail-to-hold-water"
+  },
+  {
+   "name": "Marol Naka, Andheri-Kurla Road",
+   "lnglat": [
+    72.87962,
+    19.10819
+   ],
+   "ward": "K/E",
+   "source": "https://dnaindia.com/mumbai/report-dna-rain-check-when-it-rains-it-s-a-flood-of-woes-2612305"
+  },
+  {
+   "name": "J B Nagar, Andheri-Kurla Road",
+   "lnglat": [
+    72.86572,
+    19.11246
+   ],
+   "ward": "K/E",
+   "source": "https://dnaindia.com/mumbai/report-dna-rain-check-when-it-rains-it-s-a-flood-of-woes-2612305"
+  },
+  {
+   "name": "LBS Road, Kurla (West)",
+   "lnglat": [
+    72.87459,
+    19.06505
+   ],
+   "ward": "L",
+   "source": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-preparedness-bmc-proposes-110-crore-dewatering-pump-plan-to-tackle-flooding-at-key-waterlogging-hotspots"
+  },
+  {
+   "name": "Bail Bazar, Kurla",
+   "lnglat": [
+    72.88106,
+    19.08529
+   ],
+   "ward": "L",
+   "source": "https://www.freepressjournal.in/mumbai/mumbai-bmc-identifies-new-flooding-spots-promises-relief-by-2025"
+  }
+ ],
+ "exam_window": [
+  "2027-02-08",
+  "2027-03-18"
+ ],
+ "drain_watch": [
+  "2027-05-01",
+  "2027-05-31"
+ ],
+ "ducts": {
+  "count": 2,
+  "inr_per_m": 450,
+  "future_seasons": 2
+ },
+ "bbox": [
+  72.84089,
+  19.04782,
+  72.90801,
+  19.14356
+ ]
+}

@@ -1,0 +1,2846 @@
+{
+ "88608b0b39fffff": {
+  "total_inr_per_year": 94786161,
+  "per_resident_inr": 1243,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 57674272,
+    "basis": "earns ₹1,073L vs ₹1,650L at the area-median ₹80L per lane-km (21 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2603987,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 34507902,
+    "basis": "~2,288 night-shift workers × ₹15,082/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 15082,
+  "night_commute_range_inr_per_year": [
+   11503438,
+   57517192
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b43fffff": {
+  "total_inr_per_year": 7526859,
+  "per_resident_inr": 268,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,411L vs ₹1,251L at the area-median ₹80L per lane-km (16 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3985732,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 3541127,
+    "basis": "~843 night-shift workers × ₹4,201/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 4201,
+  "night_commute_range_inr_per_year": [
+   1179746,
+   5898728
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b57fffff": {
+  "total_inr_per_year": 75243692,
+  "per_resident_inr": 24009,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 70411088,
+    "basis": "earns ₹1,063L vs ₹1,768L at the area-median ₹80L per lane-km (22 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3221044,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 1611560,
+    "basis": "~94 night-shift workers × ₹17,144/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 17144,
+  "night_commute_range_inr_per_year": [
+   537301,
+   2686504
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b6bfffff": {
+  "total_inr_per_year": 2128333,
+  "per_resident_inr": 191,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,886L vs ₹1,858L at the area-median ₹80L per lane-km (23 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 894119,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 1234214,
+    "basis": "~334 night-shift workers × ₹3,695/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 3695,
+  "night_commute_range_inr_per_year": [
+   411355,
+   2056776
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b03fffff": {
+  "total_inr_per_year": 98658729,
+  "per_resident_inr": 1791,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 71519671,
+    "basis": "earns ₹2,148L vs ₹2,863L at the area-median ₹80L per lane-km (36 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 421262,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 26717796,
+    "basis": "~1,652 night-shift workers × ₹16,173/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 16173,
+  "night_commute_range_inr_per_year": [
+   8908574,
+   44542868
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b0dfffff": {
+  "total_inr_per_year": 9021257,
+  "per_resident_inr": 717,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹8,857L vs ₹1,780L at the area-median ₹80L per lane-km (22 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4455457,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 4565800,
+    "basis": "~377 night-shift workers × ₹12,111/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 12111,
+  "night_commute_range_inr_per_year": [
+   1522821,
+   7614107
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b2bfffff": {
+  "total_inr_per_year": 33856501,
+  "per_resident_inr": 722,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,284L vs ₹1,678L at the area-median ₹80L per lane-km (21 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4595883,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 29260618,
+    "basis": "~1,406 night-shift workers × ₹20,811/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 20811,
+  "night_commute_range_inr_per_year": [
+   9752984,
+   48764921
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b35fffff": {
+  "total_inr_per_year": 22422846,
+  "per_resident_inr": 446,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,681L vs ₹1,493L at the area-median ₹80L per lane-km (19 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2326256,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 20096590,
+    "basis": "~1,510 night-shift workers × ₹13,309/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 13309,
+  "night_commute_range_inr_per_year": [
+   6698020,
+   33490102
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b07fffff": {
+  "total_inr_per_year": 14167873,
+  "per_resident_inr": 1138,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 2493704,
+    "basis": "earns ₹1,940L vs ₹1,964L at the area-median ₹80L per lane-km (24 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3689918,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 7984251,
+    "basis": "~373 night-shift workers × ₹21,405/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 21405,
+  "night_commute_range_inr_per_year": [
+   2664557,
+   13322783
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b09fffff": {
+  "total_inr_per_year": 5722642,
+  "per_resident_inr": 731,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹3,870L vs ₹1,186L at the area-median ₹80L per lane-km (15 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2681918,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 3040724,
+    "basis": "~235 night-shift workers × ₹12,939/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 12939,
+  "night_commute_range_inr_per_year": [
+   1013014,
+   5065069
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b1dfffff": {
+  "total_inr_per_year": 21095288,
+  "per_resident_inr": 563,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,882L vs ₹2,687L at the area-median ₹80L per lane-km (33 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3213132,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 17882156,
+    "basis": "~1,125 night-shift workers × ₹15,895/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 15895,
+  "night_commute_range_inr_per_year": [
+   5958493,
+   29792467
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b63fffff": {
+  "total_inr_per_year": 15536331,
+  "per_resident_inr": 359,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹3,710L vs ₹2,193L at the area-median ₹80L per lane-km (27 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2775634,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 12760697,
+    "basis": "~1,297 night-shift workers × ₹9,839/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 9839,
+  "night_commute_range_inr_per_year": [
+   4253828,
+   21269140
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b05fffff": {
+  "total_inr_per_year": 20006610,
+  "per_resident_inr": 897,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 3948915,
+    "basis": "earns ₹2,212L vs ₹2,251L at the area-median ₹80L per lane-km (28 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3267168,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 12790527,
+    "basis": "~669 night-shift workers × ₹19,119/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 19119,
+  "night_commute_range_inr_per_year": [
+   4265803,
+   21329017
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b23fffff": {
+  "total_inr_per_year": 25376652,
+  "per_resident_inr": 620,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹369L vs ₹166L at the area-median ₹80L per lane-km (2 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 49459,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 25327193,
+    "basis": "~1,228 night-shift workers × ₹20,625/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 20625,
+  "night_commute_range_inr_per_year": [
+   8443566,
+   42217832
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b55fffff": {
+  "total_inr_per_year": 8240857,
+  "per_resident_inr": 1043,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹688L vs ₹444L at the area-median ₹80L per lane-km (6 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4514921,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 3725936,
+    "basis": "~237 night-shift workers × ₹15,721/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 15721,
+  "night_commute_range_inr_per_year": [
+   1241979,
+   6209894
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b01fffff": {
+  "total_inr_per_year": 24595307,
+  "per_resident_inr": 738,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,712L vs ₹1,093L at the area-median ₹80L per lane-km (14 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3656057,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 20939250,
+    "basis": "~1,000 night-shift workers × ₹20,939/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 20939,
+  "night_commute_range_inr_per_year": [
+   6978424,
+   34892119
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b0bfffff": {
+  "total_inr_per_year": 8120041,
+  "per_resident_inr": 558,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹3,222L vs ₹2,103L at the area-median ₹80L per lane-km (26 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1384495,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 6735546,
+    "basis": "~436 night-shift workers × ₹15,448/yr each; 3 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 15448,
+  "night_commute_range_inr_per_year": [
+   2246984,
+   11234922
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b29fffff": {
+  "total_inr_per_year": 17168011,
+  "per_resident_inr": 684,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,532L vs ₹990L at the area-median ₹80L per lane-km (12 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3305281,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 13862730,
+    "basis": "~753 night-shift workers × ₹18,410/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 18410,
+  "night_commute_range_inr_per_year": [
+   4622751,
+   23113755
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b3dfffff": {
+  "total_inr_per_year": 246144049,
+  "per_resident_inr": 5977,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 227857745,
+    "basis": "earns ₹1,966L vs ₹4,245L at the area-median ₹80L per lane-km (53 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1138329,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 17147975,
+    "basis": "~1,235 night-shift workers × ₹13,885/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 13885,
+  "night_commute_range_inr_per_year": [
+   5717843,
+   28589215
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b47fffff": {
+  "total_inr_per_year": 9716920,
+  "per_resident_inr": 743,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹6,161L vs ₹1,087L at the area-median ₹80L per lane-km (14 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2746033,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 6970887,
+    "basis": "~392 night-shift workers × ₹17,783/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 17783,
+  "night_commute_range_inr_per_year": [
+   2324755,
+   11623776
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b094dfffff": {
+  "total_inr_per_year": 12352375,
+  "per_resident_inr": 713,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹3,307L vs ₹2,844L at the area-median ₹80L per lane-km (35 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2334185,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 10018190,
+    "basis": "~520 night-shift workers × ₹19,266/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 19266,
+  "night_commute_range_inr_per_year": [
+   3339140,
+   16695699
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b21fffff": {
+  "total_inr_per_year": 6712391,
+  "per_resident_inr": 1719,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹534L vs ₹239L at the area-median ₹80L per lane-km (3 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4524974,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 2187417,
+    "basis": "~117 night-shift workers × ₹18,696/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 18696,
+  "night_commute_range_inr_per_year": [
+   729887,
+   3649435
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5491fffff": {
+  "total_inr_per_year": 8169848,
+  "per_resident_inr": 396,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,247L vs ₹1,964L at the area-median ₹80L per lane-km (24 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 260298,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 7909550,
+    "basis": "~618 night-shift workers × ₹12,799/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 12799,
+  "night_commute_range_inr_per_year": [
+   2637157,
+   13185783
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54abfffff": {
+  "total_inr_per_year": 82501142,
+  "per_resident_inr": 17350,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 73565637,
+    "basis": "earns ₹378L vs ₹1,114L at the area-median ₹80L per lane-km (14 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2001060,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 6934445,
+    "basis": "~143 night-shift workers × ₹48,493/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 48493,
+  "night_commute_range_inr_per_year": [
+   2305824,
+   11529122
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b548bfffff": {
+  "total_inr_per_year": 47031591,
+  "per_resident_inr": 1301,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 1952140,
+    "basis": "earns ₹1,907L vs ₹1,927L at the area-median ₹80L per lane-km (24 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2149527,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 42929924,
+    "basis": "~1,085 night-shift workers × ₹39,567/yr each; 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 39567,
+  "night_commute_range_inr_per_year": [
+   14304963,
+   71524814
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54b9fffff": {
+  "total_inr_per_year": 34402225,
+  "per_resident_inr": 1385,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,905L vs ₹1,137L at the area-median ₹80L per lane-km (14 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1373767,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 33028458,
+    "basis": "~745 night-shift workers × ₹44,334/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 44334,
+  "night_commute_range_inr_per_year": [
+   11014658,
+   55073290
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54d3fffff": {
+  "total_inr_per_year": 8278474,
+  "per_resident_inr": 2033,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹738L vs ₹124L at the area-median ₹80L per lane-km (2 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3327378,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 4951096,
+    "basis": "~122 night-shift workers × ₹40,583/yr each; 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 40583,
+  "night_commute_range_inr_per_year": [
+   1652530,
+   8262648
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5499fffff": {
+  "total_inr_per_year": 42144892,
+  "per_resident_inr": 1205,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,010L vs ₹2,005L at the area-median ₹80L per lane-km (25 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 854810,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 41290082,
+    "basis": "~1,049 night-shift workers × ₹39,361/yr each; 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 39361,
+  "night_commute_range_inr_per_year": [
+   13769003,
+   68845013
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54b3fffff": {
+  "total_inr_per_year": 128079358,
+  "per_resident_inr": 2006,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 13303058,
+    "basis": "earns ₹1,263L vs ₹1,396L at the area-median ₹80L per lane-km (17 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2912556,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 111863744,
+    "basis": "~1,916 night-shift workers × ₹58,384/yr each; 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 58384,
+  "night_commute_range_inr_per_year": [
+   37281103,
+   186405516
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0969fffff": {
+  "total_inr_per_year": 32618933,
+  "per_resident_inr": 1612,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 23414856,
+    "basis": "earns ₹2,547L vs ₹2,782L at the area-median ₹80L per lane-km (35 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 106133,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 9097944,
+    "basis": "~607 night-shift workers × ₹14,988/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 14988,
+  "night_commute_range_inr_per_year": [
+   3033497,
+   15167486
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5493fffff": {
+  "total_inr_per_year": 100762532,
+  "per_resident_inr": 3325,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 84170983,
+    "basis": "earns ₹2,309L vs ₹3,151L at the area-median ₹80L per lane-km (39 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3856573,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 12734976,
+    "basis": "~909 night-shift workers × ₹14,010/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 14010,
+  "night_commute_range_inr_per_year": [
+   4245272,
+   21226362
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0949fffff": {
+  "total_inr_per_year": 48583686,
+  "per_resident_inr": 2580,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 32682367,
+    "basis": "earns ₹2,403L vs ₹2,729L at the area-median ₹80L per lane-km (34 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4514521,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 11386798,
+    "basis": "~565 night-shift workers × ₹20,154/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 20154,
+  "night_commute_range_inr_per_year": [
+   3795734,
+   18978669
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54dbfffff": {
+  "total_inr_per_year": 18810929,
+  "per_resident_inr": 4425,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 11887915,
+    "basis": "earns ₹76L vs ₹195L at the area-median ₹80L per lane-km (2 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2703686,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 4219328,
+    "basis": "~128 night-shift workers × ₹32,964/yr each; 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 32964,
+  "night_commute_range_inr_per_year": [
+   1401278,
+   7006392
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5487fffff": {
+  "total_inr_per_year": 17378635,
+  "per_resident_inr": 1746,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,243L vs ₹904L at the area-median ₹80L per lane-km (11 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3898257,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 13480378,
+    "basis": "~299 night-shift workers × ₹45,085/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 45085,
+  "night_commute_range_inr_per_year": [
+   4487298,
+   22436488
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54bbfffff": {
+  "total_inr_per_year": 36642377,
+  "per_resident_inr": 1518,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,004L vs ₹1,371L at the area-median ₹80L per lane-km (17 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2726416,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 33915961,
+    "basis": "~724 night-shift workers × ₹46,845/yr each; 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 46845,
+  "night_commute_range_inr_per_year": [
+   11306101,
+   56530505
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5481fffff": {
+  "total_inr_per_year": 28903303,
+  "per_resident_inr": 1284,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,975L vs ₹1,433L at the area-median ₹80L per lane-km (18 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2854969,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 26048334,
+    "basis": "~675 night-shift workers × ₹38,590/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 38590,
+  "night_commute_range_inr_per_year": [
+   8683936,
+   43419679
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b549bfffff": {
+  "total_inr_per_year": 136466238,
+  "per_resident_inr": 5442,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 106598101,
+    "basis": "earns ₹837L vs ₹1,903L at the area-median ₹80L per lane-km (24 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 718173,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 29149964,
+    "basis": "~752 night-shift workers × ₹38,763/yr each; 10 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 38763,
+  "night_commute_range_inr_per_year": [
+   9720273,
+   48601363
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54b5fffff": {
+  "total_inr_per_year": 49021397,
+  "per_resident_inr": 4951,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 30591954,
+    "basis": "earns ₹761L vs ₹1,067L at the area-median ₹80L per lane-km (13 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3993758,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 14435685,
+    "basis": "~297 night-shift workers × ₹48,605/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 48605,
+  "night_commute_range_inr_per_year": [
+   4812381,
+   24061905
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b25fffff": {
+  "total_inr_per_year": 6561708,
+  "per_resident_inr": 1328,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹591L vs ₹128L at the area-median ₹80L per lane-km (2 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 780588,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 5781120,
+    "basis": "~148 night-shift workers × ₹39,062/yr each; 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 39062,
+  "night_commute_range_inr_per_year": [
+   1929644,
+   9648221
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5495fffff": {
+  "total_inr_per_year": 31872389,
+  "per_resident_inr": 1414,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹3,514L vs ₹1,308L at the area-median ₹80L per lane-km (16 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4878441,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 26993948,
+    "basis": "~676 night-shift workers × ₹39,932/yr each; 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 39932,
+  "night_commute_range_inr_per_year": [
+   9003839,
+   45019196
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0965fffff": {
+  "total_inr_per_year": 26228982,
+  "per_resident_inr": 716,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,494L vs ₹1,362L at the area-median ₹80L per lane-km (17 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2951200,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 23277782,
+    "basis": "~1,099 night-shift workers × ₹21,181/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 21181,
+  "night_commute_range_inr_per_year": [
+   7757072,
+   38785359
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0945fffff": {
+  "total_inr_per_year": 11331110,
+  "per_resident_inr": 559,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,419L vs ₹2,145L at the area-median ₹80L per lane-km (27 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1012134,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 10318976,
+    "basis": "~608 night-shift workers × ₹16,972/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 16972,
+  "night_commute_range_inr_per_year": [
+   3440734,
+   17203668
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54bdfffff": {
+  "total_inr_per_year": 102906887,
+  "per_resident_inr": 6284,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 78047040,
+    "basis": "earns ₹589L vs ₹1,370L at the area-median ₹80L per lane-km (17 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1606762,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 23253085,
+    "basis": "~491 night-shift workers × ₹47,359/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 47359,
+  "night_commute_range_inr_per_year": [
+   7755448,
+   38777242
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54d7fffff": {
+  "total_inr_per_year": 82361625,
+  "per_resident_inr": 3851,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 58113519,
+    "basis": "earns ₹1,150L vs ₹1,731L at the area-median ₹80L per lane-km (22 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 843274,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 23404832,
+    "basis": "~642 night-shift workers × ₹36,456/yr each; 7 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 36456,
+  "night_commute_range_inr_per_year": [
+   7796142,
+   38980712
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b2dfffff": {
+  "total_inr_per_year": 5357113,
+  "per_resident_inr": 2133,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹0L vs ₹0L at the area-median ₹80L per lane-km (0 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2535604,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 2821509,
+    "basis": "~75 night-shift workers × ₹37,620/yr each; 11 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 37620,
+  "night_commute_range_inr_per_year": [
+   945018,
+   4725088
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5483fffff": {
+  "total_inr_per_year": 56007761,
+  "per_resident_inr": 1386,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,758L vs ₹1,086L at the area-median ₹80L per lane-km (14 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4641911,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 51365850,
+    "basis": "~1,213 night-shift workers × ₹42,346/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 42346,
+  "night_commute_range_inr_per_year": [
+   17115457,
+   85577284
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b549dfffff": {
+  "total_inr_per_year": 12433206,
+  "per_resident_inr": 436,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,974L vs ₹1,580L at the area-median ₹80L per lane-km (20 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 860567,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 11572639,
+    "basis": "~855 night-shift workers × ₹13,535/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 13535,
+  "night_commute_range_inr_per_year": [
+   3856057,
+   19280287
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54b7fffff": {
+  "total_inr_per_year": 152086484,
+  "per_resident_inr": 2229,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 19433028,
+    "basis": "earns ₹1,086L vs ₹1,281L at the area-median ₹80L per lane-km (16 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2858048,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 129795408,
+    "basis": "~2,047 night-shift workers × ₹63,408/yr each; 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 63408,
+  "night_commute_range_inr_per_year": [
+   43262388,
+   216311942
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54d1fffff": {
+  "total_inr_per_year": 53710609,
+  "per_resident_inr": 1506,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 19932342,
+    "basis": "earns ₹456L vs ₹656L at the area-median ₹80L per lane-km (8 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3361377,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 30416890,
+    "basis": "~1,070 night-shift workers × ₹28,427/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 28427,
+  "night_commute_range_inr_per_year": [
+   10140764,
+   50703819
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b4659fffff": {
+  "total_inr_per_year": 152138458,
+  "per_resident_inr": 2190,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 106356627,
+    "basis": "earns ₹989L vs ₹2,053L at the area-median ₹80L per lane-km (26 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 714549,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 45067282,
+    "basis": "~2,084 night-shift workers × ₹21,625/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 21625,
+  "night_commute_range_inr_per_year": [
+   15022283,
+   75111415
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b096dfffff": {
+  "total_inr_per_year": 28839486,
+  "per_resident_inr": 662,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,760L vs ₹2,320L at the area-median ₹80L per lane-km (29 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4383656,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 24455830,
+    "basis": "~1,306 night-shift workers × ₹18,726/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 18726,
+  "night_commute_range_inr_per_year": [
+   8152443,
+   40762213
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b27fffff": {
+  "total_inr_per_year": 9702407,
+  "per_resident_inr": 699,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹3,342L vs ₹1,454L at the area-median ₹80L per lane-km (18 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2561715,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 7140692,
+    "basis": "~416 night-shift workers × ₹17,165/yr each; 4 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 17165,
+  "night_commute_range_inr_per_year": [
+   2381661,
+   11908305
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5497fffff": {
+  "total_inr_per_year": 8337160,
+  "per_resident_inr": 570,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹4,301L vs ₹1,287L at the area-median ₹80L per lane-km (16 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1743051,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 6594109,
+    "basis": "~439 night-shift workers × ₹15,021/yr each; 2 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 15021,
+  "night_commute_range_inr_per_year": [
+   2197386,
+   10986928
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54b1fffff": {
+  "total_inr_per_year": 102381286,
+  "per_resident_inr": 2174,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 18236584,
+    "basis": "earns ₹1,492L vs ₹1,674L at the area-median ₹80L per lane-km (21 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2012134,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 82132568,
+    "basis": "~1,413 night-shift workers × ₹58,126/yr each; 16 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 58126,
+  "night_commute_range_inr_per_year": [
+   27372291,
+   136861456
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5489fffff": {
+  "total_inr_per_year": 33798913,
+  "per_resident_inr": 1252,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹2,041L vs ₹1,424L at the area-median ₹80L per lane-km (18 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3779098,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 30019815,
+    "basis": "~810 night-shift workers × ₹37,062/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 37062,
+  "night_commute_range_inr_per_year": [
+   10002899,
+   50014494
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54d9fffff": {
+  "total_inr_per_year": 117283542,
+  "per_resident_inr": 2770,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 71899152,
+    "basis": "earns ₹748L vs ₹1,467L at the area-median ₹80L per lane-km (18 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2416798,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 42967592,
+    "basis": "~1,270 night-shift workers × ₹33,833/yr each; 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 33833,
+  "night_commute_range_inr_per_year": [
+   14325125,
+   71625623
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b67fffff": {
+  "total_inr_per_year": 23310872,
+  "per_resident_inr": 1099,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹801L vs ₹720L at the area-median ₹80L per lane-km (9 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2219245,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 21091627,
+    "basis": "~637 night-shift workers × ₹33,111/yr each; 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 33111,
+  "night_commute_range_inr_per_year": [
+   7026128,
+   35130638
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b56bbfffff": {
+  "total_inr_per_year": 2362467,
+  "per_resident_inr": 237,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹634L vs ₹502L at the area-median ₹80L per lane-km (6 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1249813,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 1112654,
+    "basis": "~299 night-shift workers × ₹3,721/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 3721,
+  "night_commute_range_inr_per_year": [
+   370748,
+   1853741
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54c7fffff": {
+  "total_inr_per_year": 54014254,
+  "per_resident_inr": 1380,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,990L vs ₹1,690L at the area-median ₹80L per lane-km (21 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2580434,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 51433820,
+    "basis": "~1,174 night-shift workers × ₹43,811/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 43811,
+  "night_commute_range_inr_per_year": [
+   17143585,
+   85717923
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b45fffff": {
+  "total_inr_per_year": 74756081,
+  "per_resident_inr": 1503,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 64517090,
+    "basis": "earns ₹634L vs ₹1,279L at the area-median ₹80L per lane-km (16 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2550901,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 7688090,
+    "basis": "~1,492 night-shift workers × ₹5,153/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 5153,
+  "night_commute_range_inr_per_year": [
+   2562164,
+   12810820
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b65fffff": {
+  "total_inr_per_year": 100591564,
+  "per_resident_inr": 4868,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 75650355,
+    "basis": "earns ₹843L vs ₹1,600L at the area-median ₹80L per lane-km (20 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3672187,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 21269022,
+    "basis": "~620 night-shift workers × ₹34,305/yr each; 9 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 34305,
+  "night_commute_range_inr_per_year": [
+   7088759,
+   35443797
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b69fffff": {
+  "total_inr_per_year": 21356439,
+  "per_resident_inr": 499,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 13943939,
+    "basis": "earns ₹1,071L vs ₹1,211L at the area-median ₹80L per lane-km (15 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2100238,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 5312262,
+    "basis": "~1,283 night-shift workers × ₹4,140/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 4140,
+  "night_commute_range_inr_per_year": [
+   1771099,
+   8855494
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5485fffff": {
+  "total_inr_per_year": 30341105,
+  "per_resident_inr": 1476,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹901L vs ₹764L at the area-median ₹80L per lane-km (10 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2260822,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 28080283,
+    "basis": "~616 night-shift workers × ₹45,585/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 45585,
+  "night_commute_range_inr_per_year": [
+   9367692,
+   46838459
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54c5fffff": {
+  "total_inr_per_year": 33395635,
+  "per_resident_inr": 3015,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 12662683,
+    "basis": "earns ₹682L vs ₹809L at the area-median ₹80L per lane-km (10 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2333346,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 18399606,
+    "basis": "~332 night-shift workers × ₹55,421/yr each; 14 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 55421,
+  "night_commute_range_inr_per_year": [
+   6138375,
+   30691873
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54d5fffff": {
+  "total_inr_per_year": 21147135,
+  "per_resident_inr": 959,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,552L vs ₹1,445L at the area-median ₹80L per lane-km (18 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 765396,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 20381739,
+    "basis": "~662 night-shift workers × ₹30,788/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 30788,
+  "night_commute_range_inr_per_year": [
+   6789397,
+   33946987
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5697fffff": {
+  "total_inr_per_year": 158805674,
+  "per_resident_inr": 13849,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 156306715,
+    "basis": "earns ₹547L vs ₹2,110L at the area-median ₹80L per lane-km (26 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1349096,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 1149863,
+    "basis": "~344 night-shift workers × ₹3,343/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 3343,
+  "night_commute_range_inr_per_year": [
+   383299,
+   1916494
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b56b7fffff": {
+  "total_inr_per_year": 57127690,
+  "per_resident_inr": 1048,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 0,
+    "basis": "earns ₹1,398L vs ₹959L at the area-median ₹80L per lane-km (12 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4614544,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 52513146,
+    "basis": "~1,636 night-shift workers × ₹32,098/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 32098,
+  "night_commute_range_inr_per_year": [
+   17501707,
+   87508536
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54c3fffff": {
+  "total_inr_per_year": 277500790,
+  "per_resident_inr": 2487,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 160708364,
+    "basis": "earns ₹618L vs ₹2,226L at the area-median ₹80L per lane-km (28 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 972420,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 115820006,
+    "basis": "~3,347 night-shift workers × ₹34,604/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 34604,
+  "night_commute_range_inr_per_year": [
+   38611975,
+   193059874
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b41fffff": {
+  "total_inr_per_year": 97332612,
+  "per_resident_inr": 3901,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 89537645,
+    "basis": "earns ₹1,422L vs ₹2,317L at the area-median ₹80L per lane-km (29 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3466571,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 4328396,
+    "basis": "~748 night-shift workers × ₹5,787/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 5787,
+  "night_commute_range_inr_per_year": [
+   1443647,
+   7218236
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54ebfffff": {
+  "total_inr_per_year": 45987784,
+  "per_resident_inr": 4690,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 30880451,
+    "basis": "earns ₹665L vs ₹974L at the area-median ₹80L per lane-km (12 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3708108,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 11399225,
+    "basis": "~294 night-shift workers × ₹38,773/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 38773,
+  "night_commute_range_inr_per_year": [
+   3802068,
+   19010341
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b61fffff": {
+  "total_inr_per_year": 187893646,
+  "per_resident_inr": 2473,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 177241268,
+    "basis": "earns ₹1,254L vs ₹3,027L at the area-median ₹80L per lane-km (38 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2416163,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 8236215,
+    "basis": "~2,280 night-shift workers × ₹3,612/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 3612,
+  "night_commute_range_inr_per_year": [
+   2744899,
+   13724496
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54c1fffff": {
+  "total_inr_per_year": 147607206,
+  "per_resident_inr": 2500,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 70144876,
+    "basis": "earns ₹1,117L vs ₹1,818L at the area-median ₹80L per lane-km (23 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1328572,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 76133758,
+    "basis": "~1,772 night-shift workers × ₹42,965/yr each; 8 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 42965,
+  "night_commute_range_inr_per_year": [
+   25372048,
+   126860238
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b5693fffff": {
+  "total_inr_per_year": 183618717,
+  "per_resident_inr": 9141,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 179968057,
+    "basis": "earns ₹918L vs ₹2,717L at the area-median ₹80L per lane-km (34 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 1884925,
+    "basis": "0 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 1765735,
+    "basis": "~603 night-shift workers × ₹2,928/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 2928,
+  "night_commute_range_inr_per_year": [
+   588198,
+   2940988
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b56b3fffff": {
+  "total_inr_per_year": 51487067,
+  "per_resident_inr": 2261,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 28297562,
+    "basis": "earns ₹1,399L vs ₹1,682L at the area-median ₹80L per lane-km (21 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4180676,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 19008829,
+    "basis": "~683 night-shift workers × ₹27,831/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 27831,
+  "night_commute_range_inr_per_year": [
+   6337482,
+   31687412
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b4dfffff": {
+  "total_inr_per_year": 141042291,
+  "per_resident_inr": 10538,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 135493289,
+    "basis": "earns ₹532L vs ₹1,887L at the area-median ₹80L per lane-km (23 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3485385,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 2063617,
+    "basis": "~402 night-shift workers × ₹5,133/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 5133,
+  "night_commute_range_inr_per_year": [
+   687051,
+   3435255
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b0b6dfffff": {
+  "total_inr_per_year": 79069165,
+  "per_resident_inr": 1948,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 72007709,
+    "basis": "earns ₹1,334L vs ₹2,054L at the area-median ₹80L per lane-km (26 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 3217752,
+    "basis": "1 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 3843704,
+    "basis": "~1,218 night-shift workers × ₹3,156/yr each; 0 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 3156,
+  "night_commute_range_inr_per_year": [
+   1280856,
+   6404279
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b548dfffff": {
+  "total_inr_per_year": 35280171,
+  "per_resident_inr": 1259,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 414429,
+    "basis": "earns ₹1,694L vs ₹1,699L at the area-median ₹80L per lane-km (21 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2851080,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 32014662,
+    "basis": "~841 night-shift workers × ₹38,067/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 38067,
+  "night_commute_range_inr_per_year": [
+   10670285,
+   53351426
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54ddfffff": {
+  "total_inr_per_year": 117610901,
+  "per_resident_inr": 1786,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 54989099,
+    "basis": "earns ₹882L vs ₹1,432L at the area-median ₹80L per lane-km (18 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 4923590,
+    "basis": "2 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 57698212,
+    "basis": "~1,976 night-shift workers × ₹29,200/yr each; 5 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 29200,
+  "night_commute_range_inr_per_year": [
+   19229039,
+   96145194
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ },
+ "88608b54cbfffff": {
+  "total_inr_per_year": 259776040,
+  "per_resident_inr": 2620,
+  "items": [
+   {
+    "key": "fiscal",
+    "label": "💰 Fiscal shortfall",
+    "inr_per_year": 156711778,
+    "basis": "earns ₹383L vs ₹1,950L at the area-median ₹80L per lane-km (24 lane-km)",
+    "simulated": false
+   },
+   {
+    "key": "dig",
+    "label": "🚧 Repeat digging",
+    "inr_per_year": 2895109,
+    "basis": "3 overlapping roadwork clusters could be merged",
+    "simulated": true
+   },
+   {
+    "key": "transit",
+    "label": "⏱️ Night commute",
+    "inr_per_year": 100169153,
+    "basis": "~2,974 night-shift workers × ₹33,682/yr each; 6 of 20 job sites have no transit at 00:30 (auto instead of ₹10 train); extra time valued at ₹65/h; 300 nights/yr",
+    "simulated": false
+   }
+  ],
+  "per_night_worker_inr_per_year": 33682,
+  "night_commute_range_inr_per_year": [
+   33390616,
+   166953079
+  ],
+  "complete": true,
+  "simulated_items": [
+   "dig"
+  ]
+ }
+}
