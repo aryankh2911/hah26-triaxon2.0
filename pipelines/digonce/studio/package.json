@@ -1,0 +1,40 @@
+{
+  "name": "digonce-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Dig-once section of The Invisible Bill: monsoon descent intro, clash map, receipts, X-ray street, permit check",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "vite build",
+    "preview": "vite preview --port 5174",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@deck.gl/core": "9.4.2",
+    "@deck.gl/extensions": "9.4.2",
+    "@deck.gl/geo-layers": "9.4.2",
+    "@deck.gl/layers": "9.4.2",
+    "@deck.gl/react": "9.4.2",
+    "@fontsource/big-shoulders-stencil-display": "5.3.0",
+    "@fontsource/courier-prime": "5.3.0",
+    "@fontsource/mukta": "5.3.0",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "maplibre-gl": "6.20.0",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-map-gl": "8.1.3",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  }
+}
