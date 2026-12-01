@@ -18,13 +18,17 @@
 <img alt="Python" src="https://img.shields.io/badge/pipelines-Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0B111A">
 <img alt="Claude" src="https://img.shields.io/badge/Ask%20chat-Claude-D97757?style=flat-square&labelColor=0B111A">
 
-**[Live demo](https://invisible-bill.vercel.app)** · **[The idea in 60 seconds](#-the-idea-in-60-seconds)** · **[What it does](#-what-it-does)** · **[What's real](#-whats-real-and-what-isnt)** · **[How it works](#-how-it-works)** · **[Run it](#-run-it-locally)** · **[Team](#-team)**
+**Track: Smart Cities** · **Hack After Hours 2026** · **[Pitch deck (PDF)](pitch/the-invisible-bill-pitch.pdf)**
+
+**[Live demo](https://invisible-bill.vercel.app)** · **[The idea in 60 seconds](#-the-idea-in-60-seconds)** · **[AI / data](#-the-ai--data-component)** · **[What it does](#-what-it-does)** · **[What's real](#-whats-real-and-what-isnt)** · **[How it works](#-how-it-works)** · **[Run it](#-run-it-locally)** · **[Team](#-team)**
 
 </div>
 
 ---
 
 ## ⚡ The idea in 60 seconds
+
+**Track: Smart Cities.** The problem: cities make decisions about roads, roadworks and public transport one complaint or one department at a time, so costs that build up *across* departments stay invisible. Who pays for a road that is dug up six times? Who pays when the last bus is gone?
 
 A Mumbai night nurse can't get to her shift by public transport. A road in Kurla is dug up six times in four months. A neighbourhood's roads cost far more to maintain than its residents pay in property tax. Each of these is a **cost someone pays that never appears on any single bill**, so nobody adds them up and nobody fixes them.
 
@@ -101,6 +105,20 @@ At 00:30, 5,775 of 9,106 trips to 29 night-shift workplaces can't be made by bus
 </table>
 
 ---
+
+## 🧠 The AI / data component
+
+Data analytics is the product, not a decoration on it. Every colour on the map, every ₹ on a receipt and every sentence in "Why is this red?" comes from the models below.
+
+| Component | What it does | Why | How we tested it |
+|---|---|---|---|
+| **Hidden Cost Score** (`pipelines/fiscal/score.py`) | Combines the three layers into one 0–100 score per hexagon. A layer with no data is skipped, not counted as zero. | One comparable number per neighbourhood tells an official where to look first. | `robustness.py` re-ranks every hexagon under 2,000 random weightings: a red hexagon has to stay red whatever weights you pick. `scripts/integrate.py --check` confirms every layer covers all 401 hexagons. |
+| **Night-commute model** (`pipelines/transit/`) | Connection-scan routing on merged rail, Metro and BEST timetables, from every hexagon to 29 workplaces, at 05:00, 11:00 and 00:30. | "Stranded" has to come from real timetables, not guesses. | The original 79 hexagons are unchanged after the nine-ward re-run. A 15-trip sheet compares the model with Google Maps by hand (`validation/night_trip_checks.csv`, in progress). A feed anomaly (BEST route A-273) was traced and reported. |
+| **Dig-once clash detection and forecast** (`pipelines/digonce/`) | Finds digs within 50 m and 90 days of each other, prices the shared trench, and **forecasts** with a lognormal overrun model which trenches will still be open on 31 May. | Turns "roads keep getting dug" into a ₹ figure and a deadline. | `validate.py` checks the output against the data contract. The seeded simulation reproduces exactly. Clash and saving figures spot-checked on LBS Marg (6 digs, ₹12.1 cr). |
+| **Tender-road matching** (`match_tenders.py`) | Reads three BMC tender PDFs (617 roads) and places each named road on an OSM street. | Real road-works data for every ward, where no permit data exists. | Conservative by design: exact or near-exact names, same ward, same road number, never ambiguous. Wrong matches found by hand (road numbers, side strips) became rules. Unplaced roads are listed, never guessed. |
+| **Neighbourhood types** (`pipelines/insights/typologies.py`) | k-means (scikit-learn) on six transit features per hexagon. | Groups places that need the same fix. | k = 3 to 7 tried. The best silhouette is kept (k = 4, 0.45, 314 hexagons). |
+| **AI ward briefings** (`ward_briefings.py`, Claude) | Two plain-English paragraphs per ward from that ward's computed facts. | Officials read sentences, not tables. | Any briefing containing a number or time not in the ward's facts is **rejected automatically**. Labelled as AI-written on screen. |
+| **Ask Dig Once** (`web/server/core.mjs`, Claude Opus with tools) | Answers questions such as "what's being dug near Kurla in January?" in English, Marathi or Hindi. | Residents and engineers ask questions; they don't read GeoJSON. | Claude answers only from tool results over our files (strict tool schemas) and cites permit and clash ids. Tested live on sample questions; Marathi and Hindi samples are built into the panel. Falls back to deterministic offline answers without a key. |
 
 ## 🔍 What's real, and what isn't
 
@@ -251,11 +269,44 @@ docs/                      screenshots, expansion feasibility, banner
 - Nobody changes the data contract (`CLAUDE.md`) alone.
 - `python scripts/progress_report.py` builds a team progress report.
 
-## 📚 Data credits
-- Ward boundaries: [Datameet Municipal_Spatial_Data](https://github.com/datameet/Municipal_Spatial_Data) (CC BY-SA 2.5 India)
-- Roads, buildings and places: © OpenStreetMap contributors (ODbL)
-- Timetables: [Mumbai Suburban Rail GTFS](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS), [Mumbai Metro GTFS](https://github.com/TracksideTransport/Mumbai-Metro-GTFS), [BEST GTFS (croyla)](https://github.com/croyla/mumbai-gtfs)
-- Road-works tenders: BMC tender portal · air quality: [Open-Meteo](https://open-meteo.com/) · intro photos: Wikimedia Commons ([credits](web/public/intro/CREDITS.md))
+## 📚 Datasets, models, libraries and APIs (with licences)
+
+**Datasets**
+| Source | Used for | Licence |
+|---|---|---|
+| [Datameet Municipal_Spatial_Data](https://github.com/datameet/Municipal_Spatial_Data) | BMC ward boundaries | CC BY-SA 2.5 India |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) (via OSMnx and Overpass) | Roads, buildings, schools, shops, pipelines, Metro lines | ODbL 1.0 · © OpenStreetMap contributors |
+| [Google Open Buildings v3](https://sites.research.google/open-buildings/) | Building footprints (money layer) | CC BY 4.0 and ODbL |
+| [Mumbai Suburban Rail GTFS](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS) | Train timetables | No licence file in the repo; credited, used as published |
+| [Mumbai Metro GTFS](https://github.com/TracksideTransport/Mumbai-Metro-GTFS) | Metro timetables | MIT |
+| [BEST GTFS (croyla)](https://github.com/croyla/mumbai-gtfs) | Bus timetables | MIT-0 |
+| BMC tender documents E-322, W-421, W-414 ([BMC portal](https://www.mcgm.gov.in)) | Road-works records | Public government documents, linked at source |
+| BMC ward tax collections, [MCGM Census 2011 FAQ](https://portal.mcgm.gov.in), Ready Reckoner rates | Money layer calibration, population | Public data, cited in `pipelines/fiscal/README.md` |
+| [Open-Meteo](https://open-meteo.com/) | Air quality | CC BY 4.0 |
+| News reports (Free Press Journal, DNA) | Waterlogging spots | Facts cited with links in `pipelines/digonce/ref/flood_spots.json` |
+| [CARTO Dark Matter](https://carto.com/basemaps) | Basemap tiles | © CARTO, © OpenStreetMap contributors |
+| Wikimedia Commons photos | Cinematic intro | CC BY / CC BY-SA, per photo in [CREDITS.md](web/public/intro/CREDITS.md) |
+
+**Models and APIs**
+| Model / API | Used for | Terms |
+|---|---|---|
+| Anthropic Claude (Opus 5.5) via the Claude API | Ask Dig Once chat, ward briefings | [Anthropic commercial terms](https://www.anthropic.com/legal/commercial-terms); the key stays server-side, never committed |
+| scikit-learn k-means | Neighbourhood types | BSD-3-Clause |
+| Overpass API, Nominatim | OSM downloads, geocoding a few flood spots | [OSMF usage policies](https://operations.osmfoundation.org/policies/) |
+
+**Libraries**
+| Python | Licence | JavaScript | Licence |
+|---|---|---|---|
+| osmnx | MIT | React, Vite, Tailwind CSS | MIT |
+| geopandas, pandas, numpy, shapely, networkx, scikit-learn | BSD-3-Clause | MapLibre GL JS | BSD-3-Clause |
+| h3, requests | Apache-2.0 | three.js, @react-three/fiber, @react-three/postprocessing | MIT |
+| gtfs-kit, folium, pyproj, truststore, s2sphere | MIT | postprocessing | Zlib |
+| | | h3-js, @anthropic-ai/sdk | Apache-2.0 |
+| | | lucide-react | ISC |
+| | | GSAP | GSAP Standard "no charge" licence |
+| | | Overpass, Overpass Mono, Anek Devanagari (fontsource) | SIL OFL 1.1 |
+
+All code in this repository was written during the event window (first commit: 30 Nov 2026, 11:19).
 
 <div align="center">
 
