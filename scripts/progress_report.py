@@ -13,7 +13,7 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 
-REPO = "aryankh2911/Triaxon2.0XHackAfterHours"
+REPO = "aryankh2911/hah26-triaxon2.0"
 TEAM = [
     {"name": "Aryan (A)", "issue": 2, "branches": ["feat/fiscal", "feat/score"],
      "outputs": ["data/out/layer_fiscal.json", "data/out/hidden_cost_score.json"]},

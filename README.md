@@ -204,8 +204,8 @@ flowchart LR
 ## 🏃 Run it locally
 
 ```bash
-git clone https://github.com/aryankh2911/Triaxon2.0XHackAfterHours.git
-cd Triaxon2.0XHackAfterHours/web
+git clone https://github.com/aryankh2911/hah26-triaxon2.0.git
+cd hah26-triaxon2.0/web
 npm install
 npm run dev:full        # http://localhost:5173: the app plus the Ask chat
 ```
