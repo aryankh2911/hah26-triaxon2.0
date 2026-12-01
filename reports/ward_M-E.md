@@ -1,6 +1,6 @@
 # Ward report card: M-East · Govandi / Mankhurd
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill so far: ₹307.3 cr a year** from the line items available, for 807,721 residents across 47 hexagons. **Incomplete:** only 0 of 47 hexagons have all three line items yet, so the real total is higher.
 
@@ -20,7 +20,7 @@ At 00:30, **72% of home-to-job trips** from this ward have no public transport w
 | `88608b1827fffff` | 99 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. ITC Maratha (Sahar): ₹364 auto instead |
 | `88608b1917fffff` | 94 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. Hiranandani Gardens (Powai): ₹316 auto instead |
 | `88608b1913fffff` | 94 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. ITC Maratha (Sahar): ₹323 auto instead |
-| `88608b56ebfffff` | 92 | — | 100% | 💰 Earns ≈ ₹4L property tax per lane-km of road it needs, 0.1× the demo-area median; ⏱️ No transit at 00:30 to 27 of 29 job sites, e.g. Holy Spirit Hospital (Andheri E): ₹265 auto instead |
+| `88608b56c7fffff` | 88 | — | 100% | 💰 Earns ≈ ₹2L property tax per lane-km of road it needs, 0.0× the demo-area median; ⏱️ No transit at 00:30 to 26 of 29 job sites, e.g. Hinduja Hospital (Mahim): ₹276 auto instead |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 

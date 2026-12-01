@@ -1,6 +1,6 @@
 # Ward report card: S · Bhandup / Kanjurmarg
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill so far: ₹192.9 cr a year** from the line items available, for 743,783 residents across 46 hexagons. **Incomplete:** only 0 of 46 hexagons have all three line items yet, so the real total is higher.
 
@@ -16,11 +16,11 @@ At 00:30, **66% of home-to-job trips** from this ward have no public transport w
 
 | Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |
 |---|---|---|---|---|
-| `88608b5467fffff` | 96 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. NESCO IT Park (Goregaon E): ₹314 auto instead |
-| `88608b5437fffff` | 82 | — | 89% | 💰 Earns ≈ ₹14L property tax per lane-km of road it needs, 0.3× the demo-area median; ⏱️ No transit at 00:30 to 22 of 29 job sites, e.g. Kokilaben Hospital (Andheri W): ₹293 auto instead |
-| `88608b5401fffff` | 80 | — | 78% | ⏱️ No transit at 00:30 to 22 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹321 auto instead; 💰 Earns ≈ ₹34L property tax per lane-km of road it needs, 0.7× the demo-area median |
-| `88608b5429fffff` | 79 | — | 89% | ⏱️ No transit at 00:30 to 23 of 29 job sites, e.g. Bandra Kurla Complex: ₹334 auto instead |
-| `88608b5463fffff` | 79 | — | 88% | ⏱️ No transit at 00:30 to 23 of 29 job sites, e.g. Bandra Kurla Complex: ₹330 auto instead |
+| `88608b5467fffff` | 97 | — | 100% | 💰 Low confidence: nearly empty land (0% built up, about 5 residents); ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. NESCO IT Park (Goregaon E): ₹314 auto instead |
+| `88608b5429fffff` | 87 | — | 96% | 💰 Low confidence: nearly empty land (0% built up, about 41 residents); ⏱️ No transit at 00:30 to 23 of 29 job sites, e.g. Bandra Kurla Complex: ₹334 auto instead |
+| `88608b5463fffff` | 79 | — | 89% | ⏱️ No transit at 00:30 to 23 of 29 job sites, e.g. Bandra Kurla Complex: ₹330 auto instead |
+| `88608b542dfffff` | 76 | — | 64% | 💰 Low confidence: nearly empty land (1% built up, about 644 residents); ⏱️ No transit at 00:30 to 22 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹372 auto instead |
+| `88608b5437fffff` | 75 | — | 70% | 💰 Earns ≈ ₹14L property tax per lane-km of road it needs, 0.3× the demo-area median; ⏱️ No transit at 00:30 to 22 of 29 job sites, e.g. Kokilaben Hospital (Andheri W): ₹293 auto instead |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 

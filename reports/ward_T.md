@@ -1,6 +1,6 @@
 # Ward report card: T · Mulund
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill so far: ₹144.0 cr a year** from the line items available, for 341,459 residents across 62 hexagons. **Incomplete:** only 0 of 62 hexagons have all three line items yet, so the real total is higher.
 
@@ -16,11 +16,11 @@ At 00:30, **91% of home-to-job trips** from this ward have no public transport w
 
 | Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |
 |---|---|---|---|---|
-| `88608b5595fffff` | 99 | — | 100% | ⏱️ No transit at 00:30 to 28 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹265 auto instead |
+| `88608b5595fffff` | 99 | — | 100% | ⏱️ No transit at 00:30 to 28 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹265 auto instead; 💰 Low confidence: roads but no buildings to tax here (a highway or open land) |
+| `88608b55a1fffff` | 98 | — | 100% | 💰 Low confidence: roads but no buildings to tax here (a highway or open land) |
 | `88608b5555fffff` | 98 | — | 100% | ⏱️ No transit at 00:30 to 28 of 29 job sites, e.g. Shatabdi Hospital (Kandivali): ₹392 auto instead |
-| `88608b5559fffff` | 97 | — | 100% | ⏱️ No transit at 00:30 to 28 of 29 job sites, e.g. Kurla Bhabha Hospital: ₹362 auto instead |
-| `88608b42dbfffff` | 97 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. Rajawadi Hospital (Ghatkopar): ₹373 auto instead |
-| `88608b555bfffff` | 97 | — | 100% | ⏱️ No transit at 00:30 to 28 of 29 job sites, e.g. Kurla Bhabha Hospital: ₹342 auto instead |
+| `88608b5585fffff` | 98 | — | 100% | 💰 Low confidence: nearly empty land (0% built up, about 2 residents) |
+| `88608b4749fffff` | 98 | — | 100% | 💰 Low confidence: roads but no buildings to tax here (a highway or open land) |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 

@@ -1,6 +1,6 @@
 # Ward report card: P-North · Malad / Malvani
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill so far: ₹337.4 cr a year** from the line items available, for 941,365 residents across 67 hexagons. **Incomplete:** only 0 of 67 hexagons have all three line items yet, so the real total is higher.
 
@@ -16,11 +16,11 @@ At 00:30, **85% of home-to-job trips** from this ward have no public transport w
 
 | Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |
 |---|---|---|---|---|
-| `88608b44ebfffff` | 94 | — | 100% | 💰 Earns ≈ ₹11L property tax per lane-km of road it needs, 0.2× the demo-area median |
-| `88608b441bfffff` | 94 | — | 100% | 💰 Earns ≈ ₹9L property tax per lane-km of road it needs, 0.2× the demo-area median; ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹390 auto instead |
 | `88608b443bfffff` | 93 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹443 auto instead |
-| `88608b44e3fffff` | 92 | — | 100% | 💰 Earns ≈ ₹14L property tax per lane-km of road it needs, 0.3× the demo-area median |
-| `88608b4687fffff` | 92 | — | 100% | 💰 Earns ≈ ₹8L property tax per lane-km of road it needs, 0.2× the demo-area median; ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹335 auto instead |
+| `88608b4689fffff` | 89 | — | 100% | 💰 Low confidence: nearly empty land (0% built up, about 75 residents) |
+| `88608b4681fffff` | 89 | — | 100% | 💰 Low confidence: nearly empty land (0% built up, about 79 residents); ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹311 auto instead |
+| `88608b4417fffff` | 89 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹429 auto instead |
+| `88608b441bfffff` | 88 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹390 auto instead; 💰 Earns ≈ ₹9L property tax per lane-km of road it needs, 0.2× the demo-area median |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 

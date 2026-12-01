@@ -1,6 +1,6 @@
 # Ward report card: L · Kurla
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill: ₹125.4 cr a year**, about ₹1,329 per resident, for 943,701 residents across 25 hexagons.
 
@@ -16,11 +16,11 @@ At 00:30, **18% of home-to-job trips** from this ward have no public transport w
 
 | Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |
 |---|---|---|---|---|
-| `88608b54c3fffff` | 64 | ₹18.2 cr | 38% | 🚧 90 Feet Road: dug 2 times in 50 days (BMC Roads · Mahanagar Gas). Merging saves ₹5.87 cr and 20 closure days; 💰 Earns ≈ ₹24L property tax per lane-km of road it needs, 0.5× the demo-area median; ⏱️ No transit at 00:30  |
-| `88608b54cbfffff` | 64 | ₹16.4 cr | 38% | 💰 Earns ≈ ₹17L property tax per lane-km of road it needs, 0.4× the demo-area median; 🚧 1566 m of trench likely still open when the rain arrives on 31 May; ⏱️ No transit at 00:30 to 6 of 29 job sites, e.g. KEM Hospital (P |
-| `88608b0b61fffff` | 59 | ₹15.4 cr | 25% | 🚧 LBS Marg: dug 6 times in 113 days (Adani Electricity · BMC Hydraulic Engineer · Mahanagar Gas · Telecom fibre). Merging saves ₹12.12 cr and 170 closure days; 💰 Earns ≈ ₹34L property tax per lane-km of road it needs, 0. |
-| `88608b5693fffff` | 58 | ₹10.0 cr | 23% | 🚧 Bhiva Bapu Magre Marg: dug 6 times in 112 days (Adani Electricity · BMC Roads · Mahanagar Gas · Telecom fibre). Merging saves ₹1.27 cr and 178 closure days; 💰 Earns ≈ ₹27L property tax per lane-km of road it needs, 0.6 |
-| `88608b54d9fffff` | 54 | ₹4.7 cr | 0% | 🚧 90 Feet Road: dug 2 times in 50 days (BMC Roads · Mahanagar Gas). Merging saves ₹5.87 cr and 20 closure days; 💰 Earns ≈ ₹43L property tax per lane-km of road it needs, 0.9× the demo-area median; ⏱️ No transit at 00:30  |
+| `88608b54c3fffff` | 60 | ₹18.2 cr | 21% | 🚧 90 Feet Road: dug 2 times in 50 days (BMC Roads · Mahanagar Gas). Merging saves ₹5.87 cr and 20 closure days; 💰 Earns ≈ ₹24L property tax per lane-km of road it needs, 0.5× the demo-area median; ⏱️ No transit at 00:30  |
+| `88608b54cbfffff` | 59 | ₹16.4 cr | 13% | 🚧 1566 m of trench likely still open when the rain arrives on 31 May; 💰 Earns ≈ ₹17L property tax per lane-km of road it needs, 0.4× the demo-area median; ⏱️ No transit at 00:30 to 6 of 29 job sites, e.g. KEM Hospital (P |
+| `88608b0b61fffff` | 55 | ₹15.4 cr | 17% | 🚧 LBS Marg: dug 6 times in 113 days (Adani Electricity · BMC Hydraulic Engineer · Mahanagar Gas · Telecom fibre). Merging saves ₹12.12 cr and 170 closure days; 💰 Earns ≈ ₹34L property tax per lane-km of road it needs, 0. |
+| `88608b5693fffff` | 54 | ₹10.0 cr | 14% | 🚧 Bhiva Bapu Magre Marg: dug 6 times in 112 days (Adani Electricity · BMC Roads · Mahanagar Gas · Telecom fibre). Merging saves ₹1.27 cr and 178 closure days; 💰 Earns ≈ ₹27L property tax per lane-km of road it needs, 0.6 |
+| `88608b54d9fffff` | 50 | ₹4.7 cr | 0% | 🚧 90 Feet Road: dug 2 times in 50 days (BMC Roads · Mahanagar Gas). Merging saves ₹5.87 cr and 20 closure days; 💰 Earns ≈ ₹43L property tax per lane-km of road it needs, 0.9× the demo-area median; ⏱️ No transit at 00:30  |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 

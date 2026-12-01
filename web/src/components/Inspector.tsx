@@ -4,7 +4,7 @@ import { openWardReport } from '../report/wardReport'
 import { FeedbackBox } from './FeedbackBox'
 import type { AppData, LayerId, TimeKey } from '../types'
 import { TIME_LABEL } from '../types'
-import { LAYERS, layerDef, scoreFor, typeColor } from '../layers/layers'
+import { LAYERS, layerDef, scoreFor, typeColor, NOROADS_COLOR } from '../layers/layers'
 import { InvisibleBillReceipt } from './bill-receipt'
 import { CATEGORY_META, GOOD_TRIP_MIN, explainTransit, hexAccess, nearLabel } from '../transit/accessibility'
 import { areaName, inr, mins } from '../format'
@@ -34,7 +34,9 @@ export function Inspector({ data, layer, time, selected, emphasis, onOpenWhatIf 
   const typCluster = typ ? data.typologies?.clusters.find((c) => c.id === typ.cluster) : undefined
   const severity = access ? CATEGORY_META[access.category]
     : layer === 'types' ? (typCluster ? { label: 'Typed', color: typeColor(typCluster.id) } : CATEGORY_META.nodata)
-    : bandFor(layerScore)
+    : layer === 'fiscal' && layerScore == null && (data.fiscal?.[selected]?.metrics as Record<string, unknown> | undefined)?.no_roads
+      ? { label: 'No BMC roads', color: NOROADS_COLOR }
+      : bandFor(layerScore)
   const briefing = data.briefings?.wards[info.ward]
 
   return (

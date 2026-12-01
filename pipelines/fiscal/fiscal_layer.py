@@ -225,7 +225,10 @@ def main():
     # No roads or no buildings means tax per lane-km is undefined here.
     # Also: essentially empty land (under 2% built up and under 1,000 residents: park, creek, mangrove, dumping
     # ground), where a tax-per-road figure would rank uninhabited land as the "worst" place in the city.
-    df["no_data"] = (df.lane_km <= 0) | (df.carpet_m2 <= 0) | ((df.coverage < EMPTY_COVERAGE) & (df.population < EMPTY_POP))
+    # Only a hex with no public roads has no Money score: tax per lane-km can't be computed with 0 lane-km.
+    # Near-empty land and roads without buildings keep their score but are flagged low confidence.
+    df["no_data"] = df.lane_km <= 0
+    df["thin"] = (df.carpet_m2 <= 0) | ((df.coverage < EMPTY_COVERAGE) & (df.population < EMPTY_POP))
     df["score"] = (-df.yield_per_lane_km.where(~df.no_data)).rank(pct=True) * 100
     C.INTERIM.mkdir(parents=True, exist_ok=True)
     df.to_csv(C.INTERIM / "fiscal_by_hex.csv")
@@ -238,13 +241,14 @@ def main():
             if r.lane_km <= 0 and r.population >= EMPTY_POP:
                 why = ("no public roads in OpenStreetMap, only private or service roads, as on a campus or restricted "
                        "site (e.g. IIT Bombay, BARC). Those roads aren't BMC's to maintain")
-            elif r.lane_km <= 0:
-                why = "no public roads here (park, creek, mangrove or open land)"
-            elif r.carpet_m2 <= 0:
-                why = "no buildings here"
             else:
-                why = f"essentially empty land ({r.coverage:.0%} built up, about {int(r.population):,} residents)"
+                why = "no public roads here (park, creek, mangrove or open land)"
             reasons.append(f"No Money score: {why}")
+        elif r.thin:
+            reasons.append("Low confidence: " + ("roads but no buildings to tax here (a highway or open land)" if r.carpet_m2 <= 0
+                           else f"nearly empty land ({r.coverage:.0%} built up, about {int(r.population):,} residents)"))
+            reasons.append(f"Earns ≈ ₹{r.yield_per_lane_km:.0f}L property tax per lane-km of road it needs, "
+                           f"{r.rel_to_median:.1f}× the demo-area median")
         elif r.lane_km > 0 and r.calibrated:
             reasons.append(f"Earns ≈ ₹{r.yield_per_lane_km:.0f}L property tax per lane-km of road it needs, "
                            f"{r.rel_to_median:.1f}× the demo-area median")
@@ -285,8 +289,9 @@ def main():
                 "building_coverage": round(float(r.coverage), 3),
                 # Mostly open land, water or forest: the score is still computed by the usual formula but rests on
                 # very little, so the map should show it as "too little data" rather than as a colour.
-                "low_data": bool(r.coverage < LOW_COVERAGE or r.lane_km < 1),
+                "low_data": bool(r.coverage < LOW_COVERAGE or r.lane_km < 1 or r.thin),
                 "no_data": bool(r.no_data),
+                "no_roads": bool(r.no_data),  # map shows these as "No BMC roads" (park, creek, campus), not plain "No data"
                 "informal_floor_share": round(float(informal_share), 3),
                 "buildings_source": source,
                 "nearest_rate_locality": r.locality if isinstance(r.locality, str) else "",

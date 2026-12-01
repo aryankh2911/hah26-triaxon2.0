@@ -1,6 +1,6 @@
 # Ward report card: R-South · Kandivali / Charkop
 
-*The Invisible Bill · generated 2026-11-30 from the team's pipeline outputs*
+*The Invisible Bill · generated 2026-12-01 from the team's pipeline outputs*
 
 **Invisible bill so far: ₹221.6 cr a year** from the line items available, for 691,229 residents across 28 hexagons. **Incomplete:** only 0 of 28 hexagons have all three line items yet, so the real total is higher.
 
@@ -16,11 +16,11 @@ At 00:30, **84% of home-to-job trips** from this ward have no public transport w
 
 | Hexagon | Score | Bill / yr | Stays in worst quarter* | Main reasons |
 |---|---|---|---|---|
-| `88608b4709fffff` | 92 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹364 auto instead |
-| `88608b475dfffff` | 91 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹320 auto instead |
-| `88608b4755fffff` | 83 | — | 84% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹337 auto instead; 💰 Earns ≈ ₹32L property tax per lane-km of road it needs, 0.7× the demo-area median |
-| `88608b4751fffff` | 82 | — | 79% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹311 auto instead; 💰 Earns ≈ ₹35L property tax per lane-km of road it needs, 0.7× the demo-area median |
-| `88608b4625fffff` | 69 | — | 31% | ⏱️ No transit at 00:30 to 25 of 29 job sites, e.g. CSMIA Terminal 1 (Santacruz): ₹327 auto instead; 💰 Earns ≈ ₹48L property tax per lane-km of road it needs, 1.0× the demo-area median |
+| `88608b4709fffff` | 89 | — | 100% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹364 auto instead; 💰 Low confidence: nearly empty land (0% built up, about 91 residents) |
+| `88608b4755fffff` | 77 | — | 62% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹337 auto instead; 💰 Earns ≈ ₹32L property tax per lane-km of road it needs, 0.7× the demo-area median |
+| `88608b4751fffff` | 76 | — | 57% | ⏱️ No transit at 00:30 to 29 of 29 job sites, e.g. Cooper Hospital (Juhu): ₹311 auto instead; 💰 Earns ≈ ₹35L property tax per lane-km of road it needs, 0.7× the demo-area median |
+| `88608b440dfffff` | 64 | — | 20% | ⏱️ No transit at 00:30 to 25 of 29 job sites, e.g. CSMIA Terminal 2 (Sahar): ₹394 auto instead; 💰 Earns ≈ ₹54L property tax per lane-km of road it needs, 1.1× the demo-area median |
+| `88608b4625fffff` | 64 | — | 0% | ⏱️ No transit at 00:30 to 25 of 29 job sites, e.g. CSMIA Terminal 1 (Santacruz): ₹327 auto instead; 💰 Earns ≈ ₹48L property tax per lane-km of road it needs, 1.0× the demo-area median |
 
 *Share of 2,000 random weightings of the real layers under which the hexagon stays in the worst quarter.
 
