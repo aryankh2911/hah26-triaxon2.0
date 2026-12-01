@@ -43,6 +43,18 @@ L 10%). Figures below exclude the 87 hexes with no stop within walking distance.
   and wards changes the **percentile scores** of the original hexes (they now rank better against the new wards).
 - Pitch implication: lead with "the night shift", and use 5am as the "longer commute" angle.
 
+## Hand check against Google Maps (15 trips, 1 Dec 2026)
+`validation/night_trip_checks.csv`: 15 model trips across all 9 wards, checked in Google Maps transit with "Depart at"
+set (Thu 3 Dec 00:30 for night trips, Wed 2 Dec 05:00 for early ones).
+- **11 of 15 agree on whether the trip is possible at all** (4 of the 6 "no transit at 00:30" claims confirmed).
+- **4 disagree, two each way:** the model missed night buses A-391 + 307 from Mulund (trip 3) and a 00:51 train from
+  Bandra (trip 6, where the Sion Hospital coordinates are also approximate); it was too optimistic for Govandi → airport
+  (trip 9) and Chakala → airport (trip 11, Google offers only a 52-min walk).
+- **Where both say "possible" (7 trips), the model is faster than Google in 6**, by 6–53 min (median 16), most likely
+  because it under-counts waiting and walking.
+- Takeaway: the night-shift gap is real but the headline share is approximate; Google's night-bus data can be
+  incomplete too, so neither source is treated as ground truth.
+
 ## Assumptions to verify (all in `config.py` / CSVs)
 - Metro 2A/2B/7/9 headways in `service_bands.csv` (draft).
 - Job-site coordinates marked `approx - verify` in `job_sites.csv`. The 9 sites added for the new wards (NESCO, Film City,
@@ -62,7 +74,6 @@ L 10%). Figures below exclude the 87 hexes with no stop within walking distance.
 - [x] Travel time per hex → job sites at 05:00, 11:00, 00:30 with auto fallback
 - [x] Score + reasons → `layer_transit.json`
 - [ ] Verify metro headways and `approx` job-site coordinates
-- [ ] Validate 15 trips by hand against m-Indicator / Google Maps: sheet ready at `validation/night_trip_checks.csv`
-  (`make_validation_sheet.py`, fixed seed; fill in the `checked_*` columns, set "Depart at" in Google Maps first)
+- [x] Validate 15 trips by hand against Google Maps (results above; m-Indicator check still welcome)
 - [ ] Optional: worker population per hex (Kontur) to turn "hexes" into "workers stranded"
 - [ ] Check the 87 `stops_within_walk == 0` hexes (national-park ones are expected) against BEST routes (Madh/Marve/Erangal)
